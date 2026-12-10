@@ -1,0 +1,852 @@
+{
+ "tower_augment_breach,tower_augment,tower_augment,default": {
+  "bases": [
+   "Breach Tablet"
+  ],
+  "mods": {
+   "prefix": {
+    "MapAdditionalAzmeriWisp": {
+     "TowerAdditionalAzmeriWisp1": 1
+    },
+    "MapAdditionalEssence": {
+     "TowerAdditionalEssence1": 1
+    },
+    "MapAdditionalExile": {
+     "TowerAdditionalExile1": 1
+    },
+    "MapAdditionalStoneCircle": {
+     "TowerAdditionalStoneCircle": 1
+    },
+    "MapDroppedGoldIncrease": {
+     "TowerDroppedGoldIncrease1": 1
+    },
+    "MapDroppedItemRarityIncrease": {
+     "TowerDroppedItemRarityIncrease1": 1
+    },
+    "MapExperienceGainIncrease": {
+     "TowerExperienceGainIncrease1": 1
+    },
+    "MapMagicPackIncrease": {
+     "TowerMagicPackIncrease1": 1
+    },
+    "MapMonsterEffectiveness": {
+     "TowerMonsterEffectiveness1": 1
+    },
+    "MapMonsterRarityIncrease": {
+     "TowerMonsterRarityIncrease1": 1
+    },
+    "MapPackSizeIncrease": {
+     "TowerPackSizeIncrease1": 1
+    },
+    "MapRareChestCount": {
+     "TowerRareChestCount1": 1
+    },
+    "MapRarePackIncrease": {
+     "TowerRarePackIncrease1": 1
+    }
+   },
+   "suffix": {
+    "BreachAdditionalRares": {
+     "TowerBreachAdditionalRares": 1
+    },
+    "BreachBossChance": {
+     "TowerBreachBossChance": 1
+    },
+    "BreachHivebloodQuantity": {
+     "TowerBreachHivebloodQuantity": 1
+    },
+    "BreachMonsterQuantity": {
+     "TowerBreachMonsterQuantity": 1
+    },
+    "BreachRareMonsterPotency": {
+     "TowerBreachRareMonsterPotency": 1
+    },
+    "BreachWombgiftLevelChance": {
+     "TowerBreachWombgiftLevelChance": 1
+    },
+    "BreachWombgiftQuantity": {
+     "TowerBreachWombgiftQuantity": 1
+    },
+    "MapAdditionalEssenceChance": {
+     "TowerAdditionalEssenceChance": 1
+    },
+    "MapAdditionalExileChance": {
+     "TowerAdditionalExileChance": 1
+    },
+    "MapAdditionalModifier": {
+     "TowerMapAdditionalModifier": 1
+    },
+    "MapAdditionalShrine": {
+     "TowerAdditionalShrine1": 1
+    },
+    "MapAdditionalShrineChance": {
+     "TowerAdditionalShrineChance": 1
+    },
+    "MapAdditionalSpiritChance": {
+     "TowerAdditionalSpiritChance": 1
+    },
+    "MapAdditionalStrongbox": {
+     "TowerAdditionalStrongbox1": 1
+    },
+    "MapAdditionalStrongboxChance": {
+     "TowerAdditionalStrongboxChance": 1
+    },
+    "MapAdditionalUniqueMonsterModifier": {
+     "TowerMapAdditionalUniqueMonsterModifier": 1
+    },
+    "MapDroppedMapsIncrease": {
+     "TowerMapDroppedMapsIncrease": 1
+    },
+    "MapStoneCircleChance": {
+     "TowerStoneCircleChance": 1
+    }
+   }
+  }
+ },
+ "tower_augment_expedition,tower_augment,tower_augment,default": {
+  "bases": [
+   "Expedition Tablet"
+  ],
+  "mods": {
+   "prefix": {
+    "MapAdditionalAzmeriWisp": {
+     "TowerAdditionalAzmeriWisp1": 1
+    },
+    "MapAdditionalEssence": {
+     "TowerAdditionalEssence1": 1
+    },
+    "MapAdditionalExile": {
+     "TowerAdditionalExile1": 1
+    },
+    "MapAdditionalStoneCircle": {
+     "TowerAdditionalStoneCircle": 1
+    },
+    "MapDroppedGoldIncrease": {
+     "TowerDroppedGoldIncrease1": 1
+    },
+    "MapDroppedItemRarityIncrease": {
+     "TowerDroppedItemRarityIncrease1": 1
+    },
+    "MapExperienceGainIncrease": {
+     "TowerExperienceGainIncrease1": 1
+    },
+    "MapMagicPackIncrease": {
+     "TowerMagicPackIncrease1": 1
+    },
+    "MapMonsterEffectiveness": {
+     "TowerMonsterEffectiveness1": 1
+    },
+    "MapMonsterRarityIncrease": {
+     "TowerMonsterRarityIncrease1": 1
+    },
+    "MapPackSizeIncrease": {
+     "TowerPackSizeIncrease1": 1
+    },
+    "MapRareChestCount": {
+     "TowerRareChestCount1": 1
+    },
+    "MapRarePackIncrease": {
+     "TowerRarePackIncrease1": 1
+    }
+   },
+   "suffix": {
+    "Expedition2RunicModPassoverChance": {
+     "TowerExpedition2RunicModPassoverChance": 1
+    },
+    "ExpeditionAdditionalSentinels": {
+     "TowerExpeditionAdditionalSentinels": 1
+    },
+    "ExpeditionBuriedStrongboxes": {
+     "TowerExpeditionBuriedStrongboxes": 1
+    },
+    "ExpeditionChanceForTwinnedElites": {
+     "TowerExpeditionChanceForTwinnedElites": 1
+    },
+    "ExpeditionChanceForVerisiumRemnant": {
+     "TowerExpeditionChanceForVerisiumRemnant": 1
+    },
+    "ExpeditionExplosionRadius": {
+     "TowerExpeditionExplosionRadius": 1
+    },
+    "ExpeditionFrozenBosses": {
+     "TowerExpeditionFrozenBosses": 1
+    },
+    "ExpeditionIncreasedMonsterRarity": {
+     "TowerExpeditionIncreasedMonsterRarity": 1
+    },
+    "ExpeditionIncreasedVerisium": {
+     "TowerExpeditionIncreasedVerisium": 1
+    },
+    "ExpeditionLogbookIncrease": {
+     "TowerExpeditionLogbookIncrease": 1
+    },
+    "ExpeditionRunicMonsters": {
+     "TowerExpeditionRunicMonsters": 1
+    },
+    "ExpeditionUnearthedRares": {
+     "TowerExpeditionUnearthedRares": 1
+    },
+    "ExpeditionVaalRemnants": {
+     "TowerExpeditionVaalRemnants": 1
+    },
+    "MapAdditionalEssenceChance": {
+     "TowerAdditionalEssenceChance": 1
+    },
+    "MapAdditionalExileChance": {
+     "TowerAdditionalExileChance": 1
+    },
+    "MapAdditionalModifier": {
+     "TowerMapAdditionalModifier": 1
+    },
+    "MapAdditionalShrine": {
+     "TowerAdditionalShrine1": 1
+    },
+    "MapAdditionalShrineChance": {
+     "TowerAdditionalShrineChance": 1
+    },
+    "MapAdditionalSpiritChance": {
+     "TowerAdditionalSpiritChance": 1
+    },
+    "MapAdditionalStrongbox": {
+     "TowerAdditionalStrongbox1": 1
+    },
+    "MapAdditionalStrongboxChance": {
+     "TowerAdditionalStrongboxChance": 1
+    },
+    "MapAdditionalUniqueMonsterModifier": {
+     "TowerMapAdditionalUniqueMonsterModifier": 1
+    },
+    "MapDroppedMapsIncrease": {
+     "TowerMapDroppedMapsIncrease": 1
+    },
+    "MapStoneCircleChance": {
+     "TowerStoneCircleChance": 1
+    }
+   }
+  }
+ },
+ "tower_augment_delirium,tower_augment,tower_augment,default": {
+  "bases": [
+   "Delirium Tablet"
+  ],
+  "mods": {
+   "prefix": {
+    "MapAdditionalAzmeriWisp": {
+     "TowerAdditionalAzmeriWisp1": 1
+    },
+    "MapAdditionalEssence": {
+     "TowerAdditionalEssence1": 1
+    },
+    "MapAdditionalExile": {
+     "TowerAdditionalExile1": 1
+    },
+    "MapAdditionalStoneCircle": {
+     "TowerAdditionalStoneCircle": 1
+    },
+    "MapDroppedGoldIncrease": {
+     "TowerDroppedGoldIncrease1": 1
+    },
+    "MapDroppedItemRarityIncrease": {
+     "TowerDroppedItemRarityIncrease1": 1
+    },
+    "MapExperienceGainIncrease": {
+     "TowerExperienceGainIncrease1": 1
+    },
+    "MapMagicPackIncrease": {
+     "TowerMagicPackIncrease1": 1
+    },
+    "MapMonsterEffectiveness": {
+     "TowerMonsterEffectiveness1": 1
+    },
+    "MapMonsterRarityIncrease": {
+     "TowerMonsterRarityIncrease1": 1
+    },
+    "MapPackSizeIncrease": {
+     "TowerPackSizeIncrease1": 1
+    },
+    "MapRareChestCount": {
+     "TowerRareChestCount1": 1
+    },
+    "MapRarePackIncrease": {
+     "TowerRarePackIncrease1": 1
+    }
+   },
+   "suffix": {
+    "DeliriumAdditionalShardsChance": {
+     "TowerDeliriumAdditionalShardsChance": 1
+    },
+    "DeliriumBossChance": {
+     "TowerDeliriumBossChance": 1
+    },
+    "DeliriumDifficultyIncrease": {
+     "TowerDeliriumDifficultyIncrease": 1
+    },
+    "DeliriumDoodadsIncrease": {
+     "TowerDeliriumDoodadsIncrease": 1
+    },
+    "DeliriumFogDissipationDelayNew": {
+     "TowerDeliriumFogDissipationDelayNew": 1
+    },
+    "DeliriumFogPersistence": {
+     "TowerDeliriumFogPersistence": 1
+    },
+    "DeliriumMonsterSplinterIncrease": {
+     "TowerDeliriumMonsterSplinterIncrease": 1
+    },
+    "DeliriumPackSizeIncrease": {
+     "TowerDeliriumPackSizeIncrease": 1
+    },
+    "DeliriumRareMonsterPause": {
+     "TowerDeliriumRareMonsterPause": 1
+    },
+    "MapAdditionalEssenceChance": {
+     "TowerAdditionalEssenceChance": 1
+    },
+    "MapAdditionalExileChance": {
+     "TowerAdditionalExileChance": 1
+    },
+    "MapAdditionalModifier": {
+     "TowerMapAdditionalModifier": 1
+    },
+    "MapAdditionalShrine": {
+     "TowerAdditionalShrine1": 1
+    },
+    "MapAdditionalShrineChance": {
+     "TowerAdditionalShrineChance": 1
+    },
+    "MapAdditionalSpiritChance": {
+     "TowerAdditionalSpiritChance": 1
+    },
+    "MapAdditionalStrongbox": {
+     "TowerAdditionalStrongbox1": 1
+    },
+    "MapAdditionalStrongboxChance": {
+     "TowerAdditionalStrongboxChance": 1
+    },
+    "MapAdditionalUniqueMonsterModifier": {
+     "TowerMapAdditionalUniqueMonsterModifier": 1
+    },
+    "MapDroppedMapsIncrease": {
+     "TowerMapDroppedMapsIncrease": 1
+    },
+    "MapStoneCircleChance": {
+     "TowerStoneCircleChance": 1
+    }
+   }
+  }
+ },
+ "tower_augment_ritual,tower_augment,tower_augment,default": {
+  "bases": [
+   "Ritual Tablet"
+  ],
+  "mods": {
+   "prefix": {
+    "MapAdditionalAzmeriWisp": {
+     "TowerAdditionalAzmeriWisp1": 1
+    },
+    "MapAdditionalEssence": {
+     "TowerAdditionalEssence1": 1
+    },
+    "MapAdditionalExile": {
+     "TowerAdditionalExile1": 1
+    },
+    "MapAdditionalStoneCircle": {
+     "TowerAdditionalStoneCircle": 1
+    },
+    "MapDroppedGoldIncrease": {
+     "TowerDroppedGoldIncrease1": 1
+    },
+    "MapDroppedItemRarityIncrease": {
+     "TowerDroppedItemRarityIncrease1": 1
+    },
+    "MapExperienceGainIncrease": {
+     "TowerExperienceGainIncrease1": 1
+    },
+    "MapMagicPackIncrease": {
+     "TowerMagicPackIncrease1": 1
+    },
+    "MapMonsterEffectiveness": {
+     "TowerMonsterEffectiveness1": 1
+    },
+    "MapMonsterRarityIncrease": {
+     "TowerMonsterRarityIncrease1": 1
+    },
+    "MapPackSizeIncrease": {
+     "TowerPackSizeIncrease1": 1
+    },
+    "MapRareChestCount": {
+     "TowerRareChestCount1": 1
+    },
+    "MapRarePackIncrease": {
+     "TowerRarePackIncrease1": 1
+    }
+   },
+   "suffix": {
+    "MapAdditionalEssenceChance": {
+     "TowerAdditionalEssenceChance": 1
+    },
+    "MapAdditionalExileChance": {
+     "TowerAdditionalExileChance": 1
+    },
+    "MapAdditionalModifier": {
+     "TowerMapAdditionalModifier": 1
+    },
+    "MapAdditionalShrine": {
+     "TowerAdditionalShrine1": 1
+    },
+    "MapAdditionalShrineChance": {
+     "TowerAdditionalShrineChance": 1
+    },
+    "MapAdditionalSpiritChance": {
+     "TowerAdditionalSpiritChance": 1
+    },
+    "MapAdditionalStrongbox": {
+     "TowerAdditionalStrongbox1": 1
+    },
+    "MapAdditionalStrongboxChance": {
+     "TowerAdditionalStrongboxChance": 1
+    },
+    "MapAdditionalUniqueMonsterModifier": {
+     "TowerMapAdditionalUniqueMonsterModifier": 1
+    },
+    "MapDroppedMapsIncrease": {
+     "TowerMapDroppedMapsIncrease": 1
+    },
+    "MapStoneCircleChance": {
+     "TowerStoneCircleChance": 1
+    },
+    "RitualAdditionalReroll": {
+     "TowerRitualAdditionalReroll": 1
+    },
+    "RitualChanceForNoCost": {
+     "TowerRitualChanceForNoCost": 1
+    },
+    "RitualDeferCostIncrease": {
+     "TowerRitualDeferCostIncrease": 1
+    },
+    "RitualDeferSpeed": {
+     "TowerRitualDeferSpeed": 1
+    },
+    "RitualMagicMonsters": {
+     "TowerRitualMagicMonsters": 1
+    },
+    "RitualOmenChance": {
+     "TowerRitualOmenChance": 1
+    },
+    "RitualRareMonsters": {
+     "TowerRitualRareMonsters": 1
+    },
+    "RitualRerollCostIncrease": {
+     "TowerRitualRerollCostIncrease": 1
+    },
+    "RitualTributeIncrease": {
+     "TowerRitualTributeIncrease": 1
+    }
+   }
+  }
+ },
+ "tower_augment_generic,tower_augment,tower_augment,default": {
+  "bases": [
+   "Irradiated Tablet"
+  ],
+  "mods": {
+   "prefix": {
+    "MapAdditionalAzmeriWisp": {
+     "TowerAdditionalAzmeriWisp1": 1
+    },
+    "MapAdditionalEssence": {
+     "TowerAdditionalEssence1": 1
+    },
+    "MapAdditionalExile": {
+     "TowerAdditionalExile1": 1
+    },
+    "MapAdditionalStoneCircle": {
+     "TowerAdditionalStoneCircle": 1
+    },
+    "MapDroppedGoldIncrease": {
+     "TowerDroppedGoldIncrease1": 1
+    },
+    "MapDroppedItemRarityIncrease": {
+     "TowerDroppedItemRarityIncrease1": 1
+    },
+    "MapExperienceGainIncrease": {
+     "TowerExperienceGainIncrease1": 1
+    },
+    "MapMagicPackIncrease": {
+     "TowerMagicPackIncrease1": 1
+    },
+    "MapMonsterEffectiveness": {
+     "TowerMonsterEffectiveness1": 1
+    },
+    "MapMonsterRarityIncrease": {
+     "TowerMonsterRarityIncrease1": 1
+    },
+    "MapPackSizeIncrease": {
+     "TowerPackSizeIncrease1": 1
+    },
+    "MapRareChestCount": {
+     "TowerRareChestCount1": 1
+    },
+    "MapRarePackIncrease": {
+     "TowerRarePackIncrease1": 1
+    }
+   },
+   "suffix": {
+    "MapAdditionalEssenceChance": {
+     "TowerAdditionalEssenceChance": 1
+    },
+    "MapAdditionalExileChance": {
+     "TowerAdditionalExileChance": 1
+    },
+    "MapAdditionalModifier": {
+     "TowerMapAdditionalModifier": 1
+    },
+    "MapAdditionalShrine": {
+     "TowerAdditionalShrine1": 1
+    },
+    "MapAdditionalShrineChance": {
+     "TowerAdditionalShrineChance": 1
+    },
+    "MapAdditionalSpiritChance": {
+     "TowerAdditionalSpiritChance": 1
+    },
+    "MapAdditionalStrongbox": {
+     "TowerAdditionalStrongbox1": 1
+    },
+    "MapAdditionalStrongboxChance": {
+     "TowerAdditionalStrongboxChance": 1
+    },
+    "MapAdditionalUniqueMonsterModifier": {
+     "TowerMapAdditionalUniqueMonsterModifier": 1
+    },
+    "MapDroppedMapsIncrease": {
+     "TowerMapDroppedMapsIncrease": 1
+    },
+    "MapStoneCircleChance": {
+     "TowerStoneCircleChance": 1
+    }
+   }
+  }
+ },
+ "tower_augment_map_boss,tower_augment,tower_augment,default": {
+  "bases": [
+   "Overseer Tablet"
+  ],
+  "mods": {
+   "prefix": {
+    "MapAdditionalAzmeriWisp": {
+     "TowerAdditionalAzmeriWisp1": 1
+    },
+    "MapAdditionalEssence": {
+     "TowerAdditionalEssence1": 1
+    },
+    "MapAdditionalExile": {
+     "TowerAdditionalExile1": 1
+    },
+    "MapAdditionalStoneCircle": {
+     "TowerAdditionalStoneCircle": 1
+    },
+    "MapDroppedGoldIncrease": {
+     "TowerDroppedGoldIncrease1": 1
+    },
+    "MapDroppedItemRarityIncrease": {
+     "TowerDroppedItemRarityIncrease1": 1
+    },
+    "MapExperienceGainIncrease": {
+     "TowerExperienceGainIncrease1": 1
+    },
+    "MapMagicPackIncrease": {
+     "TowerMagicPackIncrease1": 1
+    },
+    "MapMonsterEffectiveness": {
+     "TowerMonsterEffectiveness1": 1
+    },
+    "MapMonsterRarityIncrease": {
+     "TowerMonsterRarityIncrease1": 1
+    },
+    "MapPackSizeIncrease": {
+     "TowerPackSizeIncrease1": 1
+    },
+    "MapRareChestCount": {
+     "TowerRareChestCount1": 1
+    },
+    "MapRarePackIncrease": {
+     "TowerRarePackIncrease1": 1
+    }
+   },
+   "suffix": {
+    "MapAdditionalEssenceChance": {
+     "TowerAdditionalEssenceChance": 1
+    },
+    "MapAdditionalExileChance": {
+     "TowerAdditionalExileChance": 1
+    },
+    "MapAdditionalModifier": {
+     "TowerMapAdditionalModifier": 1
+    },
+    "MapAdditionalShrine": {
+     "TowerAdditionalShrine1": 1
+    },
+    "MapAdditionalShrineChance": {
+     "TowerAdditionalShrineChance": 1
+    },
+    "MapAdditionalSpiritChance": {
+     "TowerAdditionalSpiritChance": 1
+    },
+    "MapAdditionalStrongbox": {
+     "TowerAdditionalStrongbox1": 1
+    },
+    "MapAdditionalStrongboxChance": {
+     "TowerAdditionalStrongboxChance": 1
+    },
+    "MapAdditionalUniqueMonsterModifier": {
+     "TowerMapAdditionalUniqueMonsterModifier": 1
+    },
+    "MapBossAdditionalEssence": {
+     "TowerMapBossAdditionalEssence": 1
+    },
+    "MapBossAdditionalShrine": {
+     "TowerMapBossAdditionalShrine": 1
+    },
+    "MapBossAdditionalSpirit": {
+     "TowerMapBossAdditionalSpirit": 1
+    },
+    "MapBossAdditionalStrongbox": {
+     "TowerMapBossAdditionalStrongbox": 1
+    },
+    "MapBossExperience": {
+     "TowerMapBossExperience": 1
+    },
+    "MapBossQuantity": {
+     "TowerMapBossQuantity": 1
+    },
+    "MapBossRarity": {
+     "TowerMapBossRarity": 1
+    },
+    "MapBossWaystoneChance": {
+     "TowerMapBossWaystoneChance": 1
+    },
+    "MapDroppedMapsIncrease": {
+     "TowerMapDroppedMapsIncrease": 1
+    },
+    "MapStoneCircleChance": {
+     "TowerStoneCircleChance": 1
+    }
+   }
+  }
+ },
+ "tower_augment_abyss,tower_augment,tower_augment,default": {
+  "bases": [
+   "Abyss Tablet"
+  ],
+  "mods": {
+   "prefix": {
+    "MapAdditionalAzmeriWisp": {
+     "TowerAdditionalAzmeriWisp1": 1
+    },
+    "MapAdditionalEssence": {
+     "TowerAdditionalEssence1": 1
+    },
+    "MapAdditionalExile": {
+     "TowerAdditionalExile1": 1
+    },
+    "MapAdditionalStoneCircle": {
+     "TowerAdditionalStoneCircle": 1
+    },
+    "MapDroppedGoldIncrease": {
+     "TowerDroppedGoldIncrease1": 1
+    },
+    "MapDroppedItemRarityIncrease": {
+     "TowerDroppedItemRarityIncrease1": 1
+    },
+    "MapExperienceGainIncrease": {
+     "TowerExperienceGainIncrease1": 1
+    },
+    "MapMagicPackIncrease": {
+     "TowerMagicPackIncrease1": 1
+    },
+    "MapMonsterEffectiveness": {
+     "TowerMonsterEffectiveness1": 1
+    },
+    "MapMonsterRarityIncrease": {
+     "TowerMonsterRarityIncrease1": 1
+    },
+    "MapPackSizeIncrease": {
+     "TowerPackSizeIncrease1": 1
+    },
+    "MapRareChestCount": {
+     "TowerRareChestCount1": 1
+    },
+    "MapRarePackIncrease": {
+     "TowerRarePackIncrease1": 1
+    }
+   },
+   "suffix": {
+    "Abyss4AdditionalChance": {
+     "TowerAbyss4AdditionalChance": 1
+    },
+    "AbyssAdditionalChance": {
+     "TowerAbyssAdditionalChance": 1
+    },
+    "AbyssDepthsChance": {
+     "TowerAbyssDepthsChance": 1
+    },
+    "AbyssEffectivenessPerChasm": {
+     "TowerAbyssEffectivenessPerChasm": 1
+    },
+    "AbyssExtraModifiers": {
+     "TowerAbyssExtraModifiers": 1
+    },
+    "AbyssExtraTickets": {
+     "TowerAbyssExtraTickets": 1
+    },
+    "AbyssIncreasedRewards": {
+     "TowerAbyssIncreasedRewards": 1
+    },
+    "AbyssMonsterIncrease": {
+     "TowerAbyssMonsterIncrease": 1
+    },
+    "AbyssRareMonsterIncrease": {
+     "TowerAbyssRareMonsterIncrease": 1
+    },
+    "MapAdditionalEssenceChance": {
+     "TowerAdditionalEssenceChance": 1
+    },
+    "MapAdditionalExileChance": {
+     "TowerAdditionalExileChance": 1
+    },
+    "MapAdditionalModifier": {
+     "TowerMapAdditionalModifier": 1
+    },
+    "MapAdditionalShrine": {
+     "TowerAdditionalShrine1": 1
+    },
+    "MapAdditionalShrineChance": {
+     "TowerAdditionalShrineChance": 1
+    },
+    "MapAdditionalSpiritChance": {
+     "TowerAdditionalSpiritChance": 1
+    },
+    "MapAdditionalStrongbox": {
+     "TowerAdditionalStrongbox1": 1
+    },
+    "MapAdditionalStrongboxChance": {
+     "TowerAdditionalStrongboxChance": 1
+    },
+    "MapAdditionalUniqueMonsterModifier": {
+     "TowerMapAdditionalUniqueMonsterModifier": 1
+    },
+    "MapDroppedMapsIncrease": {
+     "TowerMapDroppedMapsIncrease": 1
+    },
+    "MapStoneCircleChance": {
+     "TowerStoneCircleChance": 1
+    }
+   }
+  }
+ },
+ "tower_augment_incursion,tower_augment,tower_augment,default": {
+  "bases": [
+   "Temple Tablet"
+  ],
+  "mods": {
+   "prefix": {
+    "MapAdditionalAzmeriWisp": {
+     "TowerAdditionalAzmeriWisp1": 1
+    },
+    "MapAdditionalEssence": {
+     "TowerAdditionalEssence1": 1
+    },
+    "MapAdditionalExile": {
+     "TowerAdditionalExile1": 1
+    },
+    "MapAdditionalStoneCircle": {
+     "TowerAdditionalStoneCircle": 1
+    },
+    "MapDroppedGoldIncrease": {
+     "TowerDroppedGoldIncrease1": 1
+    },
+    "MapDroppedItemRarityIncrease": {
+     "TowerDroppedItemRarityIncrease1": 1
+    },
+    "MapExperienceGainIncrease": {
+     "TowerExperienceGainIncrease1": 1
+    },
+    "MapMagicPackIncrease": {
+     "TowerMagicPackIncrease1": 1
+    },
+    "MapMonsterEffectiveness": {
+     "TowerMonsterEffectiveness1": 1
+    },
+    "MapMonsterRarityIncrease": {
+     "TowerMonsterRarityIncrease1": 1
+    },
+    "MapPackSizeIncrease": {
+     "TowerPackSizeIncrease1": 1
+    },
+    "MapRareChestCount": {
+     "TowerRareChestCount1": 1
+    },
+    "MapRarePackIncrease": {
+     "TowerRarePackIncrease1": 1
+    }
+   },
+   "suffix": {
+    "IncursionBossChance": {
+     "TowerIncursionBossChance": 1
+    },
+    "IncursionExtraPacks": {
+     "TowerIncursionExtraPacks": 1
+    },
+    "IncursionExtraPacksChance": {
+     "TowerIncursionExtraPacksChance": 1
+    },
+    "IncursionPackSize": {
+     "TowerIncursionPackSize": 1
+    },
+    "IncursionRareChestChance": {
+     "TowerIncursionRareChestChance": 1
+    },
+    "IncursionSecondaryEncounters": {
+     "TowerIncursionSecondaryEncounters": 1
+    },
+    "IncursionTokenChance": {
+     "TowerIncursionTokenChance": 1
+    },
+    "MapAdditionalEssenceChance": {
+     "TowerAdditionalEssenceChance": 1
+    },
+    "MapAdditionalExileChance": {
+     "TowerAdditionalExileChance": 1
+    },
+    "MapAdditionalModifier": {
+     "TowerMapAdditionalModifier": 1
+    },
+    "MapAdditionalShrine": {
+     "TowerAdditionalShrine1": 1
+    },
+    "MapAdditionalShrineChance": {
+     "TowerAdditionalShrineChance": 1
+    },
+    "MapAdditionalSpiritChance": {
+     "TowerAdditionalSpiritChance": 1
+    },
+    "MapAdditionalStrongbox": {
+     "TowerAdditionalStrongbox1": 1
+    },
+    "MapAdditionalStrongboxChance": {
+     "TowerAdditionalStrongboxChance": 1
+    },
+    "MapAdditionalUniqueMonsterModifier": {
+     "TowerMapAdditionalUniqueMonsterModifier": 1
+    },
+    "MapDroppedMapsIncrease": {
+     "TowerMapDroppedMapsIncrease": 1
+    },
+    "MapStoneCircleChance": {
+     "TowerStoneCircleChance": 1
+    }
+   }
+  }
+ }
+}

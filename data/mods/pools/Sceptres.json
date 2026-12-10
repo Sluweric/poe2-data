@@ -1,0 +1,1138 @@
+{
+ "physical_implicit_skill,sceptre,onehand,default": {
+  "bases": [
+   "Rattling Sceptre"
+  ],
+  "mods": {
+   "suffix": {
+    "AlliesInPresenceAllResistances": {
+     "NearbyAlliesAllResistances1": 12,
+     "NearbyAlliesAllResistances2": 26,
+     "NearbyAlliesAllResistances3": 40,
+     "NearbyAlliesAllResistances4": 54,
+     "NearbyAlliesAllResistances5": 68,
+     "NearbyAlliesAllResistances6": 80
+    },
+    "AlliesInPresenceCriticalStrikeChance": {
+     "NearbyAlliesCriticalStrikeChance1": 11,
+     "NearbyAlliesCriticalStrikeChance2": 21,
+     "NearbyAlliesCriticalStrikeChance3": 28,
+     "NearbyAlliesCriticalStrikeChance4": 41,
+     "NearbyAlliesCriticalStrikeChance5": 59,
+     "NearbyAlliesCriticalStrikeChance6": 76
+    },
+    "AlliesInPresenceCriticalStrikeMultiplier": {
+     "NearbyAlliesCriticalMultiplier1": 8,
+     "NearbyAlliesCriticalMultiplier2": 21,
+     "NearbyAlliesCriticalMultiplier3": 30,
+     "NearbyAlliesCriticalMultiplier4": 44,
+     "NearbyAlliesCriticalMultiplier5": 59,
+     "NearbyAlliesCriticalMultiplier6": 73
+    },
+    "AlliesInPresenceIncreasedAttackSpeed": {
+     "NearbyAlliesIncreasedAttackSpeed1": 5,
+     "NearbyAlliesIncreasedAttackSpeed2": 20,
+     "NearbyAlliesIncreasedAttackSpeed3": 35,
+     "NearbyAlliesIncreasedAttackSpeed4": 55
+    },
+    "AlliesInPresenceIncreasedCastSpeed": {
+     "NearbyAlliesIncreasedCastSpeed1": 6,
+     "NearbyAlliesIncreasedCastSpeed2": 21,
+     "NearbyAlliesIncreasedCastSpeed3": 36,
+     "NearbyAlliesIncreasedCastSpeed4": 56
+    },
+    "AlliesInPresenceLifeRegeneration": {
+     "NearbyAlliesLifeRegeneration1": 1,
+     "NearbyAlliesLifeRegeneration2": 5,
+     "NearbyAlliesLifeRegeneration3": 11,
+     "NearbyAlliesLifeRegeneration4": 17,
+     "NearbyAlliesLifeRegeneration5": 26,
+     "NearbyAlliesLifeRegeneration6": 35,
+     "NearbyAlliesLifeRegeneration7": 47,
+     "NearbyAlliesLifeRegeneration8": 58,
+     "NearbyAlliesLifeRegeneration9": 68,
+     "NearbyAlliesLifeRegeneration10": 75
+    },
+    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
+     "GlobalMinionSpellSkillGemLevelWeapon1": 2,
+     "GlobalMinionSpellSkillGemLevelWeapon2": 25,
+     "GlobalMinionSpellSkillGemLevelWeapon3": 55,
+     "GlobalMinionSpellSkillGemLevelWeapon4": 78
+    },
+    "Intelligence": {
+     "Intelligence1": 1,
+     "Intelligence2": 11,
+     "Intelligence3": 22,
+     "Intelligence4": 33,
+     "Intelligence5": 44,
+     "Intelligence6": 55,
+     "Intelligence7": 66,
+     "Intelligence8": 74
+    },
+    "LightRadiusAndManaRegeneration": {
+     "LightRadiusAndManaRegeneration1": 8,
+     "LightRadiusAndManaRegeneration2": 15,
+     "LightRadiusAndManaRegeneration3": 30
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaRegeneration": {
+     "ManaRegeneration1": 1,
+     "ManaRegeneration2": 18,
+     "ManaRegeneration3": 29,
+     "ManaRegeneration4": 42,
+     "ManaRegeneration5": 55,
+     "ManaRegeneration6": 79
+    },
+    "MinionLife": {
+     "MinionLife1": 2,
+     "MinionLife2": 16,
+     "MinionLife3": 32,
+     "MinionLife4": 48,
+     "MinionLife5": 64,
+     "MinionLife6": 80
+    },
+    "PresenceRadius": {
+     "PresenceRadius1": 23,
+     "PresenceRadius2": 40,
+     "PresenceRadius3": 56,
+     "PresenceRadius4": 72
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    }
+   },
+   "prefix": {
+    "AlliesInPresenceAddedColdDamage": {
+     "NearbyAlliesAddedColdDamage1": 1,
+     "NearbyAlliesAddedColdDamage2": 8,
+     "NearbyAlliesAddedColdDamage3": 16,
+     "NearbyAlliesAddedColdDamage4": 33,
+     "NearbyAlliesAddedColdDamage5": 46,
+     "NearbyAlliesAddedColdDamage6": 54,
+     "NearbyAlliesAddedColdDamage7": 60,
+     "NearbyAlliesAddedColdDamage8": 65,
+     "NearbyAlliesAddedColdDamage9": 75
+    },
+    "AlliesInPresenceAddedFireDamage": {
+     "NearbyAlliesAddedFireDamage1": 1,
+     "NearbyAlliesAddedFireDamage2": 8,
+     "NearbyAlliesAddedFireDamage3": 16,
+     "NearbyAlliesAddedFireDamage4": 33,
+     "NearbyAlliesAddedFireDamage5": 46,
+     "NearbyAlliesAddedFireDamage6": 54,
+     "NearbyAlliesAddedFireDamage7": 60,
+     "NearbyAlliesAddedFireDamage8": 65,
+     "NearbyAlliesAddedFireDamage9": 75
+    },
+    "AlliesInPresenceAddedLightningDamage": {
+     "NearbyAlliesAddedLightningDamage1": 1,
+     "NearbyAlliesAddedLightningDamage2": 8,
+     "NearbyAlliesAddedLightningDamage3": 16,
+     "NearbyAlliesAddedLightningDamage4": 33,
+     "NearbyAlliesAddedLightningDamage5": 46,
+     "NearbyAlliesAddedLightningDamage6": 54,
+     "NearbyAlliesAddedLightningDamage7": 60,
+     "NearbyAlliesAddedLightningDamage8": 65,
+     "NearbyAlliesAddedLightningDamage9": 75
+    },
+    "AlliesInPresenceAddedPhysicalDamage": {
+     "NearbyAlliesAddedPhysicalDamage1": 1,
+     "NearbyAlliesAddedPhysicalDamage2": 8,
+     "NearbyAlliesAddedPhysicalDamage3": 16,
+     "NearbyAlliesAddedPhysicalDamage4": 33,
+     "NearbyAlliesAddedPhysicalDamage5": 46,
+     "NearbyAlliesAddedPhysicalDamage6": 54,
+     "NearbyAlliesAddedPhysicalDamage7": 60,
+     "NearbyAlliesAddedPhysicalDamage8": 65,
+     "NearbyAlliesAddedPhysicalDamage9": 75
+    },
+    "AlliesInPresenceAllDamage": {
+     "NearbyAlliesAllDamage1": 1,
+     "NearbyAlliesAllDamage2": 8,
+     "NearbyAlliesAllDamage3": 16,
+     "NearbyAlliesAllDamage4": 33,
+     "NearbyAlliesAllDamage5": 46,
+     "NearbyAlliesAllDamage6": 60,
+     "NearbyAlliesAllDamage7": 70,
+     "NearbyAlliesAllDamage8": 82
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60,
+     "IncreasedMana10": 65,
+     "IncreasedMana11": 70
+    },
+    "LocalIncreasedSpiritAndMana": {
+     "LocalIncreasedSpiritAndMana1": 2,
+     "LocalIncreasedSpiritAndMana2": 11,
+     "LocalIncreasedSpiritAndMana3": 26,
+     "LocalIncreasedSpiritAndMana4": 36,
+     "LocalIncreasedSpiritAndMana5": 48,
+     "LocalIncreasedSpiritAndMana6": 58,
+     "LocalIncreasedSpiritAndMana7": 70
+    },
+    "LocalIncreasedSpiritPercent": {
+     "LocalIncreasedSpiritPercent1": 1,
+     "LocalIncreasedSpiritPercent2": 8,
+     "LocalIncreasedSpiritPercent3": 16,
+     "LocalIncreasedSpiritPercent4": 33,
+     "LocalIncreasedSpiritPercent5": 46,
+     "LocalIncreasedSpiritPercent6": 60,
+     "LocalIncreasedSpiritPercent7": 75,
+     "LocalIncreasedSpiritPercent8": 82
+    }
+   },
+   "corrupted": {
+    "AlliesInPresenceAllDamage": {
+     "CorruptionAlliesInPresenceAllDamage1": 1
+    },
+    "AlliesInPresenceCriticalStrikeMultiplier": {
+     "CorruptionAlliesInPresenceCriticalStrikeMultiplier1": 1
+    },
+    "AlliesInPresenceIncreasedAttackSpeed": {
+     "CorruptionAlliesInPresenceIncreasedAttackSpeed1": 1
+    },
+    "AlliesInPresenceIncreasedCastSpeed": {
+     "CorruptionAlliesInPresenceIncreasedCastSpeed1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalIncreasedSpiritPercent": {
+     "CorruptionLocalIncreasedSpiritPercent1": 1
+    }
+   }
+  }
+ },
+ "sceptre,onehand,default": {
+  "bases": [
+   "Aromatic Sceptre",
+   "Clasped Sceptre",
+   "Devotional Sceptre",
+   "Devouring Sceptre",
+   "Hallowed Sceptre",
+   "Lupine Sceptre",
+   "Ochre Sceptre",
+   "Omen Sceptre",
+   "Pious Sceptre",
+   "Shrine Sceptre",
+   "Stoic Sceptre"
+  ],
+  "mods": {
+   "suffix": {
+    "AlliesInPresenceAllResistances": {
+     "NearbyAlliesAllResistances1": 12,
+     "NearbyAlliesAllResistances2": 26,
+     "NearbyAlliesAllResistances3": 40,
+     "NearbyAlliesAllResistances4": 54,
+     "NearbyAlliesAllResistances5": 68,
+     "NearbyAlliesAllResistances6": 80
+    },
+    "AlliesInPresenceCriticalStrikeChance": {
+     "NearbyAlliesCriticalStrikeChance1": 11,
+     "NearbyAlliesCriticalStrikeChance2": 21,
+     "NearbyAlliesCriticalStrikeChance3": 28,
+     "NearbyAlliesCriticalStrikeChance4": 41,
+     "NearbyAlliesCriticalStrikeChance5": 59,
+     "NearbyAlliesCriticalStrikeChance6": 76
+    },
+    "AlliesInPresenceCriticalStrikeMultiplier": {
+     "NearbyAlliesCriticalMultiplier1": 8,
+     "NearbyAlliesCriticalMultiplier2": 21,
+     "NearbyAlliesCriticalMultiplier3": 30,
+     "NearbyAlliesCriticalMultiplier4": 44,
+     "NearbyAlliesCriticalMultiplier5": 59,
+     "NearbyAlliesCriticalMultiplier6": 73
+    },
+    "AlliesInPresenceIncreasedAttackSpeed": {
+     "NearbyAlliesIncreasedAttackSpeed1": 5,
+     "NearbyAlliesIncreasedAttackSpeed2": 20,
+     "NearbyAlliesIncreasedAttackSpeed3": 35,
+     "NearbyAlliesIncreasedAttackSpeed4": 55
+    },
+    "AlliesInPresenceIncreasedCastSpeed": {
+     "NearbyAlliesIncreasedCastSpeed1": 6,
+     "NearbyAlliesIncreasedCastSpeed2": 21,
+     "NearbyAlliesIncreasedCastSpeed3": 36,
+     "NearbyAlliesIncreasedCastSpeed4": 56
+    },
+    "AlliesInPresenceLifeRegeneration": {
+     "NearbyAlliesLifeRegeneration1": 1,
+     "NearbyAlliesLifeRegeneration2": 5,
+     "NearbyAlliesLifeRegeneration3": 11,
+     "NearbyAlliesLifeRegeneration4": 17,
+     "NearbyAlliesLifeRegeneration5": 26,
+     "NearbyAlliesLifeRegeneration6": 35,
+     "NearbyAlliesLifeRegeneration7": 47,
+     "NearbyAlliesLifeRegeneration8": 58,
+     "NearbyAlliesLifeRegeneration9": 68,
+     "NearbyAlliesLifeRegeneration10": 75
+    },
+    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
+     "GlobalMinionSpellSkillGemLevelWeapon1": 2,
+     "GlobalMinionSpellSkillGemLevelWeapon2": 25,
+     "GlobalMinionSpellSkillGemLevelWeapon3": 55,
+     "GlobalMinionSpellSkillGemLevelWeapon4": 78
+    },
+    "Intelligence": {
+     "Intelligence1": 1,
+     "Intelligence2": 11,
+     "Intelligence3": 22,
+     "Intelligence4": 33,
+     "Intelligence5": 44,
+     "Intelligence6": 55,
+     "Intelligence7": 66,
+     "Intelligence8": 74
+    },
+    "LightRadiusAndManaRegeneration": {
+     "LightRadiusAndManaRegeneration1": 8,
+     "LightRadiusAndManaRegeneration2": 15,
+     "LightRadiusAndManaRegeneration3": 30
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaRegeneration": {
+     "ManaRegeneration1": 1,
+     "ManaRegeneration2": 18,
+     "ManaRegeneration3": 29,
+     "ManaRegeneration4": 42,
+     "ManaRegeneration5": 55,
+     "ManaRegeneration6": 79
+    },
+    "MinionLife": {
+     "MinionLife1": 2,
+     "MinionLife2": 16,
+     "MinionLife3": 32,
+     "MinionLife4": 48,
+     "MinionLife5": 64,
+     "MinionLife6": 80
+    },
+    "PresenceRadius": {
+     "PresenceRadius1": 23,
+     "PresenceRadius2": 40,
+     "PresenceRadius3": 56,
+     "PresenceRadius4": 72
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    }
+   },
+   "prefix": {
+    "AlliesInPresenceAddedColdDamage": {
+     "NearbyAlliesAddedColdDamage1": 1,
+     "NearbyAlliesAddedColdDamage2": 8,
+     "NearbyAlliesAddedColdDamage3": 16,
+     "NearbyAlliesAddedColdDamage4": 33,
+     "NearbyAlliesAddedColdDamage5": 46,
+     "NearbyAlliesAddedColdDamage6": 54,
+     "NearbyAlliesAddedColdDamage7": 60,
+     "NearbyAlliesAddedColdDamage8": 65,
+     "NearbyAlliesAddedColdDamage9": 75
+    },
+    "AlliesInPresenceAddedFireDamage": {
+     "NearbyAlliesAddedFireDamage1": 1,
+     "NearbyAlliesAddedFireDamage2": 8,
+     "NearbyAlliesAddedFireDamage3": 16,
+     "NearbyAlliesAddedFireDamage4": 33,
+     "NearbyAlliesAddedFireDamage5": 46,
+     "NearbyAlliesAddedFireDamage6": 54,
+     "NearbyAlliesAddedFireDamage7": 60,
+     "NearbyAlliesAddedFireDamage8": 65,
+     "NearbyAlliesAddedFireDamage9": 75
+    },
+    "AlliesInPresenceAddedLightningDamage": {
+     "NearbyAlliesAddedLightningDamage1": 1,
+     "NearbyAlliesAddedLightningDamage2": 8,
+     "NearbyAlliesAddedLightningDamage3": 16,
+     "NearbyAlliesAddedLightningDamage4": 33,
+     "NearbyAlliesAddedLightningDamage5": 46,
+     "NearbyAlliesAddedLightningDamage6": 54,
+     "NearbyAlliesAddedLightningDamage7": 60,
+     "NearbyAlliesAddedLightningDamage8": 65,
+     "NearbyAlliesAddedLightningDamage9": 75
+    },
+    "AlliesInPresenceAddedPhysicalDamage": {
+     "NearbyAlliesAddedPhysicalDamage1": 1,
+     "NearbyAlliesAddedPhysicalDamage2": 8,
+     "NearbyAlliesAddedPhysicalDamage3": 16,
+     "NearbyAlliesAddedPhysicalDamage4": 33,
+     "NearbyAlliesAddedPhysicalDamage5": 46,
+     "NearbyAlliesAddedPhysicalDamage6": 54,
+     "NearbyAlliesAddedPhysicalDamage7": 60,
+     "NearbyAlliesAddedPhysicalDamage8": 65,
+     "NearbyAlliesAddedPhysicalDamage9": 75
+    },
+    "AlliesInPresenceAllDamage": {
+     "NearbyAlliesAllDamage1": 1,
+     "NearbyAlliesAllDamage2": 8,
+     "NearbyAlliesAllDamage3": 16,
+     "NearbyAlliesAllDamage4": 33,
+     "NearbyAlliesAllDamage5": 46,
+     "NearbyAlliesAllDamage6": 60,
+     "NearbyAlliesAllDamage7": 70,
+     "NearbyAlliesAllDamage8": 82
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60,
+     "IncreasedMana10": 65,
+     "IncreasedMana11": 70
+    },
+    "LocalIncreasedSpiritAndMana": {
+     "LocalIncreasedSpiritAndMana1": 2,
+     "LocalIncreasedSpiritAndMana2": 11,
+     "LocalIncreasedSpiritAndMana3": 26,
+     "LocalIncreasedSpiritAndMana4": 36,
+     "LocalIncreasedSpiritAndMana5": 48,
+     "LocalIncreasedSpiritAndMana6": 58,
+     "LocalIncreasedSpiritAndMana7": 70
+    },
+    "LocalIncreasedSpiritPercent": {
+     "LocalIncreasedSpiritPercent1": 1,
+     "LocalIncreasedSpiritPercent2": 8,
+     "LocalIncreasedSpiritPercent3": 16,
+     "LocalIncreasedSpiritPercent4": 33,
+     "LocalIncreasedSpiritPercent5": 46,
+     "LocalIncreasedSpiritPercent6": 60,
+     "LocalIncreasedSpiritPercent7": 75,
+     "LocalIncreasedSpiritPercent8": 82
+    }
+   },
+   "corrupted": {
+    "AlliesInPresenceAllDamage": {
+     "CorruptionAlliesInPresenceAllDamage1": 1
+    },
+    "AlliesInPresenceCriticalStrikeMultiplier": {
+     "CorruptionAlliesInPresenceCriticalStrikeMultiplier1": 1
+    },
+    "AlliesInPresenceIncreasedAttackSpeed": {
+     "CorruptionAlliesInPresenceIncreasedAttackSpeed1": 1
+    },
+    "AlliesInPresenceIncreasedCastSpeed": {
+     "CorruptionAlliesInPresenceIncreasedCastSpeed1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalIncreasedSpiritPercent": {
+     "CorruptionLocalIncreasedSpiritPercent1": 1
+    }
+   }
+  }
+ },
+ "fire_implicit_skill,sceptre,onehand,default": {
+  "bases": [
+   "Shrine Sceptre"
+  ],
+  "mods": {
+   "suffix": {
+    "AlliesInPresenceAllResistances": {
+     "NearbyAlliesAllResistances1": 12,
+     "NearbyAlliesAllResistances2": 26,
+     "NearbyAlliesAllResistances3": 40,
+     "NearbyAlliesAllResistances4": 54,
+     "NearbyAlliesAllResistances5": 68,
+     "NearbyAlliesAllResistances6": 80
+    },
+    "AlliesInPresenceCriticalStrikeChance": {
+     "NearbyAlliesCriticalStrikeChance1": 11,
+     "NearbyAlliesCriticalStrikeChance2": 21,
+     "NearbyAlliesCriticalStrikeChance3": 28,
+     "NearbyAlliesCriticalStrikeChance4": 41,
+     "NearbyAlliesCriticalStrikeChance5": 59,
+     "NearbyAlliesCriticalStrikeChance6": 76
+    },
+    "AlliesInPresenceCriticalStrikeMultiplier": {
+     "NearbyAlliesCriticalMultiplier1": 8,
+     "NearbyAlliesCriticalMultiplier2": 21,
+     "NearbyAlliesCriticalMultiplier3": 30,
+     "NearbyAlliesCriticalMultiplier4": 44,
+     "NearbyAlliesCriticalMultiplier5": 59,
+     "NearbyAlliesCriticalMultiplier6": 73
+    },
+    "AlliesInPresenceIncreasedAttackSpeed": {
+     "NearbyAlliesIncreasedAttackSpeed1": 5,
+     "NearbyAlliesIncreasedAttackSpeed2": 20,
+     "NearbyAlliesIncreasedAttackSpeed3": 35,
+     "NearbyAlliesIncreasedAttackSpeed4": 55
+    },
+    "AlliesInPresenceIncreasedCastSpeed": {
+     "NearbyAlliesIncreasedCastSpeed1": 6,
+     "NearbyAlliesIncreasedCastSpeed2": 21,
+     "NearbyAlliesIncreasedCastSpeed3": 36,
+     "NearbyAlliesIncreasedCastSpeed4": 56
+    },
+    "AlliesInPresenceLifeRegeneration": {
+     "NearbyAlliesLifeRegeneration1": 1,
+     "NearbyAlliesLifeRegeneration2": 5,
+     "NearbyAlliesLifeRegeneration3": 11,
+     "NearbyAlliesLifeRegeneration4": 17,
+     "NearbyAlliesLifeRegeneration5": 26,
+     "NearbyAlliesLifeRegeneration6": 35,
+     "NearbyAlliesLifeRegeneration7": 47,
+     "NearbyAlliesLifeRegeneration8": 58,
+     "NearbyAlliesLifeRegeneration9": 68,
+     "NearbyAlliesLifeRegeneration10": 75
+    },
+    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
+     "GlobalMinionSpellSkillGemLevelWeapon1": 2,
+     "GlobalMinionSpellSkillGemLevelWeapon2": 25,
+     "GlobalMinionSpellSkillGemLevelWeapon3": 55,
+     "GlobalMinionSpellSkillGemLevelWeapon4": 78
+    },
+    "Intelligence": {
+     "Intelligence1": 1,
+     "Intelligence2": 11,
+     "Intelligence3": 22,
+     "Intelligence4": 33,
+     "Intelligence5": 44,
+     "Intelligence6": 55,
+     "Intelligence7": 66,
+     "Intelligence8": 74
+    },
+    "LightRadiusAndManaRegeneration": {
+     "LightRadiusAndManaRegeneration1": 8,
+     "LightRadiusAndManaRegeneration2": 15,
+     "LightRadiusAndManaRegeneration3": 30
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaRegeneration": {
+     "ManaRegeneration1": 1,
+     "ManaRegeneration2": 18,
+     "ManaRegeneration3": 29,
+     "ManaRegeneration4": 42,
+     "ManaRegeneration5": 55,
+     "ManaRegeneration6": 79
+    },
+    "MinionLife": {
+     "MinionLife1": 2,
+     "MinionLife2": 16,
+     "MinionLife3": 32,
+     "MinionLife4": 48,
+     "MinionLife5": 64,
+     "MinionLife6": 80
+    },
+    "PresenceRadius": {
+     "PresenceRadius1": 23,
+     "PresenceRadius2": 40,
+     "PresenceRadius3": 56,
+     "PresenceRadius4": 72
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    }
+   },
+   "prefix": {
+    "AlliesInPresenceAddedColdDamage": {
+     "NearbyAlliesAddedColdDamage1": 1,
+     "NearbyAlliesAddedColdDamage2": 8,
+     "NearbyAlliesAddedColdDamage3": 16,
+     "NearbyAlliesAddedColdDamage4": 33,
+     "NearbyAlliesAddedColdDamage5": 46,
+     "NearbyAlliesAddedColdDamage6": 54,
+     "NearbyAlliesAddedColdDamage7": 60,
+     "NearbyAlliesAddedColdDamage8": 65,
+     "NearbyAlliesAddedColdDamage9": 75
+    },
+    "AlliesInPresenceAddedFireDamage": {
+     "NearbyAlliesAddedFireDamage1": 1,
+     "NearbyAlliesAddedFireDamage2": 8,
+     "NearbyAlliesAddedFireDamage3": 16,
+     "NearbyAlliesAddedFireDamage4": 33,
+     "NearbyAlliesAddedFireDamage5": 46,
+     "NearbyAlliesAddedFireDamage6": 54,
+     "NearbyAlliesAddedFireDamage7": 60,
+     "NearbyAlliesAddedFireDamage8": 65,
+     "NearbyAlliesAddedFireDamage9": 75
+    },
+    "AlliesInPresenceAddedLightningDamage": {
+     "NearbyAlliesAddedLightningDamage1": 1,
+     "NearbyAlliesAddedLightningDamage2": 8,
+     "NearbyAlliesAddedLightningDamage3": 16,
+     "NearbyAlliesAddedLightningDamage4": 33,
+     "NearbyAlliesAddedLightningDamage5": 46,
+     "NearbyAlliesAddedLightningDamage6": 54,
+     "NearbyAlliesAddedLightningDamage7": 60,
+     "NearbyAlliesAddedLightningDamage8": 65,
+     "NearbyAlliesAddedLightningDamage9": 75
+    },
+    "AlliesInPresenceAddedPhysicalDamage": {
+     "NearbyAlliesAddedPhysicalDamage1": 1,
+     "NearbyAlliesAddedPhysicalDamage2": 8,
+     "NearbyAlliesAddedPhysicalDamage3": 16,
+     "NearbyAlliesAddedPhysicalDamage4": 33,
+     "NearbyAlliesAddedPhysicalDamage5": 46,
+     "NearbyAlliesAddedPhysicalDamage6": 54,
+     "NearbyAlliesAddedPhysicalDamage7": 60,
+     "NearbyAlliesAddedPhysicalDamage8": 65,
+     "NearbyAlliesAddedPhysicalDamage9": 75
+    },
+    "AlliesInPresenceAllDamage": {
+     "NearbyAlliesAllDamage1": 1,
+     "NearbyAlliesAllDamage2": 8,
+     "NearbyAlliesAllDamage3": 16,
+     "NearbyAlliesAllDamage4": 33,
+     "NearbyAlliesAllDamage5": 46,
+     "NearbyAlliesAllDamage6": 60,
+     "NearbyAlliesAllDamage7": 70,
+     "NearbyAlliesAllDamage8": 82
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60,
+     "IncreasedMana10": 65,
+     "IncreasedMana11": 70
+    },
+    "LocalIncreasedSpiritAndMana": {
+     "LocalIncreasedSpiritAndMana1": 2,
+     "LocalIncreasedSpiritAndMana2": 11,
+     "LocalIncreasedSpiritAndMana3": 26,
+     "LocalIncreasedSpiritAndMana4": 36,
+     "LocalIncreasedSpiritAndMana5": 48,
+     "LocalIncreasedSpiritAndMana6": 58,
+     "LocalIncreasedSpiritAndMana7": 70
+    },
+    "LocalIncreasedSpiritPercent": {
+     "LocalIncreasedSpiritPercent1": 1,
+     "LocalIncreasedSpiritPercent2": 8,
+     "LocalIncreasedSpiritPercent3": 16,
+     "LocalIncreasedSpiritPercent4": 33,
+     "LocalIncreasedSpiritPercent5": 46,
+     "LocalIncreasedSpiritPercent6": 60,
+     "LocalIncreasedSpiritPercent7": 75,
+     "LocalIncreasedSpiritPercent8": 82
+    }
+   },
+   "corrupted": {
+    "AlliesInPresenceAllDamage": {
+     "CorruptionAlliesInPresenceAllDamage1": 1
+    },
+    "AlliesInPresenceCriticalStrikeMultiplier": {
+     "CorruptionAlliesInPresenceCriticalStrikeMultiplier1": 1
+    },
+    "AlliesInPresenceIncreasedAttackSpeed": {
+     "CorruptionAlliesInPresenceIncreasedAttackSpeed1": 1
+    },
+    "AlliesInPresenceIncreasedCastSpeed": {
+     "CorruptionAlliesInPresenceIncreasedCastSpeed1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalIncreasedSpiritPercent": {
+     "CorruptionLocalIncreasedSpiritPercent1": 1
+    }
+   }
+  }
+ },
+ "cold_implicit_skill,sceptre,onehand,default": {
+  "bases": [
+   "Shrine Sceptre"
+  ],
+  "mods": {
+   "suffix": {
+    "AlliesInPresenceAllResistances": {
+     "NearbyAlliesAllResistances1": 12,
+     "NearbyAlliesAllResistances2": 26,
+     "NearbyAlliesAllResistances3": 40,
+     "NearbyAlliesAllResistances4": 54,
+     "NearbyAlliesAllResistances5": 68,
+     "NearbyAlliesAllResistances6": 80
+    },
+    "AlliesInPresenceCriticalStrikeChance": {
+     "NearbyAlliesCriticalStrikeChance1": 11,
+     "NearbyAlliesCriticalStrikeChance2": 21,
+     "NearbyAlliesCriticalStrikeChance3": 28,
+     "NearbyAlliesCriticalStrikeChance4": 41,
+     "NearbyAlliesCriticalStrikeChance5": 59,
+     "NearbyAlliesCriticalStrikeChance6": 76
+    },
+    "AlliesInPresenceCriticalStrikeMultiplier": {
+     "NearbyAlliesCriticalMultiplier1": 8,
+     "NearbyAlliesCriticalMultiplier2": 21,
+     "NearbyAlliesCriticalMultiplier3": 30,
+     "NearbyAlliesCriticalMultiplier4": 44,
+     "NearbyAlliesCriticalMultiplier5": 59,
+     "NearbyAlliesCriticalMultiplier6": 73
+    },
+    "AlliesInPresenceIncreasedAttackSpeed": {
+     "NearbyAlliesIncreasedAttackSpeed1": 5,
+     "NearbyAlliesIncreasedAttackSpeed2": 20,
+     "NearbyAlliesIncreasedAttackSpeed3": 35,
+     "NearbyAlliesIncreasedAttackSpeed4": 55
+    },
+    "AlliesInPresenceIncreasedCastSpeed": {
+     "NearbyAlliesIncreasedCastSpeed1": 6,
+     "NearbyAlliesIncreasedCastSpeed2": 21,
+     "NearbyAlliesIncreasedCastSpeed3": 36,
+     "NearbyAlliesIncreasedCastSpeed4": 56
+    },
+    "AlliesInPresenceLifeRegeneration": {
+     "NearbyAlliesLifeRegeneration1": 1,
+     "NearbyAlliesLifeRegeneration2": 5,
+     "NearbyAlliesLifeRegeneration3": 11,
+     "NearbyAlliesLifeRegeneration4": 17,
+     "NearbyAlliesLifeRegeneration5": 26,
+     "NearbyAlliesLifeRegeneration6": 35,
+     "NearbyAlliesLifeRegeneration7": 47,
+     "NearbyAlliesLifeRegeneration8": 58,
+     "NearbyAlliesLifeRegeneration9": 68,
+     "NearbyAlliesLifeRegeneration10": 75
+    },
+    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
+     "GlobalMinionSpellSkillGemLevelWeapon1": 2,
+     "GlobalMinionSpellSkillGemLevelWeapon2": 25,
+     "GlobalMinionSpellSkillGemLevelWeapon3": 55,
+     "GlobalMinionSpellSkillGemLevelWeapon4": 78
+    },
+    "Intelligence": {
+     "Intelligence1": 1,
+     "Intelligence2": 11,
+     "Intelligence3": 22,
+     "Intelligence4": 33,
+     "Intelligence5": 44,
+     "Intelligence6": 55,
+     "Intelligence7": 66,
+     "Intelligence8": 74
+    },
+    "LightRadiusAndManaRegeneration": {
+     "LightRadiusAndManaRegeneration1": 8,
+     "LightRadiusAndManaRegeneration2": 15,
+     "LightRadiusAndManaRegeneration3": 30
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaRegeneration": {
+     "ManaRegeneration1": 1,
+     "ManaRegeneration2": 18,
+     "ManaRegeneration3": 29,
+     "ManaRegeneration4": 42,
+     "ManaRegeneration5": 55,
+     "ManaRegeneration6": 79
+    },
+    "MinionLife": {
+     "MinionLife1": 2,
+     "MinionLife2": 16,
+     "MinionLife3": 32,
+     "MinionLife4": 48,
+     "MinionLife5": 64,
+     "MinionLife6": 80
+    },
+    "PresenceRadius": {
+     "PresenceRadius1": 23,
+     "PresenceRadius2": 40,
+     "PresenceRadius3": 56,
+     "PresenceRadius4": 72
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    }
+   },
+   "prefix": {
+    "AlliesInPresenceAddedColdDamage": {
+     "NearbyAlliesAddedColdDamage1": 1,
+     "NearbyAlliesAddedColdDamage2": 8,
+     "NearbyAlliesAddedColdDamage3": 16,
+     "NearbyAlliesAddedColdDamage4": 33,
+     "NearbyAlliesAddedColdDamage5": 46,
+     "NearbyAlliesAddedColdDamage6": 54,
+     "NearbyAlliesAddedColdDamage7": 60,
+     "NearbyAlliesAddedColdDamage8": 65,
+     "NearbyAlliesAddedColdDamage9": 75
+    },
+    "AlliesInPresenceAddedFireDamage": {
+     "NearbyAlliesAddedFireDamage1": 1,
+     "NearbyAlliesAddedFireDamage2": 8,
+     "NearbyAlliesAddedFireDamage3": 16,
+     "NearbyAlliesAddedFireDamage4": 33,
+     "NearbyAlliesAddedFireDamage5": 46,
+     "NearbyAlliesAddedFireDamage6": 54,
+     "NearbyAlliesAddedFireDamage7": 60,
+     "NearbyAlliesAddedFireDamage8": 65,
+     "NearbyAlliesAddedFireDamage9": 75
+    },
+    "AlliesInPresenceAddedLightningDamage": {
+     "NearbyAlliesAddedLightningDamage1": 1,
+     "NearbyAlliesAddedLightningDamage2": 8,
+     "NearbyAlliesAddedLightningDamage3": 16,
+     "NearbyAlliesAddedLightningDamage4": 33,
+     "NearbyAlliesAddedLightningDamage5": 46,
+     "NearbyAlliesAddedLightningDamage6": 54,
+     "NearbyAlliesAddedLightningDamage7": 60,
+     "NearbyAlliesAddedLightningDamage8": 65,
+     "NearbyAlliesAddedLightningDamage9": 75
+    },
+    "AlliesInPresenceAddedPhysicalDamage": {
+     "NearbyAlliesAddedPhysicalDamage1": 1,
+     "NearbyAlliesAddedPhysicalDamage2": 8,
+     "NearbyAlliesAddedPhysicalDamage3": 16,
+     "NearbyAlliesAddedPhysicalDamage4": 33,
+     "NearbyAlliesAddedPhysicalDamage5": 46,
+     "NearbyAlliesAddedPhysicalDamage6": 54,
+     "NearbyAlliesAddedPhysicalDamage7": 60,
+     "NearbyAlliesAddedPhysicalDamage8": 65,
+     "NearbyAlliesAddedPhysicalDamage9": 75
+    },
+    "AlliesInPresenceAllDamage": {
+     "NearbyAlliesAllDamage1": 1,
+     "NearbyAlliesAllDamage2": 8,
+     "NearbyAlliesAllDamage3": 16,
+     "NearbyAlliesAllDamage4": 33,
+     "NearbyAlliesAllDamage5": 46,
+     "NearbyAlliesAllDamage6": 60,
+     "NearbyAlliesAllDamage7": 70,
+     "NearbyAlliesAllDamage8": 82
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60,
+     "IncreasedMana10": 65,
+     "IncreasedMana11": 70
+    },
+    "LocalIncreasedSpiritAndMana": {
+     "LocalIncreasedSpiritAndMana1": 2,
+     "LocalIncreasedSpiritAndMana2": 11,
+     "LocalIncreasedSpiritAndMana3": 26,
+     "LocalIncreasedSpiritAndMana4": 36,
+     "LocalIncreasedSpiritAndMana5": 48,
+     "LocalIncreasedSpiritAndMana6": 58,
+     "LocalIncreasedSpiritAndMana7": 70
+    },
+    "LocalIncreasedSpiritPercent": {
+     "LocalIncreasedSpiritPercent1": 1,
+     "LocalIncreasedSpiritPercent2": 8,
+     "LocalIncreasedSpiritPercent3": 16,
+     "LocalIncreasedSpiritPercent4": 33,
+     "LocalIncreasedSpiritPercent5": 46,
+     "LocalIncreasedSpiritPercent6": 60,
+     "LocalIncreasedSpiritPercent7": 75,
+     "LocalIncreasedSpiritPercent8": 82
+    }
+   },
+   "corrupted": {
+    "AlliesInPresenceAllDamage": {
+     "CorruptionAlliesInPresenceAllDamage1": 1
+    },
+    "AlliesInPresenceCriticalStrikeMultiplier": {
+     "CorruptionAlliesInPresenceCriticalStrikeMultiplier1": 1
+    },
+    "AlliesInPresenceIncreasedAttackSpeed": {
+     "CorruptionAlliesInPresenceIncreasedAttackSpeed1": 1
+    },
+    "AlliesInPresenceIncreasedCastSpeed": {
+     "CorruptionAlliesInPresenceIncreasedCastSpeed1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalIncreasedSpiritPercent": {
+     "CorruptionLocalIncreasedSpiritPercent1": 1
+    }
+   }
+  }
+ },
+ "lightning_implicit_skill,sceptre,onehand,default": {
+  "bases": [
+   "Shrine Sceptre",
+   "Wrath Sceptre"
+  ],
+  "mods": {
+   "suffix": {
+    "AlliesInPresenceAllResistances": {
+     "NearbyAlliesAllResistances1": 12,
+     "NearbyAlliesAllResistances2": 26,
+     "NearbyAlliesAllResistances3": 40,
+     "NearbyAlliesAllResistances4": 54,
+     "NearbyAlliesAllResistances5": 68,
+     "NearbyAlliesAllResistances6": 80
+    },
+    "AlliesInPresenceCriticalStrikeChance": {
+     "NearbyAlliesCriticalStrikeChance1": 11,
+     "NearbyAlliesCriticalStrikeChance2": 21,
+     "NearbyAlliesCriticalStrikeChance3": 28,
+     "NearbyAlliesCriticalStrikeChance4": 41,
+     "NearbyAlliesCriticalStrikeChance5": 59,
+     "NearbyAlliesCriticalStrikeChance6": 76
+    },
+    "AlliesInPresenceCriticalStrikeMultiplier": {
+     "NearbyAlliesCriticalMultiplier1": 8,
+     "NearbyAlliesCriticalMultiplier2": 21,
+     "NearbyAlliesCriticalMultiplier3": 30,
+     "NearbyAlliesCriticalMultiplier4": 44,
+     "NearbyAlliesCriticalMultiplier5": 59,
+     "NearbyAlliesCriticalMultiplier6": 73
+    },
+    "AlliesInPresenceIncreasedAttackSpeed": {
+     "NearbyAlliesIncreasedAttackSpeed1": 5,
+     "NearbyAlliesIncreasedAttackSpeed2": 20,
+     "NearbyAlliesIncreasedAttackSpeed3": 35,
+     "NearbyAlliesIncreasedAttackSpeed4": 55
+    },
+    "AlliesInPresenceIncreasedCastSpeed": {
+     "NearbyAlliesIncreasedCastSpeed1": 6,
+     "NearbyAlliesIncreasedCastSpeed2": 21,
+     "NearbyAlliesIncreasedCastSpeed3": 36,
+     "NearbyAlliesIncreasedCastSpeed4": 56
+    },
+    "AlliesInPresenceLifeRegeneration": {
+     "NearbyAlliesLifeRegeneration1": 1,
+     "NearbyAlliesLifeRegeneration2": 5,
+     "NearbyAlliesLifeRegeneration3": 11,
+     "NearbyAlliesLifeRegeneration4": 17,
+     "NearbyAlliesLifeRegeneration5": 26,
+     "NearbyAlliesLifeRegeneration6": 35,
+     "NearbyAlliesLifeRegeneration7": 47,
+     "NearbyAlliesLifeRegeneration8": 58,
+     "NearbyAlliesLifeRegeneration9": 68,
+     "NearbyAlliesLifeRegeneration10": 75
+    },
+    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
+     "GlobalMinionSpellSkillGemLevelWeapon1": 2,
+     "GlobalMinionSpellSkillGemLevelWeapon2": 25,
+     "GlobalMinionSpellSkillGemLevelWeapon3": 55,
+     "GlobalMinionSpellSkillGemLevelWeapon4": 78
+    },
+    "Intelligence": {
+     "Intelligence1": 1,
+     "Intelligence2": 11,
+     "Intelligence3": 22,
+     "Intelligence4": 33,
+     "Intelligence5": 44,
+     "Intelligence6": 55,
+     "Intelligence7": 66,
+     "Intelligence8": 74
+    },
+    "LightRadiusAndManaRegeneration": {
+     "LightRadiusAndManaRegeneration1": 8,
+     "LightRadiusAndManaRegeneration2": 15,
+     "LightRadiusAndManaRegeneration3": 30
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaRegeneration": {
+     "ManaRegeneration1": 1,
+     "ManaRegeneration2": 18,
+     "ManaRegeneration3": 29,
+     "ManaRegeneration4": 42,
+     "ManaRegeneration5": 55,
+     "ManaRegeneration6": 79
+    },
+    "MinionLife": {
+     "MinionLife1": 2,
+     "MinionLife2": 16,
+     "MinionLife3": 32,
+     "MinionLife4": 48,
+     "MinionLife5": 64,
+     "MinionLife6": 80
+    },
+    "PresenceRadius": {
+     "PresenceRadius1": 23,
+     "PresenceRadius2": 40,
+     "PresenceRadius3": 56,
+     "PresenceRadius4": 72
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    }
+   },
+   "prefix": {
+    "AlliesInPresenceAddedColdDamage": {
+     "NearbyAlliesAddedColdDamage1": 1,
+     "NearbyAlliesAddedColdDamage2": 8,
+     "NearbyAlliesAddedColdDamage3": 16,
+     "NearbyAlliesAddedColdDamage4": 33,
+     "NearbyAlliesAddedColdDamage5": 46,
+     "NearbyAlliesAddedColdDamage6": 54,
+     "NearbyAlliesAddedColdDamage7": 60,
+     "NearbyAlliesAddedColdDamage8": 65,
+     "NearbyAlliesAddedColdDamage9": 75
+    },
+    "AlliesInPresenceAddedFireDamage": {
+     "NearbyAlliesAddedFireDamage1": 1,
+     "NearbyAlliesAddedFireDamage2": 8,
+     "NearbyAlliesAddedFireDamage3": 16,
+     "NearbyAlliesAddedFireDamage4": 33,
+     "NearbyAlliesAddedFireDamage5": 46,
+     "NearbyAlliesAddedFireDamage6": 54,
+     "NearbyAlliesAddedFireDamage7": 60,
+     "NearbyAlliesAddedFireDamage8": 65,
+     "NearbyAlliesAddedFireDamage9": 75
+    },
+    "AlliesInPresenceAddedLightningDamage": {
+     "NearbyAlliesAddedLightningDamage1": 1,
+     "NearbyAlliesAddedLightningDamage2": 8,
+     "NearbyAlliesAddedLightningDamage3": 16,
+     "NearbyAlliesAddedLightningDamage4": 33,
+     "NearbyAlliesAddedLightningDamage5": 46,
+     "NearbyAlliesAddedLightningDamage6": 54,
+     "NearbyAlliesAddedLightningDamage7": 60,
+     "NearbyAlliesAddedLightningDamage8": 65,
+     "NearbyAlliesAddedLightningDamage9": 75
+    },
+    "AlliesInPresenceAddedPhysicalDamage": {
+     "NearbyAlliesAddedPhysicalDamage1": 1,
+     "NearbyAlliesAddedPhysicalDamage2": 8,
+     "NearbyAlliesAddedPhysicalDamage3": 16,
+     "NearbyAlliesAddedPhysicalDamage4": 33,
+     "NearbyAlliesAddedPhysicalDamage5": 46,
+     "NearbyAlliesAddedPhysicalDamage6": 54,
+     "NearbyAlliesAddedPhysicalDamage7": 60,
+     "NearbyAlliesAddedPhysicalDamage8": 65,
+     "NearbyAlliesAddedPhysicalDamage9": 75
+    },
+    "AlliesInPresenceAllDamage": {
+     "NearbyAlliesAllDamage1": 1,
+     "NearbyAlliesAllDamage2": 8,
+     "NearbyAlliesAllDamage3": 16,
+     "NearbyAlliesAllDamage4": 33,
+     "NearbyAlliesAllDamage5": 46,
+     "NearbyAlliesAllDamage6": 60,
+     "NearbyAlliesAllDamage7": 70,
+     "NearbyAlliesAllDamage8": 82
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60,
+     "IncreasedMana10": 65,
+     "IncreasedMana11": 70
+    },
+    "LocalIncreasedSpiritAndMana": {
+     "LocalIncreasedSpiritAndMana1": 2,
+     "LocalIncreasedSpiritAndMana2": 11,
+     "LocalIncreasedSpiritAndMana3": 26,
+     "LocalIncreasedSpiritAndMana4": 36,
+     "LocalIncreasedSpiritAndMana5": 48,
+     "LocalIncreasedSpiritAndMana6": 58,
+     "LocalIncreasedSpiritAndMana7": 70
+    },
+    "LocalIncreasedSpiritPercent": {
+     "LocalIncreasedSpiritPercent1": 1,
+     "LocalIncreasedSpiritPercent2": 8,
+     "LocalIncreasedSpiritPercent3": 16,
+     "LocalIncreasedSpiritPercent4": 33,
+     "LocalIncreasedSpiritPercent5": 46,
+     "LocalIncreasedSpiritPercent6": 60,
+     "LocalIncreasedSpiritPercent7": 75,
+     "LocalIncreasedSpiritPercent8": 82
+    }
+   },
+   "corrupted": {
+    "AlliesInPresenceAllDamage": {
+     "CorruptionAlliesInPresenceAllDamage1": 1
+    },
+    "AlliesInPresenceCriticalStrikeMultiplier": {
+     "CorruptionAlliesInPresenceCriticalStrikeMultiplier1": 1
+    },
+    "AlliesInPresenceIncreasedAttackSpeed": {
+     "CorruptionAlliesInPresenceIncreasedAttackSpeed1": 1
+    },
+    "AlliesInPresenceIncreasedCastSpeed": {
+     "CorruptionAlliesInPresenceIncreasedCastSpeed1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalIncreasedSpiritPercent": {
+     "CorruptionLocalIncreasedSpiritPercent1": 1
+    }
+   }
+  }
+ }
+}

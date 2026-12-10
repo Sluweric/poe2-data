@@ -1,0 +1,184 @@
+{
+ "quiver,default": {
+  "bases": [
+   "Blunt Quiver",
+   "Broadhead Quiver",
+   "Fire Quiver",
+   "Penetrating Quiver",
+   "Primed Quiver",
+   "Sacral Quiver",
+   "Serrated Quiver",
+   "Toxic Quiver",
+   "Two-Point Quiver",
+   "Visceral Quiver",
+   "Volant Quiver"
+  ],
+  "mods": {
+   "suffix": {
+    "AdditionalArrowChanceCanExceed100%": {
+     "AdditionalArrowChanceQuiver1": 46,
+     "AdditionalArrowChanceQuiver2": 80
+    },
+    "AttackCriticalStrikeChance": {
+     "AttackCriticalStrikeChance1": 5,
+     "AttackCriticalStrikeChance2": 20,
+     "AttackCriticalStrikeChance3": 30,
+     "AttackCriticalStrikeChance4": 44,
+     "AttackCriticalStrikeChance5": 58,
+     "AttackCriticalStrikeChance6": 72
+    },
+    "AttackCriticalStrikeMultiplier": {
+     "AttackCriticalStrikeMultiplier1": 8,
+     "AttackCriticalStrikeMultiplier2": 21,
+     "AttackCriticalStrikeMultiplier3": 31,
+     "AttackCriticalStrikeMultiplier4": 45,
+     "AttackCriticalStrikeMultiplier5": 59,
+     "AttackCriticalStrikeMultiplier6": 74
+    },
+    "ChanceToPierce": {
+     "ArrowPierceChance1": 11,
+     "ArrowPierceChance2": 26,
+     "ArrowPierceChance3": 44,
+     "ArrowPierceChance4": 61,
+     "ArrowPierceChance5": 77
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74
+    },
+    "GlobalIncreaseProjectileSkillGemLevel": {
+     "GlobalProjectileSkillGemLevel1": 5
+    },
+    "IncreasedAttackSpeed": {
+     "IncreasedAttackSpeed1": 1,
+     "IncreasedAttackSpeed2": 22,
+     "IncreasedAttackSpeed3": 37,
+     "IncreasedAttackSpeed4": 60
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56
+    }
+   },
+   "prefix": {
+    "ColdDamage": {
+     "AddedColdDamage1": 1,
+     "AddedColdDamage2": 8,
+     "AddedColdDamage3": 16,
+     "AddedColdDamage4": 33,
+     "AddedColdDamage5": 46,
+     "AddedColdDamage6": 54,
+     "AddedColdDamage7": 60,
+     "AddedColdDamage8": 65,
+     "AddedColdDamage9": 75
+    },
+    "DamageWithBowSkills": {
+     "DamageWithBows1": 1,
+     "DamageWithBows2": 16,
+     "DamageWithBows3": 33,
+     "DamageWithBows4": 46,
+     "DamageWithBows5": 60,
+     "DamageWithBows6": 81
+    },
+    "FireDamage": {
+     "AddedFireDamage1": 1,
+     "AddedFireDamage2": 8,
+     "AddedFireDamage3": 16,
+     "AddedFireDamage4": 33,
+     "AddedFireDamage5": 46,
+     "AddedFireDamage6": 54,
+     "AddedFireDamage7": 60,
+     "AddedFireDamage8": 65,
+     "AddedFireDamage9": 75
+    },
+    "IncreasedAccuracy": {
+     "IncreasedAccuracy1": 1,
+     "IncreasedAccuracy2": 11,
+     "IncreasedAccuracy3": 18,
+     "IncreasedAccuracy4": 26,
+     "IncreasedAccuracy5": 36,
+     "IncreasedAccuracy6": 48,
+     "IncreasedAccuracy7": 58,
+     "IncreasedAccuracy8": 67,
+     "IncreasedAccuracy9": 76
+    },
+    "LightningDamage": {
+     "AddedLightningDamage1": 1,
+     "AddedLightningDamage2": 8,
+     "AddedLightningDamage3": 16,
+     "AddedLightningDamage4": 33,
+     "AddedLightningDamage5": 46,
+     "AddedLightningDamage6": 54,
+     "AddedLightningDamage7": 60,
+     "AddedLightningDamage8": 65,
+     "AddedLightningDamage9": 75
+    },
+    "PhysicalDamage": {
+     "AddedPhysicalDamage1": 1,
+     "AddedPhysicalDamage2": 8,
+     "AddedPhysicalDamage3": 16,
+     "AddedPhysicalDamage4": 33,
+     "AddedPhysicalDamage5": 46,
+     "AddedPhysicalDamage6": 54,
+     "AddedPhysicalDamage7": 60,
+     "AddedPhysicalDamage8": 65,
+     "AddedPhysicalDamage9": 75
+    },
+    "ProjectileSpeed": {
+     "ProjectileSpeed1": 14,
+     "ProjectileSpeed2": 27,
+     "ProjectileSpeed3": 41,
+     "ProjectileSpeed4": 55,
+     "ProjectileSpeed5": 82
+    }
+   },
+   "corrupted": {
+    "AllDamage": {
+     "CorruptionAllDamage1": 1
+    },
+    "ChainFromTerrain": {
+     "CorruptionChainFromTerrain1": 1
+    },
+    "ChanceToPierce": {
+     "CorruptionChanceToPierce1": 1
+    },
+    "CriticalStrikeMultiplier": {
+     "CorruptionCriticalStrikeMultiplier1": 1
+    },
+    "IncreasedAccuracy": {
+     "CorruptionIncreasedAccuracy1": 1
+    },
+    "IncreasedMana": {
+     "CorruptionIncreasedMana1": 1
+    },
+    "IncreasedSkillSpeed": {
+     "CorruptionIncreasedSkillSpeed1": 1
+    },
+    "LifeGainedFromEnemyDeath": {
+     "CorruptionLifeGainedFromEnemyDeath1": 1
+    },
+    "ManaGainedFromEnemyDeath": {
+     "CorruptionManaGainedFromEnemyDeath1": 1
+    }
+   }
+  }
+ }
+}

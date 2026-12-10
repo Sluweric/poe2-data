@@ -1,0 +1,456 @@
+{
+ "belt,default": {
+  "bases": [
+   "Double Belt",
+   "Fine Belt",
+   "Forking Belt",
+   "Heavy Belt",
+   "Invoking Belt",
+   "Linen Belt",
+   "Long Belt",
+   "Mail Belt",
+   "Ornate Belt",
+   "Plate Belt",
+   "Rawhide Belt",
+   "Sinew Belt",
+   "Stalking Belt",
+   "Utility Belt",
+   "Wide Belt"
+  ],
+  "mods": {
+   "suffix": {
+    "BeltIncreasedCharmChargesGained": {
+     "BeltIncreasedCharmChargesGained1": 2,
+     "BeltIncreasedCharmChargesGained2": 16,
+     "BeltIncreasedCharmChargesGained3": 32,
+     "BeltIncreasedCharmChargesGained4": 48,
+     "BeltIncreasedCharmChargesGained5": 70,
+     "BeltIncreasedCharmChargesGained6": 81
+    },
+    "BeltIncreasedFlaskChargesGained": {
+     "BeltIncreasedFlaskChargesGained1": 2,
+     "BeltIncreasedFlaskChargesGained2": 16,
+     "BeltIncreasedFlaskChargesGained3_____": 32,
+     "BeltIncreasedFlaskChargesGained4": 48,
+     "BeltIncreasedFlaskChargesGained5_": 70,
+     "BeltIncreasedFlaskChargesGained6": 81
+    },
+    "BeltReducedCharmChargesUsed": {
+     "BeltReducedCharmChargesUsed1": 3,
+     "BeltReducedCharmChargesUsed2": 18,
+     "BeltReducedCharmChargesUsed3": 33,
+     "BeltReducedCharmChargesUsed4": 50,
+     "BeltReducedCharmChargesUsed5": 72,
+     "BeltReducedCharmChargesUsed6": 81
+    },
+    "BeltReducedFlaskChargesUsed": {
+     "BeltReducedFlaskChargesUsed1": 3,
+     "BeltReducedFlaskChargesUsed2": 18,
+     "BeltReducedFlaskChargesUsed3": 33,
+     "BeltReducedFlaskChargesUsed4": 50,
+     "BeltReducedFlaskChargesUsed5": 72,
+     "BeltReducedFlaskChargesUsed6": 81
+    },
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "LifeRegeneration": {
+     "LifeRegeneration1": 1,
+     "LifeRegeneration2": 5,
+     "LifeRegeneration3": 11,
+     "LifeRegeneration4": 17,
+     "LifeRegeneration5": 26,
+     "LifeRegeneration6": 35,
+     "LifeRegeneration7": 47,
+     "LifeRegeneration8_": 58,
+     "LifeRegeneration9": 68
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74,
+     "Strength9": 81
+    },
+    "StunThreshold": {
+     "StunThreshold1": 1,
+     "StunThreshold2": 8,
+     "StunThreshold3": 15,
+     "StunThreshold4": 22,
+     "StunThreshold5": 29,
+     "StunThreshold6": 36,
+     "StunThreshold7": 45,
+     "StunThreshold8": 54,
+     "StunThreshold9": 63,
+     "StunThreshold10": 72
+    }
+   },
+   "prefix": {
+    "BeltFlaskLifeRecoveryRate": {
+     "BeltFlaskLifeRecoveryRate1": 1,
+     "BeltFlaskLifeRecoveryRate2": 16,
+     "BeltFlaskLifeRecoveryRate3_": 33,
+     "BeltFlaskLifeRecoveryRate4": 46,
+     "BeltFlaskLifeRecoveryRate5": 60,
+     "BeltFlaskLifeRecoveryRate6": 75
+    },
+    "BeltFlaskManaRecoveryRate": {
+     "BeltFlaskManaRecoveryRate1_": 5,
+     "BeltFlaskManaRecoveryRate2": 11,
+     "BeltFlaskManaRecoveryRate3_": 26,
+     "BeltFlaskManaRecoveryRate4__": 36,
+     "BeltFlaskManaRecoveryRate5": 54,
+     "BeltFlaskManaRecoveryRate6": 63
+    },
+    "BeltIncreasedCharmDuration": {
+     "BeltIncreasedCharmDuration1": 8,
+     "BeltIncreasedCharmDuration2": 33,
+     "BeltIncreasedCharmDuration3": 46,
+     "BeltIncreasedCharmDuration4": 60,
+     "BeltIncreasedCharmDuration5": 75
+    },
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60,
+     "IncreasedLife10": 65
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "PhysicalDamageReductionRating": {
+     "IncreasedPhysicalDamageReductionRating1": 1,
+     "IncreasedPhysicalDamageReductionRating2": 11,
+     "IncreasedPhysicalDamageReductionRating3": 16,
+     "IncreasedPhysicalDamageReductionRating4": 25,
+     "IncreasedPhysicalDamageReductionRating5": 33,
+     "IncreasedPhysicalDamageReductionRating6": 46,
+     "IncreasedPhysicalDamageReductionRating7": 54,
+     "IncreasedPhysicalDamageReductionRating8_": 65,
+     "IncreasedPhysicalDamageReductionRating9": 70,
+     "IncreasedPhysicalDamageReductionRating10": 80
+    },
+    "ThornsPhysicalDamage": {
+     "AttackerTakesDamage1": 1,
+     "AttackerTakesDamage2": 10,
+     "AttackerTakesDamage3": 19,
+     "AttackerTakesDamage4": 38,
+     "AttackerTakesDamage5": 48,
+     "AttackerTakesDamage6": 63,
+     "AttackerTakesDamage7": 74
+    }
+   },
+   "corrupted": {
+    "ColdResistance": {
+     "CorruptionColdResistance1": 1
+    },
+    "Dexterity": {
+     "CorruptionDexterity1": 1
+    },
+    "FireResistance": {
+     "CorruptionFireResistance1": 1
+    },
+    "GlobalEnergyShieldPercent": {
+     "CorruptionIncreasedEnergyShieldPercent1": 1
+    },
+    "GlobalEvasionRatingPercent": {
+     "CorruptionIncreasedEvasionRatingPercent1": 1
+    },
+    "GlobalPhysicalDamageReductionRatingPercent": {
+     "CorruptionIncreasedPhysicalDamageReductionRatingPercent1": 1
+    },
+    "IncreasedLife": {
+     "CorruptionIncreasedLife1": 1
+    },
+    "Intelligence": {
+     "CorruptionIntelligence1": 1
+    },
+    "LightningResistance": {
+     "CorruptionLightningResistance1": 1
+    },
+    "MaximumEnduranceCharges": {
+     "CorruptionMaximumEnduranceCharges1": 1
+    },
+    "MaximumFireResist": {
+     "CorruptionMaximumFireResistance1": 1
+    },
+    "Strength": {
+     "CorruptionStrength1": 1
+    }
+   }
+  }
+ },
+ "runeforged,belt,default": {
+  "bases": [
+   "Runemastered Heavy Belt"
+  ],
+  "mods": {
+   "suffix": {
+    "BeltIncreasedCharmChargesGained": {
+     "BeltIncreasedCharmChargesGained1": 2,
+     "BeltIncreasedCharmChargesGained2": 16,
+     "BeltIncreasedCharmChargesGained3": 32,
+     "BeltIncreasedCharmChargesGained4": 48,
+     "BeltIncreasedCharmChargesGained5": 70,
+     "BeltIncreasedCharmChargesGained6": 81
+    },
+    "BeltIncreasedFlaskChargesGained": {
+     "BeltIncreasedFlaskChargesGained1": 2,
+     "BeltIncreasedFlaskChargesGained2": 16,
+     "BeltIncreasedFlaskChargesGained3_____": 32,
+     "BeltIncreasedFlaskChargesGained4": 48,
+     "BeltIncreasedFlaskChargesGained5_": 70,
+     "BeltIncreasedFlaskChargesGained6": 81
+    },
+    "BeltReducedCharmChargesUsed": {
+     "BeltReducedCharmChargesUsed1": 3,
+     "BeltReducedCharmChargesUsed2": 18,
+     "BeltReducedCharmChargesUsed3": 33,
+     "BeltReducedCharmChargesUsed4": 50,
+     "BeltReducedCharmChargesUsed5": 72,
+     "BeltReducedCharmChargesUsed6": 81
+    },
+    "BeltReducedFlaskChargesUsed": {
+     "BeltReducedFlaskChargesUsed1": 3,
+     "BeltReducedFlaskChargesUsed2": 18,
+     "BeltReducedFlaskChargesUsed3": 33,
+     "BeltReducedFlaskChargesUsed4": 50,
+     "BeltReducedFlaskChargesUsed5": 72,
+     "BeltReducedFlaskChargesUsed6": 81
+    },
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "LifeRegeneration": {
+     "LifeRegeneration1": 1,
+     "LifeRegeneration2": 5,
+     "LifeRegeneration3": 11,
+     "LifeRegeneration4": 17,
+     "LifeRegeneration5": 26,
+     "LifeRegeneration6": 35,
+     "LifeRegeneration7": 47,
+     "LifeRegeneration8_": 58,
+     "LifeRegeneration9": 68
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74,
+     "Strength9": 81
+    },
+    "StunThreshold": {
+     "StunThreshold1": 1,
+     "StunThreshold2": 8,
+     "StunThreshold3": 15,
+     "StunThreshold4": 22,
+     "StunThreshold5": 29,
+     "StunThreshold6": 36,
+     "StunThreshold7": 45,
+     "StunThreshold8": 54,
+     "StunThreshold9": 63,
+     "StunThreshold10": 72
+    }
+   },
+   "prefix": {
+    "BeltFlaskLifeRecoveryRate": {
+     "BeltFlaskLifeRecoveryRate1": 1,
+     "BeltFlaskLifeRecoveryRate2": 16,
+     "BeltFlaskLifeRecoveryRate3_": 33,
+     "BeltFlaskLifeRecoveryRate4": 46,
+     "BeltFlaskLifeRecoveryRate5": 60,
+     "BeltFlaskLifeRecoveryRate6": 75
+    },
+    "BeltFlaskManaRecoveryRate": {
+     "BeltFlaskManaRecoveryRate1_": 5,
+     "BeltFlaskManaRecoveryRate2": 11,
+     "BeltFlaskManaRecoveryRate3_": 26,
+     "BeltFlaskManaRecoveryRate4__": 36,
+     "BeltFlaskManaRecoveryRate5": 54,
+     "BeltFlaskManaRecoveryRate6": 63
+    },
+    "BeltIncreasedCharmDuration": {
+     "BeltIncreasedCharmDuration1": 8,
+     "BeltIncreasedCharmDuration2": 33,
+     "BeltIncreasedCharmDuration3": 46,
+     "BeltIncreasedCharmDuration4": 60,
+     "BeltIncreasedCharmDuration5": 75
+    },
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60,
+     "IncreasedLife10": 65
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "PhysicalDamageReductionRating": {
+     "IncreasedPhysicalDamageReductionRating1": 1,
+     "IncreasedPhysicalDamageReductionRating2": 11,
+     "IncreasedPhysicalDamageReductionRating3": 16,
+     "IncreasedPhysicalDamageReductionRating4": 25,
+     "IncreasedPhysicalDamageReductionRating5": 33,
+     "IncreasedPhysicalDamageReductionRating6": 46,
+     "IncreasedPhysicalDamageReductionRating7": 54,
+     "IncreasedPhysicalDamageReductionRating8_": 65,
+     "IncreasedPhysicalDamageReductionRating9": 70,
+     "IncreasedPhysicalDamageReductionRating10": 80
+    },
+    "ThornsPhysicalDamage": {
+     "AttackerTakesDamage1": 1,
+     "AttackerTakesDamage2": 10,
+     "AttackerTakesDamage3": 19,
+     "AttackerTakesDamage4": 38,
+     "AttackerTakesDamage5": 48,
+     "AttackerTakesDamage6": 63,
+     "AttackerTakesDamage7": 74
+    }
+   },
+   "corrupted": {
+    "ColdResistance": {
+     "CorruptionColdResistance1": 1
+    },
+    "Dexterity": {
+     "CorruptionDexterity1": 1
+    },
+    "FireResistance": {
+     "CorruptionFireResistance1": 1
+    },
+    "GlobalEnergyShieldPercent": {
+     "CorruptionIncreasedEnergyShieldPercent1": 1
+    },
+    "GlobalEvasionRatingPercent": {
+     "CorruptionIncreasedEvasionRatingPercent1": 1
+    },
+    "GlobalPhysicalDamageReductionRatingPercent": {
+     "CorruptionIncreasedPhysicalDamageReductionRatingPercent1": 1
+    },
+    "IncreasedLife": {
+     "CorruptionIncreasedLife1": 1
+    },
+    "Intelligence": {
+     "CorruptionIntelligence1": 1
+    },
+    "LightningResistance": {
+     "CorruptionLightningResistance1": 1
+    },
+    "MaximumEnduranceCharges": {
+     "CorruptionMaximumEnduranceCharges1": 1
+    },
+    "MaximumFireResist": {
+     "CorruptionMaximumFireResistance1": 1
+    },
+    "Strength": {
+     "CorruptionStrength1": 1
+    }
+   }
+  }
+ }
+}

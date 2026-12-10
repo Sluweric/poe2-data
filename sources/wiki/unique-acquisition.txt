@@ -1,0 +1,125 @@
+# Unique acquisition (poe2wiki Cargo table "items", rarity unique, fetched 2026-12-10, pre-1.0 data)
+# License: CC BY-NC-SA 3.0, https://www.poe2wiki.net
+# Columns: name|drop_enabled|drop_restricted|drop_text. Uniques NOT listed here are unrestricted world drops.
+Ab Aeterno|1|1|Drops from The Arbiter of Ash.
+Abyssus|1|1|
+Against the Darkness|1|1|Drops from Zarokh, the Eternal when completing a run using The Desperate Alliance.
+Agnar|1|1|
+Ako's Answer|1|1|
+Assailum|1|1|Drops in the Simulacrum.
+Atziri's Contempt|1|1|Can drop from Atziri's Vault in Atziri's Temple after defeating Atziri, the Red Queen.
+Atziri's Rule|1|1|Can drop from Atziri's Vault in Atziri's Temple after defeating Atziri, the Red Queen.
+Atziri's Splendour|1|1|Can drop from Atziri's Vault in Atziri's Temple after defeating Atziri, the Red Queen.
+Atziri's Step|1|1|Drops from Atziri, the Red Queen.
+Benevolence|1|1|
+Beyond Reach|1|1|Drops from Xesht, We That Are One.
+Blessed Bonds|0|1|Drops from Zarokh, the Eternal when completing a run using The Remembered Tales.
+Bluetongue|1|1|Obtainable from Trial of Chaos as a reward due to a bug.
+Bursting Decay|1|1|Drops from The Pale Angel at a Corrupted Nexus.
+Choir of the Storm|1|1|Drops from Xesht, We That Are One.
+Collapsing Horizon|1|1|Drops in the Simulacrum.
+Controlled Metamorphosis|1|1|Drops from Xesht, We That Are One.
+Darkness Enthroned|1|1|Drops from Vessel of Kulemak.
+Death Articulated|1|1|Drops from The Skittermind at a Corrupted Nexus.
+Decree of Acuity|1|1|Drops from The Arbiter of Divinity.
+Decree of Flight|1|1|Drops from The Arbiter of Divinity.
+Decree of Loyalty|1|1|Drops from The Arbiter of Divinity.
+Demigod's Virtue|1|1|Can only be obtained as an exclusive race reward for top placements in certain events.
+Drillneck|1|1|Can drop from Atziri's Vault in Atziri's Temple after defeating Atziri, the Red Queen.
+Duality|1|1|Obtained by Runeforging a Warding Starlit Ore.
+Elysium|1|1|
+Eshtera's Path|1|1|Drops from Zarokh, the Eternal when completing a run using The Burden of Leadership.
+Eventide Petals|1|1|Obtained by Runeforging a Veridical Starlit Ore.
+Eyes of the Runefather|1|1|Obtained by Runeforging a Revered Starlit Ore.
+Flesh Crucible|1|1|Can drop from Atziri's Vault in Atziri's Temple after defeating Atziri, the Red Queen.
+Forbidden Gaze|0|1|
+Forgotten By Time|0|1|
+Forgotten Warden|1|1|Drops from The Bodach.
+From Nothing|1|1|Drops from The King in the Mists at the Crux of Nothingness.
+Glimpse of Chaos|1|1|Drops from The Trialmaster.
+Grand Spectrum|1|1|Obtained from a "Gold Spectrum Cache" chest in the Trial of the Sekhemas.
+Grip of Kulemak|1|1|Drops from Vessel of Kulemak.
+Guiding Palm|0|1|
+Hand of Weeping Black|1|1|
+Hand of Wisdom and Action|1|1|Drops from Xesht, We That Are One.
+Hateforge|1|1|Drops from The Trialmaster.
+Heart of the Well|1|1|Drops from Lichborn exiles in Abyss encounters.
+Heroic Tragedy|1|1|Drops from Olroth, Origin of the Fall.
+Horror's Flight|1|1|Drops from The Raven Trickster.
+Immaculate Adherence|1|1|Drops from The Arbiter of Divinity.
+Ingenuity|1|1|Drops from The King in the Mists at the Crux of Nothingness.
+Kaom's Roots|1|1|
+Keeper of the Arc|1|1|Drops from Olroth, Origin of the Fall.
+Liminal Coil|1|1|Drops from The Bodach.
+Loreweave|1|1|Obtained by turning in 60 unique rings to Dannig after giving him the Journey to the East. The big range version requires at least one Ventor's Gamble to be used.
+Mahuxotl's Machination|1|1|Drops from The Trialmaster.
+Megalomaniac|1|1|Drops in the Simulacrum.
+Melting Maelstrom|1|1|Drops in the Simulacrum.
+Merit of Service|0|1|
+Molten Tenet|0|1|
+Morior Invictus|1|1|Drops from The Arbiter of Ash.
+Nightfall|1|1|Drops from It That Was Tul and It That Was Esh.
+Olroth's Resolve|1|1|Drops from Olroth, Origin of the Fall.
+Olrovasara|1|1|Drops from Olroth, Origin of the Fall.
+Opportunity|1|1|Drops from The Arbiter of Divinity.
+Oro's Sacrifice|0|1|
+Palm of the Dreamer|1|1|Rarely obtained by corrupting Guiding Palm of the Heart, Guiding Palm of the Eye, or Guiding Palm of the Mind.
+Perfidy|1|1|Drops in the Simulacrum.
+Periphery|1|1|Drops from The Bodach.
+Pragmatism|1|1|Drops from The King in the Mists at the Crux of Nothingness.
+Prism of Belief|1|1|Drops from The Arbiter of Ash.
+Ralakesh's Impatience|0|1|
+Redbeak|1|1|Obtainable from Trial of Chaos as a reward due to a bug.
+Riptide|1|1|
+Rite of Passage|1|1|Drops from monsters possessed by an Azmeri spirit. The types of spirit(s) possessing the monster do not affect the variant of this item dropped.
+Runeseeker's Call|1|1|Obtained from Farrow after giving him the Infused Mana Rune.
+Sacred Flame|1|1|Drops from The Arbiter of Ash.
+Sadist's Mercy|1|1|Drops from The Raven Trickster.
+Safrin's Resolve|1|1|Drops from Zarokh, the Eternal when completing a run using The Burden of Leadership.
+Sandstorm Visage|1|1|Drops from Zarokh, the Eternal when completing a Trial of the Sekhemas run using The Changing Seasons.
+Serle's Grit|1|1|Obtained by Runeforging a Starlit Ore.
+Sine Aequo|1|1|Drops from The Arbiter of Ash.
+Skin of the Loyal|1|1|Drops from Xesht, We That Are One.
+Solar Lance|0|1|
+Solus Ipse|1|1|Drops from The Arbiter of Ash.
+Split Personality|1|1|Drops from The Raven Trickster.
+Strugglescream|1|1|Drops in the Simulacrum.
+Svalinn|1|1|Drops from Olroth, Origin of the Fall.
+Sylvan's Effigy|1|1|Drops from The Bodach.
+Temporalis|1|1|Drops from Zarokh, the Temporal when completing a Level 80+ Trial of the Sekhemas run using The Last Flame.
+The Adorned|1|1|Drops from The Trialmaster.
+The Auspex|1|1|Drops from The Raven Trickster.
+The Burden of Leadership|1|1|Drops from Zarokh, the Temporal.
+The Burden of Shadows|1|1|Drops from The King in the Mists at the Crux of Nothingness.
+The Changing Seasons|1|1|Drops from Zarokh, the Temporal.
+The Dancing Dervish|1|1|Obtainable from Trial of Chaos as a reward due to a bug.
+The Deepest Tower|0|1|
+The Desperate Alliance|1|1|Drops from Zarokh, the Temporal.
+The Gnashing Sash|1|1|Drops from The Eater of Flesh at a Corrupted Nexus.
+The Last Flame|1|1|Drops from Zarokh, the Temporal.
+The Leviathan|1|1|
+The Master's Reach|1|1|Drops from Vessel of Kulemak at full power.
+The Ordained|1|1|Drops from The Arbiter of Divinity.
+The Pandemonius|1|1|Drops from Xesht, We That Are One.
+The Peacemaker's Draught|1|1|Drops from Zarokh, the Eternal.
+The Raven's Flock|1|1|Drops from The Raven Trickster.
+The Remembered Tales|0|1|Drops from Zarokh, the Temporal.
+The Road Warrior|0|1|
+The Taming|1|1|Obtained by sacrificing Berek's Pass, Berek's Grip, and Berek's Respite to an altar in a hidden cave in the Azmerian Ranges map.
+The Unborn Lich|1|1|Drops from Vessel of Kulemak.
+The Unleashed|1|1|Obtained by Runeforging a Revered Starlit Ore.
+The Wailing Wall|0|1|
+The Wanderer|1|1|
+The Watcher in the Dark|1|1|
+Twisted Empyrean|1|1|Drops from The Aberration.
+Uhtred's Chalice|1|1|Drops from Uhtred, the Stardrinker.
+Undying Hate|1|1|Drops from Vessel of Kulemak.
+Veilpiercer|1|1|Drops from The Raven Trickster.
+Vestige of Darkness|1|1|Drops from The Bodach.
+Voices|1|1|Drops in the Simulacrum.
+Windripper|1|1|
+Winter's Bite|1|1|Obtainable from Trial of Chaos as a reward due to a bug.
+Wylund's Stake|0|1|
+Xoph's Blood|1|1|Drops from Xesht, We That Are One.
+Zaida's Longevity|1|1|Drops from Zarokh, the Eternal when completing a run using The Burden of Leadership.
+Zerphi's Genesis|1|1|Drops from The Trialmaster.

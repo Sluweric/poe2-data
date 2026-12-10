@@ -1,0 +1,102 @@
+{
+ "life_flask,flask,default": {
+  "bases": [
+   "Colossal Life Flask",
+   "Gargantuan Life Flask",
+   "Giant Life Flask",
+   "Grand Life Flask",
+   "Greater Life Flask",
+   "Lesser Life Flask",
+   "Medium Life Flask",
+   "Transcendent Life Flask",
+   "Ultimate Life Flask"
+  ],
+  "mods": {
+   "suffix": {
+    "FlaskChanceRechargeOnKill": {
+     "FlaskChanceRechargeOnKill1": 8,
+     "FlaskChanceRechargeOnKill2": 26,
+     "FlaskChanceRechargeOnKill3": 45
+    },
+    "FlaskChargesUsed": {
+     "FlaskChargesUsed1": 1,
+     "FlaskChargesUsed2": 14,
+     "FlaskChargesUsed3__": 34,
+     "FlaskChargesUsed4__": 49,
+     "FlaskChargesUsed5": 64,
+     "FlaskChargesUsed6": 83
+    },
+    "FlaskGainChargePerMinute": {
+     "FlaskFillChargesPerMinute1": 8,
+     "FlaskFillChargesPerMinute2": 26,
+     "FlaskFillChargesPerMinute3": 45
+    },
+    "FlaskIncreasedChargesAdded": {
+     "FlaskChargesAddedIncreasePercent1": 1,
+     "FlaskChargesAddedIncreasePercent2_": 13,
+     "FlaskChargesAddedIncreasePercent3_": 33,
+     "FlaskChargesAddedIncreasePercent4_": 48,
+     "FlaskChargesAddedIncreasePercent5__": 63,
+     "FlaskChargesAddedIncreasePercent6": 82
+    },
+    "FlaskIncreasedMaxCharges": {
+     "FlaskExtraCharges1": 1,
+     "FlaskExtraCharges2__": 12,
+     "FlaskExtraCharges3_": 32,
+     "FlaskExtraCharges4__": 47,
+     "FlaskExtraCharges5": 62,
+     "FlaskExtraCharges6": 81
+    }
+   },
+   "prefix": {
+    "FlaskExtraLifeCostsMana": {
+     "FlaskExtraLifeCostsMana1": 13,
+     "FlaskExtraLifeCostsMana2": 30,
+     "FlaskExtraLifeCostsMana3": 47,
+     "FlaskExtraLifeCostsMana4": 64,
+     "FlaskExtraLifeCostsMana5_": 81
+    },
+    "FlaskFullInstantRecovery": {
+     "FlaskFullInstantRecovery1": 42
+    },
+    "FlaskHealsMinions": {
+     "FlaskHealsMinions1": 10,
+     "FlaskHealsMinions2": 28,
+     "FlaskHealsMinions3": 46,
+     "FlaskHealsMinions4____": 64,
+     "FlaskHealsMinions5": 82
+    },
+    "FlaskIncreasedRecoveryAmount": {
+     "FlaskIncreasedRecoveryAmount1": 1,
+     "FlaskIncreasedRecoveryAmount2_": 11,
+     "FlaskIncreasedRecoveryAmount3": 23,
+     "FlaskIncreasedRecoveryAmount4": 34,
+     "FlaskIncreasedRecoveryAmount5": 46,
+     "FlaskIncreasedRecoveryAmount6": 56,
+     "FlaskIncreasedRecoveryAmount7": 67,
+     "FlaskIncreasedRecoveryAmount8": 83
+    },
+    "FlaskIncreasedRecoveryOnLowLife": {
+     "FlaskIncreasedRecoveryOnLowLife1": 2,
+     "FlaskIncreasedRecoveryOnLowLife2_": 25,
+     "FlaskIncreasedRecoveryOnLowLife3": 44,
+     "FlaskIncreasedRecoveryOnLowLife4": 63,
+     "FlaskIncreasedRecoveryOnLowLife5": 82
+    },
+    "FlaskIncreasedRecoverySpeed": {
+     "FlaskIncreasedRecoverySpeed1": 1,
+     "FlaskIncreasedRecoverySpeed2": 15,
+     "FlaskIncreasedRecoverySpeed3_": 31,
+     "FlaskIncreasedRecoverySpeed4": 46,
+     "FlaskIncreasedRecoverySpeed5": 61,
+     "FlaskIncreasedRecoverySpeed6": 81
+    },
+    "FlaskPartialInstantRecovery": {
+     "FlaskPartialInstantRecovery1": 3,
+     "FlaskPartialInstantRecovery2": 27,
+     "FlaskPartialInstantRecovery3": 46
+    }
+   }
+  }
+ }
+}

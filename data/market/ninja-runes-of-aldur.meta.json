@@ -1,0 +1,10 @@
+{
+ "league": "Runes of Aldur",
+ "fetched_utc": "2026-12-10T13:48:28Z",
+ "rates_per_divine": {
+  "exalted": 538.3,
+  "chaos": 5.13
+ },
+ "source": "https://poe.ninja/poe2/economy",
+ "rows": 455
+}

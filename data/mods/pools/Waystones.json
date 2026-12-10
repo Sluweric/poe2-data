@@ -1,0 +1,539 @@
+{
+ "map_key_low,map,default": {
+  "bases": [
+   "Waystone (Tier 1)"
+  ],
+  "mods": {
+   "prefix": {
+    "MapMonsterAccuracy": {
+     "MapMonsterAccuracy1": 1
+    },
+    "MapMonsterArmourBreak": {
+     "MapMonsterArmourBreak1": 1
+    },
+    "MapMonsterBleeding": {
+     "MapMonsterBleeding1": 1
+    },
+    "MapMonsterCritIncrease": {
+     "MapMonsterCritIncrease1": 1
+    },
+    "MapMonsterDamageAsChaos": {
+     "MapMonsterDamageAsChaos1": 1
+    },
+    "MapMonsterDamageAsCold": {
+     "MapMonsterDamageAsCold1": 1
+    },
+    "MapMonsterDamageAsFire": {
+     "MapMonsterDamageAsFire1": 1
+    },
+    "MapMonsterDamageAsLightning": {
+     "MapMonsterDamageAsLightning1": 1
+    },
+    "MapMonsterDamageIncrease": {
+     "MapMonsterDamageIncrease1": 1
+    },
+    "MapMonsterLifeIncrease": {
+     "MapMonsterLifeIncrease1": 1
+    },
+    "MapMonsterPoisoning": {
+     "MapMonsterPoisoning1": 1
+    },
+    "MapMonsterStunBuildup": {
+     "MapMonsterStunBuildup1": 1
+    },
+    "MapMonstersElementalPenetration": {
+     "MapMonstersElementalPenetration1": 1
+    }
+   },
+   "suffix": {
+    "MapMonsterArmoured": {
+     "MapMonsterArmoured1": 1
+    },
+    "MapMonsterElementAilmentChance": {
+     "MapMonsterElementAilmentChance1": 1
+    },
+    "MapMonsterElementalResistances": {
+     "MapMonsterElementalResistances1": 1
+    },
+    "MapMonsterEnergyShield": {
+     "MapMonsterEnergyShield1": 1
+    },
+    "MapMonsterEvasive": {
+     "MapMonsterEvasive1": 1
+    },
+    "MapMonsterStunAilmentThreshold": {
+     "MapMonsterStunAilmentThreshold1": 1
+    },
+    "MapMonstersBaseSelfCriticalMultiplier": {
+     "MapMonstersBaseSelfCriticalMultiplier1": 1
+    },
+    "MapMonstersCurseEffectOnSelf": {
+     "MapMonstersCurseEffectOnSelf1": 1
+    },
+    "MapPlayerCooldownRecovery": {
+     "MapPlayerCooldownRecovery1": 1
+    },
+    "MapPlayerElementalWeakness": {
+     "MapPlayerElementalWeakness1": 1
+    },
+    "MapPlayerEnfeeble": {
+     "MapPlayerEnfeeble1": 1
+    },
+    "MapPlayerFlaskChargeGain": {
+     "MapPlayerFlaskChargeGain1": 1
+    },
+    "MapPlayerMaximumResists": {
+     "MapPlayerMaximumResists1": 1
+    },
+    "MapPlayerRecoveryRate": {
+     "MapPlayerRecoveryRate1": 1
+    },
+    "MapPlayerTemporalChains": {
+     "MapPlayerTemporalChains1": 1
+    },
+    "MapSpreadBurningGround": {
+     "MapSpreadBurningGround1": 1
+    },
+    "MapSpreadChilledGround": {
+     "MapSpreadChilledGround1": 1
+    },
+    "MapSpreadShockedGround": {
+     "MapSpreadShockedGround1": 1
+    }
+   }
+  }
+ },
+ "high_level_map,map_key_low,map,default": {
+  "bases": [
+   "Waystone (Tier 2)",
+   "Waystone (Tier 3)",
+   "Waystone (Tier 4)",
+   "Waystone (Tier 5)"
+  ],
+  "mods": {
+   "prefix": {
+    "MapMonsterAccuracy": {
+     "MapMonsterAccuracy1": 1
+    },
+    "MapMonsterArmourBreak": {
+     "MapMonsterArmourBreak1": 1
+    },
+    "MapMonsterBleeding": {
+     "MapMonsterBleeding1": 1
+    },
+    "MapMonsterCritIncrease": {
+     "MapMonsterCritIncrease1": 1
+    },
+    "MapMonsterDamageAsChaos": {
+     "MapMonsterDamageAsChaos1": 1
+    },
+    "MapMonsterDamageAsCold": {
+     "MapMonsterDamageAsCold1": 1
+    },
+    "MapMonsterDamageAsFire": {
+     "MapMonsterDamageAsFire1": 1
+    },
+    "MapMonsterDamageAsLightning": {
+     "MapMonsterDamageAsLightning1": 1
+    },
+    "MapMonsterDamageIncrease": {
+     "MapMonsterDamageIncrease1": 1
+    },
+    "MapMonsterLifeIncrease": {
+     "MapMonsterLifeIncrease1": 1
+    },
+    "MapMonsterPoisoning": {
+     "MapMonsterPoisoning1": 1
+    },
+    "MapMonsterStunBuildup": {
+     "MapMonsterStunBuildup1": 1
+    },
+    "MapMonstersElementalPenetration": {
+     "MapMonstersElementalPenetration1": 1
+    }
+   },
+   "suffix": {
+    "MapMonsterArmoured": {
+     "MapMonsterArmoured1": 1
+    },
+    "MapMonsterElementAilmentChance": {
+     "MapMonsterElementAilmentChance1": 1
+    },
+    "MapMonsterElementalResistances": {
+     "MapMonsterElementalResistances1": 1
+    },
+    "MapMonsterEnergyShield": {
+     "MapMonsterEnergyShield1": 1
+    },
+    "MapMonsterEvasive": {
+     "MapMonsterEvasive1": 1
+    },
+    "MapMonsterStunAilmentThreshold": {
+     "MapMonsterStunAilmentThreshold1": 1
+    },
+    "MapMonstersBaseSelfCriticalMultiplier": {
+     "MapMonstersBaseSelfCriticalMultiplier1": 1
+    },
+    "MapMonstersCurseEffectOnSelf": {
+     "MapMonstersCurseEffectOnSelf1": 1
+    },
+    "MapPlayerCooldownRecovery": {
+     "MapPlayerCooldownRecovery1": 1
+    },
+    "MapPlayerElementalWeakness": {
+     "MapPlayerElementalWeakness1": 1
+    },
+    "MapPlayerEnfeeble": {
+     "MapPlayerEnfeeble1": 1
+    },
+    "MapPlayerFlaskChargeGain": {
+     "MapPlayerFlaskChargeGain1": 1
+    },
+    "MapPlayerMaximumResists": {
+     "MapPlayerMaximumResists1": 1
+    },
+    "MapPlayerRecoveryRate": {
+     "MapPlayerRecoveryRate1": 1
+    },
+    "MapPlayerTemporalChains": {
+     "MapPlayerTemporalChains1": 1
+    },
+    "MapSpreadBurningGround": {
+     "MapSpreadBurningGround1": 1
+    },
+    "MapSpreadChilledGround": {
+     "MapSpreadChilledGround1": 1
+    },
+    "MapSpreadShockedGround": {
+     "MapSpreadShockedGround1": 1
+    }
+   }
+  }
+ },
+ "high_level_map,map_key_medium,map,default": {
+  "bases": [
+   "Waystone (Tier 10)",
+   "Waystone (Tier 6)",
+   "Waystone (Tier 7)",
+   "Waystone (Tier 8)",
+   "Waystone (Tier 9)"
+  ],
+  "mods": {
+   "prefix": {
+    "MapMonsterAccuracy": {
+     "MapMonsterAccuracy2": 1
+    },
+    "MapMonsterArmourBreak": {
+     "MapMonsterArmourBreak2": 1
+    },
+    "MapMonsterBleeding": {
+     "MapMonsterBleeding2": 1
+    },
+    "MapMonsterCritIncrease": {
+     "MapMonsterCritIncrease2": 1
+    },
+    "MapMonsterDamageAsChaos": {
+     "MapMonsterDamageAsChaos2": 1
+    },
+    "MapMonsterDamageAsCold": {
+     "MapMonsterDamageAsCold2": 1
+    },
+    "MapMonsterDamageAsFire": {
+     "MapMonsterDamageAsFire2": 1
+    },
+    "MapMonsterDamageAsLightning": {
+     "MapMonsterDamageAsLightning2": 1
+    },
+    "MapMonsterDamageIncrease": {
+     "MapMonsterDamageIncrease2": 1
+    },
+    "MapMonsterLifeIncrease": {
+     "MapMonsterLifeIncrease2": 1
+    },
+    "MapMonsterPoisoning": {
+     "MapMonsterPoisoning2": 1
+    },
+    "MapMonsterStunBuildup": {
+     "MapMonsterStunBuildup2": 1
+    },
+    "MapMonstersElementalPenetration": {
+     "MapMonstersElementalPenetration2": 1
+    }
+   },
+   "suffix": {
+    "MapMonsterArmoured": {
+     "MapMonsterArmoured1": 1
+    },
+    "MapMonsterElementAilmentChance": {
+     "MapMonsterElementAilmentChance2": 1
+    },
+    "MapMonsterElementalResistances": {
+     "MapMonsterElementalResistances2": 1
+    },
+    "MapMonsterEnergyShield": {
+     "MapMonsterEnergyShield1": 1
+    },
+    "MapMonsterEvasive": {
+     "MapMonsterEvasive1": 1
+    },
+    "MapMonsterStunAilmentThreshold": {
+     "MapMonsterStunAilmentThreshold2": 1
+    },
+    "MapMonstersBaseSelfCriticalMultiplier": {
+     "MapMonstersBaseSelfCriticalMultiplier2": 1
+    },
+    "MapMonstersCurseEffectOnSelf": {
+     "MapMonstersCurseEffectOnSelf2": 1
+    },
+    "MapPlayerCooldownRecovery": {
+     "MapPlayerCooldownRecovery2": 1
+    },
+    "MapPlayerElementalWeakness": {
+     "MapPlayerElementalWeakness1": 1
+    },
+    "MapPlayerEnfeeble": {
+     "MapPlayerEnfeeble1": 1
+    },
+    "MapPlayerFlaskChargeGain": {
+     "MapPlayerFlaskChargeGain2": 1
+    },
+    "MapPlayerMaximumResists": {
+     "MapPlayerMaximumResists2": 1
+    },
+    "MapPlayerRecoveryRate": {
+     "MapPlayerRecoveryRate2": 1
+    },
+    "MapPlayerTemporalChains": {
+     "MapPlayerTemporalChains1": 1
+    },
+    "MapSpreadBurningGround": {
+     "MapSpreadBurningGround2": 1
+    },
+    "MapSpreadChilledGround": {
+     "MapSpreadChilledGround2": 1
+    },
+    "MapSpreadShockedGround": {
+     "MapSpreadShockedGround2": 1
+    }
+   }
+  }
+ },
+ "high_level_map,map_key_high,map,default": {
+  "bases": [
+   "Waystone (Tier 11)",
+   "Waystone (Tier 12)",
+   "Waystone (Tier 13)",
+   "Waystone (Tier 14)",
+   "Waystone (Tier 15)"
+  ],
+  "mods": {
+   "prefix": {
+    "MapMonsterAccuracy": {
+     "MapMonsterAccuracy3": 1
+    },
+    "MapMonsterArmourBreak": {
+     "MapMonsterArmourBreak3": 1
+    },
+    "MapMonsterBleeding": {
+     "MapMonsterBleeding3": 1
+    },
+    "MapMonsterCritIncrease": {
+     "MapMonsterCritIncrease3": 1
+    },
+    "MapMonsterDamageAsChaos": {
+     "MapMonsterDamageAsChaos3": 1
+    },
+    "MapMonsterDamageAsCold": {
+     "MapMonsterDamageAsCold3": 1
+    },
+    "MapMonsterDamageAsFire": {
+     "MapMonsterDamageAsFire3": 1
+    },
+    "MapMonsterDamageAsLightning": {
+     "MapMonsterDamageAsLightning3": 1
+    },
+    "MapMonsterDamageIncrease": {
+     "MapMonsterDamageIncrease3": 1
+    },
+    "MapMonsterLifeIncrease": {
+     "MapMonsterLifeIncrease3": 1
+    },
+    "MapMonsterPoisoning": {
+     "MapMonsterPoisoning3": 1
+    },
+    "MapMonsterSpeedIncrease": {
+     "MapMonsterSpeedIncrease3": 1
+    },
+    "MapMonsterStunBuildup": {
+     "MapMonsterStunBuildup3": 1
+    },
+    "MapMonstersElementalPenetration": {
+     "MapMonstersElementalPenetration3": 1
+    }
+   },
+   "suffix": {
+    "MapMonsterArmoured": {
+     "MapMonsterArmoured1": 1
+    },
+    "MapMonsterElementAilmentChance": {
+     "MapMonsterElementAilmentChance3": 1
+    },
+    "MapMonsterElementalResistances": {
+     "MapMonsterElementalResistances3": 1
+    },
+    "MapMonsterEnergyShield": {
+     "MapMonsterEnergyShield1": 1
+    },
+    "MapMonsterEvasive": {
+     "MapMonsterEvasive1": 1
+    },
+    "MapMonsterStunAilmentThreshold": {
+     "MapMonsterStunAilmentThreshold3": 1
+    },
+    "MapMonstersBaseSelfCriticalMultiplier": {
+     "MapMonstersBaseSelfCriticalMultiplier3": 1
+    },
+    "MapMonstersCurseEffectOnSelf": {
+     "MapMonstersCurseEffectOnSelf3": 1
+    },
+    "MapPlayerCooldownRecovery": {
+     "MapPlayerCooldownRecovery3": 1
+    },
+    "MapPlayerElementalWeakness": {
+     "MapPlayerElementalWeakness1": 1
+    },
+    "MapPlayerEnfeeble": {
+     "MapPlayerEnfeeble1": 1
+    },
+    "MapPlayerFlaskChargeGain": {
+     "MapPlayerFlaskChargeGain3": 1
+    },
+    "MapPlayerMaximumResists": {
+     "MapPlayerMaximumResists3": 1
+    },
+    "MapPlayerRecoveryRate": {
+     "MapPlayerRecoveryRate3": 1
+    },
+    "MapPlayerTemporalChains": {
+     "MapPlayerTemporalChains1": 1
+    },
+    "MapSpreadBurningGround": {
+     "MapSpreadBurningGround3": 1
+    },
+    "MapSpreadChilledGround": {
+     "MapSpreadChilledGround3": 1
+    },
+    "MapSpreadShockedGround": {
+     "MapSpreadShockedGround3": 1
+    }
+   }
+  }
+ },
+ "map_key_highest,high_level_map,map,default": {
+  "bases": [
+   "Waystone (Tier 16)"
+  ],
+  "mods": {
+   "prefix": {
+    "MapMonsterAccuracy": {
+     "MapMonsterAccuracy4": 1
+    },
+    "MapMonsterArmourBreak": {
+     "MapMonsterArmourBreak4": 1
+    },
+    "MapMonsterBleeding": {
+     "MapMonsterBleeding4": 1
+    },
+    "MapMonsterCritIncrease": {
+     "MapMonsterCritIncrease4": 1
+    },
+    "MapMonsterDamageAsChaos": {
+     "MapMonsterDamageAsChaos4": 1
+    },
+    "MapMonsterDamageAsCold": {
+     "MapMonsterDamageAsCold4": 1
+    },
+    "MapMonsterDamageAsFire": {
+     "MapMonsterDamageAsFire4": 1
+    },
+    "MapMonsterDamageAsLightning": {
+     "MapMonsterDamageAsLightning4": 1
+    },
+    "MapMonsterDamageIncrease": {
+     "MapMonsterDamageIncrease4": 1
+    },
+    "MapMonsterLifeIncrease": {
+     "MapMonsterLifeIncrease4": 1
+    },
+    "MapMonsterPoisoning": {
+     "MapMonsterPoisoning4": 1
+    },
+    "MapMonsterSpeedIncrease": {
+     "MapMonsterSpeedIncrease4": 1
+    },
+    "MapMonsterStunBuildup": {
+     "MapMonsterStunBuildup4": 1
+    },
+    "MapMonstersElementalPenetration": {
+     "MapMonstersElementalPenetration4": 1
+    }
+   },
+   "suffix": {
+    "MapMonsterArmoured": {
+     "MapMonsterArmoured1": 1
+    },
+    "MapMonsterElementAilmentChance": {
+     "MapMonsterElementAilmentChance4": 1
+    },
+    "MapMonsterElementalResistances": {
+     "MapMonsterElementalResistances4": 1
+    },
+    "MapMonsterEnergyShield": {
+     "MapMonsterEnergyShield1": 1
+    },
+    "MapMonsterEvasive": {
+     "MapMonsterEvasive1": 1
+    },
+    "MapMonsterStunAilmentThreshold": {
+     "MapMonsterStunAilmentThreshold4": 1
+    },
+    "MapMonstersBaseSelfCriticalMultiplier": {
+     "MapMonstersBaseSelfCriticalMultiplier4": 1
+    },
+    "MapMonstersCurseEffectOnSelf": {
+     "MapMonstersCurseEffectOnSelf4": 1
+    },
+    "MapPlayerCooldownRecovery": {
+     "MapPlayerCooldownRecovery4": 1
+    },
+    "MapPlayerElementalWeakness": {
+     "MapPlayerElementalWeakness1": 1
+    },
+    "MapPlayerEnfeeble": {
+     "MapPlayerEnfeeble1": 1
+    },
+    "MapPlayerFlaskChargeGain": {
+     "MapPlayerFlaskChargeGain4": 1
+    },
+    "MapPlayerMaximumResists": {
+     "MapPlayerMaximumResists4": 1
+    },
+    "MapPlayerRecoveryRate": {
+     "MapPlayerRecoveryRate4": 1
+    },
+    "MapPlayerTemporalChains": {
+     "MapPlayerTemporalChains1": 1
+    },
+    "MapSpreadBurningGround": {
+     "MapSpreadBurningGround4": 1
+    },
+    "MapSpreadChilledGround": {
+     "MapSpreadChilledGround4": 1
+    },
+    "MapSpreadShockedGround": {
+     "MapSpreadShockedGround4": 1
+    }
+   }
+  }
+ }
+}

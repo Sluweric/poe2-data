@@ -1,0 +1,267 @@
+[
+ {
+  "index": 0,
+  "name": "Marauder",
+  "start_node": "47175",
+  "base_attributes": {
+   "str": 15,
+   "dex": 7,
+   "int": 7
+  },
+  "ascendancies": []
+ },
+ {
+  "index": 1,
+  "name": "Witch",
+  "start_node": "54447",
+  "base_attributes": {
+   "str": 7,
+   "dex": 7,
+   "int": 15
+  },
+  "ascendancies": [
+   {
+    "id": "Witch1",
+    "name": "Infernalist",
+    "start_node": "32699"
+   },
+   {
+    "id": "Witch2",
+    "name": "Blood Mage",
+    "start_node": "59822"
+   },
+   {
+    "id": "Witch3",
+    "name": "Lich",
+    "start_node": "23710"
+   },
+   {
+    "id": "Witch3b",
+    "name": "Abyssal Lich",
+    "start_node": null
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "name": "Ranger",
+  "start_node": "50459",
+  "base_attributes": {
+   "str": 7,
+   "dex": 15,
+   "int": 7
+  },
+  "ascendancies": [
+   {
+    "id": "Ranger1",
+    "name": "Deadeye",
+    "start_node": "46990"
+   },
+   {
+    "id": "Ranger2",
+    "name": null,
+    "start_node": "24665"
+   },
+   {
+    "id": "Ranger3",
+    "name": "Pathfinder",
+    "start_node": "1583"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "name": "Duelist",
+  "start_node": "50986",
+  "base_attributes": {
+   "str": 11,
+   "dex": 11,
+   "int": 7
+  },
+  "ascendancies": []
+ },
+ {
+  "index": 4,
+  "name": "Shadow",
+  "start_node": "44683",
+  "base_attributes": {
+   "str": 7,
+   "dex": 11,
+   "int": 11
+  },
+  "ascendancies": []
+ },
+ {
+  "index": 5,
+  "name": "Templar",
+  "start_node": "61525",
+  "base_attributes": {
+   "str": 11,
+   "dex": 7,
+   "int": 11
+  },
+  "ascendancies": []
+ },
+ {
+  "index": 6,
+  "name": "Warrior",
+  "start_node": "47175",
+  "base_attributes": {
+   "str": 15,
+   "dex": 7,
+   "int": 7
+  },
+  "ascendancies": [
+   {
+    "id": "Warrior1",
+    "name": "Titan",
+    "start_node": "32534"
+   },
+   {
+    "id": "Warrior2",
+    "name": "Warbringer",
+    "start_node": "33812"
+   },
+   {
+    "id": "Warrior3",
+    "name": "Smith of Kitava",
+    "start_node": "5852"
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "name": "Sorceress",
+  "start_node": "54447",
+  "base_attributes": {
+   "str": 7,
+   "dex": 7,
+   "int": 15
+  },
+  "ascendancies": [
+   {
+    "id": "Sorceress1",
+    "name": "Stormweaver",
+    "start_node": "40721"
+   },
+   {
+    "id": "Sorceress2",
+    "name": "Chronomancer",
+    "start_node": "22147"
+   },
+   {
+    "id": "Sorceress3",
+    "name": "Disciple of Varashta",
+    "start_node": "8305"
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "name": "Huntress",
+  "start_node": "50459",
+  "base_attributes": {
+   "str": 7,
+   "dex": 15,
+   "int": 7
+  },
+  "ascendancies": [
+   {
+    "id": "Huntress1",
+    "name": "Amazon",
+    "start_node": "41736"
+   },
+   {
+    "id": "Huntress2",
+    "name": "Spirit Walker",
+    "start_node": "63493"
+   },
+   {
+    "id": "Huntress3",
+    "name": "Ritualist",
+    "start_node": "36365"
+   }
+  ]
+ },
+ {
+  "index": 9,
+  "name": "Mercenary",
+  "start_node": "50986",
+  "base_attributes": {
+   "str": 11,
+   "dex": 11,
+   "int": 7
+  },
+  "ascendancies": [
+   {
+    "id": "Mercenary1",
+    "name": "Tactician",
+    "start_node": "36252"
+   },
+   {
+    "id": "Mercenary2",
+    "name": "Witchhunter",
+    "start_node": "7120"
+   },
+   {
+    "id": "Mercenary3",
+    "name": "Gemling Legionnaire",
+    "start_node": "55536"
+   }
+  ]
+ },
+ {
+  "index": 10,
+  "name": "Monk",
+  "start_node": "44683",
+  "base_attributes": {
+   "str": 7,
+   "dex": 11,
+   "int": 11
+  },
+  "ascendancies": [
+   {
+    "id": "Monk1",
+    "name": "Martial Artist",
+    "start_node": "11495"
+   },
+   {
+    "id": "Monk2",
+    "name": "Invoker",
+    "start_node": "9994"
+   },
+   {
+    "id": "Monk3",
+    "name": "Acolyte of Chayula",
+    "start_node": "74"
+   }
+  ]
+ },
+ {
+  "index": 11,
+  "name": "Druid",
+  "start_node": "61525",
+  "base_attributes": {
+   "str": 11,
+   "dex": 7,
+   "int": 11
+  },
+  "ascendancies": [
+   {
+    "id": "Druid1",
+    "name": "Oracle",
+    "start_node": "42761"
+   },
+   {
+    "id": "Druid2",
+    "name": "Shaman",
+    "start_node": "35535"
+   },
+   {
+    "id": "Druid3",
+    "name": null,
+    "start_node": "24665"
+   }
+  ]
+ }
+]

@@ -1,0 +1,208 @@
+{
+ "trap,twohand,default": {
+  "bases": [
+   "Bladed Trap",
+   "Clamping Trap",
+   "Clay Trap",
+   "Coiled Trap",
+   "Dart Trap",
+   "Incense Trap",
+   "Intricate Trap",
+   "Lead Trap",
+   "Medallion Trap",
+   "Refined Trap",
+   "Shrapnel Trap",
+   "Spike Trap",
+   "Urn Trap"
+  ],
+  "mods": {
+   "suffix": {
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74
+    },
+    "FreezeDamageIncrease": {
+     "FreezeDamageIncrease1": 15,
+     "FreezeDamageIncrease2": 30,
+     "FreezeDamageIncrease3": 45,
+     "FreezeDamageIncrease4": 60,
+     "FreezeDamageIncrease5": 75
+    },
+    "GlobalIncreaseTrapSkillGemLevelWeapon": {
+     "GlobalTrapSkillGemLevelWeapon1": 2,
+     "GlobalTrapSkillGemLevelWeapon2": 18,
+     "GlobalTrapSkillGemLevelWeapon3": 36,
+     "GlobalTrapSkillGemLevelWeapon4": 55,
+     "GlobalTrapSkillGemLevelWeapon5": 81
+    },
+    "IgniteChanceIncrease": {
+     "IgniteChanceIncrease1": 15,
+     "IgniteChanceIncrease2": 30,
+     "IgniteChanceIncrease3": 45,
+     "IgniteChanceIncrease4": 60,
+     "IgniteChanceIncrease5": 75
+    },
+    "Intelligence": {
+     "Intelligence1": 1,
+     "Intelligence2": 11,
+     "Intelligence3": 22,
+     "Intelligence4": 33,
+     "Intelligence5": 44,
+     "Intelligence6": 55,
+     "Intelligence7": 66,
+     "Intelligence8": 74
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaRegeneration": {
+     "ManaRegeneration1": 1,
+     "ManaRegeneration2": 18,
+     "ManaRegeneration3": 29,
+     "ManaRegeneration4": 42,
+     "ManaRegeneration5": 55,
+     "ManaRegeneration6": 79
+    },
+    "ShockChanceIncrease": {
+     "ShockChanceIncrease1": 15,
+     "ShockChanceIncrease2": 30,
+     "ShockChanceIncrease3": 45,
+     "ShockChanceIncrease4": 60,
+     "ShockChanceIncrease5": 75
+    },
+    "TrapCriticalStrikeChance": {
+     "TrapCriticalStrikeChance1": 11,
+     "TrapCriticalStrikeChance2": 21,
+     "TrapCriticalStrikeChance3": 28,
+     "TrapCriticalStrikeChance4": 41,
+     "TrapCriticalStrikeChance5": 59,
+     "TrapCriticalStrikeChance6": 76
+    },
+    "TrapCriticalStrikeMultiplier": {
+     "TrapCriticalStrikeMultiplier1": 8,
+     "TrapCriticalStrikeMultiplier2": 21,
+     "TrapCriticalStrikeMultiplier3": 30,
+     "TrapCriticalStrikeMultiplier4": 44,
+     "TrapCriticalStrikeMultiplier5": 59,
+     "TrapCriticalStrikeMultiplier6": 73
+    },
+    "TrapThrowSpeed": {
+     "LocalTrapThrowSpeed1": 1,
+     "LocalTrapThrowSpeed2": 15,
+     "LocalTrapThrowSpeed3": 30,
+     "LocalTrapThrowSpeed4": 45,
+     "LocalTrapThrowSpeed5": 60,
+     "LocalTrapThrowSpeed6": 70,
+     "LocalTrapThrowSpeed7": 80
+    }
+   },
+   "prefix": {
+    "ChaosDamageWeaponPrefix": {
+     "ChaosDamagePrefixOnWeapon1": 2,
+     "ChaosDamagePrefixOnWeapon2": 8,
+     "ChaosDamagePrefixOnWeapon3": 16,
+     "ChaosDamagePrefixOnWeapon4": 33,
+     "ChaosDamagePrefixOnWeapon5": 46,
+     "ChaosDamagePrefixOnWeapon6": 60,
+     "ChaosDamagePrefixOnWeapon7": 70,
+     "ChaosDamagePrefixOnWeapon8": 81
+    },
+    "ColdDamageWeaponPrefix": {
+     "ColdDamagePrefixOnWeapon1": 2,
+     "ColdDamagePrefixOnWeapon2": 8,
+     "ColdDamagePrefixOnWeapon3_": 16,
+     "ColdDamagePrefixOnWeapon4": 33,
+     "ColdDamagePrefixOnWeapon5_": 46,
+     "ColdDamagePrefixOnWeapon6": 60,
+     "ColdDamagePrefixOnWeapon7": 70,
+     "ColdDamagePrefixOnWeapon8": 81
+    },
+    "FireDamageWeaponPrefix": {
+     "FireDamagePrefixOnWeapon1": 2,
+     "FireDamagePrefixOnWeapon2": 8,
+     "FireDamagePrefixOnWeapon3": 16,
+     "FireDamagePrefixOnWeapon4": 33,
+     "FireDamagePrefixOnWeapon5_": 46,
+     "FireDamagePrefixOnWeapon6": 60,
+     "FireDamagePrefixOnWeapon7_": 70,
+     "FireDamagePrefixOnWeapon8_": 81
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60,
+     "IncreasedMana10": 65,
+     "IncreasedMana11": 70
+    },
+    "LightningDamageWeaponPrefix": {
+     "LightningDamagePrefixOnWeapon1_": 2,
+     "LightningDamagePrefixOnWeapon2": 8,
+     "LightningDamagePrefixOnWeapon3": 16,
+     "LightningDamagePrefixOnWeapon4": 33,
+     "LightningDamagePrefixOnWeapon5": 46,
+     "LightningDamagePrefixOnWeapon6": 60,
+     "LightningDamagePrefixOnWeapon7": 70,
+     "LightningDamagePrefixOnWeapon8": 81
+    },
+    "PhysicalSpellDamageWeaponPrefix": {
+     "PhysicalDamagePrefixOnWeapon1": 2,
+     "PhysicalDamagePrefixOnWeapon2": 8,
+     "PhysicalDamagePrefixOnWeapon3": 16,
+     "PhysicalDamagePrefixOnWeapon4": 33,
+     "PhysicalDamagePrefixOnWeapon5": 46,
+     "PhysicalDamagePrefixOnWeapon6": 60,
+     "PhysicalDamagePrefixOnWeapon7": 70,
+     "PhysicalDamagePrefixOnWeapon8": 81
+    },
+    "TrapDamageOnWeapon": {
+     "TrapDamageOnWeapon1": 2,
+     "TrapDamageOnWeapon2": 8,
+     "TrapDamageOnWeapon3": 16,
+     "TrapDamageOnWeapon4": 33,
+     "TrapDamageOnWeapon5": 46,
+     "TrapDamageOnWeapon6": 60,
+     "TrapDamageOnWeapon7": 70,
+     "TrapDamageOnWeapon8": 81
+    },
+    "WeaponTrapDamageAndMana": {
+     "TrapDamageAndManaOnWeapon1": 2,
+     "TrapDamageAndManaOnWeapon2": 11,
+     "TrapDamageAndManaOnWeapon3": 23,
+     "TrapDamageAndManaOnWeapon4": 35,
+     "TrapDamageAndManaOnWeapon5": 48,
+     "TrapDamageAndManaOnWeapon6": 63,
+     "TrapDamageAndManaOnWeapon7": 78
+    }
+   }
+  }
+ }
+}

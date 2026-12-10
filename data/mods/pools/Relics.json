@@ -1,0 +1,268 @@
+{
+ "small_sanctum_relic,default": {
+  "bases": [
+   "Seal Relic",
+   "Urn Relic"
+  ],
+  "mods": {
+   "prefix": {
+    "SanctumDefences": {
+     "SanctumDefences1": 1,
+     "SanctumDefences2": 50,
+     "SanctumDefences3": 65,
+     "SanctumDefences4": 75
+    },
+    "SanctumMaximumHonour": {
+     "SanctumMaximumHonour1": 1,
+     "SanctumMaximumHonour2": 40,
+     "SanctumMaximumHonour3": 55,
+     "SanctumMaximumHonour4": 67,
+     "SanctumMaximumHonour5": 76
+    },
+    "SanctumMaximumLife": {
+     "SanctumMaximumLife1": 1,
+     "SanctumMaximumLife2": 40,
+     "SanctumMaximumLife3": 55,
+     "SanctumMaximumLife4": 67,
+     "SanctumMaximumLife5": 76
+    },
+    "SanctumMovementSpeed": {
+     "SanctumMovementSpeed1": 1,
+     "SanctumMovementSpeed2": 55,
+     "SanctumMovementSpeed3": 78
+    },
+    "SanctumResolveRecovery": {
+     "SanctumResolveRecoverySmall1": 1,
+     "SanctumResolveRecoverySmall2": 50,
+     "SanctumResolveRecoverySmall3": 70,
+     "SanctumResolveRecoverySmall4": 75,
+     "SanctumResolveRecoverySmall5": 80
+    },
+    "SanctumStartingGold": {
+     "SanctumStartingGold1": 1,
+     "SanctumStartingGold2": 40,
+     "SanctumStartingGold3": 55,
+     "SanctumStartingGold4": 67,
+     "SanctumStartingGold5": 76
+    },
+    "SanctumTrapDamage": {
+     "SanctumReducedTrapDamage2": 1,
+     "SanctumReducedTrapDamage3": 78
+    }
+   },
+   "suffix": {
+    "SanctumDodgeRollDistance": {
+     "SanctumDodgeRollDistance1": 1,
+     "SanctumDodgeRollDistance2": 70
+    },
+    "SanctumFountainDoubleGoldChance": {
+     "SanctumFountainDoubleGoldChance1": 1,
+     "SanctumFountainDoubleGoldChance2": 35,
+     "SanctumFountainDoubleGoldChance3": 54,
+     "SanctumFountainDoubleGoldChance4": 70
+    },
+    "SanctumHonourResistance": {
+     "SanctumHonourResistance1": 1,
+     "SanctumHonourResistance2": 40,
+     "SanctumHonourResistance3": 55,
+     "SanctumHonourResistance4": 67,
+     "SanctumHonourResistance5": 76
+    },
+    "SanctumKeyDropChance": {
+     "SanctumKeyDropChance1": 1,
+     "SanctumKeyDropChance2": 50,
+     "SanctumKeyDropChance3": 65,
+     "SanctumKeyDropChance4": 75
+    },
+    "SanctumMonstersDoubleGoldChance": {
+     "SanctumMonstersDoubleGoldChance1": 1,
+     "SanctumMonstersDoubleGoldChance2": 35,
+     "SanctumMonstersDoubleGoldChance3": 54,
+     "SanctumMonstersDoubleGoldChance4": 70
+    },
+    "SanctumReducedCritDamage": {
+     "SanctumReducedCritDamage1": 1,
+     "SanctumReducedCritDamage2": 55,
+     "SanctumReducedCritDamage3": 76
+    },
+    "SanctumRelicQuantity": {
+     "SanctumRelicQuantity1": 1,
+     "SanctumRelicQuantity2": 50,
+     "SanctumRelicQuantity3": 80
+    },
+    "SanctumSlowResistance": {
+     "SanctumSlowResistance1": 1,
+     "SanctumSlowResistance2": 55,
+     "SanctumSlowResistance3": 76
+    }
+   },
+   "corrupted": {
+    "SanctumResolveRecovery": {
+     "SanctumCorruptionResolveRecovered": 1
+    }
+   }
+  }
+ },
+ "medium_sanctum_relic,default": {
+  "bases": [
+   "Amphora Relic",
+   "Tapestry Relic"
+  ],
+  "mods": {
+   "prefix": {
+    "SanctumBossIncreasedDamageTaken": {
+     "SanctumBossIncreasedDamageTaken1": 1,
+     "SanctumBossIncreasedDamageTaken2": 60,
+     "SanctumBossIncreasedDamageTaken3": 78
+    },
+    "SanctumBossReducedDamage": {
+     "SanctumBossReducedDamage1": 1,
+     "SanctumBossReducedDamage2": 60,
+     "SanctumBossReducedDamage3": 78
+    },
+    "SanctumGuardsIncreasedDamageTaken": {
+     "SanctumGuardsIncreasedDamageTaken1": 1,
+     "SanctumGuardsIncreasedDamageTaken2": 60,
+     "SanctumGuardsIncreasedDamageTaken3": 78
+    },
+    "SanctumGuardsReducedDamage": {
+     "SanctumGuardsReducedDamage1": 1,
+     "SanctumGuardsReducedDamage2": 60,
+     "SanctumGuardsReducedDamage3": 78
+    },
+    "SanctumMaximumHonour": {
+     "SanctumMaximumHonourMedium1": 1,
+     "SanctumMaximumHonourMedium2": 40,
+     "SanctumMaximumHonourMedium3": 55,
+     "SanctumMaximumHonourMedium4": 67,
+     "SanctumMaximumHonourMedium5": 76
+    },
+    "SanctumMerchantExtraOptions": {
+     "SanctumMerchantExtraOptions1": 60
+    },
+    "SanctumResolveRecovery": {
+     "SanctumResolveRecovery1": 1,
+     "SanctumResolveRecovery2": 50,
+     "SanctumResolveRecovery3": 70,
+     "SanctumResolveRecovery4": 75,
+     "SanctumResolveRecovery5": 80
+    }
+   },
+   "suffix": {
+    "SanctumHonourResistance": {
+     "SanctumHonourResistanceMedium1": 1,
+     "SanctumHonourResistanceMedium2": 40,
+     "SanctumHonourResistanceMedium3": 55,
+     "SanctumHonourResistanceMedium4": 67,
+     "SanctumHonourResistanceMedium5": 76
+    },
+    "SanctumMerchantReducedCosts": {
+     "SanctumMerchantReducedCosts1": 1,
+     "SanctumMerchantReducedCosts2": 74
+    },
+    "SanctumRestoreHonourOnBossKill": {
+     "SanctumRestoreHonourOnBossKill1": 1,
+     "SanctumRestoreHonourOnBossKill2": 45,
+     "SanctumRestoreHonourOnBossKill3": 60,
+     "SanctumRestoreHonourOnBossKill4": 72,
+     "SanctumRestoreHonourOnBossKill5": 78
+    },
+    "SanctumRestoreHonourOnFountainUse": {
+     "SanctumRestoreHonourOnFountainUse1": 1,
+     "SanctumRestoreHonourOnFountainUse2": 45,
+     "SanctumRestoreHonourOnFountainUse3": 60,
+     "SanctumRestoreHonourOnFountainUse4": 72,
+     "SanctumRestoreHonourOnFountainUse5": 78
+    },
+    "SanctumRevealExtraRoomEachFloor": {
+     "SanctumRevealExtraRoomEachFloor1": 1,
+     "SanctumRevealExtraRoomEachFloor2": 76
+    }
+   },
+   "corrupted": {
+    "SanctumResolveRecovery": {
+     "SanctumCorruptionResolveRecovered": 1
+    }
+   }
+  }
+ },
+ "large_sanctum_relic,default": {
+  "bases": [
+   "Coffer Relic",
+   "Incense Relic",
+   "Vase Relic"
+  ],
+  "mods": {
+   "suffix": {
+    "SanctumAvoidAfflictionChance": {
+     "SanctumAvoidAfflictionChance1": 1,
+     "SanctumAvoidAfflictionChance2": 55,
+     "SanctumAvoidAfflictionChance3": 69,
+     "SanctumAvoidAfflictionChance4": 78
+    },
+    "SanctumGoldOnRoomCompletion": {
+     "SanctumGoldOnRoomCompletion1": 1,
+     "SanctumGoldOnRoomCompletion2": 56,
+     "SanctumGoldOnRoomCompletion3": 77
+    },
+    "SanctumHonourOnGainKey": {
+     "SanctumHonourOnGainKey1": 1,
+     "SanctumHonourOnGainKey2": 45,
+     "SanctumHonourOnGainKey3": 60,
+     "SanctumHonourOnGainKey4": 72,
+     "SanctumHonourOnGainKey5": 78
+    },
+    "SanctumMaximumHonourResistance": {
+     "SanctumMaximumHonourResistance1": 60,
+     "SanctumMaximumHonourResistance2": 78
+    },
+    "SanctumResolveOnRoomComplete": {
+     "SanctumResolveOnRoomComplete1": 60,
+     "SanctumResolveOnRoomComplete2": 70,
+     "SanctumResolveOnRoomComplete3": 75,
+     "SanctumResolveOnRoomComplete4": 80
+    },
+    "SanctumRevealExtraRoomEachFloor": {
+     "SanctumRevealExtraRoomEachFloorLarge1": 1,
+     "SanctumRevealExtraRoomEachFloorLarge2": 76
+    }
+   },
+   "prefix": {
+    "SanctumAdditionalKeyChance": {
+     "SanctumAdditionalKeyChance1": 1,
+     "SanctumAdditionalKeyChance2": 60,
+     "SanctumAdditionalKeyChance3": 78
+    },
+    "SanctumChanceToPreventHonourDeath": {
+     "SanctumChanceToPreventHonourDeath1": 1,
+     "SanctumChanceToPreventHonourDeath2": 75
+    },
+    "SanctumKeyUpgradeChance": {
+     "SanctumKeyUpgradeChance1": 1,
+     "SanctumKeyUpgradeChance2": 60,
+     "SanctumKeyUpgradeChance3": 77
+    },
+    "SanctumMonsterSpeed": {
+     "SanctumMonsterSpeed1": 1,
+     "SanctumMonsterSpeed2": 60,
+     "SanctumMonsterSpeed3": 78
+    },
+    "SanctumMonstersIncreasedDamageTaken": {
+     "SanctumMonstersIncreasedDamageTaken1": 1,
+     "SanctumMonstersIncreasedDamageTaken2": 56,
+     "SanctumMonstersIncreasedDamageTaken3": 77
+    },
+    "SanctumMonstersReducedDamage": {
+     "SanctumMonstersReducedDamage1": 1,
+     "SanctumMonstersReducedDamage2": 56,
+     "SanctumMonstersReducedDamage3": 77
+    }
+   },
+   "corrupted": {
+    "SanctumResolveRecovery": {
+     "SanctumCorruptionResolveRecovered": 1
+    }
+   }
+  }
+ }
+}

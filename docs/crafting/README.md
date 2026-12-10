@@ -1,0 +1,68 @@
+---
+verified_patch: 0.5.5 data + 1.0.0 patch notes
+confidence: rules from game data and poe2wiki; 1.0 deltas from official notes
+sources: data/items/currency.jsonl, data/mods/, poe2wiki Crafting and Item pages, sources/patch-notes/1.0.0.md
+---
+# Crafting: how item modifiers work
+
+Read this first, then [currency.md](currency.md) (what every orb and omen does) and
+[methods.md](methods.md) (which order to use them in). Special systems are in
+[special-systems.md](special-systems.md).
+
+## The item model
+
+| Rarity | Explicit mods | Notes |
+| --- | --- | --- |
+| Normal | 0 | Starting point for Transmutation, Alchemy, Chance |
+| Magic | up to 1 prefix + 1 suffix | Flasks, charms, relics are capped here |
+| Rare | up to 3 prefixes + 3 suffixes | Rare jewels: 2 + 2 |
+| Unique | fixed list | Only Divine Orb (values), Vaal Orb, Vaal Cultivation Orb (corrupted Vaal uniques) change them |
+
+Rules that decide every roll:
+
+1. **Pool**: a mod can roll only if the base's tags allow it. The exact pool per base is in
+   `data/mods/pools/<Class>.json`, keyed by the base's tag set (e.g. `int_armour,body_armour,armour,default`).
+2. **Item level**: a tier is available only if its `required_level` (the mod level) is at or below the item level.
+   Top tiers mostly sit at mod level 75-82, so ilvl 82 bases are the standard crafting bases.
+3. **One mod per group**: two mods with the same `groups` value can never coexist (e.g. two `IncreasedLife` tiers).
+4. **Weights**: GGG keeps real weights server-side. Game files only say can/cannot. Craft of Exile's
+   estimates are in `data/mods/weights-coe.jsonl`; `scripts/odds.py` turns them into chances.
+5. **Minimum modifier level**: Greater/Perfect orbs and Ancient bones only add mods at or above a mod level
+   (see currency.md). They cannot be used on items whose ilvl is below that level.
+6. **Locked states**: Corrupted, Sanctified, Mirrored and fractured mods block most crafting. Fractured mods
+   cannot be removed, rerolled or have values changed, but the rest of the item can still be crafted.
+7. **Item level of drops**: area level, +1 from rare monsters, +2 from unique monsters.
+
+## Where the facts live
+
+| Question | File |
+| --- | --- |
+| What does currency X do, what can it be used on | `data/items/currency.jsonl` (`description`, `directions`), [currency.md](currency.md) |
+| Which mods can roll on base Y at ilvl Z | `python3 -I scripts/odds.py "<base>" <ilvl>` or `data/mods/pools/` |
+| Exact text and ranges of a mod tier | `data/mods/mods.jsonl` (search by `id` or `groups`) |
+| Essence guaranteed mods | `data/items/essences.jsonl` (`mods_by_slot` holds mod ids) |
+| Runes, soul cores, talismans (socketables) | `data/items/socketables.jsonl` |
+| Is it worth doing | `data/market/ninja-*.jsonl` prices, [../trading/README.md](../trading/README.md) |
+
+## 1.0 changes that matter for crafting
+
+From `sources/patch-notes/1.0.0.md`, section "Item Changes". The mined data is still 0.5.5 until the 1.0 export
+lands, so these override the data:
+
+- Spell-level mods on staves, wands and foci are now **prefixes** (were suffixes) and lower: staff +4 all
+  spells / +5 specific type, wand +3 / +4, focus +1. Caster % damage prefixes became "more damage" mods.
+  New caster suffixes were announced without final values.
+- Fracturing Orb now needs at least 4 **fracturable** mods. Desecrated mods cannot be fractured.
+- Fluxes (Chilling/Blazing/Crackling/Void) now convert **one random** resistance mod, not all of them.
+- Critical Hit Chance on martial weapons is now local increased % (T1 57-66%). Gloves lose Crit Damage Bonus
+  mods and gain Crit Chance mods. Jewels lose crit chance, bleed/blind/daze chance and weapon-specific speed.
+- Body armour life T1 is now +225-250 (was +200-214). Many jewel ranges narrowed; radius jewels -30% radius.
+- Item quality hard cap is 50% (was 40%). Shields split into Tower Shields, Crest Shields and Targes.
+- 18 new weapon suffixes, 16 new jewel mods, 14 new Time-Lost jewel mods, new belt flask-charge prefixes.
+- League mechanic (Conquerors of Wraeclast): a new material reforges gear, replacing unwanted mods with random
+  **fractured** mods that stay locked through later crafts. Name and exact rules not in the notes yet.
+- The Reforging Bench is renamed Forgemaster's Bench. The Hooded One can turn skill and support gems back
+  into uncut gems of the same type and level for gold.
+- Several Ritual omens for waystones (Chaotic Rarity/Quantity/Monsters/Effectiveness) are no longer obtainable.
+
+Existing items mostly keep old values; the notes say when a Divine Orb updates them.

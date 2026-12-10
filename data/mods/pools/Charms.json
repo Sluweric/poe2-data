@@ -1,0 +1,94 @@
+{
+ "utility_flask,flask,default": {
+  "bases": [
+   "Amethyst Charm",
+   "Antidote Charm",
+   "Cleansing Charm",
+   "Dousing Charm",
+   "Golden Charm",
+   "Grounding Charm",
+   "Ruby Charm",
+   "Sapphire Charm",
+   "Silver Charm",
+   "Staunching Charm",
+   "Stone Charm",
+   "Thawing Charm",
+   "Topaz Charm"
+  ],
+  "mods": {
+   "suffix": {
+    "FlaskChanceRechargeOnKill": {
+     "FlaskChanceRechargeOnKill1": 8,
+     "FlaskChanceRechargeOnKill2": 26,
+     "FlaskChanceRechargeOnKill3": 45
+    },
+    "FlaskChargesUsed": {
+     "FlaskChargesUsed1": 1,
+     "FlaskChargesUsed2": 14,
+     "FlaskChargesUsed3__": 34,
+     "FlaskChargesUsed4__": 49,
+     "FlaskChargesUsed5": 64,
+     "FlaskChargesUsed6": 83
+    },
+    "FlaskGainChargePerMinute": {
+     "FlaskFillChargesPerMinute1": 8,
+     "FlaskFillChargesPerMinute2": 26,
+     "FlaskFillChargesPerMinute3": 45
+    },
+    "FlaskIncreasedChargesAdded": {
+     "FlaskChargesAddedIncreasePercent1": 1,
+     "FlaskChargesAddedIncreasePercent2_": 13,
+     "FlaskChargesAddedIncreasePercent3_": 33,
+     "FlaskChargesAddedIncreasePercent4_": 48,
+     "FlaskChargesAddedIncreasePercent5__": 63,
+     "FlaskChargesAddedIncreasePercent6": 82
+    },
+    "FlaskIncreasedMaxCharges": {
+     "FlaskExtraCharges1": 1,
+     "FlaskExtraCharges2__": 12,
+     "FlaskExtraCharges3_": 32,
+     "FlaskExtraCharges4__": 47,
+     "FlaskExtraCharges5": 62,
+     "FlaskExtraCharges6": 81
+    }
+   },
+   "prefix": {
+    "CharmGainLifeOnUse": {
+     "CharmGainLifeOnUse1": 1,
+     "CharmGainLifeOnUse2": 14,
+     "CharmGainLifeOnUse3": 26,
+     "CharmGainLifeOnUse4": 36,
+     "CharmGainLifeOnUse5": 47,
+     "CharmGainLifeOnUse6": 58,
+     "CharmGainLifeOnUse7": 67,
+     "CharmGainLifeOnUse8": 76
+    },
+    "CharmGainManaOnUse": {
+     "CharmGainManaOnUse1": 1,
+     "CharmGainManaOnUse2": 14,
+     "CharmGainManaOnUse3": 26,
+     "CharmGainManaOnUse4": 36,
+     "CharmGainManaOnUse5": 47,
+     "CharmGainManaOnUse6": 58,
+     "CharmGainManaOnUse7": 67,
+     "CharmGainManaOnUse8": 76
+    },
+    "CharmGuardWhileActive": {
+     "CharmGuardWhileActive1": 10,
+     "CharmGuardWhileActive2": 21,
+     "CharmGuardWhileActive3": 36,
+     "CharmGuardWhileActive4": 48,
+     "CharmGuardWhileActive5": 60,
+     "CharmGuardWhileActive6": 75
+    },
+    "CharmIncreasedDuration": {
+     "CharmIncreasedDuration1": 1,
+     "CharmIncreasedDuration2": 20,
+     "CharmIncreasedDuration3": 42,
+     "CharmIncreasedDuration4": 61,
+     "CharmIncreasedDuration5": 78
+    }
+   }
+  }
+ }
+}

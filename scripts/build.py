@@ -1,0 +1,470 @@
+#!/usr/bin/env python3
+"""Normalize raw/<label>/ into data/ (JSONL, one entity per line) and indexes/.
+
+Usage: python3 -I scripts/build.py <label>
+Never hand-edit data/ or indexes/: change this script and re-run it.
+"""
+import json, re, sys
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from common import clean, derive_tags, write_jsonl, write_json  # noqa: E402
+
+LABEL = sys.argv[1] if len(sys.argv) > 1 else (ROOT / "VERSION").read_text().split()[0]
+RAW = ROOT / "raw" / LABEL
+DATA = ROOT / "data"
+IDX = ROOT / "indexes"
+
+
+def load(rel):
+    return json.loads((RAW / rel).read_text(encoding="utf-8"))
+
+
+# ---------------------------------------------------------------- tree
+def build_tree():
+    g = load("ggg/data.json")
+    classes = g["classes"]
+    nodes = g["nodes"]
+    asc_names = {}
+    for c in classes:
+        for a in c.get("ascendancies") or []:
+            if a:
+                asc_names[a["id"]] = {"name": a["name"], "class": c["name"]}
+    adj = defaultdict(set)
+    for nid, n in nodes.items():
+        for o in n.get("out", []):
+            adj[nid].add(str(o)); adj[str(o)].add(nid)
+        for i in n.get("in", []):
+            adj[nid].add(str(i)); adj[str(i)].add(nid)
+    out = []
+    start_of = {}
+    for nid, n in nodes.items():
+        if nid == "root":
+            continue
+        kind = "small"
+        if "classStartIndex" in n: kind = "class_start"
+        elif n.get("isAscendancyStart"): kind = "ascendancy_start"
+        elif n.get("isKeystone"): kind = "keystone"
+        elif n.get("isJewelSocket"): kind = "jewel_socket"
+        elif n.get("isMastery"): kind = "mastery"
+        elif n.get("isGenericAttribute"): kind = "attribute"
+        elif n.get("isNotable"): kind = "notable"
+        stats = [clean(s) for s in n.get("stats", [])]
+        rec = {
+            "id": nid, "name": clean(n.get("name", "")), "kind": kind,
+            "stats": stats, "tags": derive_tags(" ".join(stats)),
+            "links": sorted(adj[nid] - {"root"}, key=int),
+        }
+        if "classStartIndex" in n:
+            rec["class_start_for"] = [classes[i]["name"] for i in n["classStartIndex"]]
+            for i in n["classStartIndex"]:
+                start_of[classes[i]["name"]] = nid
+        if n.get("ascendancyId"):
+            rec["ascendancy"] = asc_names.get(n["ascendancyId"], {}).get("name", n["ascendancyId"])
+        for k_src, k_dst in [("isMultipleChoice", "multiple_choice"), ("isMultipleChoiceOption", "choice_option"),
+                             ("multipleChoiceParent", "choice_parent"), ("isFree", "free"),
+                             ("isBlighted", "anoint_only"), ("recipe", "anoint_recipe"),
+                             ("unlockConstraint", "unlock_constraint"), ("flavourText", "flavour"),
+                             ("grantedStrength", "grants_str"), ("grantedDexterity", "grants_dex"),
+                             ("grantedIntelligence", "grants_int"), ("grantedPassivePoints", "grants_passive_points"),
+                             ("weaponPassivePointsGranted", "grants_weapon_set_points"),
+                             ("keystonesInRadius", "keystones_in_radius")]:
+            if k_src in n:
+                v = n[k_src]
+                if k_src == "flavourText": v = " ".join(v)
+                if k_src == "keystonesInRadius": v = [str(x) for x in v]
+                rec[k_dst] = v
+        if n.get("grantedSkill"):
+            gs = n["grantedSkill"]
+            rec["grants_skill"] = clean(gs.get("typeLine") or gs.get("baseType") or gs.get("name") or "")
+        rec["xy"] = [round(n.get("x", 0)), round(n.get("y", 0))]
+        out.append(rec)
+    out.sort(key=lambda r: int(r["id"]))
+    write_jsonl(DATA / "tree" / "nodes.jsonl", out)
+    # adjacency for the main tree and ascendancies (anoint-only nodes are not reachable)
+    graph = {r["id"]: r["links"] for r in out if not r.get("anoint_only")}
+    write_json(DATA / "tree" / "graph.json", graph, indent=None)
+    cls = []
+    for i, c in enumerate(classes):
+        cls.append({
+            "index": i, "name": c["name"], "start_node": start_of.get(c["name"]),
+            "base_attributes": {"str": c["base_str"], "dex": c["base_dex"], "int": c["base_int"]},
+            "ascendancies": [
+                {"id": a["id"], "name": a["name"],
+                 "start_node": next((r["id"] for r in out if r["kind"] == "ascendancy_start"
+                                     and r.get("ascendancy") == a["name"]), None)}
+                for a in (c.get("ascendancies") or []) if a],
+        })
+    write_json(DATA / "tree" / "classes.json", cls)
+    overrides = [{"id": k, "node_id": v.get("id"), "name": clean(v.get("name", "")),
+                  "stats": [clean(s) for s in v.get("stats", [])]} for k, v in g["skillOverrides"].items()]
+    write_jsonl(DATA / "tree" / "overrides.jsonl", overrides)
+    write_json(DATA / "tree" / "meta.json", {"jewel_slots": [str(x) for x in g["jewelSlots"]],
+                                               "node_count": len(out), "source": "grindinggear/poe2-skilltree-export"})
+    # stat -> nodes index (notables, keystones, smalls)
+    idx = defaultdict(list)
+    for r in out:
+        if r["kind"] in ("class_start", "mastery") or r.get("anoint_only"):
+            continue
+        for t in r["tags"]:
+            idx[t].append(r["id"])
+    write_json(IDX / "tree-tag-to-nodes.json", dict(sorted(idx.items())), indent=None)
+    return out
+
+
+# ---------------------------------------------------------------- skills
+def expr(tokens):
+    return tokens or []
+
+
+def type_match(tokens, types):
+    """PoB calcLib.doesTypeExpressionMatch: tokens are RPN with AND/OR/NOT."""
+    st = []
+    for t in tokens:
+        if t == "OR":
+            b = st.pop() if st else False; a = st.pop() if st else False; st.append(a or b)
+        elif t == "AND":
+            b = st.pop() if st else False; a = st.pop() if st else False; st.append(a and b)
+        elif t == "NOT":
+            st.append(not (st.pop() if st else False))
+        else:
+            st.append(t in types)
+    return any(st)
+
+
+def build_skills():
+    gems = load("repoe/skill_gems.json")
+    skills = load("repoe/skills.json")
+    gem_tags = load("repoe/gem_tags.json")
+    pob = {v["gameId"]: v for v in load("pob/Gems.json").values()}
+    actives, supports, dropped = [], [], []
+    for gid, g in gems.items():
+        name = g["base_item"]["display_name"]
+        if gid not in pob:  # PoB lists only gems a player can obtain; the rest are unused/placeholder
+            dropped.append(name); continue
+        pg = pob[gid]
+        granted = g.get("grants_skills") or []
+        sk = skills.get(granted[0], {}) if granted else {}
+        rec = {
+            "id": gid.split("/")[-1], "name": name, "gem_type": g["gem_type"], "color": g.get("color"),
+            "gem_tags": [clean(gem_tags.get(t) or t) for t in g.get("tags", []) if t not in ("grants_active_skill",)],
+            "requirement_weights": g.get("requirement_weights"),
+            "crafting_level": g.get("crafting_level"), "crafting_types": g.get("crafting_types"),
+            "granted_skills": granted,
+            "family": pg.get("gemFamily"), "tier": pg.get("Tier"), "max_level": pg.get("naturalMaxLevel"),
+        }
+        if g["gem_type"] == "support":
+            sg = sk.get("support_gem") or {}
+            rec.update({
+                "support_text": clean(g.get("support_text") or ""),
+                "lineage": bool(g.get("is_lineage")),
+                "allowed_types": sg.get("allowed_types") or [],
+                "excluded_types": sg.get("excluded_types") or [],
+                "added_types": sg.get("added_types") or [],
+                "supports_gems_only": sg.get("supports_gems_only"),
+                "cost_multiplier": (sk.get("static") or {}).get("cost_multiplier"),
+                "effects": support_effects(sk),
+            })
+            supports.append(rec)
+        else:
+            act = sk.get("active_skill") or {}
+            rec.update({
+                "description": clean(act.get("description", "")),
+                "skill_types": act.get("types") or [],
+                "minion_types": act.get("minion_types") or [],
+                "weapon_restrictions": act.get("weapon_restrictions") or [],
+                "cast_time_ms": sk.get("cast_time"),
+                "costs_static": (sk.get("static") or {}).get("costs"),
+                "levels": level_summary(sk),
+                "sub_skills": [s for s in granted[1:]],
+            })
+            actives.append(rec)
+    actives.sort(key=lambda r: r["name"]); supports.sort(key=lambda r: r["name"])
+    write_jsonl(DATA / "skills" / "actives.jsonl", actives)
+    write_jsonl(DATA / "skills" / "supports.jsonl", supports)
+    write_json(DATA / "skills" / "excluded_gems.json", sorted(set(dropped)))
+    write_json(DATA / "skills" / "skill_types.json", load("repoe/active_skill_types.json"))
+    write_json(DATA / "skills" / "gem_tags.json", {k: clean(v or k) for k, v in gem_tags.items()})
+    # support compatibility (PoB rules: excluded first, then allowed; minion types also count for allowed)
+    compat = {}
+    for a in actives:
+        types = set(a["skill_types"]); mtypes = set(a["minion_types"])
+        ok = []
+        for s in supports:
+            if s["excluded_types"] and type_match(s["excluded_types"], types):
+                continue
+            if s["allowed_types"] and not type_match(s["allowed_types"], types | mtypes):
+                continue
+            ok.append(s["name"])
+        compat[a["name"]] = ok
+    write_json(IDX / "support-compat.json", compat, indent=None)
+    by_type = defaultdict(list)
+    for a in actives:
+        for t in a["skill_types"]:
+            by_type[t].append(a["name"])
+    write_json(IDX / "skill-type-to-actives.json", dict(sorted(by_type.items())), indent=None)
+    by_tag = defaultdict(list)
+    for a in actives + supports:
+        for t in a["gem_tags"]:
+            by_tag[t].append(a["name"])
+    write_json(IDX / "gem-tag-to-gems.json", dict(sorted(by_tag.items())), indent=None)
+    return actives, supports
+
+
+def stat_lines(block):
+    st = (block or {}).get("stat_text") or {}
+    return [clean(v) for v in st.values() if v]
+
+
+def support_effects(sk):
+    lines = []
+    for ss in sk.get("stat_sets") or []:
+        lines += stat_lines(ss.get("static"))
+        pl = ss.get("per_level") or {}
+        if pl:
+            first = sorted(pl, key=int)[0]
+            lines += stat_lines(pl[first])
+    return lines
+
+
+def level_summary(sk):
+    out = {}
+    for ss in sk.get("stat_sets") or []:
+        pl = ss.get("per_level") or {}
+        lv = sorted(pl, key=int)
+        label = ss.get("label")
+        if isinstance(label, list):
+            label = next((x for x in label if isinstance(x, str)), None)
+        label = label or ss.get("id")
+        pick = {}
+        for want in ("1", "20"):
+            if want in pl:
+                pick[want] = stat_lines(pl[want]) + stat_lines(ss.get("static"))
+        if not pick and lv:
+            pick[lv[-1]] = stat_lines(pl[lv[-1]])
+        out[label] = pick
+    return out
+
+
+# ---------------------------------------------------------------- items, mods, currency
+EQUIP = {"Body Armour", "Helmet", "Gloves", "Boots", "Shield", "Buckler", "Focus", "One Hand Mace", "Two Hand Mace",
+         "Warstaff", "Spear", "Bow", "Crossbow", "Talisman", "Ring", "Amulet", "Belt", "One Hand Sword",
+         "Two Hand Sword", "Dagger", "One Hand Axe", "Two Hand Axe", "Flail", "Staff", "Wand", "Sceptre", "Claw",
+         "TrapTool", "Quiver", "Jewel", "LifeFlask", "ManaFlask", "UtilityFlask", "Charm"}
+CURRENCYISH = {"StackableCurrency", "Omen", "SoulCore", "DelveSocketableCurrency", "DelveStackableSocketableCurrency",
+               "UncutSkillGemStackable", "UncutReservationGemStackable", "UncutSupportGemStackable", "MapFragment",
+               "Breachstone", "PinnacleKeyStackable", "VaultKey", "UltimatumKey", "TowerAugmentation", "Relic",
+               "IncubatorStackable", "AtlasCurrency"}
+
+
+def props(p):
+    keep = {}
+    for k, v in (p or {}).items():
+        if v in (None, "", [], {}):
+            continue
+        keep[k] = clean(v) if isinstance(v, str) else v
+    return keep
+
+
+def market_names():
+    names = set()
+    for f in (DATA / "market").glob("ninja-*.jsonl"):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                n = json.loads(line).get("name")
+                if n: names.add(n)
+    return names
+
+
+def build_items(mods):
+    bases = load("repoe/base_items.json")
+    traded = market_names()
+    eq, cur = [], []
+    for bid, b in bases.items():
+        if b["release_state"] not in ("released", "unique_only"):
+            continue
+        rec = {"id": bid.split("/")[-1], "path": bid, "name": b["name"], "item_class": b["item_class"],
+               "drop_level": b["drop_level"], "tags": b["tags"], "release_state": b["release_state"]}
+        if b["item_class"] in EQUIP:
+            rec.update({"requirements": b.get("requirements"), "properties": props(b["properties"]),
+                        "implicits": [mods[m]["text"] if m in mods else m for m in b.get("implicits", [])],
+                        "size": [b["inventory_width"], b["inventory_height"]]})
+            eq.append(rec)
+        elif b["item_class"] in CURRENCYISH:
+            p = b["properties"] or {}
+            rec.update({"description": clean(p.get("description") or ""), "directions": clean(p.get("directions") or ""),
+                        "stack_size": p.get("stack_size"), "traded_on_ninja": rec["name"] in traded})
+            cur.append(rec)
+    eq.sort(key=lambda r: (r["item_class"], r["drop_level"], r["name"]))
+    cur.sort(key=lambda r: (r["item_class"], r["name"]))
+    write_jsonl(DATA / "items" / "bases.jsonl", eq)
+    write_jsonl(DATA / "items" / "currency.jsonl", cur)
+    write_json(DATA / "items" / "item_classes.json", load("repoe/item_classes.json"))
+    # augments: runes, soul cores, talismans (socketables)
+    aug = load("repoe/augments.json")
+    arr = []
+    for aid, a in aug.items():
+        b = bases.get(aid, {})
+        arr.append({"id": aid.split("/")[-1], "name": b.get("name", aid.split("/")[-1]),
+                    "item_class": b.get("item_class"),
+                    "effects": {slot: [clean(t) for t in v.get("stat_text", [])] for slot, v in a.get("categories", {}).items()}})
+    arr.sort(key=lambda r: r["name"])
+    write_jsonl(DATA / "items" / "socketables.jsonl", arr)
+    return eq, cur
+
+
+POOL_CLASSES = {"Amulets", "Belts", "Body Armours", "Boots", "Bows", "Bucklers", "Charms", "Claws", "Crossbows",
+                "Daggers", "Flails", "Foci", "Gloves", "Helmets", "Jewels", "Life Flasks", "Mana Flasks",
+                "One Hand Axes", "One Hand Maces", "One Hand Swords", "Quarterstaves", "Quivers", "Relics",
+                "Rings", "Sceptres", "Shields", "Spears", "Staves", "Tablet", "Talismans", "Traps",
+                "Two Hand Axes", "Two Hand Maces", "Two Hand Swords", "Wands", "Waystones"}
+
+
+def build_mods():
+    raw = load("repoe/mods.json")
+    keep_domains = {"item", "flask", "misc", "desecrated", "crafted", "jewel", "abyss_jewel", "charm"}
+    out, texts = [], {}
+    for mid, m in raw.items():
+        texts[mid] = clean(m.get("text") or "")
+        if m["domain"] not in keep_domains:
+            continue
+        if m["generation_type"] == "unique":
+            continue  # unique mods are described in uniques.jsonl
+        weights = {w["tag"]: w["weight"] for w in m["spawn_weights"]}
+        out.append({
+            "id": mid, "affix": m["name"], "domain": m["domain"], "type": m["generation_type"],
+            "groups": m["groups"], "family_tags": m["implicit_tags"], "required_level": m["required_level"],
+            "text": texts[mid], "stats": m["stats"],
+            "spawn_tags": sorted(t for t, w in weights.items() if w > 0),
+            "blocked_tags": sorted(t for t, w in weights.items() if w == 0 and t != "default"),
+            "essence_only": m.get("is_essence_only", False),
+            "adds_tags": m.get("adds_tags") or [],
+        })
+    out.sort(key=lambda r: (r["domain"], r["type"], r["groups"][:1], r["required_level"], r["id"]))
+    write_jsonl(DATA / "mods" / "mods.jsonl", out)
+    # pools per item class, keyed by tag set
+    mbb = load("repoe/mods_by_base.json")
+    bases = load("repoe/base_items.json")
+    for cls, groups in mbb.items():
+        if not groups or cls not in POOL_CLASSES:
+            continue
+        pool = {}
+        for tagset, e in groups.items():
+            names = sorted({bases[b]["name"] for b in e["bases"] if b in bases and bases[b]["release_state"] == "released"})
+            if not names:
+                continue
+            pool[tagset] = {"bases": names,
+                            "mods": {aff: {grp: dict(sorted(t.items(), key=lambda kv: kv[1])) for grp, t in sorted(v.items())}
+                                     for aff, v in e["mods"].items() if aff in ("prefix", "suffix", "corrupted")}}
+        if pool:
+            write_json(DATA / "mods" / "pools" / (re.sub(r"[^A-Za-z0-9]+", "_", cls).strip("_") + ".json"), pool)
+    return {m: {"text": t} for m, t in texts.items()}
+
+
+# ---------------------------------------------------------------- uniques
+def parse_pob_unique(txt, slot):
+    lines = [l for l in txt.split("\n") if l.strip()]
+    name, base = lines[0], lines[1]
+    variants, meta, mods = [], {}, []
+    implicits = 0
+    for l in lines[2:]:
+        m = re.match(r"^(Variant|Implicits|Requires Level|League|Source|Selected Variant|Has Alt Variant|LevelReq|Radius|Limited to|Sockets|Upgrade|Corrupted)\s*:\s*(.*)$", l)
+        if m:
+            k, v = m.group(1), m.group(2)
+            if k == "Variant": variants.append(v)
+            elif k == "Implicits": implicits = int(v)
+            else: meta.setdefault(k.lower().replace(" ", "_"), []).append(v)
+            continue
+        vm = re.match(r"^((?:\{[^}]*\})*)(.*)$", l)
+        braces, text = vm.group(1), vm.group(2)
+        var = re.search(r"\{variant:([0-9,]+)\}", braces)
+        tags = re.search(r"\{tags:([^}]*)\}", braces)
+        mods.append({"text": clean(text), "variants": [int(x) for x in var.group(1).split(",")] if var else None,
+                     "tags": tags.group(1).split(",") if tags else []})
+    cur = len(variants) if variants else None
+    def in_cur(m):
+        return m["variants"] is None or cur is None or cur in m["variants"]
+    current = [m for m in mods if in_cur(m)]
+    return {
+        "name": name, "base": base, "slot": slot, "variants": variants,
+        "implicits": [m["text"] for m in current[:implicits]],
+        "explicits": [m["text"] for m in current[implicits:]],
+        "tags": sorted({t for m in current for t in m["tags"]} | set(derive_tags(" ".join(m["text"] for m in current)))),
+        "meta": meta,
+        "older_variant_lines": [{"text": m["text"], "variants": [variants[i - 1] for i in m["variants"] if 0 < i <= len(variants)]}
+                                for m in mods if not in_cur(m)],
+    }
+
+
+def build_uniques():
+    out = []
+    udir = RAW / "pob" / "Uniques"
+    for f in sorted(udir.glob("*.json")):
+        for txt in json.loads(f.read_text(encoding="utf-8")):
+            try:
+                out.append(parse_pob_unique(txt, f.stem))
+            except Exception as e:  # noqa: BLE001
+                print("unique parse fail", f.stem, e)
+    for f in sorted((udir / "Special").glob("*.json")):
+        for txt in json.loads(f.read_text(encoding="utf-8")) or []:
+            try:
+                u = parse_pob_unique(txt, "special:" + f.stem); out.append(u)
+            except Exception:  # noqa: BLE001
+                pass
+    known = {u["name"] for u in load("repoe/uniques.json").values()}
+    acq = {}
+    acq_file = ROOT / "sources" / "wiki" / "unique-acquisition.txt"
+    if acq_file.exists():
+        for line in acq_file.read_text(encoding="utf-8").splitlines():
+            if line.startswith("#") or "|" not in line:
+                continue
+            name, enabled, restricted, text = (line.split("|", 3) + [""])[:4]
+            acq[name] = {"drop_enabled": enabled == "1", "drop_restricted": restricted == "1", "how": text.strip()}
+    for u in out:
+        u["in_game_data"] = u["name"] in known
+        a = acq.get(u["name"])
+        if a is None:
+            u["acquisition"] = {"drop_enabled": True, "drop_restricted": False,
+                                "how": "World drop: any area at or above the base's drop level. Also obtainable with Orb of Chance on the matching base type.",
+                                "source": "default (not in wiki restricted list)"}
+        else:
+            if not a["how"]:
+                a["how"] = ("Restricted drop; source not documented on the wiki yet." if a["drop_enabled"]
+                            else "Currently not obtainable (drop disabled / legacy).")
+            a["source"] = "poe2wiki cargo items table"
+            u["acquisition"] = a
+    out.sort(key=lambda r: r["name"])
+    write_jsonl(DATA / "uniques" / "uniques.jsonl", out)
+    return out
+
+
+# ---------------------------------------------------------------- misc
+def build_misc():
+    kw = load("repoe/keywords.json")
+    out = [{"id": k, "term": clean(v["term"]), "definition": clean(v["definition"])} for k, v in kw.items() if v.get("term")]
+    out.sort(key=lambda r: r["term"].lower())
+    write_jsonl(DATA / "keywords.jsonl", out)
+    ess = load("pob/Essence.json")
+    e_out = [{"id": k.split("/")[-1], "name": v["name"], "tier": v.get("tierLevel"), "type": v.get("type"),
+              "mods_by_slot": v.get("mods") or {}} for k, v in ess.items()]
+    e_out.sort(key=lambda r: r["name"])
+    write_jsonl(DATA / "items" / "essences.jsonl", e_out)
+
+
+def main():
+    nodes = build_tree()
+    acts, sups = build_skills()
+    mods = build_mods()
+    eq, cur = build_items({k: v for k, v in mods.items()})
+    uniq = build_uniques()
+    build_misc()
+    write_json(DATA / "BUILD_INFO.json", {
+        "label": LABEL, "counts": {"tree_nodes": len(nodes), "active_gems": len(acts), "support_gems": len(sups),
+                                   "equipment_bases": len(eq), "currency_like": len(cur), "uniques": len(uniq)}})
+    print("built", LABEL)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,80 @@
+{"id":"26297","node_id":"generic_attribute_strength","name":"Strength","stats":["+5 to Strength"]}
+{"id":"14927","node_id":"generic_attribute_dexterity","name":"Dexterity","stats":["+5 to Dexterity"]}
+{"id":"57022","node_id":"generic_attribute_intelligence_","name":"Intelligence","stats":["+5 to Intelligence"]}
+{"id":"46793","node_id":"pathfinder_alternate_generic_attribute_damage","name":"Damage","stats":["5% increased Damage"]}
+{"id":"44242","node_id":"pathfinder_alternate_generic_attribute_defences","name":"Defences","stats":["5% increased Armour, Evasion and Energy Shield"]}
+{"id":"5375","node_id":"pathfinder_alternate_generic_attribute_cost_efficiency","name":"Cost Efficiency","stats":["5% increased Cost Efficiency"]}
+{"id":"17306","node_id":"spell_and_minion_damage1","name":"Spell and Minion Damage","stats":["10% increased Spell Damage","Minions deal 10% increased Damage"]}
+{"id":"27384","node_id":"spell_and_minion_damage2","name":"Spell and Minion Damage","stats":["10% increased Spell Damage","Minions deal 10% increased Damage"]}
+{"id":"31707","node_id":"spell_and_minion_damage3","name":"Spell and Minion Damage","stats":["8% increased Spell Damage","Minions deal 8% increased Damage"]}
+{"id":"37463","node_id":"spell_and_minion_damage4","name":"Spell and Minion Damage","stats":["8% increased Spell Damage","Minions deal 8% increased Damage"]}
+{"id":"5788","node_id":"witch_notable1","name":"Raw Destruction","stats":["16% increased Spell Damage","Minions deal 16% increased Damage","+10 to Intelligence"]}
+{"id":"53140","node_id":"spell_and_minion_damage5","name":"Spell and Minion Damage","stats":["8% increased Spell Damage","Minions deal 8% increased Damage"]}
+{"id":"19602","node_id":"spell_and_minion_damage6","name":"Spell and Minion Damage","stats":["8% increased Spell Damage","Minions deal 8% increased Damage"]}
+{"id":"18040","node_id":"physical_witch1","name":"Physical Damage","stats":["10% increased Physical Damage"]}
+{"id":"64801","node_id":"physical_witch4_","name":"Jagged Shards","stats":["20% increased Critical Hit Chance for Spells","20% increased Physical Damage"]}
+{"id":"183","node_id":"minion_offence_witch1","name":"Minion Damage","stats":["Minions deal 10% increased Damage"]}
+{"id":"17324","node_id":"minion_offence_witch4","name":"Power of the Dead","stats":["Minions deal 20% increased Damage","Minions have 4% increased Attack and Cast Speed"]}
+{"id":"40885","node_id":"chaos_witch1","name":"Chaos Damage","stats":["10% increased Chaos Damage"]}
+{"id":"10941","node_id":"chaos_witch4","name":"Entropy","stats":["20% increased Chaos Damage","18% increased Skill Effect Duration"]}
+{"id":"21429","node_id":"minion_defence_witch1","name":"Minion Life","stats":["Minions have 10% increased maximum Life"]}
+{"id":"29472","node_id":"minion_defence_witch2__","name":"Minion Life","stats":["Minions have 10% increased maximum Life"]}
+{"id":"48235","node_id":"minion_defence_witch4","name":"Minion Life","stats":["Minions have 10% increased maximum Life"]}
+{"id":"48926","node_id":"minion_defence_witch8","name":"Living Death","stats":["Minions have 15% increased maximum Life","Minions Revive 15% faster"]}
+{"id":"19990","node_id":"minion_defence_witch5","name":"Minion Life","stats":["Minions have 10% increased maximum Life"]}
+{"id":"38659","node_id":"mana_witch1","name":"Mana Regeneration","stats":["10% increased Mana Regeneration Rate"]}
+{"id":"31204","node_id":"mana_witch2_","name":"Mana Regeneration","stats":["10% increased Mana Regeneration Rate"]}
+{"id":"15545","node_id":"witch_start1","name":"Physical Damage","stats":["10% increased Physical Damage"]}
+{"id":"61436","node_id":"witch_start2","name":"Minion Damage","stats":["Minions deal 10% increased Damage"]}
+{"id":"10903","node_id":"witch_start3","name":"Chaos Damage","stats":["10% increased Chaos Damage"]}
+{"id":"39263","node_id":"huntress_class_start1","name":"Attack Damage","stats":["10% increased Attack Damage"]}
+{"id":"14623","node_id":"huntress_class_start2","name":"Attack Damage","stats":["10% increased Attack Damage"]}
+{"id":"22193","node_id":"huntress_class_start3","name":"Attack Damage","stats":["8% increased Attack Damage"]}
+{"id":"55896","node_id":"huntress_class_start4","name":"Attack Damage","stats":["8% increased Attack Damage"]}
+{"id":"29915","node_id":"huntress_class_start5","name":"Melee and Projectile Damage","stats":["10% increased Melee Damage","10% increased Projectile Damage"]}
+{"id":"24854","node_id":"huntress_class_start6","name":"Melee and Projectile Damage","stats":["10% increased Melee Damage","10% increased Projectile Damage"]}
+{"id":"32062","node_id":"huntress_class_start7","name":"Primal Instinct","stats":["8% increased Attack Speed","6% increased Area of Effect","+10 to Dexterity"]}
+{"id":"42895","node_id":"huntress_class_start8","name":"Stalk and Leap","stats":["30% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds","30% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds"]}
+{"id":"53849","node_id":"huntress_class_start9","name":"Eagle Eye","stats":["+30 to Accuracy Rating","10% increased Accuracy Rating"]}
+{"id":"1247","node_id":"huntress_class_start10","name":"Ailment Threshold","stats":["15% increased Elemental Ailment Threshold"]}
+{"id":"18391","node_id":"huntress_class_start11","name":"Ailment Threshold","stats":["15% increased Elemental Ailment Threshold"]}
+{"id":"55535","node_id":"huntress_class_start12_","name":"Attuned with Nature","stats":["25% increased Elemental Ailment Threshold","25% increased Stun Threshold while on Full Life"]}
+{"id":"28255","node_id":"huntress_class_start13","name":"Melee and Projectile Damage","stats":["10% increased Melee Damage","10% increased Projectile Damage"]}
+{"id":"5083","node_id":"huntress_class_start14","name":"Stun Threshold during Parry","stats":["20% increased Stun Threshold while Parrying"]}
+{"id":"34062","node_id":"huntress_class_start15","name":"Stun Threshold during Parry","stats":["20% increased Stun Threshold while Parrying"]}
+{"id":"39628","node_id":"huntress_class_start16","name":"Reflex Action","stats":["30% increased Parry Damage","30% increased Evasion Rating while Parrying"]}
+{"id":"53191","node_id":"huntress_class_start17","name":"Accuracy","stats":["8% increased Accuracy Rating"]}
+{"id":"28615","node_id":"huntress_class_start18","name":"Accuracy","stats":["8% increased Accuracy Rating"]}
+{"id":"53526","node_id":"druid_class_start1","name":"Spell and Attack Damage","stats":["8% increased Spell Damage","8% increased Attack Damage"]}
+{"id":"50612","node_id":"druid_class_start2","name":"Spell and Attack Damage","stats":["10% increased Spell Damage","10% increased Attack Damage"]}
+{"id":"36764","node_id":"druid_class_start3_","name":"Spell and Attack Damage","stats":["8% increased Spell Damage","8% increased Attack Damage"]}
+{"id":"50065","node_id":"druid_class_start21","name":"Life Regeneration","stats":["Regenerate 0.2% of maximum Life per second"]}
+{"id":"57726","node_id":"druid_class_start22","name":"Life Regeneration","stats":["Regenerate 0.2% of maximum Life per second"]}
+{"id":"41568","node_id":"druid_class_start23","name":"Life Regeneration","stats":["Regenerate 0.2% of maximum Life per second"]}
+{"id":"7197","node_id":"druid_class_start7","name":"Guardian of the Wilds","stats":["10% increased Damage","Gain 5% of Damage as Extra Damage of a random Element","+5 to Strength and Intelligence"]}
+{"id":"7130","node_id":"druid_class_start20","name":"Bastion of the Forest","stats":["15% increased Armour","+15% of Armour also applies to Elemental Damage","10% faster start of Energy Shield Recharge","+5 to Strength and Intelligence"]}
+{"id":"48248","node_id":"druid_class_start8","name":"Armour and Energy Shield","stats":["12% increased Armour","12% increased maximum Energy Shield"]}
+{"id":"63913","node_id":"druid_class_start9","name":"Armour and Energy Shield","stats":["12% increased Armour","12% increased maximum Energy Shield"]}
+{"id":"57601","node_id":"druid_class_start10","name":"Armour and Energy Shield","stats":["12% increased Armour","12% increased maximum Energy Shield"]}
+{"id":"54594","node_id":"druid_class_start11","name":"Natural Essence","stats":["16% increased Armour","16% increased maximum Energy Shield","20% increased Elemental Ailment Threshold"]}
+{"id":"40837","node_id":"druid_class_start12","name":"Skill Speed while Shapeshifted","stats":["3% increased Skill Speed while Shapeshifted"]}
+{"id":"22652","node_id":"druid_class_start13","name":"Skill Speed while Shapeshifted","stats":["3% increased Skill Speed while Shapeshifted"]}
+{"id":"16160","node_id":"druid_class_start14","name":"Skill Speed while Shapeshifted","stats":["3% increased Skill Speed while Shapeshifted"]}
+{"id":"50882","node_id":"druid_class_start15","name":"Primal Spirit","stats":["10% increased Critical Hit Chance while Shapeshifted","8% increased Skill Speed while Shapeshifted"]}
+{"id":"14942","node_id":"druid_class_start16","name":"Damage","stats":["8% increased Damage"]}
+{"id":"36908","node_id":"druid_class_start17","name":"Damage","stats":["8% increased Damage"]}
+{"id":"25740","node_id":"druid_class_start18","name":"Damage","stats":["8% increased Damage"]}
+{"id":"56845","node_id":"druid_class_start19","name":"Harbinger of Disaster","stats":["10% increased Critical Damage Bonus","10% increased Damage","10% increased Area Damage"]}
+{"id":"390","node_id":"AscendancyAltWitch1Notable1","name":"Rupture the Flesh","stats":["Cursed Enemies Killed by you, or by Allies in your Presence, have a 33% chance to Explode, dealing a quarter of their maximum Life as Physical Damage"]}
+{"id":"41162","node_id":"AscendancyAltWitch1Notable2","name":"Umbral Well","stats":["Skeletal Minions you would create instead grant you Umbral Souls for each Minion you would have created"]}
+{"id":"36863","node_id":"AscendancyAltWitch1Notable3","name":"Unwilling Offering","stats":["Your Offerings can target Enemies in Culling range","Your Offerings affect you instead of your Minions","Offerings created by Culling Enemies have 1% increased Effect per Power of Culled Enemy"]}
+{"id":"11705","node_id":"AscendancyAltWitch1Notable4","name":"Steward of Kulemak","stats":["Damaging Spells consume a Power Charge if able to trigger Abyssal Apparition","Grants Skill: <underline>{Abyssal Apparition}"]}
+{"id":"28740","node_id":"AscendancyAltWitch3Small1","name":"Curse Area","stats":["15% increased Area of Effect of Curses"]}
+{"id":"11965","node_id":"AscendancyAltWitch3Small2","name":"Curse Area","stats":["15% increased Area of Effect of Curses"]}
+{"id":"15028","node_id":"AscendancyAltWitch3Small3","name":"Minion Duration","stats":["15% increased Minion Duration"]}
+{"id":"15373","node_id":"AscendancyAltWitch3Small4","name":"Minion Reservation Efficiency","stats":["6% increased Reservation Efficiency of Minion Skills"]}
+{"id":"31398","node_id":"AscendancyAltWitch3Small5","name":"Life","stats":["3% increased maximum Life"]}
+{"id":"30732","node_id":"AscendancyAltWitch3Small6","name":"Life","stats":["3% increased maximum Life"]}
+{"id":"59609","node_id":"AscendancyAltWitch3Small7_","name":"Energy Shield","stats":["20% increased maximum Energy Shield"]}
+{"id":"12474","node_id":"AscendancyAltWitch3Small8","name":"Energy Shield if Consumed Power Charge","stats":["30% increased maximum Energy Shield if you've consumed a Power Charge Recently"]}
+{"id":"35941","node_id":"AscendancyAltWitch3Small9","name":"Energy Shield","stats":["20% increased maximum Energy Shield"]}

@@ -1,0 +1,2438 @@
+{
+ "jewel,strjewel,default": {
+  "bases": [
+   "Ruby"
+  ],
+  "mods": {
+   "prefix": {
+    "AreaOfEffect": {
+     "JewelAreaofEffect": 1
+    },
+    "ArmourBreak": {
+     "JewelArmourBreak": 1
+    },
+    "AttackDamage": {
+     "JewelAttackDamage": 1
+    },
+    "BannerArea": {
+     "JewelBannerArea": 1
+    },
+    "BaseChanceToBleed": {
+     "JewelBleedingChance": 1
+    },
+    "BleedDotMultiplier": {
+     "JewelBleedingEffect": 1
+    },
+    "DamagevsArmourBrokenEnemies": {
+     "JewelDamagevsArmourBrokenEnemies": 1
+    },
+    "ElementalDamagePercent": {
+     "JewelElementalDamage": 1
+    },
+    "ExertedAttackDamage": {
+     "JewelEmpoweredAttackDamage": 1
+    },
+    "FireDamagePercentage": {
+     "JewelFireDamage": 1
+    },
+    "FireResistancePenetration": {
+     "JewelFirePenetration": 1
+    },
+    "GlobalPhysicalDamageReductionRatingPercent": {
+     "JewelArmour": 1
+    },
+    "IgniteEffect": {
+     "JewelIgniteEffect": 1
+    },
+    "IncisionChance": {
+     "JewelIncisionChance": 1
+    },
+    "IncreasedBlockChance": {
+     "JewelBlock": 1
+    },
+    "IncreasedMaceDamageForJewel": {
+     "JewelMaceDamage": 1
+    },
+    "IncreasedTotemLife": {
+     "JewelTotemLife": 1
+    },
+    "MaximumRage": {
+     "JewelMaximumRage": 1
+    },
+    "MeleeDamage": {
+     "JewelMeleeDamage": 1
+    },
+    "MinionAreaOfEffect": {
+     "JewelMinionArea": 1
+    },
+    "MinionLife": {
+     "JewelMinionLife": 1
+    },
+    "PhysicalDamagePercent": {
+     "JewelPhysicalDamage": 1
+    },
+    "PlantDamageForJewel": {
+     "JewelPlantDamage": 1
+    },
+    "PresenceRadius": {
+     "JewelPresenceRadius": 1
+    },
+    "ShapeshiftDamageForJewel": {
+     "JewelShapeshiftDamage": 1
+    },
+    "ShieldArmourIncrease": {
+     "JewelShieldDefences": 1
+    },
+    "ThornsDamageIncrease": {
+     "JewelThorns": 1
+    },
+    "TotemDamageForJewel": {
+     "JewelTotemDamage": 1
+    },
+    "WarcryDamage": {
+     "JewelWarcryDamage": 1
+    }
+   },
+   "suffix": {
+    "ArmourBreakDuration": {
+     "JewelArmourBreakDuration": 1
+    },
+    "BannerDuration": {
+     "JewelBannerDuration": 1
+    },
+    "BannerValourGained": {
+     "JewelBannerValourGained": 1
+    },
+    "BleedDuration": {
+     "JewelBleedingDuration": 1
+    },
+    "GainRageWhenHit": {
+     "JewelRagewhenHit": 1
+    },
+    "IgniteChanceIncrease": {
+     "JewelIgniteChance": 1
+    },
+    "IncreasedStunThreshold": {
+     "JewelStunThreshold": 1
+    },
+    "KnockbackDistance": {
+     "JewelKnockback": 1
+    },
+    "LifeCost": {
+     "JewelLifeCost": 1
+    },
+    "LifeLeechAmount": {
+     "JewelLifeLeech": 1
+    },
+    "LifeRegenerationRate": {
+     "JewelLifeRegeneration": 1
+    },
+    "MaceStun": {
+     "JewelMaceStun": 1
+    },
+    "MaximumFireResist": {
+     "JewelMaximumFireResistance": 1
+    },
+    "MinionPhysicalDamageReduction": {
+     "JewelMinionPhysicalDamageReduction": 1
+    },
+    "RageOnHit": {
+     "JewelRageonHit": 1
+    },
+    "ShapeshiftSkillSpeedForJewel": {
+     "JewelShapeshiftSpeed": 1
+    },
+    "SkillEffectDuration": {
+     "JewelIncreasedDuration": 1
+    },
+    "StunDamageIncrease": {
+     "JewelStunBuildup": 1
+    },
+    "SummonTotemCastSpeed": {
+     "JewelTotemPlacementSpeed": 1
+    },
+    "WarcryCooldownSpeed": {
+     "JewelWarcryCooldown": 1
+    },
+    "WarcrySpeed": {
+     "JewelWarcrySpeed": 1
+    }
+   },
+   "corrupted": {
+    "ChaosResistance": {
+     "CorruptionJewelChaosResist1": 1
+    },
+    "ColdResistance": {
+     "CorruptionJewelColdResist1": 1
+    },
+    "CorruptedBloodImmunity": {
+     "CorruptionJewelCorruptedBloodImmunity1": 1
+    },
+    "Dexterity": {
+     "CorruptionJewelDexterity1": 1
+    },
+    "FireResistance": {
+     "CorruptionJewelFireResist1": 1
+    },
+    "ImmuneToMaim": {
+     "CorruptionJewelMaimImmunity1": 1
+    },
+    "ImmunityToBlind": {
+     "CorruptionJewelBlindImmunity1": 1
+    },
+    "Intelligence": {
+     "CorruptionJewelIntelligence1": 1
+    },
+    "LightningResistance": {
+     "CorruptionJewelLightningResist1": 1
+    },
+    "Strength": {
+     "CorruptionJewelStrength1": 1
+    },
+    "YouCannotBeHindered": {
+     "CorruptionJewelHinderImmunity1": 1
+    }
+   }
+  }
+ },
+ "jewel,dexjewel,default": {
+  "bases": [
+   "Emerald"
+  ],
+  "mods": {
+   "prefix": {
+    "AilmentEffect": {
+     "JewelAilmentEffect": 1
+    },
+    "AttackDamage": {
+     "JewelAttackDamage": 1
+    },
+    "BlindEffect": {
+     "JewelBlindEffect": 1
+    },
+    "BowIncreasedAccuracyRating": {
+     "JewelBowAccuracyRating": 1
+    },
+    "CharmDamageWhileUsing": {
+     "JewelCharmDamageWhileUsing": 1
+    },
+    "CompanionDamage": {
+     "JewelCompanionDamage": 1
+    },
+    "CompanionLife": {
+     "JewelCompanionLife": 1
+    },
+    "CriticalAilmentEffect": {
+     "JewelCriticalAilmentEffect": 1
+    },
+    "CrossbowDamage": {
+     "JewelCrossbowDamage": 1
+    },
+    "DamageVsRareOrUnique": {
+     "JewelDamageVsRareOrUnique": 1
+    },
+    "ElementalDamagePercent": {
+     "JewelElementalDamage": 1
+    },
+    "GlobalEvasionRatingPercent": {
+     "JewelEvasion": 1
+    },
+    "HazardDamage": {
+     "JewelHazardDamage": 1
+    },
+    "HeraldDamage": {
+     "JewelHeraldDamage": 1
+    },
+    "IncreasedAccuracyPercent": {
+     "JewelAccuracy": 1
+    },
+    "IncreasedBowDamageForJewel": {
+     "JewelBowDamage": 1
+    },
+    "IncreasedStaffDamageForJewel": {
+     "JewelQuarterstaffDamage": 1
+    },
+    "LightningDamagePercentage": {
+     "JewelLightningDamage": 1
+    },
+    "LightningResistancePenetration": {
+     "JewelLightningPenetration": 1
+    },
+    "MarkEffect": {
+     "JewelMarkEffect": 1
+    },
+    "MeleeDamageIfProjectileHitRecently": {
+     "JewelMeleeDamageIfProjectileHitRecently": 1
+    },
+    "ParryDamage": {
+     "JewelParryDamage": 1
+    },
+    "PlantDamageForJewel": {
+     "JewelPlantDamage": 1
+    },
+    "PoisonEffect": {
+     "JewelPoisonDamage": 1
+    },
+    "ProjectileDamage": {
+     "JewelProjectileDamage": 1
+    },
+    "ProjectileDamageIfMeleeHitRecently": {
+     "JewelProjectileDamageIfMeleeHitRecently": 1
+    },
+    "ProjectileSpeed": {
+     "JewelProjectileSpeed": 1
+    },
+    "QuiverModifierEffect": {
+     "JewelQuiverEffect": 1
+    },
+    "ShockEffect": {
+     "JewelShockEffect": 1
+    },
+    "SpearDamage": {
+     "JewelSpearDamage": 1
+    }
+   },
+   "suffix": {
+    "AilmentChance": {
+     "JewelAilmentChance": 1
+    },
+    "AttackCriticalStrikeChance": {
+     "JewelAttackCriticalChance": 1
+    },
+    "AttackCriticalStrikeMultiplier": {
+     "JewelAttackCriticalDamage": 1
+    },
+    "AttacksBlindOnHitChance": {
+     "JewelBlindonHit": 1
+    },
+    "BaseChanceToPoison": {
+     "JewelPoisonChance": 1
+    },
+    "BowAttackSpeedForJewel": {
+     "JewelBowSpeed": 1
+    },
+    "ChainFromTerrain": {
+     "JewelChainFromTerrain": 1
+    },
+    "ChanceToPierce": {
+     "JewelPiercingProjectiles": 1
+    },
+    "CharmChargesGained": {
+     "JewelCharmChargesGained": 1
+    },
+    "CharmDuration": {
+     "JewelCharmDuration": 1
+    },
+    "CrossbowReloadSpeed": {
+     "JewelCrossbowReloadSpeed": 1
+    },
+    "CrossbowSpeed": {
+     "JewelCrossbowSpeed": 1
+    },
+    "DamagingAilmentDuration": {
+     "JewelDamagingAilmentDuration": 1
+    },
+    "DazeBuildup": {
+     "JewelDazeBuildup": 1
+    },
+    "DebuffTimePassed": {
+     "JewelDebuffExpiry": 1
+    },
+    "ElementalAilmentDuration": {
+     "JewelElementalAilmentDuration": 1
+    },
+    "FasterAilmentDamageForJewel": {
+     "JewelFasterAilments": 1
+    },
+    "FlaskDuration": {
+     "JewelFlaskDuration": 1
+    },
+    "FlaskManaRecovery": {
+     "JewelManaFlaskRecovery": 1
+    },
+    "ForkingProjectiles": {
+     "JewelForkingProjectiles": 1
+    },
+    "GlobalCooldownRecovery": {
+     "JewelCooldownSpeed": 1
+    },
+    "GlobalFlaskLifeRecovery": {
+     "JewelLifeFlaskRecovery": 1
+    },
+    "IncreasedAilmentThreshold": {
+     "JewelAilmentThreshold": 1
+    },
+    "IncreasedAttackSpeed": {
+     "JewelAttackSpeed": 1
+    },
+    "IncreasedFlaskChargesGained": {
+     "JewelFlaskChargesGained": 1
+    },
+    "IncreasedStunThresholdIfNoRecentStun": {
+     "JewelStunThresholdIfNotStunnedRecently": 1
+    },
+    "LifeFlaskChargePercentGeneration": {
+     "JewelLifeFlaskChargeGen": 1
+    },
+    "ManaFlaskChargePercentGeneration": {
+     "JewelManaFlaskChargeGen": 1
+    },
+    "ManaLeechAmount": {
+     "JewelManaLeech": 1
+    },
+    "MarkCastSpeed": {
+     "JewelMarkCastSpeed": 1
+    },
+    "MarkDuration": {
+     "JewelMarkDuration": 1
+    },
+    "MaximumLightningResistance": {
+     "JewelMaximumLightningResistance": 1
+    },
+    "MovementVelocity": {
+     "JewelMovementSpeed": 1
+    },
+    "ParriedDebuffDuration": {
+     "JewelParriedDebuffDuration": 1
+    },
+    "PinBuildup": {
+     "JewelPinBuildup": 1
+    },
+    "PoisonDuration": {
+     "JewelPoisonDuration": 1
+    },
+    "QuarterstaffFreezeBuildup": {
+     "JewelQuarterstaffFreezeBuildup": 1
+    },
+    "ShockChanceIncrease": {
+     "JewelShockChance": 1
+    },
+    "ShockDuration": {
+     "JewelShockDuration": 1
+    },
+    "SlowPotency": {
+     "JewelSlowEffectOnSelf": 1
+    },
+    "SpearAttackSpeed": {
+     "JewelSpearAttackSpeed": 1
+    },
+    "SpearCriticalDamage": {
+     "JewelSpearCriticalDamage": 1
+    },
+    "StaffAttackSpeedForJewel": {
+     "JewelQuarterstaffSpeed": 1
+    },
+    "StunThresholdDuringParry": {
+     "JewelStunThresholdDuringParry": 1
+    }
+   },
+   "corrupted": {
+    "ChaosResistance": {
+     "CorruptionJewelChaosResist1": 1
+    },
+    "ColdResistance": {
+     "CorruptionJewelColdResist1": 1
+    },
+    "CorruptedBloodImmunity": {
+     "CorruptionJewelCorruptedBloodImmunity1": 1
+    },
+    "Dexterity": {
+     "CorruptionJewelDexterity1": 1
+    },
+    "FireResistance": {
+     "CorruptionJewelFireResist1": 1
+    },
+    "ImmuneToMaim": {
+     "CorruptionJewelMaimImmunity1": 1
+    },
+    "ImmunityToBlind": {
+     "CorruptionJewelBlindImmunity1": 1
+    },
+    "Intelligence": {
+     "CorruptionJewelIntelligence1": 1
+    },
+    "LightningResistance": {
+     "CorruptionJewelLightningResist1": 1
+    },
+    "Strength": {
+     "CorruptionJewelStrength1": 1
+    },
+    "YouCannotBeHindered": {
+     "CorruptionJewelHinderImmunity1": 1
+    }
+   }
+  }
+ },
+ "jewel,intjewel,default": {
+  "bases": [
+   "Sapphire"
+  ],
+  "mods": {
+   "suffix": {
+    "AilmentChance": {
+     "JewelAilmentChance": 1
+    },
+    "AilmentThresholdfromEnergyShield": {
+     "JewelAilmentThresholdfromEnergyShield": 1
+    },
+    "BaseCurseDuration": {
+     "JewelCurseDuration": 1
+    },
+    "CriticalStrikeChance": {
+     "JewelCriticalChance": 1
+    },
+    "CriticalStrikeMultiplier": {
+     "JewelCriticalDamage": 1
+    },
+    "CurseDelay": {
+     "JewelCurseDelay": 1
+    },
+    "DamageRemovedFromManaBeforeLife": {
+     "JewelDamagefromMana": 1
+    },
+    "DamagingAilmentDuration": {
+     "JewelDamagingAilmentDuration": 1
+    },
+    "DebuffTimePassed": {
+     "JewelDebuffExpiry": 1
+    },
+    "EnergyGeneration": {
+     "JewelEnergy": 1
+    },
+    "FasterAilmentDamageForJewel": {
+     "JewelFasterAilments": 1
+    },
+    "FreezeDamageIncrease": {
+     "JewelFreezeAmount": 1
+    },
+    "FreezeThreshold": {
+     "JewelFreezeThreshold": 1
+    },
+    "IgniteChanceIncrease": {
+     "JewelIgniteChance": 1
+    },
+    "IncreasedCastSpeed": {
+     "JewelCastSpeed": 1
+    },
+    "IncreasedChillDuration": {
+     "JewelChillDuration": 1
+    },
+    "LifeRecoupForJewel": {
+     "JewelLifeRecoup": 1
+    },
+    "ManaGainedOnKillPercentage": {
+     "JewelManaonKill": 1
+    },
+    "ManaRegeneration": {
+     "JewelManaRegeneration": 1
+    },
+    "MaximumColdResist": {
+     "JewelMaximumColdResistance": 1
+    },
+    "MaximumLifeOnKillPercent": {
+     "JewelLifeonKill": 1
+    },
+    "MinionAttackSpeedAndCastSpeed": {
+     "JewelMinionAttackandCastSpeed": 1
+    },
+    "MinionChaosResistance": {
+     "JewelMinionChaosResistance": 1
+    },
+    "MinionCriticalStrikeChanceIncrease": {
+     "JewelMinionCriticalChance": 1
+    },
+    "MinionCriticalStrikeMultiplier": {
+     "JewelMinionCriticalMultiplier": 1
+    },
+    "MinionElementalResistance": {
+     "JewelMinionResistances": 1
+    },
+    "OfferingDuration": {
+     "JewelOfferingDuration": 1
+    },
+    "QuarterstaffFreezeBuildup": {
+     "JewelQuarterstaffFreezeBuildup": 1
+    },
+    "ShapeshiftSkillSpeedForJewel": {
+     "JewelShapeshiftSpeed": 1
+    },
+    "ShockChanceIncrease": {
+     "JewelShockChance": 1
+    },
+    "ShockDuration": {
+     "JewelShockDuration": 1
+    },
+    "SkillEffectDuration": {
+     "JewelIncreasedDuration": 1
+    },
+    "SpellCritMultiplierForJewel": {
+     "JewelSpellCriticalDamage": 1
+    },
+    "SpellCriticalStrikeChance": {
+     "JewelSpellCriticalChance": 1
+    },
+    "StunThresholdfromEnergyShield": {
+     "JewelStunThresholdfromEnergyShield": 1
+    }
+   },
+   "prefix": {
+    "AilmentEffect": {
+     "JewelAilmentEffect": 1
+    },
+    "AreaOfEffect": {
+     "JewelAreaofEffect": 1
+    },
+    "ColdDamagePercentage": {
+     "JewelColdDamage": 1
+    },
+    "ColdResistancePenetration": {
+     "JewelColdPenetration": 1
+    },
+    "CriticalAilmentEffect": {
+     "JewelCriticalAilmentEffect": 1
+    },
+    "CurseAreaOfEffect": {
+     "JewelCurseArea": 1
+    },
+    "CurseEffectivenessForJewel": {
+     "JewelCurseEffect": 1
+    },
+    "DamageIfConsumedCorpse": {
+     "JewelCorpses": 1
+    },
+    "DamageWithTriggeredSpells": {
+     "JewelTriggeredSpellDamage": 1
+    },
+    "ElementalDamagePercent": {
+     "JewelElementalDamage": 1
+    },
+    "EnergyShieldDelay": {
+     "JewelEnergyShieldDelay": 1
+    },
+    "FocusEnergyShield": {
+     "JewelFocusEnergyShield": 1
+    },
+    "GlobalEnergyShieldPercent": {
+     "JewelEnergyShield": 1
+    },
+    "IgniteEffect": {
+     "JewelIgniteEffect": 1
+    },
+    "IncreasedChaosDamage": {
+     "JewelChaosDamage": 1
+    },
+    "MinionDamage": {
+     "JewelMinionDamage": 1
+    },
+    "OfferingLife": {
+     "JewelOfferingLife": 1
+    },
+    "PlantDamageForJewel": {
+     "JewelPlantDamage": 1
+    },
+    "PresenceRadius": {
+     "JewelPresenceRadius": 1
+    },
+    "ShapeshiftDamageForJewel": {
+     "JewelShapeshiftDamage": 1
+    },
+    "ShockEffect": {
+     "JewelShockEffect": 1
+    },
+    "WeaponSpellDamage": {
+     "JewelSpellDamage": 1
+    },
+    "WitheredEffect": {
+     "JewelWitheredEffect": 1
+    }
+   },
+   "corrupted": {
+    "ChaosResistance": {
+     "CorruptionJewelChaosResist1": 1
+    },
+    "ColdResistance": {
+     "CorruptionJewelColdResist1": 1
+    },
+    "CorruptedBloodImmunity": {
+     "CorruptionJewelCorruptedBloodImmunity1": 1
+    },
+    "Dexterity": {
+     "CorruptionJewelDexterity1": 1
+    },
+    "FireResistance": {
+     "CorruptionJewelFireResist1": 1
+    },
+    "ImmuneToMaim": {
+     "CorruptionJewelMaimImmunity1": 1
+    },
+    "ImmunityToBlind": {
+     "CorruptionJewelBlindImmunity1": 1
+    },
+    "Intelligence": {
+     "CorruptionJewelIntelligence1": 1
+    },
+    "LightningResistance": {
+     "CorruptionJewelLightningResist1": 1
+    },
+    "Strength": {
+     "CorruptionJewelStrength1": 1
+    },
+    "YouCannotBeHindered": {
+     "CorruptionJewelHinderImmunity1": 1
+    }
+   }
+  }
+ },
+ "jewel,not_for_sale,strjewel,dexjewel,intjewel,default": {
+  "bases": [
+   "Diamond"
+  ],
+  "mods": {
+   "prefix": {
+    "AilmentEffect": {
+     "JewelAilmentEffect": 1
+    },
+    "AreaOfEffect": {
+     "JewelAreaofEffect": 1
+    },
+    "ArmourBreak": {
+     "JewelArmourBreak": 1
+    },
+    "AttackDamage": {
+     "JewelAttackDamage": 1
+    },
+    "BannerArea": {
+     "JewelBannerArea": 1
+    },
+    "BaseChanceToBleed": {
+     "JewelBleedingChance": 1
+    },
+    "BleedDotMultiplier": {
+     "JewelBleedingEffect": 1
+    },
+    "BlindEffect": {
+     "JewelBlindEffect": 1
+    },
+    "BowIncreasedAccuracyRating": {
+     "JewelBowAccuracyRating": 1
+    },
+    "CharmDamageWhileUsing": {
+     "JewelCharmDamageWhileUsing": 1
+    },
+    "ColdDamagePercentage": {
+     "JewelColdDamage": 1
+    },
+    "ColdResistancePenetration": {
+     "JewelColdPenetration": 1
+    },
+    "CompanionDamage": {
+     "JewelCompanionDamage": 1
+    },
+    "CompanionLife": {
+     "JewelCompanionLife": 1
+    },
+    "CriticalAilmentEffect": {
+     "JewelCriticalAilmentEffect": 1
+    },
+    "CrossbowDamage": {
+     "JewelCrossbowDamage": 1
+    },
+    "CurseAreaOfEffect": {
+     "JewelCurseArea": 1
+    },
+    "CurseEffectivenessForJewel": {
+     "JewelCurseEffect": 1
+    },
+    "DamageIfConsumedCorpse": {
+     "JewelCorpses": 1
+    },
+    "DamageVsRareOrUnique": {
+     "JewelDamageVsRareOrUnique": 1
+    },
+    "DamageWithTriggeredSpells": {
+     "JewelTriggeredSpellDamage": 1
+    },
+    "DamagevsArmourBrokenEnemies": {
+     "JewelDamagevsArmourBrokenEnemies": 1
+    },
+    "ElementalDamagePercent": {
+     "JewelElementalDamage": 1
+    },
+    "EnergyShieldDelay": {
+     "JewelEnergyShieldDelay": 1
+    },
+    "ExertedAttackDamage": {
+     "JewelEmpoweredAttackDamage": 1
+    },
+    "FireDamagePercentage": {
+     "JewelFireDamage": 1
+    },
+    "FireResistancePenetration": {
+     "JewelFirePenetration": 1
+    },
+    "FocusEnergyShield": {
+     "JewelFocusEnergyShield": 1
+    },
+    "GlobalEnergyShieldPercent": {
+     "JewelEnergyShield": 1
+    },
+    "GlobalEvasionRatingPercent": {
+     "JewelEvasion": 1
+    },
+    "GlobalPhysicalDamageReductionRatingPercent": {
+     "JewelArmour": 1
+    },
+    "HazardDamage": {
+     "JewelHazardDamage": 1
+    },
+    "HeraldDamage": {
+     "JewelHeraldDamage": 1
+    },
+    "IgniteEffect": {
+     "JewelIgniteEffect": 1
+    },
+    "IncisionChance": {
+     "JewelIncisionChance": 1
+    },
+    "IncreasedAccuracyPercent": {
+     "JewelAccuracy": 1
+    },
+    "IncreasedBlockChance": {
+     "JewelBlock": 1
+    },
+    "IncreasedBowDamageForJewel": {
+     "JewelBowDamage": 1
+    },
+    "IncreasedChaosDamage": {
+     "JewelChaosDamage": 1
+    },
+    "IncreasedMaceDamageForJewel": {
+     "JewelMaceDamage": 1
+    },
+    "IncreasedStaffDamageForJewel": {
+     "JewelQuarterstaffDamage": 1
+    },
+    "IncreasedTotemLife": {
+     "JewelTotemLife": 1
+    },
+    "LightningDamagePercentage": {
+     "JewelLightningDamage": 1
+    },
+    "LightningResistancePenetration": {
+     "JewelLightningPenetration": 1
+    },
+    "MarkEffect": {
+     "JewelMarkEffect": 1
+    },
+    "MaximumRage": {
+     "JewelMaximumRage": 1
+    },
+    "MeleeDamage": {
+     "JewelMeleeDamage": 1
+    },
+    "MeleeDamageIfProjectileHitRecently": {
+     "JewelMeleeDamageIfProjectileHitRecently": 1
+    },
+    "MinionAreaOfEffect": {
+     "JewelMinionArea": 1
+    },
+    "MinionDamage": {
+     "JewelMinionDamage": 1
+    },
+    "MinionLife": {
+     "JewelMinionLife": 1
+    },
+    "OfferingLife": {
+     "JewelOfferingLife": 1
+    },
+    "ParryDamage": {
+     "JewelParryDamage": 1
+    },
+    "PhysicalDamagePercent": {
+     "JewelPhysicalDamage": 1
+    },
+    "PlantDamageForJewel": {
+     "JewelPlantDamage": 1
+    },
+    "PoisonEffect": {
+     "JewelPoisonDamage": 1
+    },
+    "PresenceRadius": {
+     "JewelPresenceRadius": 1
+    },
+    "ProjectileDamage": {
+     "JewelProjectileDamage": 1
+    },
+    "ProjectileDamageIfMeleeHitRecently": {
+     "JewelProjectileDamageIfMeleeHitRecently": 1
+    },
+    "ProjectileSpeed": {
+     "JewelProjectileSpeed": 1
+    },
+    "QuiverModifierEffect": {
+     "JewelQuiverEffect": 1
+    },
+    "ShapeshiftDamageForJewel": {
+     "JewelShapeshiftDamage": 1
+    },
+    "ShieldArmourIncrease": {
+     "JewelShieldDefences": 1
+    },
+    "ShockEffect": {
+     "JewelShockEffect": 1
+    },
+    "SpearDamage": {
+     "JewelSpearDamage": 1
+    },
+    "ThornsDamageIncrease": {
+     "JewelThorns": 1
+    },
+    "TotemDamageForJewel": {
+     "JewelTotemDamage": 1
+    },
+    "WarcryDamage": {
+     "JewelWarcryDamage": 1
+    },
+    "WeaponSpellDamage": {
+     "JewelSpellDamage": 1
+    },
+    "WitheredEffect": {
+     "JewelWitheredEffect": 1
+    }
+   },
+   "suffix": {
+    "AilmentChance": {
+     "JewelAilmentChance": 1
+    },
+    "AilmentThresholdfromEnergyShield": {
+     "JewelAilmentThresholdfromEnergyShield": 1
+    },
+    "ArmourBreakDuration": {
+     "JewelArmourBreakDuration": 1
+    },
+    "AttackCriticalStrikeChance": {
+     "JewelAttackCriticalChance": 1
+    },
+    "AttackCriticalStrikeMultiplier": {
+     "JewelAttackCriticalDamage": 1
+    },
+    "AttacksBlindOnHitChance": {
+     "JewelBlindonHit": 1
+    },
+    "BannerDuration": {
+     "JewelBannerDuration": 1
+    },
+    "BannerValourGained": {
+     "JewelBannerValourGained": 1
+    },
+    "BaseChanceToPoison": {
+     "JewelPoisonChance": 1
+    },
+    "BaseCurseDuration": {
+     "JewelCurseDuration": 1
+    },
+    "BleedDuration": {
+     "JewelBleedingDuration": 1
+    },
+    "BowAttackSpeedForJewel": {
+     "JewelBowSpeed": 1
+    },
+    "ChainFromTerrain": {
+     "JewelChainFromTerrain": 1
+    },
+    "ChanceToPierce": {
+     "JewelPiercingProjectiles": 1
+    },
+    "CharmChargesGained": {
+     "JewelCharmChargesGained": 1
+    },
+    "CharmDuration": {
+     "JewelCharmDuration": 1
+    },
+    "CriticalStrikeChance": {
+     "JewelCriticalChance": 1
+    },
+    "CriticalStrikeMultiplier": {
+     "JewelCriticalDamage": 1
+    },
+    "CrossbowReloadSpeed": {
+     "JewelCrossbowReloadSpeed": 1
+    },
+    "CrossbowSpeed": {
+     "JewelCrossbowSpeed": 1
+    },
+    "CurseDelay": {
+     "JewelCurseDelay": 1
+    },
+    "DamageRemovedFromManaBeforeLife": {
+     "JewelDamagefromMana": 1
+    },
+    "DamagingAilmentDuration": {
+     "JewelDamagingAilmentDuration": 1
+    },
+    "DazeBuildup": {
+     "JewelDazeBuildup": 1
+    },
+    "DebuffTimePassed": {
+     "JewelDebuffExpiry": 1
+    },
+    "ElementalAilmentDuration": {
+     "JewelElementalAilmentDuration": 1
+    },
+    "EnergyGeneration": {
+     "JewelEnergy": 1
+    },
+    "FasterAilmentDamageForJewel": {
+     "JewelFasterAilments": 1
+    },
+    "FlaskDuration": {
+     "JewelFlaskDuration": 1
+    },
+    "FlaskManaRecovery": {
+     "JewelManaFlaskRecovery": 1
+    },
+    "ForkingProjectiles": {
+     "JewelForkingProjectiles": 1
+    },
+    "FreezeDamageIncrease": {
+     "JewelFreezeAmount": 1
+    },
+    "FreezeThreshold": {
+     "JewelFreezeThreshold": 1
+    },
+    "GainRageWhenHit": {
+     "JewelRagewhenHit": 1
+    },
+    "GlobalCooldownRecovery": {
+     "JewelCooldownSpeed": 1
+    },
+    "GlobalFlaskLifeRecovery": {
+     "JewelLifeFlaskRecovery": 1
+    },
+    "IgniteChanceIncrease": {
+     "JewelIgniteChance": 1
+    },
+    "IncreasedAilmentThreshold": {
+     "JewelAilmentThreshold": 1
+    },
+    "IncreasedAttackSpeed": {
+     "JewelAttackSpeed": 1
+    },
+    "IncreasedCastSpeed": {
+     "JewelCastSpeed": 1
+    },
+    "IncreasedChillDuration": {
+     "JewelChillDuration": 1
+    },
+    "IncreasedFlaskChargesGained": {
+     "JewelFlaskChargesGained": 1
+    },
+    "IncreasedStunThreshold": {
+     "JewelStunThreshold": 1
+    },
+    "IncreasedStunThresholdIfNoRecentStun": {
+     "JewelStunThresholdIfNotStunnedRecently": 1
+    },
+    "KnockbackDistance": {
+     "JewelKnockback": 1
+    },
+    "LifeCost": {
+     "JewelLifeCost": 1
+    },
+    "LifeFlaskChargePercentGeneration": {
+     "JewelLifeFlaskChargeGen": 1
+    },
+    "LifeLeechAmount": {
+     "JewelLifeLeech": 1
+    },
+    "LifeRecoupForJewel": {
+     "JewelLifeRecoup": 1
+    },
+    "LifeRegenerationRate": {
+     "JewelLifeRegeneration": 1
+    },
+    "MaceStun": {
+     "JewelMaceStun": 1
+    },
+    "ManaFlaskChargePercentGeneration": {
+     "JewelManaFlaskChargeGen": 1
+    },
+    "ManaGainedOnKillPercentage": {
+     "JewelManaonKill": 1
+    },
+    "ManaLeechAmount": {
+     "JewelManaLeech": 1
+    },
+    "ManaRegeneration": {
+     "JewelManaRegeneration": 1
+    },
+    "MarkCastSpeed": {
+     "JewelMarkCastSpeed": 1
+    },
+    "MarkDuration": {
+     "JewelMarkDuration": 1
+    },
+    "MaximumColdResist": {
+     "JewelMaximumColdResistance": 1
+    },
+    "MaximumFireResist": {
+     "JewelMaximumFireResistance": 1
+    },
+    "MaximumLifeOnKillPercent": {
+     "JewelLifeonKill": 1
+    },
+    "MaximumLightningResistance": {
+     "JewelMaximumLightningResistance": 1
+    },
+    "MinionAttackSpeedAndCastSpeed": {
+     "JewelMinionAttackandCastSpeed": 1
+    },
+    "MinionChaosResistance": {
+     "JewelMinionChaosResistance": 1
+    },
+    "MinionCriticalStrikeChanceIncrease": {
+     "JewelMinionCriticalChance": 1
+    },
+    "MinionCriticalStrikeMultiplier": {
+     "JewelMinionCriticalMultiplier": 1
+    },
+    "MinionElementalResistance": {
+     "JewelMinionResistances": 1
+    },
+    "MinionPhysicalDamageReduction": {
+     "JewelMinionPhysicalDamageReduction": 1
+    },
+    "MovementVelocity": {
+     "JewelMovementSpeed": 1
+    },
+    "OfferingDuration": {
+     "JewelOfferingDuration": 1
+    },
+    "ParriedDebuffDuration": {
+     "JewelParriedDebuffDuration": 1
+    },
+    "PinBuildup": {
+     "JewelPinBuildup": 1
+    },
+    "PoisonDuration": {
+     "JewelPoisonDuration": 1
+    },
+    "QuarterstaffFreezeBuildup": {
+     "JewelQuarterstaffFreezeBuildup": 1
+    },
+    "RageOnHit": {
+     "JewelRageonHit": 1
+    },
+    "ShapeshiftSkillSpeedForJewel": {
+     "JewelShapeshiftSpeed": 1
+    },
+    "ShockChanceIncrease": {
+     "JewelShockChance": 1
+    },
+    "ShockDuration": {
+     "JewelShockDuration": 1
+    },
+    "SkillEffectDuration": {
+     "JewelIncreasedDuration": 1
+    },
+    "SlowPotency": {
+     "JewelSlowEffectOnSelf": 1
+    },
+    "SpearAttackSpeed": {
+     "JewelSpearAttackSpeed": 1
+    },
+    "SpearCriticalDamage": {
+     "JewelSpearCriticalDamage": 1
+    },
+    "SpellCritMultiplierForJewel": {
+     "JewelSpellCriticalDamage": 1
+    },
+    "SpellCriticalStrikeChance": {
+     "JewelSpellCriticalChance": 1
+    },
+    "StaffAttackSpeedForJewel": {
+     "JewelQuarterstaffSpeed": 1
+    },
+    "StunDamageIncrease": {
+     "JewelStunBuildup": 1
+    },
+    "StunThresholdDuringParry": {
+     "JewelStunThresholdDuringParry": 1
+    },
+    "StunThresholdfromEnergyShield": {
+     "JewelStunThresholdfromEnergyShield": 1
+    },
+    "SummonTotemCastSpeed": {
+     "JewelTotemPlacementSpeed": 1
+    },
+    "WarcryCooldownSpeed": {
+     "JewelWarcryCooldown": 1
+    },
+    "WarcrySpeed": {
+     "JewelWarcrySpeed": 1
+    }
+   },
+   "corrupted": {
+    "ChaosResistance": {
+     "CorruptionJewelChaosResist1": 1
+    },
+    "ColdResistance": {
+     "CorruptionJewelColdResist1": 1
+    },
+    "CorruptedBloodImmunity": {
+     "CorruptionJewelCorruptedBloodImmunity1": 1
+    },
+    "Dexterity": {
+     "CorruptionJewelDexterity1": 1
+    },
+    "FireResistance": {
+     "CorruptionJewelFireResist1": 1
+    },
+    "ImmuneToMaim": {
+     "CorruptionJewelMaimImmunity1": 1
+    },
+    "ImmunityToBlind": {
+     "CorruptionJewelBlindImmunity1": 1
+    },
+    "Intelligence": {
+     "CorruptionJewelIntelligence1": 1
+    },
+    "LightningResistance": {
+     "CorruptionJewelLightningResist1": 1
+    },
+    "Strength": {
+     "CorruptionJewelStrength1": 1
+    },
+    "YouCannotBeHindered": {
+     "CorruptionJewelHinderImmunity1": 1
+    }
+   }
+  }
+ },
+ "jewel,not_for_sale,str_radius_jewel,radius_jewel,default": {
+  "bases": [
+   "Time-Lost Ruby"
+  ],
+  "mods": {
+   "prefix": {
+    "AreaOfEffect": {
+     "JewelRadiusAreaofEffect": 1
+    },
+    "ArmourBreak": {
+     "JewelRadiusArmourBreak": 1
+    },
+    "AttackDamage": {
+     "JewelRadiusAttackDamage": 1
+    },
+    "BannerArea": {
+     "JewelRadiusBannerArea": 1
+    },
+    "BaseChanceToBleed": {
+     "JewelRadiusBleedingChance": 1
+    },
+    "BleedDotMultiplier": {
+     "JewelRadiusBleedingEffect": 1
+    },
+    "DamagevsArmourBrokenEnemies": {
+     "JewelRadiusDamagevsArmourBrokenEnemies": 1
+    },
+    "ElementalDamagePercent": {
+     "JewelRadiusElementalDamage": 1
+    },
+    "ExertedAttackDamage": {
+     "JewelRadiusEmpoweredAttackDamage": 1
+    },
+    "FireDamagePercentage": {
+     "JewelRadiusFireDamage": 1
+    },
+    "FireResistancePenetration": {
+     "JewelRadiusFirePenetration": 1
+    },
+    "GlobalPhysicalDamageReductionRatingPercent": {
+     "JewelRadiusArmour": 1
+    },
+    "IgniteEffect": {
+     "JewelRadiusIgniteEffect": 1
+    },
+    "IncisionChance": {
+     "JewelRadiusIncisionChance": 1
+    },
+    "IncreasedBlockChance": {
+     "JewelRadiusBlock": 1
+    },
+    "IncreasedMaceDamageForJewel": {
+     "JewelRadiusMaceDamage": 1
+    },
+    "IncreasedTotemLife": {
+     "JewelRadiusTotemLife": 1
+    },
+    "JewelRadiusLargerRadius": {
+     "JewelRadiusMediumSize": 1,
+     "JewelRadiusLargeSize": 1
+    },
+    "MaximumRage": {
+     "JewelRadiusMaximumRage": 1
+    },
+    "MeleeDamage": {
+     "JewelRadiusMeleeDamage": 1
+    },
+    "MinionAreaOfEffect": {
+     "JewelRadiusMinionArea": 1
+    },
+    "MinionLife": {
+     "JewelRadiusMinionLife": 1
+    },
+    "PhysicalDamagePercent": {
+     "JewelRadiusPhysicalDamage": 1
+    },
+    "PlantDamageForJewel": {
+     "JewelRadiusPlantDamage": 1
+    },
+    "PresenceRadius": {
+     "JewelRadiusPresenceRadius": 1
+    },
+    "ShapeshiftDamageForJewel": {
+     "JewelRadiusShapeshiftDamage": 1
+    },
+    "ShieldArmourIncrease": {
+     "JewelRadiusShieldDefences": 1
+    },
+    "ThornsDamageIncrease": {
+     "JewelRadiusThorns": 1
+    },
+    "TotemDamageForJewel": {
+     "JewelRadiusTotemDamage": 1
+    },
+    "WarcryDamage": {
+     "JewelRadiusWarcryDamage": 1
+    }
+   },
+   "suffix": {
+    "ArmourBreakDuration": {
+     "JewelRadiusArmourBreakDuration": 1
+    },
+    "BannerDuration": {
+     "JewelRadiusBannerDuration": 1
+    },
+    "BannerValourGained": {
+     "JewelRadiusBannerValourGained": 1
+    },
+    "BleedDuration": {
+     "JewelRadiusBleedingDuration": 1
+    },
+    "GainRageWhenHit": {
+     "JewelRadiusRagewhenHit": 1
+    },
+    "IgniteChanceIncrease": {
+     "JewelRadiusIgniteChance": 1
+    },
+    "IncreasedStunThreshold": {
+     "JewelRadiusStunThreshold": 1
+    },
+    "JewelRadiusNotableEffect": {
+     "JewelRadiusNotableEffectNew": 1
+    },
+    "JewelRadiusSmallNodeEffect": {
+     "JewelRadiusSmallNodeEffect": 1
+    },
+    "KnockbackDistance": {
+     "JewelRadiusKnockback": 1
+    },
+    "LifeCost": {
+     "JewelRadiusLifeCost": 1
+    },
+    "LifeLeechAmount": {
+     "JewelRadiusLifeLeech": 1
+    },
+    "LifeRegenerationRate": {
+     "JewelRadiusLifeRegeneration": 1
+    },
+    "MaceStun": {
+     "JewelRadiusMaceStun": 1
+    },
+    "MinionPhysicalDamageReduction": {
+     "JewelRadiusMinionPhysicalDamageReduction": 1
+    },
+    "RageOnHit": {
+     "JewelRadiusRageonHit": 1
+    },
+    "ShapeshiftSkillSpeedForJewel": {
+     "JewelRadiusShapeshiftSpeed": 1
+    },
+    "SkillEffectDuration": {
+     "JewelRadiusIncreasedDuration": 1
+    },
+    "StunDamageIncrease": {
+     "JewelRadiusStunBuildup": 1
+    },
+    "SummonTotemCastSpeed": {
+     "JewelRadiusTotemPlacementSpeed": 1
+    },
+    "WarcryCooldownSpeed": {
+     "JewelRadiusWarcryCooldown": 1
+    },
+    "WarcrySpeed": {
+     "JewelRadiusWarcrySpeed": 1
+    }
+   },
+   "corrupted": {
+    "ChaosResistance": {
+     "CorruptionJewelChaosResist1": 1
+    },
+    "ColdResistance": {
+     "CorruptionJewelColdResist1": 1
+    },
+    "CorruptedBloodImmunity": {
+     "CorruptionJewelCorruptedBloodImmunity1": 1
+    },
+    "Dexterity": {
+     "CorruptionJewelDexterity1": 1
+    },
+    "FireResistance": {
+     "CorruptionJewelFireResist1": 1
+    },
+    "ImmuneToMaim": {
+     "CorruptionJewelMaimImmunity1": 1
+    },
+    "ImmunityToBlind": {
+     "CorruptionJewelBlindImmunity1": 1
+    },
+    "Intelligence": {
+     "CorruptionJewelIntelligence1": 1
+    },
+    "LightningResistance": {
+     "CorruptionJewelLightningResist1": 1
+    },
+    "Strength": {
+     "CorruptionJewelStrength1": 1
+    },
+    "YouCannotBeHindered": {
+     "CorruptionJewelHinderImmunity1": 1
+    }
+   }
+  }
+ },
+ "jewel,not_for_sale,dex_radius_jewel,radius_jewel,default": {
+  "bases": [
+   "Time-Lost Emerald"
+  ],
+  "mods": {
+   "prefix": {
+    "AilmentEffect": {
+     "JewelRadiusAilmentEffect": 1
+    },
+    "AttackDamage": {
+     "JewelRadiusAttackDamage": 1
+    },
+    "BlindEffect": {
+     "JewelRadiusBlindEffect": 1
+    },
+    "BowIncreasedAccuracyRating": {
+     "JewelRadiusBowAccuracyRating": 1
+    },
+    "CharmDamageWhileUsing": {
+     "JewelRadiusCharmDamageWhileUsing": 1
+    },
+    "CompanionDamage": {
+     "JewelRadiusCompanionDamage": 1
+    },
+    "CompanionLife": {
+     "JewelRadiusCompanionLife": 1
+    },
+    "CriticalAilmentEffect": {
+     "JewelRadiusCriticalAilmentEffect": 1
+    },
+    "CrossbowDamage": {
+     "JewelRadiusCrossbowDamage": 1
+    },
+    "DamageVsRareOrUnique": {
+     "JewelRadiusDamageVsRareOrUnique": 1
+    },
+    "ElementalDamagePercent": {
+     "JewelRadiusElementalDamage": 1
+    },
+    "GlobalEvasionRatingPercent": {
+     "JewelRadiusEvasion": 1
+    },
+    "HazardDamage": {
+     "JewelRadiusHazardDamage": 1
+    },
+    "HeraldDamage": {
+     "JewelRadiusHeraldDamage": 1
+    },
+    "IncreasedAccuracyPercent": {
+     "JewelRadiusAccuracy": 1
+    },
+    "IncreasedBowDamageForJewel": {
+     "JewelRadiusBowDamage": 1
+    },
+    "IncreasedStaffDamageForJewel": {
+     "JewelRadiusQuarterstaffDamage": 1
+    },
+    "JewelRadiusLargerRadius": {
+     "JewelRadiusMediumSize": 1,
+     "JewelRadiusLargeSize": 1
+    },
+    "LightningDamagePercentage": {
+     "JewelRadiusLightningDamage": 1
+    },
+    "LightningResistancePenetration": {
+     "JewelRadiusLightningPenetration": 1
+    },
+    "MarkEffect": {
+     "JewelRadiusMarkEffect": 1
+    },
+    "MeleeDamageIfProjectileHitRecently": {
+     "JewelRadiusMeleeDamageIfProjectileHitRecently": 1
+    },
+    "ParryDamage": {
+     "JewelRadiusParryDamage": 1
+    },
+    "PlantDamageForJewel": {
+     "JewelRadiusPlantDamage": 1
+    },
+    "PoisonEffect": {
+     "JewelRadiusPoisonDamage": 1
+    },
+    "ProjectileDamage": {
+     "JewelRadiusProjectileDamage": 1
+    },
+    "ProjectileDamageIfMeleeHitRecently": {
+     "JewelRadiusProjectileDamageIfMeleeHitRecently": 1
+    },
+    "ProjectileSpeed": {
+     "JewelRadiusProjectileSpeed": 1
+    },
+    "QuiverModifierEffect": {
+     "JewelRadiusQuiverEffect": 1
+    },
+    "ShockEffect": {
+     "JewelRadiusShockEffect": 1
+    },
+    "SpearDamage": {
+     "JewelRadiusSpearDamage": 1
+    }
+   },
+   "suffix": {
+    "AilmentChance": {
+     "JewelRadiusAilmentChance": 1
+    },
+    "AttackCriticalStrikeChance": {
+     "JewelRadiusAttackCriticalChance": 1
+    },
+    "AttackCriticalStrikeMultiplier": {
+     "JewelRadiusAttackCriticalDamage": 1
+    },
+    "AttacksBlindOnHitChance": {
+     "JewelRadiusBlindonHit": 1
+    },
+    "BaseChanceToPoison": {
+     "JewelRadiusPoisonChance": 1
+    },
+    "BowAttackSpeedForJewel": {
+     "JewelRadiusBowSpeed": 1
+    },
+    "ChainFromTerrain": {
+     "JewelRadiusChainFromTerrain": 1
+    },
+    "ChanceToPierce": {
+     "JewelRadiusPiercingProjectiles": 1
+    },
+    "CharmChargesGained": {
+     "JewelRadiusCharmChargesGained": 1
+    },
+    "CharmDuration": {
+     "JewelRadiusCharmDuration": 1
+    },
+    "CrossbowReloadSpeed": {
+     "JewelRadiusCrossbowReloadSpeed": 1
+    },
+    "CrossbowSpeed": {
+     "JewelRadiusCrossbowSpeed": 1
+    },
+    "DamagingAilmentDuration": {
+     "JewelRadiusDamagingAilmentDuration": 1
+    },
+    "DazeBuildup": {
+     "JewelRadiusDazeBuildup": 1
+    },
+    "DebuffTimePassed": {
+     "JewelRadiusDebuffExpiry": 1
+    },
+    "ElementalAilmentDuration": {
+     "JewelRadiusElementalAilmentDuration": 1
+    },
+    "FasterAilmentDamageForJewel": {
+     "JewelRadiusFasterAilments": 1
+    },
+    "FlaskDuration": {
+     "JewelRadiusFlaskDuration": 1
+    },
+    "FlaskManaRecovery": {
+     "JewelRadiusManaFlaskRecovery": 1
+    },
+    "ForkingProjectiles": {
+     "JewelRadiusForkingProjectiles": 1
+    },
+    "GlobalCooldownRecovery": {
+     "JewelRadiusCooldownSpeed": 1
+    },
+    "GlobalFlaskLifeRecovery": {
+     "JewelRadiusLifeFlaskRecovery": 1
+    },
+    "IncreasedAilmentThreshold": {
+     "JewelRadiusAilmentThreshold": 1
+    },
+    "IncreasedAttackSpeed": {
+     "JewelRadiusAttackSpeed": 1
+    },
+    "IncreasedFlaskChargesGained": {
+     "JewelRadiusFlaskChargesGained": 1
+    },
+    "IncreasedStunThresholdIfNoRecentStun": {
+     "JewelRadiusStunThresholdIfNotStunnedRecently": 1
+    },
+    "JewelRadiusNotableEffect": {
+     "JewelRadiusNotableEffectNew": 1
+    },
+    "JewelRadiusSmallNodeEffect": {
+     "JewelRadiusSmallNodeEffect": 1
+    },
+    "LifeFlaskChargePercentGeneration": {
+     "JewelRadiusLifeFlaskChargeGen": 1
+    },
+    "ManaFlaskChargePercentGeneration": {
+     "JewelRadiusManaFlaskChargeGen": 1
+    },
+    "ManaLeechAmount": {
+     "JewelRadiusManaLeech": 1
+    },
+    "MarkCastSpeed": {
+     "JewelRadiusMarkCastSpeed": 1
+    },
+    "MarkDuration": {
+     "JewelRadiusMarkDuration": 1
+    },
+    "MovementVelocity": {
+     "JewelRadiusMovementSpeed": 1
+    },
+    "ParriedDebuffDuration": {
+     "JewelRadiusParriedDebuffDuration": 1
+    },
+    "PinBuildup": {
+     "JewelRadiusPinBuildup": 1
+    },
+    "PoisonDuration": {
+     "JewelRadiusPoisonDuration": 1
+    },
+    "QuarterstaffFreezeBuildup": {
+     "JewelRadiusQuarterstaffFreezeBuildup": 1
+    },
+    "ShockChanceIncrease": {
+     "JewelRadiusShockChance": 1
+    },
+    "ShockDuration": {
+     "JewelRadiusShockDuration": 1
+    },
+    "SlowPotency": {
+     "JewelRadiusSlowEffectOnSelf": 1
+    },
+    "SpearAttackSpeed": {
+     "JewelRadiusSpearAttackSpeed": 1
+    },
+    "SpearCriticalDamage": {
+     "JewelRadiusSpearCriticalDamage": 1
+    },
+    "StaffAttackSpeedForJewel": {
+     "JewelRadiusQuarterstaffSpeed": 1
+    },
+    "StunThresholdDuringParry": {
+     "JewelRadiusStunThresholdDuringParry": 1
+    }
+   },
+   "corrupted": {
+    "ChaosResistance": {
+     "CorruptionJewelChaosResist1": 1
+    },
+    "ColdResistance": {
+     "CorruptionJewelColdResist1": 1
+    },
+    "CorruptedBloodImmunity": {
+     "CorruptionJewelCorruptedBloodImmunity1": 1
+    },
+    "Dexterity": {
+     "CorruptionJewelDexterity1": 1
+    },
+    "FireResistance": {
+     "CorruptionJewelFireResist1": 1
+    },
+    "ImmuneToMaim": {
+     "CorruptionJewelMaimImmunity1": 1
+    },
+    "ImmunityToBlind": {
+     "CorruptionJewelBlindImmunity1": 1
+    },
+    "Intelligence": {
+     "CorruptionJewelIntelligence1": 1
+    },
+    "LightningResistance": {
+     "CorruptionJewelLightningResist1": 1
+    },
+    "Strength": {
+     "CorruptionJewelStrength1": 1
+    },
+    "YouCannotBeHindered": {
+     "CorruptionJewelHinderImmunity1": 1
+    }
+   }
+  }
+ },
+ "jewel,not_for_sale,int_radius_jewel,radius_jewel,default": {
+  "bases": [
+   "Time-Lost Sapphire"
+  ],
+  "mods": {
+   "prefix": {
+    "AilmentEffect": {
+     "JewelRadiusAilmentEffect": 1
+    },
+    "AreaOfEffect": {
+     "JewelRadiusAreaofEffect": 1
+    },
+    "ColdDamagePercentage": {
+     "JewelRadiusColdDamage": 1
+    },
+    "ColdResistancePenetration": {
+     "JewelRadiusColdPenetration": 1
+    },
+    "CriticalAilmentEffect": {
+     "JewelRadiusCriticalAilmentEffect": 1
+    },
+    "CurseAreaOfEffect": {
+     "JewelRadiusCurseArea": 1
+    },
+    "CurseEffectivenessForJewel": {
+     "JewelRadiusCurseEffect": 1
+    },
+    "DamageIfConsumedCorpse": {
+     "JewelRadiusCorpses": 1
+    },
+    "DamageWithTriggeredSpells": {
+     "JewelRadiusTriggeredSpellDamage": 1
+    },
+    "ElementalDamagePercent": {
+     "JewelRadiusElementalDamage": 1
+    },
+    "EnergyShieldDelay": {
+     "JewelRadiusEnergyShieldDelay": 1
+    },
+    "FocusEnergyShield": {
+     "JewelRadiusFocusEnergyShield": 1
+    },
+    "GlobalEnergyShieldPercent": {
+     "JewelRadiusEnergyShield": 1
+    },
+    "IgniteEffect": {
+     "JewelRadiusIgniteEffect": 1
+    },
+    "IncreasedChaosDamage": {
+     "JewelRadiusChaosDamage": 1
+    },
+    "JewelRadiusLargerRadius": {
+     "JewelRadiusMediumSize": 1,
+     "JewelRadiusLargeSize": 1
+    },
+    "MinionDamage": {
+     "JewelRadiusMinionDamage": 1
+    },
+    "OfferingLife": {
+     "JewelRadiusOfferingLife": 1
+    },
+    "PlantDamageForJewel": {
+     "JewelRadiusPlantDamage": 1
+    },
+    "PresenceRadius": {
+     "JewelRadiusPresenceRadius": 1
+    },
+    "ShapeshiftDamageForJewel": {
+     "JewelRadiusShapeshiftDamage": 1
+    },
+    "ShockEffect": {
+     "JewelRadiusShockEffect": 1
+    },
+    "WeaponSpellDamage": {
+     "JewelRadiusSpellDamage": 1
+    },
+    "WitheredEffect": {
+     "JewelRadiusWitheredEffect": 1
+    }
+   },
+   "suffix": {
+    "AilmentChance": {
+     "JewelRadiusAilmentChance": 1
+    },
+    "AilmentThresholdfromEnergyShield": {
+     "JewelRadiusAilmentThresholdfromEnergyShield": 1
+    },
+    "BaseCurseDuration": {
+     "JewelRadiusCurseDuration": 1
+    },
+    "CriticalStrikeChance": {
+     "JewelRadiusCriticalChance": 1
+    },
+    "CriticalStrikeMultiplier": {
+     "JewelRadiusCriticalDamage": 1
+    },
+    "DamageRemovedFromManaBeforeLife": {
+     "JewelRadiusDamagefromMana": 1
+    },
+    "DamagingAilmentDuration": {
+     "JewelRadiusDamagingAilmentDuration": 1
+    },
+    "DebuffTimePassed": {
+     "JewelRadiusDebuffExpiry": 1
+    },
+    "EnergyGeneration": {
+     "JewelRadiusEnergy": 1
+    },
+    "FasterAilmentDamageForJewel": {
+     "JewelRadiusFasterAilments": 1
+    },
+    "FreezeDamageIncrease": {
+     "JewelRadiusFreezeAmount": 1
+    },
+    "FreezeThreshold": {
+     "JewelRadiusFreezeThreshold": 1
+    },
+    "IgniteChanceIncrease": {
+     "JewelRadiusIgniteChance": 1
+    },
+    "IncreasedCastSpeed": {
+     "JewelRadiusCastSpeed": 1
+    },
+    "IncreasedChillDuration": {
+     "JewelRadiusChillDuration": 1
+    },
+    "JewelRadiusNotableEffect": {
+     "JewelRadiusNotableEffectNew": 1
+    },
+    "JewelRadiusSmallNodeEffect": {
+     "JewelRadiusSmallNodeEffect": 1
+    },
+    "LifeRecoupForJewel": {
+     "JewelRadiusLifeRecoup": 1
+    },
+    "ManaGainedOnKillPercentage": {
+     "JewelRadiusManaonKill": 1
+    },
+    "ManaRegeneration": {
+     "JewelRadiusManaRegeneration": 1
+    },
+    "MaximumLifeOnKillPercent": {
+     "JewelRadiusLifeonKill": 1
+    },
+    "MinionAttackSpeedAndCastSpeed": {
+     "JewelRadiusMinionAttackandCastSpeed": 1
+    },
+    "MinionChaosResistance": {
+     "JewelRadiusMinionChaosResistance": 1
+    },
+    "MinionCriticalStrikeChanceIncrease": {
+     "JewelRadiusMinionCriticalChance": 1
+    },
+    "MinionCriticalStrikeMultiplier": {
+     "JewelRadiusMinionCriticalMultiplier": 1
+    },
+    "MinionElementalResistance": {
+     "JewelRadiusMinionResistances": 1
+    },
+    "OfferingDuration": {
+     "JewelRadiusOfferingDuration": 1
+    },
+    "QuarterstaffFreezeBuildup": {
+     "JewelRadiusQuarterstaffFreezeBuildup": 1
+    },
+    "ShapeshiftSkillSpeedForJewel": {
+     "JewelRadiusShapeshiftSpeed": 1
+    },
+    "ShockChanceIncrease": {
+     "JewelRadiusShockChance": 1
+    },
+    "ShockDuration": {
+     "JewelRadiusShockDuration": 1
+    },
+    "SkillEffectDuration": {
+     "JewelRadiusIncreasedDuration": 1
+    },
+    "SpellCritMultiplierForJewel": {
+     "JewelRadiusSpellCriticalDamage": 1
+    },
+    "SpellCriticalStrikeChance": {
+     "JewelRadiusSpellCriticalChance": 1
+    },
+    "StunThresholdfromEnergyShield": {
+     "JewelRadiusStunThresholdfromEnergyShield": 1
+    }
+   },
+   "corrupted": {
+    "ChaosResistance": {
+     "CorruptionJewelChaosResist1": 1
+    },
+    "ColdResistance": {
+     "CorruptionJewelColdResist1": 1
+    },
+    "CorruptedBloodImmunity": {
+     "CorruptionJewelCorruptedBloodImmunity1": 1
+    },
+    "Dexterity": {
+     "CorruptionJewelDexterity1": 1
+    },
+    "FireResistance": {
+     "CorruptionJewelFireResist1": 1
+    },
+    "ImmuneToMaim": {
+     "CorruptionJewelMaimImmunity1": 1
+    },
+    "ImmunityToBlind": {
+     "CorruptionJewelBlindImmunity1": 1
+    },
+    "Intelligence": {
+     "CorruptionJewelIntelligence1": 1
+    },
+    "LightningResistance": {
+     "CorruptionJewelLightningResist1": 1
+    },
+    "Strength": {
+     "CorruptionJewelStrength1": 1
+    },
+    "YouCannotBeHindered": {
+     "CorruptionJewelHinderImmunity1": 1
+    }
+   }
+  }
+ },
+ "jewel,not_for_sale,str_radius_jewel,dex_radius_jewel,int_radius_jewel,radius_jewel,default": {
+  "bases": [
+   "Time-Lost Diamond"
+  ],
+  "mods": {
+   "prefix": {
+    "AilmentEffect": {
+     "JewelRadiusAilmentEffect": 1
+    },
+    "AreaOfEffect": {
+     "JewelRadiusAreaofEffect": 1
+    },
+    "ArmourBreak": {
+     "JewelRadiusArmourBreak": 1
+    },
+    "AttackDamage": {
+     "JewelRadiusAttackDamage": 1
+    },
+    "BannerArea": {
+     "JewelRadiusBannerArea": 1
+    },
+    "BaseChanceToBleed": {
+     "JewelRadiusBleedingChance": 1
+    },
+    "BleedDotMultiplier": {
+     "JewelRadiusBleedingEffect": 1
+    },
+    "BlindEffect": {
+     "JewelRadiusBlindEffect": 1
+    },
+    "BowIncreasedAccuracyRating": {
+     "JewelRadiusBowAccuracyRating": 1
+    },
+    "CharmDamageWhileUsing": {
+     "JewelRadiusCharmDamageWhileUsing": 1
+    },
+    "ColdDamagePercentage": {
+     "JewelRadiusColdDamage": 1
+    },
+    "ColdResistancePenetration": {
+     "JewelRadiusColdPenetration": 1
+    },
+    "CompanionDamage": {
+     "JewelRadiusCompanionDamage": 1
+    },
+    "CompanionLife": {
+     "JewelRadiusCompanionLife": 1
+    },
+    "CriticalAilmentEffect": {
+     "JewelRadiusCriticalAilmentEffect": 1
+    },
+    "CrossbowDamage": {
+     "JewelRadiusCrossbowDamage": 1
+    },
+    "CurseAreaOfEffect": {
+     "JewelRadiusCurseArea": 1
+    },
+    "CurseEffectivenessForJewel": {
+     "JewelRadiusCurseEffect": 1
+    },
+    "DamageIfConsumedCorpse": {
+     "JewelRadiusCorpses": 1
+    },
+    "DamageVsRareOrUnique": {
+     "JewelRadiusDamageVsRareOrUnique": 1
+    },
+    "DamageWithTriggeredSpells": {
+     "JewelRadiusTriggeredSpellDamage": 1
+    },
+    "DamagevsArmourBrokenEnemies": {
+     "JewelRadiusDamagevsArmourBrokenEnemies": 1
+    },
+    "ElementalDamagePercent": {
+     "JewelRadiusElementalDamage": 1
+    },
+    "EnergyShieldDelay": {
+     "JewelRadiusEnergyShieldDelay": 1
+    },
+    "ExertedAttackDamage": {
+     "JewelRadiusEmpoweredAttackDamage": 1
+    },
+    "FireDamagePercentage": {
+     "JewelRadiusFireDamage": 1
+    },
+    "FireResistancePenetration": {
+     "JewelRadiusFirePenetration": 1
+    },
+    "FocusEnergyShield": {
+     "JewelRadiusFocusEnergyShield": 1
+    },
+    "GlobalEnergyShieldPercent": {
+     "JewelRadiusEnergyShield": 1
+    },
+    "GlobalEvasionRatingPercent": {
+     "JewelRadiusEvasion": 1
+    },
+    "GlobalPhysicalDamageReductionRatingPercent": {
+     "JewelRadiusArmour": 1
+    },
+    "HazardDamage": {
+     "JewelRadiusHazardDamage": 1
+    },
+    "HeraldDamage": {
+     "JewelRadiusHeraldDamage": 1
+    },
+    "IgniteEffect": {
+     "JewelRadiusIgniteEffect": 1
+    },
+    "IncisionChance": {
+     "JewelRadiusIncisionChance": 1
+    },
+    "IncreasedAccuracyPercent": {
+     "JewelRadiusAccuracy": 1
+    },
+    "IncreasedBlockChance": {
+     "JewelRadiusBlock": 1
+    },
+    "IncreasedBowDamageForJewel": {
+     "JewelRadiusBowDamage": 1
+    },
+    "IncreasedChaosDamage": {
+     "JewelRadiusChaosDamage": 1
+    },
+    "IncreasedMaceDamageForJewel": {
+     "JewelRadiusMaceDamage": 1
+    },
+    "IncreasedStaffDamageForJewel": {
+     "JewelRadiusQuarterstaffDamage": 1
+    },
+    "IncreasedTotemLife": {
+     "JewelRadiusTotemLife": 1
+    },
+    "JewelRadiusLargerRadius": {
+     "JewelRadiusMediumSize": 1,
+     "JewelRadiusLargeSize": 1
+    },
+    "LightningDamagePercentage": {
+     "JewelRadiusLightningDamage": 1
+    },
+    "LightningResistancePenetration": {
+     "JewelRadiusLightningPenetration": 1
+    },
+    "MarkEffect": {
+     "JewelRadiusMarkEffect": 1
+    },
+    "MaximumRage": {
+     "JewelRadiusMaximumRage": 1
+    },
+    "MeleeDamage": {
+     "JewelRadiusMeleeDamage": 1
+    },
+    "MeleeDamageIfProjectileHitRecently": {
+     "JewelRadiusMeleeDamageIfProjectileHitRecently": 1
+    },
+    "MinionAreaOfEffect": {
+     "JewelRadiusMinionArea": 1
+    },
+    "MinionDamage": {
+     "JewelRadiusMinionDamage": 1
+    },
+    "MinionLife": {
+     "JewelRadiusMinionLife": 1
+    },
+    "OfferingLife": {
+     "JewelRadiusOfferingLife": 1
+    },
+    "ParryDamage": {
+     "JewelRadiusParryDamage": 1
+    },
+    "PhysicalDamagePercent": {
+     "JewelRadiusPhysicalDamage": 1
+    },
+    "PlantDamageForJewel": {
+     "JewelRadiusPlantDamage": 1
+    },
+    "PoisonEffect": {
+     "JewelRadiusPoisonDamage": 1
+    },
+    "PresenceRadius": {
+     "JewelRadiusPresenceRadius": 1
+    },
+    "ProjectileDamage": {
+     "JewelRadiusProjectileDamage": 1
+    },
+    "ProjectileDamageIfMeleeHitRecently": {
+     "JewelRadiusProjectileDamageIfMeleeHitRecently": 1
+    },
+    "ProjectileSpeed": {
+     "JewelRadiusProjectileSpeed": 1
+    },
+    "QuiverModifierEffect": {
+     "JewelRadiusQuiverEffect": 1
+    },
+    "ShapeshiftDamageForJewel": {
+     "JewelRadiusShapeshiftDamage": 1
+    },
+    "ShieldArmourIncrease": {
+     "JewelRadiusShieldDefences": 1
+    },
+    "ShockEffect": {
+     "JewelRadiusShockEffect": 1
+    },
+    "SpearDamage": {
+     "JewelRadiusSpearDamage": 1
+    },
+    "ThornsDamageIncrease": {
+     "JewelRadiusThorns": 1
+    },
+    "TotemDamageForJewel": {
+     "JewelRadiusTotemDamage": 1
+    },
+    "WarcryDamage": {
+     "JewelRadiusWarcryDamage": 1
+    },
+    "WeaponSpellDamage": {
+     "JewelRadiusSpellDamage": 1
+    },
+    "WitheredEffect": {
+     "JewelRadiusWitheredEffect": 1
+    }
+   },
+   "suffix": {
+    "AilmentChance": {
+     "JewelRadiusAilmentChance": 1
+    },
+    "AilmentThresholdfromEnergyShield": {
+     "JewelRadiusAilmentThresholdfromEnergyShield": 1
+    },
+    "ArmourBreakDuration": {
+     "JewelRadiusArmourBreakDuration": 1
+    },
+    "AttackCriticalStrikeChance": {
+     "JewelRadiusAttackCriticalChance": 1
+    },
+    "AttackCriticalStrikeMultiplier": {
+     "JewelRadiusAttackCriticalDamage": 1
+    },
+    "AttacksBlindOnHitChance": {
+     "JewelRadiusBlindonHit": 1
+    },
+    "BannerDuration": {
+     "JewelRadiusBannerDuration": 1
+    },
+    "BannerValourGained": {
+     "JewelRadiusBannerValourGained": 1
+    },
+    "BaseChanceToPoison": {
+     "JewelRadiusPoisonChance": 1
+    },
+    "BaseCurseDuration": {
+     "JewelRadiusCurseDuration": 1
+    },
+    "BleedDuration": {
+     "JewelRadiusBleedingDuration": 1
+    },
+    "BowAttackSpeedForJewel": {
+     "JewelRadiusBowSpeed": 1
+    },
+    "ChainFromTerrain": {
+     "JewelRadiusChainFromTerrain": 1
+    },
+    "ChanceToPierce": {
+     "JewelRadiusPiercingProjectiles": 1
+    },
+    "CharmChargesGained": {
+     "JewelRadiusCharmChargesGained": 1
+    },
+    "CharmDuration": {
+     "JewelRadiusCharmDuration": 1
+    },
+    "CriticalStrikeChance": {
+     "JewelRadiusCriticalChance": 1
+    },
+    "CriticalStrikeMultiplier": {
+     "JewelRadiusCriticalDamage": 1
+    },
+    "CrossbowReloadSpeed": {
+     "JewelRadiusCrossbowReloadSpeed": 1
+    },
+    "CrossbowSpeed": {
+     "JewelRadiusCrossbowSpeed": 1
+    },
+    "DamageRemovedFromManaBeforeLife": {
+     "JewelRadiusDamagefromMana": 1
+    },
+    "DamagingAilmentDuration": {
+     "JewelRadiusDamagingAilmentDuration": 1
+    },
+    "DazeBuildup": {
+     "JewelRadiusDazeBuildup": 1
+    },
+    "DebuffTimePassed": {
+     "JewelRadiusDebuffExpiry": 1
+    },
+    "ElementalAilmentDuration": {
+     "JewelRadiusElementalAilmentDuration": 1
+    },
+    "EnergyGeneration": {
+     "JewelRadiusEnergy": 1
+    },
+    "FasterAilmentDamageForJewel": {
+     "JewelRadiusFasterAilments": 1
+    },
+    "FlaskDuration": {
+     "JewelRadiusFlaskDuration": 1
+    },
+    "FlaskManaRecovery": {
+     "JewelRadiusManaFlaskRecovery": 1
+    },
+    "ForkingProjectiles": {
+     "JewelRadiusForkingProjectiles": 1
+    },
+    "FreezeDamageIncrease": {
+     "JewelRadiusFreezeAmount": 1
+    },
+    "FreezeThreshold": {
+     "JewelRadiusFreezeThreshold": 1
+    },
+    "GainRageWhenHit": {
+     "JewelRadiusRagewhenHit": 1
+    },
+    "GlobalCooldownRecovery": {
+     "JewelRadiusCooldownSpeed": 1
+    },
+    "GlobalFlaskLifeRecovery": {
+     "JewelRadiusLifeFlaskRecovery": 1
+    },
+    "IgniteChanceIncrease": {
+     "JewelRadiusIgniteChance": 1
+    },
+    "IncreasedAilmentThreshold": {
+     "JewelRadiusAilmentThreshold": 1
+    },
+    "IncreasedAttackSpeed": {
+     "JewelRadiusAttackSpeed": 1
+    },
+    "IncreasedCastSpeed": {
+     "JewelRadiusCastSpeed": 1
+    },
+    "IncreasedChillDuration": {
+     "JewelRadiusChillDuration": 1
+    },
+    "IncreasedFlaskChargesGained": {
+     "JewelRadiusFlaskChargesGained": 1
+    },
+    "IncreasedStunThreshold": {
+     "JewelRadiusStunThreshold": 1
+    },
+    "IncreasedStunThresholdIfNoRecentStun": {
+     "JewelRadiusStunThresholdIfNotStunnedRecently": 1
+    },
+    "JewelRadiusNotableEffect": {
+     "JewelRadiusNotableEffectNew": 1
+    },
+    "JewelRadiusSmallNodeEffect": {
+     "JewelRadiusSmallNodeEffect": 1
+    },
+    "KnockbackDistance": {
+     "JewelRadiusKnockback": 1
+    },
+    "LifeCost": {
+     "JewelRadiusLifeCost": 1
+    },
+    "LifeFlaskChargePercentGeneration": {
+     "JewelRadiusLifeFlaskChargeGen": 1
+    },
+    "LifeLeechAmount": {
+     "JewelRadiusLifeLeech": 1
+    },
+    "LifeRecoupForJewel": {
+     "JewelRadiusLifeRecoup": 1
+    },
+    "LifeRegenerationRate": {
+     "JewelRadiusLifeRegeneration": 1
+    },
+    "MaceStun": {
+     "JewelRadiusMaceStun": 1
+    },
+    "ManaFlaskChargePercentGeneration": {
+     "JewelRadiusManaFlaskChargeGen": 1
+    },
+    "ManaGainedOnKillPercentage": {
+     "JewelRadiusManaonKill": 1
+    },
+    "ManaLeechAmount": {
+     "JewelRadiusManaLeech": 1
+    },
+    "ManaRegeneration": {
+     "JewelRadiusManaRegeneration": 1
+    },
+    "MarkCastSpeed": {
+     "JewelRadiusMarkCastSpeed": 1
+    },
+    "MarkDuration": {
+     "JewelRadiusMarkDuration": 1
+    },
+    "MaximumLifeOnKillPercent": {
+     "JewelRadiusLifeonKill": 1
+    },
+    "MinionAttackSpeedAndCastSpeed": {
+     "JewelRadiusMinionAttackandCastSpeed": 1
+    },
+    "MinionChaosResistance": {
+     "JewelRadiusMinionChaosResistance": 1
+    },
+    "MinionCriticalStrikeChanceIncrease": {
+     "JewelRadiusMinionCriticalChance": 1
+    },
+    "MinionCriticalStrikeMultiplier": {
+     "JewelRadiusMinionCriticalMultiplier": 1
+    },
+    "MinionElementalResistance": {
+     "JewelRadiusMinionResistances": 1
+    },
+    "MinionPhysicalDamageReduction": {
+     "JewelRadiusMinionPhysicalDamageReduction": 1
+    },
+    "MovementVelocity": {
+     "JewelRadiusMovementSpeed": 1
+    },
+    "OfferingDuration": {
+     "JewelRadiusOfferingDuration": 1
+    },
+    "ParriedDebuffDuration": {
+     "JewelRadiusParriedDebuffDuration": 1
+    },
+    "PinBuildup": {
+     "JewelRadiusPinBuildup": 1
+    },
+    "PoisonDuration": {
+     "JewelRadiusPoisonDuration": 1
+    },
+    "QuarterstaffFreezeBuildup": {
+     "JewelRadiusQuarterstaffFreezeBuildup": 1
+    },
+    "RageOnHit": {
+     "JewelRadiusRageonHit": 1
+    },
+    "ShapeshiftSkillSpeedForJewel": {
+     "JewelRadiusShapeshiftSpeed": 1
+    },
+    "ShockChanceIncrease": {
+     "JewelRadiusShockChance": 1
+    },
+    "ShockDuration": {
+     "JewelRadiusShockDuration": 1
+    },
+    "SkillEffectDuration": {
+     "JewelRadiusIncreasedDuration": 1
+    },
+    "SlowPotency": {
+     "JewelRadiusSlowEffectOnSelf": 1
+    },
+    "SpearAttackSpeed": {
+     "JewelRadiusSpearAttackSpeed": 1
+    },
+    "SpearCriticalDamage": {
+     "JewelRadiusSpearCriticalDamage": 1
+    },
+    "SpellCritMultiplierForJewel": {
+     "JewelRadiusSpellCriticalDamage": 1
+    },
+    "SpellCriticalStrikeChance": {
+     "JewelRadiusSpellCriticalChance": 1
+    },
+    "StaffAttackSpeedForJewel": {
+     "JewelRadiusQuarterstaffSpeed": 1
+    },
+    "StunDamageIncrease": {
+     "JewelRadiusStunBuildup": 1
+    },
+    "StunThresholdDuringParry": {
+     "JewelRadiusStunThresholdDuringParry": 1
+    },
+    "StunThresholdfromEnergyShield": {
+     "JewelRadiusStunThresholdfromEnergyShield": 1
+    },
+    "SummonTotemCastSpeed": {
+     "JewelRadiusTotemPlacementSpeed": 1
+    },
+    "WarcryCooldownSpeed": {
+     "JewelRadiusWarcryCooldown": 1
+    },
+    "WarcrySpeed": {
+     "JewelRadiusWarcrySpeed": 1
+    }
+   },
+   "corrupted": {
+    "ChaosResistance": {
+     "CorruptionJewelChaosResist1": 1
+    },
+    "ColdResistance": {
+     "CorruptionJewelColdResist1": 1
+    },
+    "CorruptedBloodImmunity": {
+     "CorruptionJewelCorruptedBloodImmunity1": 1
+    },
+    "Dexterity": {
+     "CorruptionJewelDexterity1": 1
+    },
+    "FireResistance": {
+     "CorruptionJewelFireResist1": 1
+    },
+    "ImmuneToMaim": {
+     "CorruptionJewelMaimImmunity1": 1
+    },
+    "ImmunityToBlind": {
+     "CorruptionJewelBlindImmunity1": 1
+    },
+    "Intelligence": {
+     "CorruptionJewelIntelligence1": 1
+    },
+    "LightningResistance": {
+     "CorruptionJewelLightningResist1": 1
+    },
+    "Strength": {
+     "CorruptionJewelStrength1": 1
+    },
+    "YouCannotBeHindered": {
+     "CorruptionJewelHinderImmunity1": 1
+    }
+   }
+  }
+ }
+}
