@@ -72,7 +72,7 @@ defaults showed about half the DPS (11.8k against 27.2k on the test character).
 ## Finding what scales a skill (combos worth working towards)
 
 Work top-down before scanning items: first find which damage factor is under-invested, then look for pieces that
-push it. Tested on a Whirling Assault / Hollow Form character on 2026-12-10.
+push it. The mindset behind these steps is in `docs/scaling.md`. Tested on a Whirling Assault / Hollow Form character on 2026-12-10.
 
 1. `pob.py weights <build>`: what the main skill's damage is made of and what one more generic modifier of each
    kind adds. A factor with a big increased total on a small base pays most per flat point. Example: 360% increased

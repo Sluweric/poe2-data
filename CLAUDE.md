@@ -27,6 +27,7 @@ data** wherever they disagree. Each doc's "1.0" section lists the known differen
 | Prices (currency, uniques), rares via the trade site | `docs/trading/README.md` | `data/market/`, `scripts/trade.js` (built-in browser) |
 | Endgame: Atlas, waystones, tablets, pinnacle bosses | `docs/endgame/README.md` | `data/mods/pools/Waystones.json`, `data/mods/pools/Tablet.json` |
 | What strong players run (weekly meta) | `docs/meta/README.md` | |
+| How a skill's damage scales (read first for any build question) | `docs/scaling.md` | |
 | Plan a build step by step | `docs/build-planning.md` (skill: `.claude/skills/plan-build/SKILL.md`) | |
 | Eric's own characters | `docs/my-characters.md` | `my-builds/` |
 | Base items | | `data/items/bases.jsonl` |

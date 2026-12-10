@@ -20,7 +20,10 @@ Write the answer as a short plan with one line per step and cite files and ids (
   weapon set 2 nodes (and buffs from skills used there) read 0 even when they matter.
 - Read `docs/known-gaps.md` and the newest file in `sources/patch-notes/`, and say which facts are pre-1.0.
 
-## 1. Skill and its tags
+## 1. Skill and how its damage scales
+
+Start with `docs/scaling.md`: write the skill's damage equation (base, increased, more, extra damage, crit, enemy,
+hits and uses per second), measure each layer, and invest in the smallest. Every later step serves that list.
 
 - `grep '"name":"<Skill>"' data/skills/actives.jsonl`: `gem_tags`, `skill_types`, `weapon_restrictions`,
   stats at level 1 and 20. Check the 1.0 notes ("Skill Changes", "Support Gem Changes") for the skill.

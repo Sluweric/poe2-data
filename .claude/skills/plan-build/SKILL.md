@@ -9,6 +9,11 @@ and why instead. Rules from `CLAUDE.md` apply throughout: look facts up in the r
 text, mark estimates (Craft of Exile weights, poe.ninja prices, Path of Building on the 0.5 tree), and log
 conflicts in `docs/known-gaps.md` and ask Eric about them.
 
+Mindset first: `docs/scaling.md`. Damage is a product of layers. Bonuses add inside a layer and multiply
+between layers, so put the next investment in the layer with the best exchange rate. Look for interactions that
+multiply a layer (flat stats under stacked increases, delivery multipliers, stat-to-damage converters, enemy
+debuffs) before scanning items one by one. Say which layer each recommendation feeds.
+
 Before step 1:
 
 1. Read `VERSION`, the "1.0" sections the steps point to, and `docs/known-gaps.md` (especially "Verify after
