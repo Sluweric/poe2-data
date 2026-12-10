@@ -7,7 +7,7 @@ for planning builds and crafts. Agents start at [CLAUDE.md](CLAUDE.md).
 | --- | --- |
 | `data/` | Generated data, one entity per line (`.jsonl`): tree, skills, supports, bases, mods, currency, uniques, prices |
 | `indexes/` | Generated lookups: support compatibility, tag and type reverse indexes |
-| `docs/` | Hand-written guidance: crafting, tree, skills, mechanics, uniques, trading, update workflow, known gaps |
+| `docs/` | Hand-written guidance: crafting, classes and ascendancies, tree, skills, mechanics, uniques, trading, update workflow, known gaps |
 | `my-builds/` | Eric's own builds as Path of Building codes, rechecked by `scripts/my_builds.py` |
 | `.github/workflows/` | `check.yml` runs `scripts/check.py` on every PR; `daily-auto-merge.yml` merges low-risk daily updates |
 | `sources/` | Patch notes, wiki extracts and download manifests |

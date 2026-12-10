@@ -8,7 +8,9 @@ sources: build review on 2026-12-10
 | Area | Gap | Workaround |
 | --- | --- | --- |
 | All data | Mined data is 0.5.5.10. No 1.0 export existed on 2026-12-10 | Patch notes override; rebuild when GGG and RePoE publish 1.0 |
-| Duelist, Shadow | Ascendancies, ~55 new skills, new bases, new uniques not in data | Patch notes sections "New Class" |
+| Duelist, Shadow | Ascendancy node text, ~52 new skills, new bases, new uniques not in data. Ascendancy notable names only (poe2wiki, from reveals) | `docs/classes/README.md`; patch notes sections "New Class" |
+| Master-at-Arms | Press release (2026-11-12): arrives "at a later date". 1.0 patch notes (2026-12-08): listed as a new ascendancy, no details | Check the ascendancy altar at launch (row 10 below) |
+| Ascendancy nodes | 0.5 data still has nodes 1.0 removed or renamed (Gore Spike, Inner Turmoil, Bringer of Flame, Grinning Immolation, Seething Body, Ruzhan's Trap, two Spirit Walker names) and lacks the new ones | `docs/classes/README.md` table; rebuild after the 1.0 export |
 | Mod weights | Real weights are server-side. Craft of Exile estimates (data dated 2026-06-16) cover most single and hybrid mods on gear; a few tiers per base still lack a weight | `odds.py` lists unknown-weight tiers separately |
 | Passive points | 0.5 total 123 (99 levels + 24 quests); 1.0 quest total unknown after Interludes removal | Verify in game |
 | Gem rules | Resolved from the game glossary: only Lineage supports (and global persistent-skill supports) are limited to one skill | |
@@ -48,6 +50,7 @@ Record the answer and the source here, then fix the doc it belongs to.
 | 7 | Pinnacle bosses: 3 Atlas points (1.0 notes say "previously 6"; the pre-1.0 wiki already says 3) | In game, or the wiki after launch | `docs/endgame/README.md` "Atlas passive trees" |
 | 8 | Map revives with an unmodded waystone (wiki: 5 or 6) and the 1.0 core Atlas tree (75 points) | In game | `docs/endgame/README.md` |
 | 9 | Unique price types on poe.ninja for the 1.0 league (`scripts/prices.py` uniques file not empty) | First `prices.py` run after poe.ninja indexes the league | `docs/trading/README.md` |
+| 10 | Master-at-Arms playable at launch; Duelist and Shadow base attributes (0.5 export: 11/11/7 and 7/11/11); which acts give the trial quests now the Interludes are gone | In game, or the 1.0 tree export | `docs/classes/README.md` |
 
 Decided (Eric, 2026-12-10): enemy defences stay generic, as Path of Building's default pinnacle boss (level 82,
 50% elemental resistance, 0% chaos). This is the neutral target for comparing builds; no per-boss data is planned.
