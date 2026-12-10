@@ -10,10 +10,39 @@ sources: build review on 2026-12-10
 | All data | Mined data is 0.5.5.10. No 1.0 export existed on 2026-12-10 | Patch notes override; rebuild when GGG and RePoE publish 1.0 |
 | Duelist, Shadow | Ascendancies, ~55 new skills, new bases, new uniques not in data | Patch notes sections "New Class" |
 | Mod weights | Real weights are server-side. Craft of Exile estimates (data dated 2026-06-16) cover most single and hybrid mods on gear; a few tiers per base still lack a weight | `odds.py` lists unknown-weight tiers separately |
-| Passive points | Total points from levels/quests in 1.0 not in data | Verify in game |
-| Gem rules | "Each support once per character" not confirmed from data | Verify in game |
-| Conversion scaling | How converted damage is scaled in PoE2 not documented here | Check Path of Building `CalcOffence.lua` |
+| Passive points | 0.5 total 123 (99 levels + 24 quests); 1.0 quest total unknown after Interludes removal | Verify in game |
+| Gem rules | Resolved from the game glossary: only Lineage supports (and global persistent-skill supports) are limited to one skill | |
+| Conversion scaling | Resolved: converted/gained damage scales only with final-type mods (glossary + PoB) | |
+| Defence formulas | 0.5 formulas from PoB; 1.0 notes do not mention formula changes | Recheck when PoB ships 1.0 |
 | League material | Conquerors of Wraeclast reforging material: name and rules not published | Update after launch |
+| Unique mods | 42 uniques are name-only stubs (1.0-new, renamed, tablets, relics, 6 missing from PoB/RePoE); 126 have outdated mods per the 1.0 notes (`patch_changes`) | Read the patch-note line; rebuild after PoB updates |
 | Unique acquisition | Pre-1.0 wiki data; 38 restricted uniques have no documented source | Ask the user / check wiki after launch |
 | Currency list | Game files include PoE1 leftovers; `traded_on_ninja` flags what is actually traded | Prefer items with the flag |
+| Tree class variants | GGG export lacks class-specific node replacements; taken from PoB's tree (72 nodes) | Recheck when PoB ships the 1.0 tree |
+| Path of Building | PoB is on tree 0_5 until it ships 1.0; default config assumes a pinnacle boss | See `docs/pob.md`; trust the game over PoB |
 | Masteries | Tree export has mastery nodes without stats | Treated as non-allocatable |
+| Atlas passive tree | No machine-readable Atlas tree (not in GGG's export or RePoE); 1.0 rebuilds the core tree | In-game tree; `docs/endgame/README.md` |
+| Map revives | poe2wiki disagrees with itself: Atlas page says 5 revives with 0-1 waystone mods, Waystone page says 6 with none | Check in game (row 8 below) |
+| Fate fragments | Cowardly / Deadly / Victorious Fate and Call of the Shadows: what they open is not documented in the sources used | Ask Eric or check the wiki after launch |
+| Meta builds | poe.ninja builds data is internal; `docs/meta/README.md` is read by hand in the built-in browser | Skipped when Eric's computer is offline |
+| Rare item prices | Trade site blocks cloud sessions; the built-in browser needs Eric to pass its bot check once | Steps in `docs/trading/README.md` (untested) |
+
+## Verify after the 1.0 release (check daily until each is closed)
+
+Each item closes only with confirmation from a source (game, official notes, PoB 1.0, or the wiki citing the game).
+Record the answer and the source here, then fix the doc it belongs to.
+
+| # | Check | How | Fix in |
+| --- | --- | --- | --- |
+| 1 | Total passive points in 1.0 (quest rewards after the Interludes were removed) | PoB 1.0 `Data/QuestRewards.lua`, or poe2wiki "Passive skill" page after launch | `docs/mechanics/README.md` "Passive points", `docs/tree/README.md` |
+| 2 | Armour, evasion, deflect, ES formulas unchanged in 1.0 | `scripts/pob_check.py` exit 20, then compare `CalcDefence.lua` and `Data.lua` constants with the 0.5 values in the mechanics doc | `docs/mechanics/README.md` "Formulas" |
+| 3 | Glossary values that 1.0 changed (exposure -30%, ailment durations, Critical Weakness) | Rebuild with `scripts/update.sh` once RePoE shows 1.0, then compare `data/keywords.jsonl` | `docs/mechanics/README.md` 1.0 table |
+| 4 | 1.0 unique mods (69 new without data, 126 changed) | PoB 1.0 data, then rebuild | `data/uniques/` via rebuild |
+| 5 | Class-specific tree nodes still match | PoB 1.0 tree (`class_variants`) | `docs/tree/README.md` |
+| 6 | Character import of items and skills | First real API response through `scripts/pob.py import` | `docs/pob.md` |
+| 7 | Pinnacle bosses: 3 Atlas points (1.0 notes say "previously 6"; the pre-1.0 wiki already says 3) | In game, or the wiki after launch | `docs/endgame/README.md` "Atlas passive trees" |
+| 8 | Map revives with an unmodded waystone (wiki: 5 or 6) and the 1.0 core Atlas tree (75 points) | In game | `docs/endgame/README.md` |
+| 9 | Unique price types on poe.ninja for the 1.0 league (`scripts/prices.py` uniques file not empty) | First `prices.py` run after poe.ninja indexes the league | `docs/trading/README.md` |
+
+Decided (Eric, 2026-12-10): enemy defences stay generic, as Path of Building's default pinnacle boss (level 82,
+50% elemental resistance, 0% chaos). This is the neutral target for comparing builds; no per-boss data is planned.

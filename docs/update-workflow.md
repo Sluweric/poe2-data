@@ -14,7 +14,8 @@ sources: scripts/
 4. Update `sources/wiki/unique-acquisition.txt` if the wiki has new drop sources (poe2wiki blocks scripts; use a
    browser and its Cargo API: table `items`, fields `name, drop_enabled, is_drop_restricted, drop_text`,
    where `rarity_id="unique"`).
-5. Commit with the patch number in the message.
+5. Run `python3 -I scripts/check.py --base origin/main` and fix every ERROR.
+6. Commit with the patch number in the message.
 
 ## Source update timing
 

@@ -1,0 +1,733 @@
+{
+ "source": "sources/patch-notes/1.0.0.md (line = where the change is described)",
+ "new_not_in_data": {
+  "Aegis Aurora": {
+   "change": "new",
+   "line": 212
+  },
+  "Ancestral Commander": {
+   "change": "new",
+   "line": 216
+  },
+  "Ashcaller": {
+   "change": "new",
+   "line": 218
+  },
+  "Belmund's Bandolier": {
+   "change": "new",
+   "line": 220
+  },
+  "Belmund's Bane": {
+   "change": "new",
+   "line": 222
+  },
+  "Bonemeld": {
+   "change": "new",
+   "line": 228
+  },
+  "Conqueror's Demand": {
+   "change": "new",
+   "line": 230
+  },
+  "Cradle of Blood": {
+   "change": "new",
+   "line": 232
+  },
+  "Daresso's Defiance": {
+   "change": "new",
+   "line": 234
+  },
+  "Death's Hand": {
+   "change": "new",
+   "line": 238
+  },
+  "Domhan's Despair": {
+   "change": "new",
+   "line": 240
+  },
+  "Dreadroar": {
+   "change": "new",
+   "line": 242
+  },
+  "Duskblight": {
+   "change": "new",
+   "line": 244
+  },
+  "Echo of Kalandra": {
+   "change": "new",
+   "line": 3496,
+   "previously": "Iter Exilium"
+  },
+  "Edge of Confluence": {
+   "change": "new",
+   "line": 246
+  },
+  "Ervig's Ruin": {
+   "change": "new",
+   "line": 250
+  },
+  "Fellflight": {
+   "change": "new",
+   "line": 254
+  },
+  "Fidelio": {
+   "change": "new",
+   "line": 256
+  },
+  "Gatecrasher": {
+   "change": "new",
+   "line": 258
+  },
+  "Graveturn Bell": {
+   "change": "new",
+   "line": 236,
+   "previously": "Dead Ringer"
+  },
+  "Greentusk": {
+   "change": "new",
+   "line": 260
+  },
+  "Hand of the Lords": {
+   "change": "new",
+   "line": 262
+  },
+  "Hiltless": {
+   "change": "new",
+   "line": 266
+  },
+  "Hinekora's Will": {
+   "change": "new",
+   "line": 268
+  },
+  "Iter Exilium": {
+   "change": "new",
+   "line": 270
+  },
+  "Keepers' Oblation": {
+   "change": "new",
+   "line": 274
+  },
+  "Makoto": {
+   "change": "new",
+   "line": 276
+  },
+  "Nighthowl": {
+   "change": "new",
+   "line": 278
+  },
+  "Nightwalker": {
+   "change": "new",
+   "line": 280
+  },
+  "Penance": {
+   "change": "new",
+   "line": 284
+  },
+  "Reach of Night": {
+   "change": "new",
+   "line": 286
+  },
+  "Reins of the Lord": {
+   "change": "new",
+   "line": 290
+  },
+  "Requiem": {
+   "change": "new",
+   "line": 292
+  },
+  "Sable Edge": {
+   "change": "new",
+   "line": 296,
+   "previously": "Rod of Enervation"
+  },
+  "Screamcatcher": {
+   "change": "new",
+   "line": 298
+  },
+  "Seven-League Step": {
+   "change": "new",
+   "line": 300
+  },
+  "Shattered Moon": {
+   "change": "new",
+   "line": 302
+  },
+  "Shiversting": {
+   "change": "new",
+   "line": 304
+  },
+  "Siegebreaker": {
+   "change": "new",
+   "line": 306
+  },
+  "Silver Wolves Heirloom": {
+   "change": "new",
+   "line": 3498,
+   "previously": "Domhan's Despair"
+  },
+  "Solerai's Radiance": {
+   "change": "new",
+   "line": 308
+  },
+  "Sorrowshroud": {
+   "change": "new",
+   "line": 310
+  },
+  "Spinehail": {
+   "change": "new",
+   "line": 312
+  },
+  "Stalwart Ode": {
+   "change": "new",
+   "line": 314
+  },
+  "The Celestial Brace": {
+   "change": "new",
+   "line": 316
+  },
+  "The Flame of Hope": {
+   "change": "new",
+   "line": 318
+  },
+  "The Hallowed Monarch": {
+   "change": "new",
+   "line": 320
+  },
+  "The Honoured Dead": {
+   "change": "new",
+   "line": 322
+  },
+  "The River": {
+   "change": "new",
+   "line": 326
+  },
+  "The Sands of Time": {
+   "change": "new",
+   "line": 328
+  },
+  "The Thaumic Draw": {
+   "change": "new",
+   "line": 330
+  },
+  "Torchoak Step": {
+   "change": "new",
+   "line": 336
+  },
+  "Vile Communion": {
+   "change": "new",
+   "line": 252,
+   "previously": "Feast of Entropy"
+  },
+  "Zalatl's Ire": {
+   "change": "new",
+   "line": 342
+  }
+ },
+ "in_data_but_changed": {
+  "Ab Aeterno": {
+   "change": "rebalanced",
+   "line": 653
+  },
+  "Abyssus": {
+   "change": "new",
+   "line": 210
+  },
+  "Adonia's Ego": {
+   "change": "rebalanced",
+   "line": 650
+  },
+  "Aerisvane's Wings": {
+   "change": "reworked",
+   "line": 344
+  },
+  "Agnar": {
+   "change": "new",
+   "line": 214
+  },
+  "Alpha's Howl": {
+   "change": "reworked",
+   "line": 355
+  },
+  "Apron of Emiran": {
+   "change": "reworked",
+   "line": 360
+  },
+  "Arakaali's Gift": {
+   "change": "rebalanced",
+   "line": 656
+  },
+  "Ashrend": {
+   "change": "reworked",
+   "line": 365
+  },
+  "Atziri's Acuity": {
+   "change": "rebalanced",
+   "line": 659
+  },
+  "Atziri's Contempt": {
+   "change": "rebalanced",
+   "line": 662
+  },
+  "Atziri's Rule": {
+   "change": "rebalanced",
+   "line": 665
+  },
+  "Beetlebite": {
+   "change": "reworked",
+   "line": 368
+  },
+  "Benevolence": {
+   "change": "new",
+   "line": 224,
+   "previously": "Keeper's Oblation"
+  },
+  "Birth of Fury": {
+   "change": "reworked",
+   "line": 381
+  },
+  "Blackflame": {
+   "change": "rebalanced",
+   "line": 668
+  },
+  "Blood Price": {
+   "change": "reworked",
+   "line": 393
+  },
+  "Bloodbarrier": {
+   "change": "reworked",
+   "line": 388
+  },
+  "Blue Flame Bracers": {
+   "change": "reworked",
+   "line": 398
+  },
+  "Blue Tongue": {
+   "change": "new",
+   "line": 226
+  },
+  "Briskwrap": {
+   "change": "reworked",
+   "line": 407
+  },
+  "Bristleboar": {
+   "change": "rebalanced",
+   "line": 671
+  },
+  "Byrnabas": {
+   "change": "reworked",
+   "line": 412
+  },
+  "Cadiro's Gambit": {
+   "change": "rebalanced",
+   "line": 678
+  },
+  "Candlemaker": {
+   "change": "reworked",
+   "line": 419
+  },
+  "Carnage Heart": {
+   "change": "rebalanced",
+   "line": 683
+  },
+  "Corona of the Red Sun": {
+   "change": "rebalanced",
+   "line": 688
+  },
+  "Coward's Legacy": {
+   "change": "rebalanced",
+   "line": 693
+  },
+  "Deathblow": {
+   "change": "reworked",
+   "line": 424
+  },
+  "Decree of Loyalty": {
+   "change": "rebalanced",
+   "line": 696
+  },
+  "Doedre's Tenure": {
+   "change": "rebalanced",
+   "line": 699
+  },
+  "Doryani's Prototype": {
+   "change": "rebalanced",
+   "line": 702
+  },
+  "Dustbloom": {
+   "change": "reworked",
+   "line": 427
+  },
+  "Edyrn's Tusks": {
+   "change": "rebalanced",
+   "line": 707
+  },
+  "Elysium": {
+   "change": "new",
+   "line": 248
+  },
+  "Empire's Grasp": {
+   "change": "rebalanced",
+   "line": 716
+  },
+  "Enfolding Dawn": {
+   "change": "rebalanced",
+   "line": 721
+  },
+  "Ezomyte Peak": {
+   "change": "rebalanced",
+   "line": 724
+  },
+  "Forgotten Warden": {
+   "change": "reworked",
+   "line": 443
+  },
+  "Foxshade": {
+   "change": "rebalanced",
+   "line": 727
+  },
+  "Fury of the King": {
+   "change": "rebalanced",
+   "line": 730
+  },
+  "Gloomform": {
+   "change": "reworked",
+   "line": 448
+  },
+  "Glowswarm": {
+   "change": "rebalanced",
+   "line": 733
+  },
+  "Guiding Palm of the Eye": {
+   "change": "rebalanced",
+   "line": 736
+  },
+  "Guiding Palm of the Heart": {
+   "change": "rebalanced",
+   "line": 739
+  },
+  "Guiding Palm of the Mind": {
+   "change": "rebalanced",
+   "line": 742
+  },
+  "Hand of Weeping Black": {
+   "change": "new",
+   "line": 264
+  },
+  "Headhunter": {
+   "change": "rebalanced",
+   "line": 745
+  },
+  "Hinekora's Sight": {
+   "change": "reworked",
+   "line": 457
+  },
+  "Icefang's Orbit": {
+   "change": "rebalanced",
+   "line": 755
+  },
+  "Icetomb": {
+   "change": "reworked",
+   "line": 462
+  },
+  "Idle Hands": {
+   "change": "reworked",
+   "line": 471
+  },
+  "Igniferis": {
+   "change": "reworked",
+   "line": 476
+  },
+  "Immaculate Adherence": {
+   "change": "rebalanced",
+   "line": 758
+  },
+  "Infernoclasp": {
+   "change": "reworked",
+   "line": 481
+  },
+  "Irongrasp": {
+   "change": "rebalanced",
+   "line": 750
+  },
+  "Kaom's Roots": {
+   "change": "new",
+   "line": 272
+  },
+  "Keelhaul": {
+   "change": "reworked",
+   "line": 490
+  },
+  "Keeper of the Arc": {
+   "change": "rebalanced",
+   "line": 761
+  },
+  "Killjoy": {
+   "change": "rebalanced",
+   "line": 766
+  },
+  "Kingsguard": {
+   "change": "reworked",
+   "line": 495
+  },
+  "Legionstride": {
+   "change": "rebalanced",
+   "line": 771
+  },
+  "Lifesprig": {
+   "change": "reworked",
+   "line": 500
+  },
+  "Ligurium Talisman": {
+   "change": "reworked",
+   "line": 507
+  },
+  "Liminal Coil": {
+   "change": "rebalanced",
+   "line": 780
+  },
+  "Meginord's Girdle": {
+   "change": "rebalanced",
+   "line": 783
+  },
+  "Melting Maelstrom": {
+   "change": "rebalanced",
+   "line": 790
+  },
+  "Midnight Braid": {
+   "change": "rebalanced",
+   "line": 793
+  },
+  "Myris Uxor": {
+   "change": "rebalanced",
+   "line": 798
+  },
+  "Nebuloch": {
+   "change": "reworked",
+   "line": 510
+  },
+  "Nightfall": {
+   "change": "rebalanced",
+   "line": 803
+  },
+  "Nightscale": {
+   "change": "reworked",
+   "line": 515
+  },
+  "Obern's Bastion": {
+   "change": "reworked",
+   "line": 533
+  },
+  "Olroth's Resolve": {
+   "change": "rebalanced",
+   "line": 808
+  },
+  "Oro's Sacrifice": {
+   "change": "new",
+   "line": 282
+  },
+  "Palm of the Dreamer": {
+   "change": "rebalanced",
+   "line": 813
+  },
+  "Pandemonius": {
+   "change": "reworked",
+   "line": 536
+  },
+  "Powertread": {
+   "change": "reworked",
+   "line": 543
+  },
+  "Pragmatism": {
+   "change": "reworked",
+   "line": 522
+  },
+  "Quatl's Molt": {
+   "change": "reworked",
+   "line": 552
+  },
+  "Radiant Grief": {
+   "change": "reworked",
+   "line": 557
+  },
+  "Rathpith Globe": {
+   "change": "rebalanced",
+   "line": 834
+  },
+  "Redbeak": {
+   "change": "new",
+   "line": 288
+  },
+  "Redemption": {
+   "change": "rebalanced",
+   "line": 816
+  },
+  "Redflare Conduit": {
+   "change": "rebalanced",
+   "line": 819
+  },
+  "Revered Resin": {
+   "change": "rebalanced",
+   "line": 824
+  },
+  "Reverie": {
+   "change": "rebalanced",
+   "line": 843
+  },
+  "Riptide": {
+   "change": "new",
+   "line": 294
+  },
+  "Rondel of Fragility": {
+   "change": "reworked",
+   "line": 568
+  },
+  "Runeseeker's Call": {
+   "change": "rebalanced",
+   "line": 848
+  },
+  "Ryslatha's Coil": {
+   "change": "rebalanced",
+   "line": 853
+  },
+  "Sacred Flame": {
+   "change": "rebalanced",
+   "line": 856
+  },
+  "Seed of Cataclysm": {
+   "change": "rebalanced",
+   "line": 859
+  },
+  "Serpent's Egg": {
+   "change": "reworked",
+   "line": 575
+  },
+  "Stone of Lazhwar": {
+   "change": "reworked",
+   "line": 583
+  },
+  "Surefooted Sigil": {
+   "change": "reworked",
+   "line": 578
+  },
+  "Tangletongue": {
+   "change": "rebalanced",
+   "line": 862
+  },
+  "The Adorned": {
+   "change": "rebalanced",
+   "line": 865
+  },
+  "The Auspex": {
+   "change": "rebalanced",
+   "line": 872
+  },
+  "The Belly of the Beast": {
+   "change": "rebalanced",
+   "line": 875
+  },
+  "The Brass Dome": {
+   "change": "rebalanced",
+   "line": 878
+  },
+  "The Dancing Mirage": {
+   "change": "reworked",
+   "line": 597
+  },
+  "The Everlasting Gaze": {
+   "change": "reworked",
+   "line": 436
+  },
+  "The Infinite Pursuit": {
+   "change": "reworked",
+   "line": 600
+  },
+  "The Knight-errant": {
+   "change": "rebalanced",
+   "line": 827
+  },
+  "The Last Lament": {
+   "change": "rebalanced",
+   "line": 774
+  },
+  "The Leviathan": {
+   "change": "new",
+   "line": 324
+  },
+  "The Ordained": {
+   "change": "rebalanced",
+   "line": 881
+  },
+  "The Sentry": {
+   "change": "rebalanced",
+   "line": 888
+  },
+  "The Taming": {
+   "change": "rebalanced",
+   "line": 893
+  },
+  "The Unborn Lich": {
+   "change": "rebalanced",
+   "line": 898
+  },
+  "The Wanderer": {
+   "change": "new",
+   "line": 332
+  },
+  "The Watcher in the Dark": {
+   "change": "new",
+   "line": 334
+  },
+  "Thunderstep": {
+   "change": "reworked",
+   "line": 607
+  },
+  "Tidebreaker": {
+   "change": "reworked",
+   "line": 614
+  },
+  "Titanrot Cataphract": {
+   "change": "reworked",
+   "line": 619
+  },
+  "Trampletoe": {
+   "change": "reworked",
+   "line": 590
+  },
+  "Treefingers": {
+   "change": "rebalanced",
+   "line": 905
+  },
+  "Twisted Empyrean": {
+   "change": "rebalanced",
+   "line": 908
+  },
+  "Umbilicus Immortalis": {
+   "change": "reworked",
+   "line": 622
+  },
+  "Venopuncture": {
+   "change": "rebalanced",
+   "line": 911
+  },
+  "Windripper": {
+   "change": "new",
+   "line": 338
+  },
+  "Windscream": {
+   "change": "reworked",
+   "line": 633
+  },
+  "Winter's Bite": {
+   "change": "new",
+   "line": 340
+  },
+  "Xoph's Blood": {
+   "change": "reworked",
+   "line": 638
+  },
+  "Zerphi's Serape": {
+   "change": "reworked",
+   "line": 641
+  }
+ }
+}

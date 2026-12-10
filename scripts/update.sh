@@ -7,6 +7,7 @@ LEAGUE="${1:-Standard}"
 python3 -I scripts/fetch.py | tail -3
 LABEL=$(python3 -I -c "import json,glob,os;f=max(glob.glob('sources/manifest-*.json'),key=os.path.getmtime);print(json.load(open(f))['label'])")
 echo "$LABEL" > VERSION
+python3 -I scripts/pob_generated.py "$LABEL" || echo "WARN: PoB not set up; 8 generated uniques missing (bash pob/setup.sh)"
 python3 -I scripts/prices.py "$LEAGUE"
 python3 -I scripts/build.py "$LABEL"
 python3 -I scripts/coe_weights.py

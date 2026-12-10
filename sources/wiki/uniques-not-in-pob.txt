@@ -1,0 +1,47 @@
+# Uniques on poe2wiki (Cargo table "items", rarity unique, fetched 2026-12-10) that are NOT in the Path of Building
+# data (0.5.5). Mods are not stored for these; see the wiki page. License: CC BY-NC-SA 3.0, https://www.poe2wiki.net
+# Columns: name|item_class|base|drop_enabled|drop_restricted|note
+# note: 1.0-new = listed as new in sources/patch-notes/1.0.0.md (the wiki already has it); 1.0-rename = new name in 1.0;
+#       non-gear = tablet/relic, not equipment; pob-missing = in the game before 1.0 but absent from PoB and RePoE
+Abyssus|Helmet|Goliath Greathelm|1|1|1.0-new
+Agnar|Two Hand Sword|Vampiric Longsword|1|1|1.0-new
+Ako's Answer|Quarterstaff|Barrier Quarterstaff|1|1|1.0-new
+Benevolence|One Hand Sword|Commander Sword|1|1|1.0-new
+Bluetongue|One Hand Sword|Shortsword|1|1|1.0-new
+Elysium|One Hand Sword|Sickle Sword|1|1|1.0-new
+Hand of Weeping Black|Sceptre|Rattling Sceptre|1|1|1.0-new
+Kaom's Roots|Boots|Monument Greaves|1|1|1.0-new
+Oro's Sacrifice|Two Hand Sword|Twilight Longsword|0|1|1.0-new
+Redbeak|One Hand Sword|Shortsword|1|1|1.0-new
+Riptide|Spear|Seaglass Spear|1|1|1.0-new
+The Leviathan|Body Armour|Chieftain Cuirass|1|1|1.0-new
+The Wanderer|Body Armour|Leather Vest|1|1|1.0-new
+The Watcher in the Dark|Staff|Rotwood Oar|1|1|1.0-new
+Windripper|Bow|Greatbow|1|1|1.0-new
+Winter's Bite|Dagger|Glass Shank|1|1|1.0-new
+Molten Tenet|Belt|Plate Belt|0|1|1.0-rename of Infernoclasp
+Pledge of Absolution|Gloves|Burnished Gauntlets|1|0|1.0-rename of Aerisvane's Wings
+The Biting Gale|Body Armour|Full Plate|1|0|1.0-rename of Kingsguard
+The Dancing Dervish|One Hand Sword|Scimitar|1|1|1.0-rename of The Dancing Mirage (wiki; not stated in the notes)
+Demigod's Virtue|Helmet|Golden Visage|1|1|pob-missing
+Ralakesh's Impatience|Boots|Pelt Leggings|0|1|pob-missing
+Solar Lance|Spear|Forked Spear|0|1|pob-missing
+The Master's Reach|Gloves|Tethering Bands|1|1|pob-missing
+The Wayfarer|Body Armour|Leather Vest|1|0|pob-missing
+Vow of Noama|Body Armour|Wayfarer Jacket|1|0|pob-missing (notes: "renamed to Vow of Noama")
+Clear Skies|Tablet|Delirium Tablet|1|0|non-gear
+Cruel Hegemony|Tablet|Overseer Tablet|1|0|non-gear
+Forgotten By Time|Tablet|Expedition Tablet|0|1|non-gear
+Freedom of Faith|Tablet|Ritual Tablet|1|0|non-gear
+Mastered Domain|Tablet|Irradiated Tablet|1|0|non-gear
+Season of the Hunt|Tablet|Overseer Tablet|1|0|non-gear
+The Grand Project|Tablet|Irradiated Tablet|1|0|non-gear
+Unforeseen Consequences|Tablet|Abyss Tablet|1|0|non-gear
+Visions of Paradise|Tablet|Irradiated Tablet|1|0|non-gear
+Wraeclast Besieged|Tablet|Breach Tablet|1|0|non-gear
+The Burden of Leadership|Relic|Tapestry Relic|1|1|non-gear
+The Changing Seasons|Relic|Seal Relic|1|1|non-gear
+The Desperate Alliance|Relic|Vase Relic|1|1|non-gear
+The Last Flame|Relic|Incense Relic|1|1|non-gear
+The Peacemaker's Draught|Relic|Amphora Relic|1|1|non-gear
+The Remembered Tales|Relic|Coffer Relic|0|1|non-gear

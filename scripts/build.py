@@ -23,8 +23,26 @@ def load(rel):
 
 
 # ---------------------------------------------------------------- tree
+def pob_class_variants():
+    """Class-specific node variants from PoB's tree (node is replaced for that class/ascendancy)."""
+    path = RAW / "pob-src" / "tree.json"
+    if not path.exists():
+        return {}
+    t = json.loads(path.read_text(encoding="utf-8"))
+    out = {}
+    for nid, n in t["nodes"].items():
+        opts = n.get("options") if isinstance(n, dict) else None
+        if isinstance(opts, dict):
+            v = {cl: {"name": clean(o.get("name", "")), "stats": [clean(x) for x in o.get("stats", [])]}
+                 for cl, o in opts.items() if "stats" in o}
+            if v:
+                out[str(nid)] = v
+    return out
+
+
 def build_tree():
     g = load("ggg/data.json")
+    variants = pob_class_variants()
     classes = g["classes"]
     nodes = g["nodes"]
     asc_names = {}
@@ -79,6 +97,11 @@ def build_tree():
         if n.get("grantedSkill"):
             gs = n["grantedSkill"]
             rec["grants_skill"] = clean(gs.get("typeLine") or gs.get("baseType") or gs.get("name") or "")
+        if nid in variants:
+            # e.g. Witch sees "Power of the Dead" here instead of "Elemental Force" (source: PoB tree.json)
+            rec["class_variants"] = variants[nid]
+            for v in variants[nid].values():
+                v["tags"] = derive_tags(" ".join(v["stats"]))
         rec["xy"] = [round(n.get("x", 0)), round(n.get("y", 0))]
         out.append(rec)
     out.sort(key=lambda r: int(r["id"]))
@@ -400,6 +423,8 @@ def parse_pob_unique(txt, slot):
 
 def build_uniques():
     out = []
+    base_class = {b["name"]: b["item_class"] for b in load("repoe/base_items.json").values()
+                  if b.get("release_state") != "unreleased"}
     udir = RAW / "pob" / "Uniques"
     for f in sorted(udir.glob("*.json")):
         for txt in json.loads(f.read_text(encoding="utf-8")):
@@ -407,10 +432,15 @@ def build_uniques():
                 out.append(parse_pob_unique(txt, f.stem))
             except Exception as e:  # noqa: BLE001
                 print("unique parse fail", f.stem, e)
-    for f in sorted((udir / "Special").glob("*.json")):
+    # pob-generated/: uniques PoB builds at runtime (scripts/pob_generated.py), e.g. Megalomaniac
+    for f in sorted((udir / "Special").glob("*.json")) + sorted((RAW / "pob-generated").glob("*.json")):
         for txt in json.loads(f.read_text(encoding="utf-8")) or []:
             try:
-                u = parse_pob_unique(txt, "special:" + f.stem); out.append(u)
+                u = parse_pob_unique(txt, "special:" + f.stem)
+                cls = base_class.get(u.get("base"))
+                if cls:  # slot from the base item, as for the regular files
+                    u["slot"] = {"Body Armour": "body"}.get(cls, cls.lower())
+                out.append(u)
             except Exception:  # noqa: BLE001
                 pass
     known = {u["name"] for u in load("repoe/uniques.json").values()}
@@ -436,6 +466,67 @@ def build_uniques():
             a["source"] = "poe2wiki cargo items table"
             u["acquisition"] = a
     out.sort(key=lambda r: r["name"])
+    # Uniques the wiki has but PoB does not (1.0 additions, renames, tablets, relics): name-only stubs.
+    stub_file = ROOT / "sources" / "wiki" / "uniques-not-in-pob.txt"
+    have = {u["name"] for u in out}
+    if stub_file.exists():
+        for line in stub_file.read_text(encoding="utf-8").splitlines():
+            if line.startswith("#") or "|" not in line:
+                continue
+            name, icls, base, enabled, restricted, note = (line.split("|", 5) + [""])[:6]
+            if name in have:
+                continue
+            out.append({"name": name, "base": base, "slot": {"Body Armour": "body"}.get(icls, icls.lower()),
+                        "variants": [], "implicits": [], "explicits": [], "tags": [], "mods_known": False,
+                        "stub_note": note, "in_game_data": False,
+                        "acquisition": {"drop_enabled": enabled == "1", "drop_restricted": restricted == "1",
+                                        "how": acq.get(name, {}).get("how") or "See the poe2wiki page.",
+                                        "source": "poe2wiki cargo items table (2026-12-10)"}})
+    out.sort(key=lambda u: u["name"])
+    # Patch notes newer than the data: mark uniques that are new, reworked or rebalanced there.
+    changes = {}
+    for pn in sorted((ROOT / "sources" / "patch-notes").glob("*.md")):
+        lines = pn.read_text(encoding="utf-8").splitlines()
+        for i, line in enumerate(lines, 1):
+            m = re.match(r"- (New|Reworked|Rebalanced) Unique item: (.+?)(?:\.\s*\(previously (.+?)\))?\.?\s*$", line)
+            if m:
+                c = {"change": m.group(1).lower(), "line": i}
+                if m.group(3):
+                    c["previously"] = m.group(3).strip()
+                cur = changes.setdefault(pn.stem, {}).setdefault(m.group(2).strip(), c)
+                cur.update({k: v for k, v in c.items() if k == "previously"})
+    renames = {}
+    for pn in sorted((ROOT / "sources" / "patch-notes").glob("*.md")):
+        last = None
+        for line in pn.read_text(encoding="utf-8").splitlines():
+            m = re.match(r"- (?:New|Reworked|Rebalanced) Unique item: (.+?)\.?\s*$", line)
+            if m:
+                last = m.group(1); continue
+            m = re.match(r"- (?:(.+?): )?Has been renamed to (.+?)[,.]", line)
+            if m and (m.group(1) or last) and (m.group(1) or last) != m.group(2):
+                renames[(m.group(1) or last).strip()] = {"patch": pn.stem, "new_name": m.group(2).strip()}
+            elif line.strip():
+                last = last if line.startswith("- ") else None
+
+    def norm(n):  # patch notes spell some names differently ("Blue Flame Bracers", "Icefang's Orbit")
+        n = n.lower().replace("'s ", " ").replace("'", "").replace(" ", "")
+        return n[3:] if n.startswith("the") else n
+    by_norm = {norm(u["name"]): u for u in out}
+    names = set()
+    for patch, ch in changes.items():
+        for n, c in ch.items():
+            u = by_norm.get(norm(n))
+            if u:
+                names.add(n)
+                u.setdefault("patch_changes", {})[patch] = {**c, **({"patch_name": n} if n != u["name"] else {})}
+        write_json(ROOT / "indexes" / f"uniques-changes-{patch}.json", {
+            "source": f"sources/patch-notes/{patch}.md (line = where the change is described)",
+            "new_not_in_data": {n: c for n, c in sorted(ch.items()) if n not in names},
+            "in_data_but_changed": {n: c for n, c in sorted(ch.items()) if n in names},
+        })
+    for u in out:
+        if u["name"] in renames:
+            u["renamed"] = renames[u["name"]]
     write_jsonl(DATA / "uniques" / "uniques.jsonl", out)
     return out
 

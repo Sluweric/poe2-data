@@ -1,7 +1,7 @@
 ---
 verified_patch: 0.5.5 data + 1.0.0 notes (values in tables are 1.0)
-confidence: medium; verify edge cases in Path of Building PoE2 before relying on exact numbers
-sources: raw pob-src/Modules/Calc*.lua, data/keywords.jsonl, sources/patch-notes/1.0.0.md
+confidence: high for formulas (game glossary + PoB code, 0.5); 1.0 changes from the notes; open items listed
+sources: PoB-PoE2 dev 8909711 (CalcOffence, CalcDefence, Data.lua, QuestRewards.lua), data/keywords.jsonl, sources/patch-notes/1.0.0.md
 ---
 # Core mechanics cheat sheet
 
@@ -11,16 +11,68 @@ explaining any keyword. Path of Building's calculation code is saved under `raw/
 
 ## Damage order of operations (hits)
 
-1. Base damage: weapon (attacks) or gem level (spells), plus flat added damage.
-2. Conversion and "gain X% of damage as extra Y" (extra damage is based on the pre-conversion amount).
-3. Increased/reduced: all applicable percentages are **added** together into one multiplier.
-4. More/less: each is its **own** multiplier.
-5. Critical hits multiply by the critical damage bonus.
-6. Enemy mitigation: armour (physical), resistances and penetration/exposure (elemental, chaos).
+1. **Base damage**: weapon (attacks) or gem level (spells), plus flat added damage.
+2. **Conversion, then gain**, in two steps: first conversion built into the skill, then conversion from all other
+   sources. Order of types: Physical, Lightning, Cold, Fire, Chaos. "Gain X% of damage as extra Y" happens in the
+   same steps and is based on the source type's damage at that point (after anything converted into or away from
+   it) [glossary `Conversion`, `Gain`; PoB `CalcOffence.lua` calcGainedDamage].
+3. **Converted or gained damage scales only with modifiers to its final type** (plus generic ones such as
+   "increased Damage" or "Spell Damage"). Fire converted to Lightning uses Lightning mods, causes Shock, and no longer
+   uses Fire mods or causes Ignite. This is different from PoE1. Damage over time cannot be converted or gained.
+4. **Increased/reduced**: all applicable percentages are added into one multiplier. **More/less**: each is its own
+   multiplier.
+5. **Critical hit**: default +100% Critical Damage Bonus (2x damage). Increased crit chance multiplies the base crit
+   chance of the weapon or skill (100% increased on 7% gives 14%) [glossary `Critical`].
+6. **Enemy mitigation**: armour (physical), then resistance minus penetration. Penetration only lowers resistance to
+   0% at most and only for hits, never ailments [glossary `Penetration`]. Exposure lowers the resistance itself and
+   can make it negative; magic/rare/unique enemies take 15/30/50% less Exposure effect [glossary `Exposure`].
 
 A mod applies only if the damage or skill has the right type: "spell damage" needs a spell, "projectile damage"
-needs projectile damage, element mods need that element. How converted damage is scaled differs from PoE1;
-do not assume the PoE1 "counts as both types" rule. Check `CalcOffence.lua` or test in Path of Building.
+needs projectile damage, element mods need that element (after conversion).
+
+## Formulas (from Path of Building's code and the game glossary, 0.5 values)
+
+| Mechanic | Formula or value | Source |
+| --- | --- | --- |
+| Armour | damage reduction % = armour / (armour + 10 x raw hit damage); max 90% for players (75% for monsters). Better against small hits | PoB `CalcDefence.lua` armourReductionF, `Data.lua` ArmourRatio |
+| Evasion (you being hit) | monster hit chance = 1 - 0.95 x evasion / (evasion + 4 x accuracy); evade chance capped at 95% | PoB monsterHitChance |
+| Your accuracy | hit chance = 1.25 x accuracy / (accuracy + 0.3 x enemy evasion), 5% minimum; attacks lose accuracy with distance (from 20 to 90 units, up to 90% penalty) | PoB hitChance, AccuracyFalloff* |
+| Deflect | chance = 100 - (accuracy / (accuracy + 0.12 x deflection rating) x 150 - 50), max 95%; a deflected hit deals 40% less damage | PoB deflectChance; glossary `Deflect` |
+| Energy Shield | recharges 12.5% of max per second after 4 s without losing ES; chaos damage removes twice as much; bleed and poison bypass it | PoB constants; glossary `EnergyShield` |
+| Block | stops all damage of the hit (you are still stunned by it); default maximum block 50% (character constant, verify), 90% hard cap in PoB | glossary `Block`; PoB BlockChanceCap |
+| Resistances | 75% default max, can never go above 90% | glossary `MaximumResistances` |
+| Ignite | 20% of the hit's final fire damage per second, 4 s (5 s in 1.0); chance comes from Flammability | glossary `Ignite`; notes |
+| Poison | 20% of pre-mitigation physical + chaos hit damage per second, 2 s (4 s in 1.0); needs a poison chance source | glossary `Poison`; notes |
+| Bleeding | 15% per second in 0.5 (30% in 1.0), 5 s (8 s on monsters in 1.0); +100% while target moves or Aggravated | glossary `Bleeding`; notes |
+| Shock | target takes 20% increased damage; 1% chance per 4% of the target's ailment threshold dealt | glossary `Shock` |
+| Chill | 30% minimum (smaller chills are ignored), 50% default max; 8 s on non-players | glossary `Chill` |
+| Recently | the past 4 seconds | glossary `Recently` |
+| Leech | recovers over 1 s; only one instance per resource at a time | glossary `Leech` |
+
+## Gem rules (glossary `SupportGem`, `SupportGemCategory`, `KalguuranSupportGemLimit`)
+
+- A support only affects the skill gem it is socketed in.
+- **You cannot use the same Lineage support on more than one skill.** Ordinary supports can be used on several
+  skills; supports that give global benefits to persistent (reservation) skills are also limited to one.
+- Two supports of the same category cannot be in the same skill.
+- Each support adds about 5 to the attribute requirement (cumulative).
+- Kalguuran supports: 1 at level 1, up to 6 at level 80.
+
+## Passive points
+
+0.5: 99 from levels plus 24 from quests (12 rewards of 2, Acts 1-4 plus Interludes) = 123, plus 24 weapon-set
+points equal to the quest points, and 8 ascendancy points [PoB `Data/QuestRewards.lua`, `Modules/Build.lua`].
+1.0 removes the Interludes and adds Acts 5 and 6; the new quest point total is not stated. Verify in game.
+
+## What is still uncertain (tracked in `docs/known-gaps.md`, "Verify after the 1.0 release")
+
+- **1.0 formula changes**: the notes do not mention changes to the armour, evasion or deflect formulas, so the 0.5
+  formulas above are assumed to still hold. Confirm with PoB after it updates to 1.0.
+- **Enemy defences (decided)**: use PoB's generic pinnacle boss (level 82, 50% elemental, 0% chaos resistance;
+  standard boss 30%) as the neutral target. Real bosses vary; no per-boss data is planned.
+- **Stun and ailment thresholds** for players: the glossary describes buildup but not exact formulas; use PoB.
+- **Glossary is 0.5 text**: some 1.0 values differ (Exposure is -30% in 1.0, Critical Weakness reworked). The 1.0
+  table below wins.
 
 ## Ailments and debuffs (1.0 values)
 
