@@ -26,7 +26,9 @@ data** wherever they disagree. Each doc's "1.0" section lists the known differen
 | Uniques and how to get them | `docs/uniques/README.md` | `data/uniques/uniques.jsonl` |
 | Prices, worth-it checks | `docs/trading/README.md` | `data/market/` |
 | Base items | | `data/items/bases.jsonl` |
+| Currency farming (current best) | `docs/farming/README.md` | `data/market/` |
 | Update after a patch | `docs/update-workflow.md` | `scripts/update.sh` |
+| Daily update routine | `docs/daily-update.md` | |
 | What is missing or uncertain | `docs/known-gaps.md` | |
 
 ## Tools (run from the repo root, Python 3, no dependencies)
