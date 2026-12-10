@@ -5,7 +5,8 @@ sources: docs/update-workflow.md, scheduled task "PoE2 daily data update"
 ---
 # Daily update routine
 
-A scheduled task runs this every morning (07:40 Europe/Amsterdam) in a fresh cloud session. It keeps the repo
+A scheduled task runs this every morning (07:40 Europe/Amsterdam) in a fresh cloud session. During launch week
+(2026-12-10 to 2026-12-18) a second task also runs it at 01:40, 13:40 and 19:40, so it runs every 6 hours. It keeps the repo
 in step with patches and hotfixes, refreshes prices, and tracks the current best currency farms. Follow
 `CLAUDE.md` rules throughout: cite sources, mark estimates, never hand-edit `data/` or `indexes/`.
 
