@@ -30,12 +30,23 @@ character. Saved builds live in `my-builds/` and `scripts/my_builds.py` recalcul
 
 1. After a session where gear or tree changed: export from PoB and save it (`my_builds.py add`), or tell Claude
    your poe.ninja link.
+   Before saving, set the real main skill and combat config, or every number is off: the export's main skill is
+   whatever was selected in game (monkmonstar exported Rend, not Whirling Assault), and PoB's default config
+   leaves charges and conditions off. Save the code that `pob.py --main "<Skill>" --config ... stats` uses
+   (`docs/pob.md`); `my-builds/monkmonstar.pob` is saved this way.
 2. `python3 -I scripts/my_builds.py check` shows DPS, life, ES, EHP and resistances, and what changed since the
    last check. The daily routine runs it after every patch, hotfix or PoB update, so a nerf to your build shows
    up in the update PR with numbers.
 3. `python3 -I scripts/my_builds.py next <name>` ranks the next passive points by damage per point.
-4. For gear: price candidates with `docs/trading/README.md`, then test the item in PoB (paste it in the Items
-   tab) before buying.
+4. For gear: price candidates with `docs/trading/README.md` (`scripts/trade.js`), then test them with
+   `scripts/pob.py swap` before buying. For tree changes: `pob.py respec` and `scripts/treemap.py`
+   (`docs/pob.md`, "Reviewing a real character"). Weapon set 2 passives read 0 in PoB; ask what they are for.
+
+## Characters
+
+| Name | League | Build | Notes |
+| --- | --- | --- | --- |
+| monkmonstar | Standard | Monk, Martial Artist, Whirling Assault in Hollow Form, quarterstaff | Weapon set 2 holds Rend; its passives stretch Rend's buff (Eric, 2026-12-10). Reviewed 2026-12-10 |
 
 PoB is a community model and is still on the 0.5 tree until it ships 1.0 (`scripts/pob_check.py`); trust the
 game when they disagree.

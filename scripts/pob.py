@@ -14,9 +14,24 @@
         into a PoB build (XML, or a share code with --code), using PoB's own importer.
   python3 -I scripts/pob.py make <Class> "<Skill>" <level> <nodeId,...> > build.xml
         Make a bare test build (no gear) with those nodes and the paths to them allocated.
+  python3 -I scripts/pob.py value <pob code | file.xml> [--top 25]
+        What each part of a build is worth: every allocated passive (DPS/EHP lost without it, main tree or weapon
+        set, leaf or path node), every equipped item, Spirit reserved per skill, points spent, requirement checks.
+  python3 -I scripts/pob.py swap <pob code | file.xml> <items.txt>
+        DPS/EHP/resistances/attributes with each candidate item in its slot (format: pob/build_value.lua).
+  python3 -I scripts/pob.py respec <pob code | file.xml> [--refund id,id] [--points N] [--ehp-weight W]
+                                   [--mode main|ws1|ws2] [--out new.xml]
+        Refund nodes, spend N points greedily (score = %DPS + W x %EHP per point), save the new build, reload it to
+        verify, and print its PoB code. Without --points: the points refunded.
+
+Options for every command that takes a build (stats, nodes, value, swap, respec):
+  --main "<Skill>"         make that skill the main skill (a gem socketed in a meta gem such as Hollow Form works)
+  --config name=value,...  set Configuration inputs, e.g. usePowerCharges=true,conditionCritRecently=true
+                           (names: Modules/ConfigOptions.lua in PoB; docs/pob.md lists common ones)
 """
-import argparse, base64, json, os, subprocess, sys, tempfile, zlib
+import argparse, base64, json, os, re, subprocess, sys, tempfile, zlib
 from pathlib import Path
+from xml.sax.saxutils import quoteattr
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -36,7 +51,10 @@ def run(script, *args, raw=False):
 
 def to_xml(code_or_path):
     if len(code_or_path) < 300 and Path(code_or_path).exists():
-        return Path(code_or_path)
+        text = Path(code_or_path).read_text(encoding="utf-8", errors="replace").lstrip()
+        if text.startswith("<"):
+            return Path(code_or_path)
+        code_or_path = text  # a file holding a PoB code, e.g. my-builds/<name>.pob
     if code_or_path.startswith("http"):
         sys.exit("Paste the PoB code itself (Export > copy), not a link.")
     data = code_or_path.strip().replace("-", "+").replace("_", "/")
@@ -46,9 +64,189 @@ def to_xml(code_or_path):
     return Path(f.name)
 
 
+def to_code(xml_text):
+    return base64.urlsafe_b64encode(zlib.compress(xml_text.encode("utf-8"), 9)).decode()
+
+
+def _tmp(text):
+    f = tempfile.NamedTemporaryFile("w", suffix=".xml", delete=False, encoding="utf-8")
+    f.write(text); f.close()
+    return Path(f.name)
+
+
+def set_main_skill(xml, skill):
+    """Point the build's main socket group (and active skill inside it) at the group that holds `skill`."""
+    sets = re.search(r'<Skills[^>]*activeSkillSet="(\d+)"', xml)
+    set_id = sets.group(1) if sets else None
+    m = re.search(rf'<SkillSet id="{set_id}"[^>]*>(.*?)</SkillSet>', xml, re.S) if set_id else None
+    region_start = m.start(1) if m else xml.index("<Skills")
+    region = m.group(1) if m else xml[region_start:xml.index("</Skills>")]
+    groups = list(re.finditer(r"<Skill [^>]*>.*?</Skill>", region, re.S))
+    for gi, g in enumerate(groups, 1):
+        gems = re.findall(r"<Gem [^>]*>", g.group(0))
+        actives = [x for x in gems if "SupportGem" not in x]
+        for ai, gem in enumerate(actives, 1):
+            name = re.search(r'nameSpec="([^"]*)"', gem)
+            if name and name.group(1).lower() == skill.lower():
+                head = re.match(r"<Skill [^>]*>", g.group(0)).group(0)
+                new_head = re.sub(r'mainActiveSkill="[^"]*"', f'mainActiveSkill="{ai}"', head)
+                new_head = re.sub(r'mainActiveSkillCalcs="[^"]*"', f'mainActiveSkillCalcs="{ai}"', new_head)
+                a = region_start + g.start()
+                xml = xml[:a] + new_head + xml[a + len(head):]
+                xml = re.sub(r'mainSocketGroup="\d+"', f'mainSocketGroup="{gi}"', xml, count=1)
+                return xml
+    sys.exit(f"--main: no gem named {skill!r} in the build's active skill set")
+
+
+def set_config(xml, pairs):
+    """Set Configuration inputs in the active config set (booleans for true/false, numbers, else strings)."""
+    act = re.search(r'<Config[^>]*activeConfigSet="(\d+)"', xml)
+    cid = act.group(1) if act else "1"
+    m = re.search(rf'<ConfigSet id="{cid}"[^>]*>', xml)
+    if not m:
+        sys.exit("--config: the build has no ConfigSet; open and save it in PoB once")
+    for pair in [p for p in pairs.split(",") if p.strip()]:
+        name, _, val = pair.partition("=")
+        name, val = name.strip(), val.strip()
+        if not re.fullmatch(r"[A-Za-z0-9_]+", name):
+            sys.exit(f"--config: bad input name {name!r}")
+        if val.lower() in ("true", "false", ""):
+            el = f'<Input name="{name}" boolean="{(val or "true").lower()}"/>'
+        elif re.fullmatch(r"-?\d+(\.\d+)?", val):
+            el = f'<Input name="{name}" number="{val}"/>'
+        else:
+            el = f'<Input name="{name}" string={quoteattr(val)}/>'
+        xml = re.sub(rf'\s*<Input name="{name}" [^>]*/>', "", xml)
+        m = re.search(rf'<ConfigSet id="{cid}"[^>]*>', xml)
+        xml = xml[:m.end()] + "\n\t\t\t" + el + xml[m.end():]
+    return xml
+
+
+def build_xml(code_or_path, opts):
+    """The build as an XML file, with --main and --config applied."""
+    path = to_xml(code_or_path)
+    if not (opts.get("main") or opts.get("config")):
+        return path
+    xml = path.read_text(encoding="utf-8")
+    if opts.get("main"):
+        xml = set_main_skill(xml, opts["main"])
+    if opts.get("config"):
+        xml = set_config(xml, opts["config"])
+    return _tmp(xml)
+
+
+def pop_build_opts(argv):
+    """Take --main and --config out of argv (they apply to every build command)."""
+    opts, rest, i = {}, [], 0
+    while i < len(argv):
+        if argv[i] in ("--main", "--config") and i + 1 < len(argv):
+            opts[argv[i][2:]] = argv[i + 1]; i += 2
+        else:
+            rest.append(argv[i]); i += 1
+    return opts, rest
+
+
+def pct(new, old):
+    return 100 * (new - old) / old if old else 0.0
+
+
+def value_cmd(argv):
+    ap = argparse.ArgumentParser(); ap.add_argument("build"); ap.add_argument("--top", type=int, default=25)
+    a = ap.parse_args(argv)
+    d = run("build_value.lua", str(build_xml(a.build, OPTS)), "value")[0]
+    b, p = d["base"], d["points"]
+    print(f"DPS {b['dps']:,.0f}  EHP {b['ehp']:,.0f}  life {b['life']}  ES {b['es']}  evasion {b['evasion']}  "
+          f"res {b['fire']}/{b['cold']}/{b['lightning']}/{b['chaos']}")
+    print(f"points: main {p['main']}, weapon set 1 {p['weapon_set_1']}, weapon set 2 {p['weapon_set_2']} "
+          f"(spent {p['spent']} = main + the larger set; max {p['weapon_set_max']} per set). "
+          "PoB calculates with weapon set 1 active: weapon set 2 passives show 0 here.")
+    reserved = sum(x["spirit"] for x in d["spirit"])
+    print(f"Spirit {b['spirit']}, reserved {reserved}: " + ", ".join(f"{x['skill']} {x['spirit']}" for x in d["spirit"]))
+    if b.get("spirit_unreserved") is not None and b["spirit_unreserved"] < 0:
+        print(f"WARNING: Spirit over-reserved by {-b['spirit_unreserved']}; the game cannot run all of these, "
+              "and PoB's numbers include them")
+    for k in ("str", "dex", "int"):
+        if b.get(k) is not None and b.get("req_" + k) is not None:
+            print(f"   {k}: {b[k]} (required {b['req_' + k]})" + ("  BELOW REQUIREMENT" if b[k] < b["req_" + k] else ""))
+    mode = {0: "main", 1: "ws1", 2: "ws2"}
+    rows = sorted(d.get("nodes", []), key=lambda n: pct(n["dps"], b["dps"]) + pct(n["ehp"], b["ehp"]), reverse=True)
+    print(f"\nWeakest {a.top} allocated passives (change if removed; leaf = removable alone):")
+    print("  dps%   ehp%  set   leaf  node (id): stats")
+    for n in rows[:a.top]:
+        st = " | ".join(n.get("stats") or [])
+        print(f"{pct(n['dps'], b['dps']):+6.1f} {pct(n['ehp'], b['ehp']):+6.1f}  {mode.get(n['mode'], n['mode']):<4}  "
+              f"{'yes' if n['depends'] <= 1 else 'no ':<4}  {n['name']} ({n['id']}): {st[:90]}")
+    print("\nItems (change if the slot were empty):")
+    for it in sorted(d.get("items", []), key=lambda x: x["slot"]):
+        print(f"  {it['slot']:<16} dps {pct(it['dps'], b['dps']):+6.1f}%  ehp {pct(it['ehp'], b['ehp']):+6.1f}%  "
+              f"life {it['life'] - b['life']:+5d}  ES {it['es'] - b['es']:+5d}  "
+              f"res {it['fire'] - b['fire']:+d}/{it['cold'] - b['cold']:+d}/{it['lightning'] - b['lightning']:+d}/{it['chaos'] - b['chaos']:+d}  {it['name']}")
+    print("\nZero means PoB sees no change, not that a node is useless: attributes for requirements, speed under meta "
+          "skills, weapon set 2, mana sustain and conditions off in Configuration all read 0. See docs/pob.md.")
+
+
+def swap_cmd(argv):
+    ap = argparse.ArgumentParser(); ap.add_argument("build"); ap.add_argument("items")
+    a = ap.parse_args(argv)
+    d = run("build_value.lua", str(build_xml(a.build, OPTS)), "swap", str(Path(a.items).resolve()))[0]
+    b = d["base"]
+    print(f"now: DPS {b['dps']:,.0f}  EHP {b['ehp']:,.0f}  res {b['fire']}/{b['cold']}/{b['lightning']}/{b['chaos']}  "
+          f"attr {b['str']}/{b['dex']}/{b['int']} (req {b['req_str']}/{b['req_dex']}/{b['req_int']})  Spirit {b['spirit']}")
+    for s in d.get("swaps", []):
+        if "error" in s:
+            print(f"  {s['label']}: PoB could not read the item: {s['error'][:200]}"); continue
+        warn = []
+        for k, cap in (("fire", 75), ("cold", 75), ("lightning", 75)):
+            if s[k] < b[k] and s[k] < cap:
+                warn.append(f"{k} {s[k]}%")
+        for k in ("str", "dex", "int"):
+            if s[k] < s["req_" + k]:
+                warn.append(f"{k} {s[k]} < {s['req_' + k]} required")
+        print(f"  {s['label']}: dps {pct(s['dps'], b['dps']):+.1f}%  ehp {pct(s['ehp'], b['ehp']):+.1f}%  "
+              f"life {s['life'] - b['life']:+d}  ES {s['es'] - b['es']:+d}  Spirit {s['spirit']}"
+              + (f"  CHECK: {', '.join(warn)}" if warn else ""))
+
+
+def respec_cmd(argv):
+    ap = argparse.ArgumentParser(); ap.add_argument("build"); ap.add_argument("--refund", default="")
+    ap.add_argument("--points", type=int); ap.add_argument("--ehp-weight", type=float, default=0.0)
+    ap.add_argument("--mode", choices=["main", "ws1", "ws2"], default="main"); ap.add_argument("--out", default="")
+    a = ap.parse_args(argv)
+    refund = [x for x in a.refund.split(",") if x.strip()]
+    points = a.points if a.points is not None else len(refund)
+    out = Path(a.out).resolve() if a.out else Path(tempfile.NamedTemporaryFile(suffix=".xml", delete=False).name)
+    mode = {"main": "0", "ws1": "1", "ws2": "2"}[a.mode]
+    d = run("respec.lua", str(build_xml(a.build, OPTS)), ",".join(refund), str(points), str(a.ehp_weight), mode, str(out))[0]
+    b = d["before"]
+    if d["not_allocated"]:
+        print("not allocated, ignored:", d["not_allocated"])
+    print("refunded:", ", ".join(f"{r['name']} ({r['id']})" for r in d["refunds"]) or "nothing")
+    if d["orphans"]:
+        print("WARNING: these lose their connection and PoB will drop them:",
+              ", ".join(f"{o['name']} ({o['id']})" for o in d["orphans"]))
+    print(f"after refund: DPS {pct(d['after_refund']['dps'], b['dps']):+.1f}%  EHP {pct(d['after_refund']['ehp'], b['ehp']):+.1f}%")
+    for p in d["picks"]:
+        print(f"  take {p['target']} ({p['id']}): {p['cost']} pt, {p['score_per_point']:.2f}/pt via "
+              + ", ".join(f"{x['name']} ({x['id']})" for x in p["path"]))
+    # verify by loading the saved build, as PoB will when Eric imports the code
+    v = run("build_stats.lua", str(out))[0]["base"]
+    vd = v.get("FullDPS") or v.get("CombinedDPS") or v.get("TotalDPS") or 0
+    print(f"result (reloaded): DPS {vd:,.0f} ({pct(vd, b['dps']):+.1f}%)  EHP {v.get('TotalEHP', 0):,.0f} "
+          f"({pct(v.get('TotalEHP', 0), b['ehp']):+.1f}%)  points {d['points']}")
+    print(f"saved {out}\nPoB code:\n{to_code(out.read_text(encoding='utf-8'))}")
+
+
+OPTS = {}
+
+
 def main():
+    global OPTS
+    OPTS, sys.argv[1:] = pop_build_opts(sys.argv[1:])
     if len(sys.argv) < 2:
         sys.exit(__doc__)
+    if sys.argv[1] in ("value", "swap", "respec"):
+        {"value": value_cmd, "swap": swap_cmd, "respec": respec_cmd}[sys.argv[1]](sys.argv[2:])
+        return
     if sys.argv[1] == "nodes":
         ap = argparse.ArgumentParser(); ap.add_argument("cmd"); ap.add_argument("cls"); ap.add_argument("skill", nargs="?")
         ap.add_argument("--level", default="90"); ap.add_argument("--gem", default="20")
@@ -58,7 +256,7 @@ def main():
         a = ap.parse_args()
         build_mode = a.skill is None
         if build_mode:
-            rows = run("node_power.lua", str(to_xml(a.cls)))
+            rows = run("node_power.lua", str(build_xml(a.cls, OPTS)))
         else:
             rows = run("node_power.lua", a.cls, a.skill, a.level, a.gem, a.asc, a.weapon)
         head, rows = rows[0], rows[1:]
@@ -85,12 +283,12 @@ def main():
               f"{sum(1 for r in rows if r['dps_pct'] < 0)} lower it, "
               f"{sum(1 for r in rows if r['life'] > 0 or r['es'] > 0)} add life or ES")
     elif sys.argv[1] == "stats":
-        xml = to_xml(sys.argv[2])
+        xml = build_xml(sys.argv[2], OPTS)
         print(json.dumps(run("build_stats.lua", str(xml), *sys.argv[3:])[0], indent=1))
     elif sys.argv[1] == "import":
         xml = run("import_character.lua", str(Path(sys.argv[2]).resolve()), raw=True)
         if "--code" in sys.argv:
-            print(base64.urlsafe_b64encode(zlib.compress(xml.encode("utf-8"))).decode())
+            print(to_code(xml))
         else:
             print(xml)
     elif sys.argv[1] == "make":

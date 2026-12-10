@@ -1,6 +1,6 @@
 ---
 verified_patch: 0.5.5 (market snapshot from the last 0.5 league); unique prices and trade-site steps added 2026-12-10
-confidence: point-in-time prices; refresh before any decision. Trade-site steps are untested (see below)
+confidence: point-in-time prices; refresh before any decision. Trade-site API steps tested 2026-12-10 on Standard (built-in browser)
 sources: https://poe.ninja/poe2/economy, https://poe.ninja/docs/api, scripts/prices.py
 ---
 # Trading and "is it worth it"
@@ -35,23 +35,33 @@ per run; poe.ninja refreshes PoE2 prices about hourly, so more frequent runs gai
 ## Rares and anything poe.ninja does not list: the trade site
 
 Rare items, specific unique rolls and anything else player-priced need the official trade site
-(`https://www.pathofexile.com/trade2/search/poe2/<League>`). Cloud sessions cannot reach it (Cloudflare), and
-the bot check blocks the Claude app's built-in browser too until a person passes it.
+(`https://www.pathofexile.com/trade2/search/poe2/<League>`). Cloud sessions cannot reach it (Cloudflare). The
+Claude app's built-in browser can: on 2026-12-10 (Standard) it needed no login and showed no bot check. If a
+check does show up, Eric passes it by hand once; Claude never solves these checks.
 
-**One-time setup (Eric):** open the trade site in the Claude app's browser pane and pass the security check
-there. The pane keeps its own profile, so later sessions should get through without it; if the check shows up
-again, it has to be passed again by hand. Claude never solves these checks.
+poe.ninja does not index Standard, so for a Standard character the trade site is the only price source,
+currency included (`tradeRate` below; a divine was about 100 to 300 exalted on Standard on 2026-12-10).
 
-**On-demand price check (unverified until tested on the 1.0 league):**
+**On-demand price check (tested 2026-12-10):**
 
-1. Build the search in the trade site's own form in the browser pane (base or item class, the mods that matter
-   with minimum values, `Listed: up to 3 days ago`, online sellers only), then read the result page as text.
-2. Take the median of the first 10 to 20 listings, not the cheapest: the cheapest ones are often price-fixing
-   bait or already sold.
-3. Report: the search used, the listing count, the median and range, and the time of the check.
+1. Open the trade site in the browser pane, run the text of `scripts/trade.js` with the pane's JavaScript tool,
+   then call its functions in the same tool:
+   - `await tradeStats(/Spirit$/)`: stat ids for filters (the trade site's own ids, e.g. `explicit.stat_...`).
+   - `await tradeSearch("Standard", query, 10)`: the official search API (POST `/api/trade2/search/...`, then
+     GET `/api/trade2/fetch/...`), returns price, base, item level and all mods as plain text.
+   - `await tradeRate("Standard", "exalted", "divine")`: currency exchange offers.
+   The file's header shows a query example (category, stat filters with minimums, online only, cheapest first).
+2. Filter for what the build must keep, not only for the upgrade: resistances and attributes the slot gives now
+   (`pob.py value` shows what the slot is worth). Otherwise the cheapest hit breaks resistances.
+3. Take the median of the first 10 listings, not the cheapest: the cheapest ones are often price-fixing bait or
+   already sold.
+4. Test the real gain: paste the item text (`mods` from `tradeSearch`, with the base name on the second line)
+   into an items file and run `python3 -I scripts/pob.py swap <build> <items file>` (`docs/pob.md`).
+5. Report: the search used, the listing count, the median and range, the PoB gain, and the time of the check.
 
-Keep it to a few searches per question. The trade site rate-limits per account and IP and can lock searches out
-for minutes after bursts. Never automate this in the scheduled routine.
+Keep it to a few searches per question (the helper waits between search and fetch). The trade site
+rate-limits per account and IP and can lock searches out for minutes after bursts. Never automate this in the
+scheduled routine.
 
 ## Rules of thumb
 
