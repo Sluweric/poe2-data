@@ -24,10 +24,16 @@ data** wherever they disagree. Each doc's "1.0" section lists the known differen
 | Skills, supports, tags | `docs/skills/README.md` | `data/skills/*.jsonl`, `indexes/support-compat.json` |
 | Damage, ailments, defences | `docs/mechanics/README.md` | `data/keywords.jsonl` (game glossary) |
 | Uniques and how to get them | `docs/uniques/README.md` | `data/uniques/uniques.jsonl` |
-| Prices, worth-it checks | `docs/trading/README.md` | `data/market/` |
+| Prices (currency, uniques), rares via the trade site | `docs/trading/README.md` | `data/market/` |
+| Endgame: Atlas, waystones, tablets, pinnacle bosses | `docs/endgame/README.md` | `data/mods/pools/Waystones.json`, `data/mods/pools/Tablet.json` |
+| What strong players run (weekly meta) | `docs/meta/README.md` | |
+| Plan a build step by step | `docs/build-planning.md` (skill: `.claude/skills/plan-build/SKILL.md`) | |
+| Eric's own characters | `docs/my-characters.md` | `my-builds/` |
 | Base items | | `data/items/bases.jsonl` |
+| Currency farming (current best) | `docs/farming/README.md` | `data/market/` |
 | Path of Building checks (exact DPS/defence numbers) | `docs/pob.md` | `bash pob/setup.sh` once per machine |
 | Update after a patch | `docs/update-workflow.md` | `scripts/update.sh` |
+| Daily update routine | `docs/daily-update.md` | |
 | What is missing or uncertain | `docs/known-gaps.md` | |
 | Sources, URLs, access quirks | `docs/references.md` | `sources/manifest-*.json` |
 
@@ -41,6 +47,9 @@ python3 -I scripts/tree.py skill "<Skill>" [<Class> <pts>] # nodes that probably
 python3 -I scripts/pob.py nodes <Class> "<Skill>"          # exact: Path of Building ranks nodes for a skill
 python3 -I scripts/pob.py nodes|stats "<PoB code>"         # best next nodes / stats of a real build
 python3 -I scripts/odds.py "<base>" <ilvl> [--prefix|--suffix] [--min-level N] [--exclude G1,G2]
+python3 -I scripts/prices.py [auto|"<League>"]             # poe.ninja snapshot: exchange items and uniques
+python3 -I scripts/my_builds.py check|next <name>          # Eric's saved builds: recalculate, best next nodes
+python3 -I scripts/check.py [--base origin/main]           # sanity checks; run before every push (CI runs it too)
 grep '"name":"Fireball"' data/skills/actives.jsonl        # JSONL: one entity per line, grep returns the whole record
 python3 -I -c "import json;print(json.load(open('indexes/support-compat.json'))['Fireball'])"
 ```

@@ -28,8 +28,7 @@ echo "Built $POB_HOME/luajit-src/src/luajit"
 
 # lua-utf8 rock (PoB requires it). luarocks builds it against Lua 5.1 headers.
 if ! ls /usr/local/lib/lua/5.1/lua-utf8.so >/dev/null 2>&1; then
-  # A fresh container has empty apt lists, so update before installing.
-  command -v luarocks >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q luarocks liblua5.1-0-dev; }
+  command -v luarocks >/dev/null || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q luarocks liblua5.1-0-dev; }
   sudo luarocks --lua-version 5.1 install luautf8
 fi
 cd "$POB_HOME/pathofbuildingcommunity/pathofbuilding-poe2"
