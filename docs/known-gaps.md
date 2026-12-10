@@ -23,8 +23,10 @@ sources: build review on 2026-12-10
 | Tree class variants | GGG export lacks class-specific node replacements; taken from PoB's tree (72 nodes) | Recheck when PoB ships the 1.0 tree |
 | Path of Building | PoB is on tree 0_5 until it ships 1.0; default config assumes a pinnacle boss | See `docs/pob.md`; trust the game over PoB |
 | Minion and utility gem numbers | 32 active gems (minions, banners, Parry, Time Freeze, ...) have no per-level damage in `gem_levels.jsonl`: minion damage lives in monster data, not in the export | Path of Building (`scripts/pob.py`) |
-| Stat classification | `data/stats.jsonl` `kind`/`scopes` come from stat-id words (`scripts/stattext.py`), so some stats are misfiled; `db.py scales` is a rough list | Confirm with `scripts/pob.py weights` |
-| Unmapped unique lines | About 5% of unique lines match no game text template (PoB wording, split lines); they have no stat ids | `scripts/db.py links` lists coverage; read the line text |
+| Stat classification | 46% of stats are classified by Path of Building's parser; the rest (map, monster, utility stats) from stat-id words, so some are misfiled; `db.py scales` is a rough list | Confirm with `scripts/pob.py weights` |
+| Lines PoB ignores | About 14% of tree node and unique lines are not read by PoB's ModParser (`pob_unread`), so PoB DPS/defence numbers leave them out | `unique_lines.pob_reads = 0`; check those lines by hand |
+| Unmapped unique lines | About 3.5% of unique lines match no game text template (PoB wording, jewel radius variants); they have no stat ids | `scripts/db.py links` lists coverage; read the line text |
+| Passive attribute stat ids | The tree export has text only; "+5 to Strength" maps to `additional_strength` (the id item mods use). Passives may use `base_strength` in game files; both are flat Strength | None needed for planning |
 | Unique bases | 3 uniques name bases not in 0.5 data (Vampiric Longsword, Twilight Longsword, Rotwood Oar) | Rebuild after the 1.0 export |
 | Masteries | Tree export has mastery nodes without stats | Treated as non-allocatable |
 | Atlas passive tree | No machine-readable Atlas tree (not in GGG's export or RePoE); 1.0 rebuilds the core tree | In-game tree; `docs/endgame/README.md` |

@@ -5,7 +5,10 @@ sources: scripts/
 ---
 # Updating after a patch
 
-1. `scripts/update.sh "<League Name>"` downloads all sources, rebuilds `data/` and `indexes/`, refreshes
+1. Run `bash pob/setup.sh` first if Path of Building is not set up on this machine. update.sh uses it for the 8
+   generated uniques and for `scripts/pob_modparse.py`, which records how PoB reads every stat line, so that
+   `data/stats.jsonl` gets PoB's classification. Without PoB, stats fall back to stat-id words.
+   `scripts/update.sh "<League Name>"` downloads all sources, rebuilds `data/` and `indexes/`, refreshes
    Craft of Exile weights and poe.ninja prices, and writes `changelog/<patch>.md` (diff against the last commit).
 2. Save the patch notes: copy the official notes into `sources/patch-notes/<patch>.md` (poe2db mirrors them at
    `https://poe2db.tw/us/Version_<patch>`; the official forum blocks scripts).

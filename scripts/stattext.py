@@ -82,14 +82,32 @@ class Translator:
                         {"ids": t["ids"], "order": order, "handlers": e.get("index_handlers") or [],
                          "fmt": e.get("format") or []})
 
-    def match(self, line):
-        """Return stat ids with values for one displayed line, or None when no template fits."""
+    known = frozenset()  # stat ids that real item mods use; set by build.py
+
+    def pick(self, cands, context):
+        """Several templates can print the same text (base_strength / additional_strength, global / local crit).
+        Prefer ids that item mods really use, then local_ stats on weapons and armour ("local") and
+        non-local ones elsewhere ("global"), then translation-file order (passive descriptions first)."""
+        def score(c):
+            ids = c["ids"]
+            sc = 2 if all(i in self.known for i in ids) else 0
+            is_local = any(i.startswith("local_") for i in ids)
+            if context == "local":
+                sc += 1 if is_local else 0
+            elif context == "global":
+                sc -= 1 if is_local else 0
+            return -sc
+        return sorted(cands, key=score)[0]  # stable: ties keep file order
+
+    def match(self, line, context=None):
+        """Return stat ids with values for one displayed line, or None when no template fits.
+        context: "local" (weapon/armour item), "global" (tree, jewellery, jewels) or None."""
         text = clean(line)
         cands = self.index.get(skeleton(text))
         if not cands:
             return None
         nums = [_num(m.group(0)) for m in _NUM_RX.finditer(text)]
-        c = cands[0]
+        c = self.pick(cands, context) if len(cands) > 1 else cands[0]
         out, seen = [], set()
         for pos, idx in enumerate(c["order"]):
             if idx is None or idx >= len(c["ids"]) or pos >= len(nums):
@@ -182,3 +200,94 @@ def classify(stat_id):
     else:
         kind = "other"
     return {"kind": kind, "damage_types": dts, "scopes": sorted(scopes)}
+
+
+# ---------------------------------------------------------------- classification from Path of Building
+# PoB turns each stat into its own modifiers: a name (FireDamage, CritChance, PhysicalMin), a type (INC, MORE,
+# BASE, LIST, FLAG), ModFlags (Spell, Attack, Projectile, weapon types) and KeywordFlags (Hit, Ailment, Minion),
+# plus condition tags. That is the logic its damage math uses, so it beats reading the stat id's words.
+POB_DTYPE = [("Physical", "physical"), ("Fire", "fire"), ("Cold", "cold"), ("Lightning", "lightning"),
+             ("Chaos", "chaos")]
+POB_SCOPE = {"Attack": "attack", "Spell": "spell", "Hit": "hit", "Dot": "damage_over_time", "Melee": "melee",
+             "Area": "area", "Projectile": "projectile", "Ailment": "ailment", "Thorns": "thorns",
+             "Axe": "axe", "Bow": "bow", "Claw": "claw", "Dagger": "dagger", "Mace": "mace", "Staff": "quarterstaff",
+             "Warstaff": "quarterstaff", "Sword": "sword", "Wand": "wand", "Unarmed": "unarmed", "Crossbow": "crossbow",
+             "Flail": "flail", "Spear": "spear", "Talisman": "talisman", "Aura": "aura", "Curse": "curse",
+             "Warcry": "warcry", "Trap": "trap", "Mine": "mine", "Totem": "totem", "Minion": "minion",
+             "Poison": "poison", "Bleed": "bleed", "Ignite": "ignite", "Arrow": "bow", "Brand": "brand"}
+SKIP_FLAGS = {"WeaponMask", "SourceMask", "MeleeHit", "MatchAll", "Cast",
+              "Physical", "Fire", "Cold", "Lightning", "Chaos", "PhysicalDot", "FireDot", "ColdDot",
+              "LightningDot", "ChaosDot", "Movement", "Vaal", "Fishing"}
+DEFENCE_NAMES = ("Life", "Mana", "EnergyShield", "Armour", "Evasion", "Ward", "Block", "Deflect", "Resist",
+                 "StunThreshold", "Spirit", "Recoup", "Leech", "Regen", "Recovery", "Ailment" + "Threshold")
+
+
+def _pob_kind(name, typ):
+    if name.startswith("Enemy") or name in ("EnemyModifier",):
+        return "enemy"
+    if "DamageTaken" in name or name.startswith("TakenFrom"):
+        return "damage_taken"
+    if "ConvertTo" in name:
+        return "conversion"
+    if "GainAs" in name and "Damage" in name:
+        return "extra_as"
+    if name.endswith("Penetration") or "PenetratesResist" in name:
+        return "penetration"
+    if name in ("CritChance", "SpellCritChance"):
+        return "crit_chance"
+    if name in ("CritMultiplier", "CritDamageBonus"):
+        return "crit_damage"
+    if name == "Speed" or name.endswith("Speed") and name[:-5] in ("Attack", "Cast", "Warcry", "Skill"):
+        return "speed"
+    if name in ("Str", "Dex", "Int", "StrDex", "StrInt", "DexInt", "StrDexInt", "AllAttributes"):
+        return "attribute"
+    if name == "GemProperty" or name.endswith("GemLevel") or name == "SupportedGemProperty":
+        return "gem_level"
+    if re.fullmatch(r"(Physical|Fire|Cold|Lightning|Chaos|Elemental)?(Min|Max)", name) and typ == "BASE":
+        return "added"
+    if name.endswith("Damage") or name == "Damage":
+        return {"INC": "increased", "MORE": "more"}.get(typ, "other")
+    if any(name.startswith(d) or name.endswith(d) for d in DEFENCE_NAMES):
+        return "defence"
+    return "other"
+
+
+def classify_pob(mods):
+    """kind, damage types, scopes and conditions from PoB's modifiers for one stat (None if nothing usable)."""
+    mods = [m for m in mods or [] if m.get("name")]
+    if not mods:
+        return None
+    m, extra_scope = mods[0], set()
+    if m.get("inner") and m["name"] in ("MinionModifier", "EnemyModifier"):
+        # the wrapped mod is what minions (or enemies) get
+        extra_scope = {"minion"} if m["name"] == "MinionModifier" else set()
+        mods = [x["inner"] if x.get("inner") else x for x in mods]
+        if m["name"] == "EnemyModifier":
+            mods = [{**x, "name": "Enemy" + x["name"]} for x in mods]
+        m = mods[0]
+    kinds = {_pob_kind(x["name"], x.get("type")) for x in mods}
+    kind = _pob_kind(m["name"], m.get("type"))
+    if len(kinds) > 1 and "added" in kinds:
+        kind = "added"
+    name = " ".join(x["name"] for x in mods)
+    dts = sorted({d for k, d in POB_DTYPE if k in name} | ({"fire", "cold", "lightning"} if "Elemental" in name else set()))
+    scopes = set(extra_scope)
+    for x in mods:
+        for f in (x.get("flags") or []) + (x.get("keyword_flags") or []):
+            if f not in SKIP_FLAGS and f in POB_SCOPE:
+                scopes.add(POB_SCOPE[f])
+            elif f.startswith("Weapon") and f != "WeaponMask":
+                scopes.add("weapon")  # hits with a weapon (one/two handed, melee, ranged): attacks
+            elif f not in SKIP_FLAGS:
+                scopes.add(f.lower())  # unknown flag: keep it, so the stat is not taken as unconditional
+    conds = []
+    for t in m.get("tags") or []:
+        typ = t.get("type")
+        if typ in ("Global", "GlobalEffect"):
+            continue
+        what = t.get("var") or t.get("actor") or t.get("stat") or t.get("skillName") or t.get("slotName") or ""
+        if typ == "SkillType" and t.get("skillType") is not None:
+            what = f"type#{t['skillType']}"
+        conds.append(f"{typ}:{what}" if what else typ)
+    return {"kind": kind, "damage_types": dts, "scopes": sorted(scopes), "conditions": sorted(set(conds)),
+            "pob_mods": [{k: x.get(k) for k in ("name", "type", "flags", "keyword_flags")} for x in mods[:4]]}

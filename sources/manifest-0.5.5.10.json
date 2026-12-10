@@ -483,6 +483,18 @@
    "url": "https://www.craftofexile.com/json/poe2/main/poec_data.json?v=1781640702",
    "bytes": 3075741,
    "sha256": "0bfc2395f8b3f9421a24915e93e464d513369c0fb616f4ddad137df7d9491ff8"
+  },
+  {
+   "path": "pob-generated/stat_map.jsonl",
+   "url": "local Path of Building (pob/*.lua)",
+   "bytes": 324357,
+   "sha256": "f8a424fdfacfbaf9171e3ae6bd1c6aac7399766d9723abe13729bf3f12c22e9b"
+  },
+  {
+   "path": "pob-generated/modparse.jsonl",
+   "url": "local Path of Building (pob/*.lua)",
+   "bytes": 1450882,
+   "sha256": "45ac11d4470e0f1717fbe325d17f6f6f705c6bf9a8d06bd955f83945471d25a4"
   }
  ]
 }

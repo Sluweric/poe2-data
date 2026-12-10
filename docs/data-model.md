@@ -1,7 +1,7 @@
 ---
 verified_patch: 0.5.5.10 data
-confidence: layout and links exact (checked by scripts/check.py); stats.kind/scopes are derived (rough)
-sources: scripts/build.py, scripts/stattext.py, scripts/db.py
+confidence: layout and links exact (checked by scripts/check.py); stats.kind/scopes from Path of Building's parser where it reads the stat, else derived from stat id words (rough)
+sources: scripts/build.py, scripts/stattext.py, scripts/db.py, scripts/pob_modparse.py (Path of Building ModParser and stat maps)
 ---
 # Data model: files, keys and the database
 
@@ -35,21 +35,36 @@ what tie gems, mods, tree nodes, uniques and supports together:
 | Tree nodes (also ascendancy and class variants) | `nodes.jsonl` `stat_values` | text mapped back with the game's translation files |
 | Uniques | `uniques.jsonl` `implicit_stats`, `explicit_stats` | same as tree nodes |
 
-`stat_values` entries have the form `{"line": <index into stats>, "id", "min", "max"}`. The mapping
-(`scripts/stattext.py`, `Translator`) is an exact match on the game's text template, numbers aside, and it reverses
-the game's display conversions (reduced = negative, seconds = milliseconds / 1000, and so on). A line that fits no
-template is left unmapped. Coverage is shown below.
+`stat_values` entries have the form `{"line": <index into stats>, "id", "min", "max"}` (plus `"span": 2` when PoB
+split one game line in two). The mapping (`scripts/stattext.py`, `Translator`) is an exact match on the game's text
+template, numbers aside, and it reverses the game's display conversions (reduced = negative, seconds = milliseconds
+/ 1000, and so on). A line that fits no template is left unmapped. Coverage is shown below.
 
-`data/stats.jsonl` lists every stat id the data uses, with its template text, where it is used (`used_by`) and a
-**derived** class from `stattext.classify()`:
+When several templates print the same text (`base_strength` / `additional_strength`, global / `local_` critical
+chance), the id that real item mods use wins, then `local_` stats on weapon and armour uniques and non-local ones on
+the tree and jewellery, then the passive translation file.
+
+`pob_unread` on tree nodes and uniques lists the lines Path of Building's ModParser cannot (fully) read. PoB's DPS
+and defence numbers leave those lines out, so check them by hand when a build depends on them.
+
+`data/stats.jsonl` lists every stat id the data uses, with its template text, where it is used (`used_by`) and how
+it scales. The class comes from **Path of Building's own reading** of the stat where PoB has one
+(`class_source: "pob"`). That reading is the modifier name, INC/MORE/BASE type, Spell/Attack/Projectile/Hit flags
+and condition tags that PoB's damage math uses (`pob_mods`, `conditions`). It is taken from PoB's gem stat maps and
+from its ModParser run on every node, unique and mod line (`scripts/pob_modparse.py`, saved in
+`raw/<patch>/pob-generated/`). Otherwise the class is read from the words of the stat id
+(`class_source: "stat_id_words"`, `stattext.classify()`). The fields are:
 
 - `kind`: the damage layer (`added`, `increased`, `more`, `extra_as`, `conversion`, `penetration`,
-  `crit_chance`, `crit_damage`, `speed`, `gem_level`), or one of `defence`, `damage_taken`, `map` and `other`.
+  `crit_chance`, `crit_damage`, `speed`, `gem_level`), or one of `attribute`, `defence`, `damage_taken`, `enemy`
+  (applies to enemies), `map` and `other`.
+- `conditions`: what must hold for the stat to apply, as PoB tags it (for example
+  `ActorCondition:HeavyStunned` or `Condition:BlockedRecently`). An empty list means the stat always applies.
 - `damage_types`: physical, fire, cold, lightning, chaos. Elemental expands to the three elements.
 - `scopes`: what the stat is limited to, such as spell, attack, projectile, minion, ignite or a weapon type.
 
-`kind` and `scopes` come from the words in the stat id. They are search aids that match the layers in
-`docs/scaling.md`. They are not game truth: confirm any number with Path of Building (`scripts/pob.py`).
+These classes match the layers in `docs/scaling.md`. They are search aids: confirm any number with Path of Building
+(`scripts/pob.py`).
 
 ## Tables (`db/poe2.sqlite`)
 
@@ -58,12 +73,12 @@ template is left unmapped. Coverage is shown below.
 | Gems | `gems`, `gem_tags` (display tags), `gem_skill_types` (engine types, `minion` flag), `gem_granted_skills`, `gem_sets` (crit chance, attack damage % per stat set), `gem_levels` (level requirement, mana/life cost, spirit, cooldown), `gem_stats` (stat id and value per set per level; `level` NULL = constant) | `gems.id` = `SkillGemFireball` |
 | Supports | `support_rules` (allowed/excluded/added type expressions), `support_compat` (active x support pairs, PoB rules), `support_stats` | `gems.id` |
 | Mods | `mods`, `mod_stats`, `mod_tags` (in-game mod tags: fire, resistance, ...), `mod_spawn_tags`, `mod_weights` (Craft of Exile **estimates**, per CoE base) | `mods.id` = `FireResist3` |
-| Item pools | `pool` (base x mod, with the item level the mod needs), view `pool_weights` (adds mod text and estimated weight) | `pool.base_id` = `bases.id` or `currency.id` (waystones, tablets, relics) |
+| Item pools | `pool` (base x mod, with the item level the mod needs and `tier`: 1 = highest-level tier of that group on that base), view `pool_weights` (adds mod text and estimated weight) | `pool.base_id` = `bases.id` or `currency.id` (waystones, tablets, relics) |
 | Bases | `bases` (drop level = base item level, requirements, armour/evasion/ES, weapon damage, crit, attack time, `coe_base`), `base_tags`, `base_implicits` | `bases.id` |
-| Other items | `currency`, `essences`, `essence_mods`, `socketables`, `socketable_effects` | ids from the game files |
-| Uniques | `uniques` (base_id, requires_level, acquisition, 1.0 change), `unique_lines`, `unique_stats`, `unique_tags` (keyword-derived) | `uniques.id` (row number; names repeat, e.g. Grand Spectrum) |
-| Tree | `nodes`, `node_lines`, `node_stats`, `node_links`, `node_tags` (keyword-derived), `classes`, `ascendancies` | `nodes.id` (GGG node hash as text) |
-| Stats | `stats`, `stat_damage_types`, `stat_scopes`, view `stat_sources` (every mod, node, unique and support that grants a stat) | `stats.id` |
+| Other items | `currency` (with `min_mod_level` / `max_item_level` for Greater/Perfect orbs and Abyss bones, from `sources/poe2db/currency-mod-levels.txt`), `essences`, `essence_mods`, `socketables`, `socketable_effects` | ids from the game files |
+| Uniques | `uniques` (base_id, requires_level, acquisition, 1.0 change), `unique_lines` (`pob_reads` 0 = PoB ignores the line), `unique_stats`, `unique_tags` (keyword-derived) | `uniques.id` (row number; names repeat, e.g. Grand Spectrum) |
+| Tree | `nodes`, `node_lines` (`pob_reads`), `node_stats`, `node_links`, `node_tags` (keyword-derived), `classes`, `ascendancies` | `nodes.id` (GGG node hash as text) |
+| Stats | `stats` (kind, conditions, class_source, pob_mods_json), `stat_damage_types`, `stat_scopes`, view `stat_sources` (every mod, node, unique and support that grants a stat) | `stats.id` |
 | Market | `prices` (poe.ninja snapshot, per league) | joined by `name` |
 | Glossary | `keywords` | |
 
@@ -79,6 +94,14 @@ SELECT level, level_req, mana_cost, stat_id, value FROM gem_level_stats
 -- Suffixes that can roll on an item level 75 Iron Ring, by estimated weight
 SELECT mod_group, mod_id, min_ilvl, weight, text FROM pool_weights
  WHERE base = 'Iron Ring' AND affix = 'suffix' AND min_ilvl <= 75 ORDER BY weight DESC;
+
+-- What a Perfect Exalted Orb can add to an item level 82 Iron Ring (tier, level, estimated weight)
+SELECT p.affix, p.mod_group, p.tier, p.min_ilvl, p.weight, p.text FROM pool_weights p, currency c
+ WHERE c.name = 'Perfect Exalted Orb' AND p.base = 'Iron Ring' AND p.min_ilvl BETWEEN c.min_mod_level AND 82
+ ORDER BY p.weight DESC;
+
+-- Unique lines Path of Building's math ignores (check these by hand)
+SELECT u.name, l.text FROM unique_lines l JOIN uniques u ON u.id = l.unique_id WHERE l.pob_reads = 0;
 
 -- Highest evasion/ES body armour bases
 SELECT b.name, b.drop_level, b.evasion, b.energy_shield FROM bases b
@@ -114,11 +137,13 @@ Coverage on 2026-12-10 (0.5.5.10 data):
 | Measure | Coverage | What is missing |
 | --- | --- | --- |
 | Tree node lines mapped to stat ids | 100% | (Grants Skill and passive-point lines are not stats) |
-| Unique lines mapped to stat ids | 95% | Lines with no template (flavour-like or PoB-specific wording) |
+| Unique lines mapped to stat ids | 96.5% | Lines with no template (PoB-specific wording, jewel radius variants) |
 | Pool rows with a weight | 84% | Craft of Exile has no weight for those tiers |
 | Active gems with per-level numbers | 92% | Minions, banners, Parry and similar: their damage lives in monster data, which is not exported |
 | Gem levels with a level requirement | 100% | |
-| Stats with a scaling kind | 41% | The rest are utility, map or flag stats (`other`) |
+| Stats classified by Path of Building | 46% | The rest are classified from stat id words: map, monster and utility stats PoB does not model |
+| Tree node lines PoB's math reads | 86.5% | Mechanics PoB does not model (`pob_unread`) |
+| Unique lines PoB's math reads | 86% | Same |
 | Uniques with current mods known | 91% | 42 name-only stubs (1.0-new, renamed, tablets, relics) |
 | Restricted-drop uniques with a documented source | 86% | 17 point to the wiki page only |
 

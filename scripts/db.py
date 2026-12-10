@@ -45,7 +45,7 @@ CREATE TABLE mod_spawn_tags (mod_id TEXT REFERENCES mods, tag TEXT, allowed INT)
 CREATE TABLE mod_weights (mod_id TEXT REFERENCES mods, coe_base TEXT, weight REAL); -- Craft of Exile ESTIMATES
 CREATE TABLE pool (base_id TEXT,  -- bases.id, or currency.id for waystones, tablets and relics
   mod_id TEXT REFERENCES mods, affix TEXT, mod_group TEXT,
-  min_ilvl INT);                                                            -- exact: which mods roll on which base
+  min_ilvl INT, tier INT);  -- exact: which mods roll on which base; tier 1 = highest level in its group there
 
 CREATE TABLE bases (id TEXT PRIMARY KEY, name TEXT, item_class TEXT, drop_level INT, req_level INT, req_str INT,
   req_dex INT, req_int INT, armour INT, evasion INT, energy_shield INT, block INT, phys_min INT, phys_max INT,
@@ -54,7 +54,7 @@ CREATE TABLE bases (id TEXT PRIMARY KEY, name TEXT, item_class TEXT, drop_level 
 CREATE TABLE base_tags (base_id TEXT REFERENCES bases, tag TEXT);
 CREATE TABLE base_implicits (base_id TEXT REFERENCES bases, line INT, text TEXT);
 CREATE TABLE currency (id TEXT PRIMARY KEY, name TEXT, item_class TEXT, drop_level INT, description TEXT,
-  directions TEXT, stack_size INT, traded_on_ninja INT);
+  directions TEXT, stack_size INT, traded_on_ninja INT, min_mod_level INT, max_item_level INT);
 CREATE TABLE essences (id TEXT PRIMARY KEY, name TEXT, tier INT, type TEXT);
 CREATE TABLE essence_mods (essence_id TEXT REFERENCES essences, slot TEXT, mod_id TEXT REFERENCES mods);
 CREATE TABLE socketables (id TEXT PRIMARY KEY, name TEXT, item_class TEXT);
@@ -63,14 +63,15 @@ CREATE TABLE socketable_effects (socketable_id TEXT REFERENCES socketables, slot
 CREATE TABLE uniques (id INTEGER PRIMARY KEY, name TEXT, base TEXT, base_id TEXT REFERENCES bases, slot TEXT,
   requires_level INT, in_game_data INT, mods_known INT, drop_enabled INT, drop_restricted INT, how_to_get TEXT,
   changed_in_1_0 TEXT);
-CREATE TABLE unique_lines (unique_id INT REFERENCES uniques, part TEXT, line INT, text TEXT);
+CREATE TABLE unique_lines (unique_id INT REFERENCES uniques, part TEXT, line INT, text TEXT, pob_reads INT);
+  -- pob_reads 0: Path of Building's math ignores this line (all or part of it)
 CREATE TABLE unique_stats (unique_id INT REFERENCES uniques, part TEXT, line INT, stat_id TEXT REFERENCES stats,
-  min REAL, max REAL);
+  min REAL, max REAL, span INT);  -- span 2: the stat's text continues on the next line
 CREATE TABLE unique_tags (unique_id INT REFERENCES uniques, tag TEXT);      -- keyword-derived
 
 CREATE TABLE nodes (id TEXT PRIMARY KEY, name TEXT, kind TEXT, ascendancy TEXT, x INT, y INT, anoint_only INT,
   grants_skill TEXT);
-CREATE TABLE node_lines (node_id TEXT REFERENCES nodes, line INT, text TEXT);
+CREATE TABLE node_lines (node_id TEXT REFERENCES nodes, line INT, text TEXT, pob_reads INT);
 CREATE TABLE node_stats (node_id TEXT REFERENCES nodes, line INT, stat_id TEXT REFERENCES stats, min REAL,
   max REAL);
 CREATE TABLE node_links (a TEXT REFERENCES nodes, b TEXT REFERENCES nodes);
@@ -80,7 +81,8 @@ CREATE TABLE classes (name TEXT PRIMARY KEY, start_node TEXT REFERENCES nodes, b
 CREATE TABLE ascendancies (id TEXT PRIMARY KEY, name TEXT, class TEXT REFERENCES classes,
   start_node TEXT REFERENCES nodes);
 
-CREATE TABLE stats (id TEXT PRIMARY KEY, kind TEXT, text TEXT, used_by_json TEXT); -- kind is derived
+CREATE TABLE stats (id TEXT PRIMARY KEY, kind TEXT, text TEXT, used_by_json TEXT, conditions TEXT,
+  class_source TEXT, pob_mods_json TEXT);  -- kind: from PoB's reading (class_source 'pob') or the id's words
 CREATE TABLE stat_damage_types (stat_id TEXT REFERENCES stats, damage_type TEXT);
 CREATE TABLE stat_scopes (stat_id TEXT REFERENCES stats, scope TEXT);
 
@@ -100,7 +102,7 @@ CREATE VIEW stat_sources AS
     FROM support_stats ss JOIN gems g ON g.id = ss.support_id;
 -- what can roll on a base, with the item level it needs and the estimated weight
 CREATE VIEW pool_weights AS
-  SELECT b.name AS base, b.item_class, p.affix, p.mod_group, p.mod_id, p.min_ilvl, m.text, w.weight
+  SELECT b.name AS base, b.item_class, p.affix, p.mod_group, p.tier, p.mod_id, p.min_ilvl, m.text, w.weight
     FROM pool p JOIN bases b ON b.id = p.base_id JOIN mods m ON m.id = p.mod_id
     LEFT JOIN mod_weights w ON w.mod_id = p.mod_id AND w.coe_base = b.coe_base;
 -- a gem's numbers at every level (damage, costs)
@@ -137,7 +139,8 @@ def load(con):
         f"INSERT INTO {t} VALUES ({','.join('?' * len(rows[0]))})", rows) if rows else None
     # ---- stats first: everything else points at them
     stats = jl("stats.jsonl")
-    ins("stats", [(s["id"], s["kind"], s.get("text"), json.dumps(s["used_by"])) for s in stats])
+    ins("stats", [(s["id"], s["kind"], s.get("text"), json.dumps(s["used_by"]), ",".join(s.get("conditions") or []) or None,
+                   s.get("class_source"), json.dumps(s["pob_mods"]) if s.get("pob_mods") else None) for s in stats])
     ins("stat_damage_types", [(s["id"], d) for s in stats for d in s["damage_types"]])
     ins("stat_scopes", [(s["id"], sc) for s in stats for sc in s["scopes"]])
     # ---- gems
@@ -215,11 +218,13 @@ def load(con):
             for bname in e["bases"]:
                 for aff, groups in e["mods"].items():
                     for grp, tiers in groups.items():
-                        for mid, lvl in tiers.items():
-                            pool.append((bid.get(bname, bname), mid, aff, grp, lvl))
+                        ranked = sorted(tiers.items(), key=lambda kv: -kv[1])
+                        for t, (mid, lvl) in enumerate(ranked, 1):
+                            pool.append((bid.get(bname, bname), mid, aff, grp, lvl, t))
     ins("pool", pool)
     ins("currency", [(c["id"], c["name"], c["item_class"], c["drop_level"], c.get("description"),
-                      c.get("directions"), c.get("stack_size"), int(bool(c.get("traded_on_ninja")))) for c in cur])
+                      c.get("directions"), c.get("stack_size"), int(bool(c.get("traded_on_ninja"))),
+                      c.get("min_mod_level"), c.get("max_item_level")) for c in cur])
     ess = jl("items/essences.jsonl")
     ins("essences", [(e["id"], e["name"], e.get("tier"), e.get("type")) for e in ess])
     ins("essence_mods", [(e["id"], s, m) for e in ess for s, m in (e.get("mods_by_slot") or {}).items()])
@@ -236,16 +241,19 @@ def load(con):
         rows.append((i, u["name"], u["base"], u.get("base_id"), u["slot"], req, int(bool(u.get("in_game_data"))),
                      int(u.get("mods_known", True)), int(bool(a.get("drop_enabled"))),
                      int(bool(a.get("drop_restricted"))), a.get("how"), ch))
-        for part in ("implicit", "explicit"):
-            lines += [(i, part, n, t) for n, t in enumerate(u.get(part + "s") or [])]
-            ustats += [(i, part, s["line"], s["id"], s["min"], s["max"]) for s in u.get(part + "_stats") or []]
+        unread = set(u.get("pob_unread") or [])
+        n_imp = len(u.get("implicits") or [])
+        for part, off in (("implicit", 0), ("explicit", n_imp)):
+            lines += [(i, part, n, t, int(n + off not in unread)) for n, t in enumerate(u.get(part + "s") or [])]
+            ustats += [(i, part, s["line"], s["id"], s["min"], s["max"], s.get("span", 1)) for s in u.get(part + "_stats") or []]
         utags += [(i, t) for t in u.get("tags") or []]
     ins("uniques", rows); ins("unique_lines", lines); ins("unique_stats", ustats); ins("unique_tags", utags)
     # ---- tree
     nodes = jl("tree/nodes.jsonl")
     ins("nodes", [(n["id"], n["name"], n["kind"], n.get("ascendancy"), n["xy"][0], n["xy"][1],
                    int(bool(n.get("anoint_only"))), n.get("grants_skill")) for n in nodes])
-    ins("node_lines", [(n["id"], i, t) for n in nodes for i, t in enumerate(n["stats"])])
+    ins("node_lines", [(n["id"], i, t, int(i not in (n.get("pob_unread") or []))) for n in nodes
+                       for i, t in enumerate(n["stats"])])
     ins("node_stats", [(n["id"], s["line"], s["id"], s["min"], s["max"]) for n in nodes for s in n.get("stat_values") or []])
     ins("node_links", [(n["id"], o) for n in nodes for o in n["links"]])
     ins("node_tags", [(n["id"], t) for n in nodes for t in n["tags"]])
@@ -325,7 +333,8 @@ COVERAGE = [
      "SELECT COUNT(DISTINCT node_id || ':' || line) FROM node_stats",
      "SELECT COUNT(*) FROM node_lines WHERE text NOT LIKE 'Grants Skill:%' AND text NOT LIKE '%Passive Skill Point%'"),
     ("unique lines mapped to stat ids",
-     "SELECT COUNT(DISTINCT unique_id || part || line) FROM unique_stats",
+     "SELECT COUNT(*) FROM unique_lines l WHERE text NOT LIKE 'Grants Skill:%' AND EXISTS (SELECT 1 FROM unique_stats s "
+     "WHERE s.unique_id = l.unique_id AND s.part = l.part AND (s.line = l.line OR s.line = l.line - 1 AND s.span = 2))",
      "SELECT COUNT(*) FROM unique_lines WHERE text NOT LIKE 'Grants Skill:%'"),
     ("item mods with a Craft of Exile weight (estimate)",
      "SELECT COUNT(*) FROM mods WHERE domain = 'item' AND gen_type IN ('prefix','suffix') AND id IN (SELECT mod_id FROM mod_weights)",
@@ -337,8 +346,12 @@ COVERAGE = [
      "SELECT COUNT(*) FROM gems WHERE gem_type != 'support'"),
     ("gem levels with a level requirement",
      "SELECT COUNT(*) FROM gem_levels WHERE level_req IS NOT NULL", "SELECT COUNT(*) FROM gem_levels"),
-    ("stats with a derived scaling kind (not 'other')",
-     "SELECT COUNT(*) FROM stats WHERE kind != 'other'", "SELECT COUNT(*) FROM stats"),
+    ("stats classified by Path of Building's own reading (rest: from the stat id's words)",
+     "SELECT COUNT(*) FROM stats WHERE class_source = 'pob'", "SELECT COUNT(*) FROM stats"),
+    ("tree node lines Path of Building's math reads",
+     "SELECT COUNT(*) FROM node_lines WHERE pob_reads = 1", "SELECT COUNT(*) FROM node_lines"),
+    ("unique lines Path of Building's math reads",
+     "SELECT COUNT(*) FROM unique_lines WHERE pob_reads = 1", "SELECT COUNT(*) FROM unique_lines"),
     ("uniques with their current mods known", "SELECT COUNT(*) FROM uniques WHERE mods_known = 1",
      "SELECT COUNT(*) FROM uniques"),
     ("restricted-drop uniques with a documented source",
@@ -392,14 +405,19 @@ def scales(con, skill):
         dmg |= {d for d in DMG if d in sid}
     if "attack" in scopes:
         dmg |= DMG  # attacks deal whatever the weapon and added damage give them
+    if "damage" in words or base_dmg:
+        scopes |= {"hit", "ailment", "damage_over_time"}  # hits can inflict damaging ailments
+    if "damageovertime" in words or "dot" in words:
+        scopes |= {"damage_over_time"}
     scopes |= {AILMENT_OF[d] for d in dmg}
     if "attack" in scopes:
-        scopes |= WEAPONS  # weapon-specific stats apply when that weapon is used
+        scopes |= WEAPONS | {"weapon"}  # weapon-specific stats apply when that weapon is used
     print(f"{g[1]}: skill words {sorted(words)}")
     print(f"  damage types {sorted(dmg) or ['(none found)']}, scopes {sorted(scopes)}")
-    print("  Derived from stat ids (rough): a stat counts when its damage types overlap the skill's (or it has none)")
-    print("  and every scope it names is one the skill has. Check real numbers with scripts/pob.py.\n")
-    rows = con.execute("SELECT id, kind, text, used_by_json FROM stats WHERE kind IN (%s)" %
+    print("  A stat counts when its damage types overlap the skill's (or it has none) and every scope it needs")
+    print("  (Path of Building's Spell/Attack/Projectile/Hit flags, else words in the stat id) is one the skill has.")
+    print("  Unconditional stats first. Check real numbers with scripts/pob.py.\n")
+    rows = con.execute("SELECT id, kind, text, used_by_json, conditions FROM stats WHERE kind IN (%s)" %
                        ",".join("?" * len(LAYERS)), LAYERS).fetchall()
     dt = {}
     for sid, d in con.execute("SELECT stat_id, damage_type FROM stat_damage_types"):
@@ -408,7 +426,7 @@ def scales(con, skill):
     for sid, s in con.execute("SELECT stat_id, scope FROM stat_scopes"):
         sc.setdefault(sid, set()).add(s)
     by_layer = {}
-    for sid, kind, text, used in rows:
+    for sid, kind, text, used, conds in rows:
         d, s = dt.get(sid, set()), sc.get(sid, set())
         if d and not d & dmg:
             continue
@@ -421,15 +439,15 @@ def scales(con, skill):
         key = text or sid
         if key in by_layer.setdefault(kind, {}):  # min/max pairs ("Adds # to #") share one text
             continue
-        by_layer[kind][key] = (sum(u.values()), sid, text, u)
+        by_layer[kind][key] = (0 if conds else 1, sum(u.values()), sid, text, u, conds)
     for layer in LAYERS:
         items = sorted(by_layer.get(layer, {}).values(), reverse=True)
         if not items:
             continue
         print(f"[{layer}] {len(items)} stats")
-        for n, sid, text, u in items[:8]:
+        for _, n, sid, text, u, conds in items[:10]:
             src = ", ".join(f"{k} {v}" for k, v in u.items())
-            print(f"  {(text or sid)[:70]:70s} {src}")
+            print(f"  {(text or sid)[:70]:70s} {src}" + (f"  [only if {conds}]" if conds else ""))
         print()
 
 

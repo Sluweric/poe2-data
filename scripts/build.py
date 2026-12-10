@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from common import clean, derive_tags, read_jsonl, write_jsonl, write_json  # noqa: E402
-from stattext import Translator, classify  # noqa: E402
+from stattext import Translator, classify, classify_pob  # noqa: E402
 
 LABEL = sys.argv[1] if len(sys.argv) > 1 else (ROOT / "VERSION").read_text().split()[0]
 RAW = ROOT / "raw" / LABEL
@@ -26,22 +26,23 @@ def load(rel):
 _TRANS = None
 
 
-def stat_values(lines):
+def stat_values(lines, context="global"):
     """Map displayed lines to game stat ids: [{"line": i, "id", "min", "max"}]. Lines that no template
-    fits are skipped; a line PoB split in two is tried joined with the next one."""
+    fits are skipped; a line PoB split in two is tried joined with the next one. context: see Translator.match."""
     global _TRANS
     if _TRANS is None:
         _TRANS = Translator(RAW / "repoe" / "stat_translations")
+        _TRANS.known = frozenset(st["id"] for m in load("repoe/mods.json").values() for st in m.get("stats") or [])
     out, skip = [], False
     for i, line in enumerate(lines):
         if skip:
             skip = False; continue
-        hit = _TRANS.match(line)
+        hit = _TRANS.match(line, context)
         if hit is None and i + 1 < len(lines):
-            hit = _TRANS.match(line + " " + lines[i + 1])
+            hit = _TRANS.match(line + " " + lines[i + 1], context)
             skip = hit is not None
         for h in hit or []:
-            out.append({"line": i, **h})
+            out.append({"line": i, **h, **({"span": 2} if skip else {})})  # span 2: text continues on line i+1
     return out
 
 
@@ -61,6 +62,19 @@ def pob_class_variants():
             if v:
                 out[str(nid)] = v
     return out
+
+
+_POB = None
+
+
+def pob_unread(lines):
+    """Indexes of lines Path of Building cannot (fully) read: its DPS/defence numbers leave them out."""
+    global _POB
+    if _POB is None:
+        _POB = pob_lines()
+    if not _POB:
+        return []
+    return [i for i, l in enumerate(lines) if l in _POB and (not _POB[l]["mods"] or _POB[l].get("extra"))]
 
 
 def build_tree():
@@ -96,6 +110,7 @@ def build_tree():
         rec = {
             "id": nid, "name": clean(n.get("name", "")), "kind": kind,
             "stats": stats, "stat_values": stat_values(stats), "tags": derive_tags(" ".join(stats)),
+            **({"pob_unread": pob_unread(stats)} if pob_unread(stats) else {}),
             "links": sorted(adj[nid] - {"root"}, key=int),
         }
         if "classStartIndex" in n:
@@ -445,6 +460,17 @@ def build_items(mods):
             rec.update({"description": clean(p.get("description") or ""), "directions": clean(p.get("directions") or ""),
                         "stack_size": p.get("stack_size"), "traded_on_ninja": rec["name"] in traded})
             cur.append(rec)
+    limits = {}
+    lim_file = ROOT / "sources" / "poe2db" / "currency-mod-levels.txt"
+    if lim_file.exists():
+        for line in lim_file.read_text(encoding="utf-8").splitlines():
+            if line.startswith("#") or "|" not in line:
+                continue
+            name, lo, hi = (line.split("|") + ["", ""])[:3]
+            limits[name.strip()] = {k: int(v) for k, v in (("min_mod_level", lo), ("max_item_level", hi)) if v.strip()}
+    for c in cur:
+        if c["name"] in limits:
+            c.update(limits[c["name"]])  # source: sources/poe2db/currency-mod-levels.txt
     eq.sort(key=lambda r: (r["item_class"], r["drop_level"], r["name"]))
     cur.sort(key=lambda r: (r["item_class"], r["name"]))
     write_jsonl(DATA / "items" / "bases.jsonl", eq)
@@ -526,8 +552,8 @@ def parse_pob_unique(txt, slot):
     implicits = 0
     base_opts, base_done = [], False  # the base line can follow Variant lines and can differ per variant
     for l in lines[1:]:
-        m = re.match(r"^(Variant|Implicits|Requires Level|League|Source|Selected Variant|Selected Alt Variant|Has Alt Variant|LevelReq|Radius|Limited to|Sockets|Upgrade|Corrupted)\s*:\s*(.*)$", l) \
-            or re.match(r"^(Requires Level) (\d+.*)$", l)
+        m = re.match(r"^(Variant|Implicits|Requires Level|League|Source|Selected Variant|Selected Alt Variant|Has Alt Variant|LevelReq|Radius|Limited to|Sockets|Upgrade|Corrupted|Version)\s*:\s*(.*)$", l) \
+            or re.match(r"^(Requires Level) (\d+.*)$", l) or re.match(r"^(Corrupted)()$", l)
         if m:
             k, v = m.group(1), m.group(2)
             if k == "Variant": variants.append(v)
@@ -564,6 +590,12 @@ def parse_pob_unique(txt, slot):
         "older_variant_lines": [{"text": m["text"], "variants": [variants[i - 1] for i in m["variants"] if 0 < i <= len(variants)]}
                                 for m in mods if not in_cur(m)],
     }
+
+
+LOCAL_SLOTS = {"axe", "bow", "claw", "crossbow", "dagger", "flail", "mace", "sceptre", "spear", "staff", "sword",
+               "talisman", "wand", "traptool", "body", "boots", "gloves", "helmet", "shield", "focus", "one hand sword",
+               "two hand sword", "quarterstaff", "one hand axe", "two hand axe", "one hand mace", "two hand mace",
+               "fishing"}
 
 
 def build_uniques():
@@ -677,8 +709,12 @@ def build_uniques():
         if u["name"] in renames:
             u["renamed"] = renames[u["name"]]
         u["base_id"] = base_ids.get(u["base"])  # null: base not in the game data (see check.py link report)
-        u["implicit_stats"] = stat_values(u["implicits"])
-        u["explicit_stats"] = stat_values(u["explicits"])
+        ctx = "local" if u["slot"] in LOCAL_SLOTS else "global"  # weapon/armour stats are local to the item
+        u["implicit_stats"] = stat_values(u["implicits"], ctx)
+        u["explicit_stats"] = stat_values(u["explicits"], ctx)
+        unread = pob_unread(u["implicits"] + u["explicits"])
+        if unread:
+            u["pob_unread"] = unread  # lines PoB's math ignores (index into implicits + explicits)
     write_jsonl(DATA / "uniques" / "uniques.jsonl", out)
     return out
 
@@ -696,18 +732,55 @@ def build_misc():
     write_jsonl(DATA / "items" / "essences.jsonl", e_out)
 
 
+def pob_lines():
+    """Path of Building's reading of each stat line (scripts/pob_modparse.py), or {} when it has not been run."""
+    p = RAW / "pob-generated" / "modparse.jsonl"
+    return {r["line"]: r for r in read_jsonl(p)} if p.exists() else {}
+
+
+def pob_evidence(stat_ids_per_line, lines, parsed, out):
+    """Pair a line's stat ids with PoB's mods for that line: one id gets all mods; n ids pair with n mods."""
+    for i, line in enumerate(lines):
+        p = parsed.get(line)
+        if not p or not p["mods"] or p.get("extra"):
+            continue
+        ids = list(dict.fromkeys(stat_ids_per_line.get(i, [])))
+        if len(ids) == 1:
+            out[ids[0]].append(p["mods"])
+        elif len(ids) == len(p["mods"]):
+            for sid, m in zip(ids, p["mods"]):
+                out[sid].append([m])
+
+
+def by_line(stat_values):
+    d = defaultdict(list)
+    for sv in stat_values:
+        d[sv["line"]].append(sv["id"])
+    return d
+
+
 def build_stats(nodes, actives, supports, uniques):
-    """Every game stat id the data uses, with where it appears and a derived scaling class (stattext.classify)."""
+    """Every game stat id the data uses: where it appears, and how it scales. The class comes from Path of
+    Building's own reading of the stat when available (class_source "pob"), else from the stat id's words."""
     used = defaultdict(lambda: defaultdict(int))
-    for m in read_jsonl(DATA / "mods" / "mods.jsonl"):
+    parsed = pob_lines()
+    evidence = defaultdict(list)
+    mods = read_jsonl(DATA / "mods" / "mods.jsonl")
+    for m in mods:
         for st in m["stats"]:
             used[st["id"]]["mods"] += 1
+        text = (m["text"] or "").split("\n")
+        if len(text) == 1:
+            pob_evidence({0: [st["id"] for st in m["stats"]]}, text, parsed, evidence)
     for n in nodes:
         for st in n.get("stat_values", []):
             used[st["id"]]["nodes"] += 1
+        pob_evidence(by_line(n.get("stat_values", [])), n["stats"], parsed, evidence)
     for u in uniques:
         for st in u.get("implicit_stats", []) + u.get("explicit_stats", []):
             used[st["id"]]["uniques"] += 1
+        pob_evidence(by_line(u.get("implicit_stats", [])), u["implicits"], parsed, evidence)
+        pob_evidence(by_line(u.get("explicit_stats", [])), u["explicits"], parsed, evidence)
     for sgem in supports:
         for st in sgem.get("effect_stats", []):
             used[st["id"]]["supports"] += 1
@@ -721,11 +794,28 @@ def build_stats(nodes, actives, supports, uniques):
         for ss in a.get("stat_sets", []):
             for sid in ss.get("constant_stats", {}):
                 used[sid]["gems"] += 1
+    # gem and support stats: PoB's stat maps (global map first, then the skill's own map)
+    smap = RAW / "pob-generated" / "stat_map.jsonl"
+    gem_map = defaultdict(list)
+    if smap.exists():
+        for r in read_jsonl(smap):
+            gem_map[r["stat"]].insert(0 if r.get("skill") is None else len(gem_map[r["stat"]]), r["mods"])
     if _TRANS is None:
         stat_values([])
     out = []
     for sid in sorted(used):
-        out.append({"id": sid, **classify(sid), "text": _TRANS.templates.get(sid), "used_by": dict(sorted(used[sid].items()))})
+        rec = {"id": sid, **classify(sid), "conditions": [], "class_source": "stat_id_words"}
+        cands = [c for c in (classify_pob(m) for m in gem_map.get(sid, [])[:1] + evidence.get(sid, [])) if c]
+        if cands:
+            votes = defaultdict(int)
+            for c in cands:
+                votes[json.dumps(c, sort_keys=True)] += 1
+            best = json.loads(max(votes, key=votes.get))
+            if best["kind"] != "other" or rec["kind"] == "other":
+                rec.update(best)
+                rec["class_source"] = "pob"
+        rec.update({"text": _TRANS.templates.get(sid), "used_by": dict(sorted(used[sid].items()))})
+        out.append(rec)
     write_jsonl(DATA / "stats.jsonl", out)
     return out
 
