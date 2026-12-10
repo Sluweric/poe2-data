@@ -30,8 +30,10 @@ data** wherever they disagree. Each doc's "1.0" section lists the known differen
 | Plan a build step by step | `docs/build-planning.md` (skill: `.claude/skills/plan-build/SKILL.md`) | |
 | Eric's own characters | `docs/my-characters.md` | `my-builds/` |
 | Base items | | `data/items/bases.jsonl` |
+| Currency farming (current best) | `docs/farming/README.md` | `data/market/` |
 | Path of Building checks (exact DPS/defence numbers) | `docs/pob.md` | `bash pob/setup.sh` once per machine |
 | Update after a patch | `docs/update-workflow.md` | `scripts/update.sh` |
+| Daily update routine | `docs/daily-update.md` | |
 | What is missing or uncertain | `docs/known-gaps.md` | |
 | Sources, URLs, access quirks | `docs/references.md` | `sources/manifest-*.json` |
 
