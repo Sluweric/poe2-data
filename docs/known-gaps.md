@@ -21,3 +21,20 @@ sources: build review on 2026-12-10
 | Tree class variants | GGG export lacks class-specific node replacements; taken from PoB's tree (72 nodes) | Recheck when PoB ships the 1.0 tree |
 | Path of Building | PoB is on tree 0_5 until it ships 1.0; default config assumes a pinnacle boss | See `docs/pob.md`; trust the game over PoB |
 | Masteries | Tree export has mastery nodes without stats | Treated as non-allocatable |
+
+## Verify after the 1.0 release (check daily until each is closed)
+
+Each item closes only with confirmation from a source (game, official notes, PoB 1.0, or the wiki citing the game).
+Record the answer and the source here, then fix the doc it belongs to.
+
+| # | Check | How | Fix in |
+| --- | --- | --- | --- |
+| 1 | Total passive points in 1.0 (quest rewards after the Interludes were removed) | PoB 1.0 `Data/QuestRewards.lua`, or poe2wiki "Passive skill" page after launch | `docs/mechanics/README.md` "Passive points", `docs/tree/README.md` |
+| 2 | Armour, evasion, deflect, ES formulas unchanged in 1.0 | `scripts/pob_check.py` exit 20, then compare `CalcDefence.lua` and `Data.lua` constants with the 0.5 values in the mechanics doc | `docs/mechanics/README.md` "Formulas" |
+| 3 | Glossary values that 1.0 changed (exposure -30%, ailment durations, Critical Weakness) | Rebuild with `scripts/update.sh` once RePoE shows 1.0, then compare `data/keywords.jsonl` | `docs/mechanics/README.md` 1.0 table |
+| 4 | 1.0 unique mods (69 new without data, 126 changed) | PoB 1.0 data, then rebuild | `data/uniques/` via rebuild |
+| 5 | Class-specific tree nodes still match | PoB 1.0 tree (`class_variants`) | `docs/tree/README.md` |
+| 6 | Character import of items and skills | First real API response through `scripts/pob.py import` | `docs/pob.md` |
+
+Decided (Eric, 2026-12-10): enemy defences stay generic, as Path of Building's default pinnacle boss (level 82,
+50% elemental resistance, 0% chaos). This is the neutral target for comparing builds; no per-boss data is planned.

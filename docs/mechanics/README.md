@@ -64,12 +64,12 @@ needs projectile damage, element mods need that element (after conversion).
 points equal to the quest points, and 8 ascendancy points [PoB `Data/QuestRewards.lua`, `Modules/Build.lua`].
 1.0 removes the Interludes and adds Acts 5 and 6; the new quest point total is not stated. Verify in game.
 
-## What is still uncertain
+## What is still uncertain (tracked in `docs/known-gaps.md`, "Verify after the 1.0 release")
 
 - **1.0 formula changes**: the notes do not mention changes to the armour, evasion or deflect formulas, so the 0.5
   formulas above are assumed to still hold. Confirm with PoB after it updates to 1.0.
-- **Exact enemy defences**: PoB assumes a level 82 pinnacle boss with 50% elemental and 0% chaos resistance
-  (standard boss 30%). Real boss values vary per boss.
+- **Enemy defences (decided)**: use PoB's generic pinnacle boss (level 82, 50% elemental, 0% chaos resistance;
+  standard boss 30%) as the neutral target. Real bosses vary; no per-boss data is planned.
 - **Stun and ailment thresholds** for players: the glossary describes buildup but not exact formulas; use PoB.
 - **Glossary is 0.5 text**: some 1.0 values differ (Exposure is -30% in 1.0, Critical Weakness reworked). The 1.0
   table below wins.
