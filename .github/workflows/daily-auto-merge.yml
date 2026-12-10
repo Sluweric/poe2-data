@@ -1,0 +1,60 @@
+# Merges the rolling "Daily update" pull request by itself when it only changes low-risk files
+# (price snapshots, the farming list, Path of Building check state) and scripts/check.py passes.
+# Anything else in the PR (game data, guidance docs, patch notes, scripts) leaves it open for review.
+# See docs/daily-update.md and docs/update-workflow.md.
+name: daily-auto-merge
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: daily-auto-merge
+  cancel-in-progress: true
+jobs:
+  check:
+    if: github.head_ref == 'daily-update' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -I scripts/check.py --base origin/main
+  merge:
+    needs: check
+    if: github.event.pull_request.draft == false
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      PR: ${{ github.event.pull_request.number }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - name: Only low-risk paths changed?
+        id: paths
+        run: |
+          page=1; : > files.txt
+          while :; do
+            batch=$(gh api "repos/$REPO/pulls/$PR/files?per_page=100&page=$page" --jq '.[].filename')
+            [ -z "$batch" ] && break
+            printf '%s\n' "$batch" >> files.txt
+            page=$((page + 1))
+          done
+          echo "Changed files:"; cat files.txt
+          blocked=$(grep -vE '^(data/market/[^/]+|docs/farming/[^/]+|sources/pob-state\.json)$' files.txt || true)
+          if [ ! -s files.txt ] || [ -n "$blocked" ]; then
+            echo "Needs review because of:"; printf '%s\n' "$blocked"
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Merge
+        if: steps.paths.outputs.ok == 'true'
+        run: gh api -X PUT "repos/$REPO/pulls/$PR/merge" -f merge_method=merge -f sha="$HEAD_SHA"

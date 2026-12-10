@@ -21,6 +21,11 @@ sources: build review on 2026-12-10
 | Tree class variants | GGG export lacks class-specific node replacements; taken from PoB's tree (72 nodes) | Recheck when PoB ships the 1.0 tree |
 | Path of Building | PoB is on tree 0_5 until it ships 1.0; default config assumes a pinnacle boss | See `docs/pob.md`; trust the game over PoB |
 | Masteries | Tree export has mastery nodes without stats | Treated as non-allocatable |
+| Atlas passive tree | No machine-readable Atlas tree (not in GGG's export or RePoE); 1.0 rebuilds the core tree | In-game tree; `docs/endgame/README.md` |
+| Map revives | poe2wiki disagrees with itself: Atlas page says 5 revives with 0-1 waystone mods, Waystone page says 6 with none | Check in game (row 8 below) |
+| Fate fragments | Cowardly / Deadly / Victorious Fate and Call of the Shadows: what they open is not documented in the sources used | Ask Eric or check the wiki after launch |
+| Meta builds | poe.ninja builds data is internal; `docs/meta/README.md` is read by hand in the built-in browser | Skipped when Eric's computer is offline |
+| Rare item prices | Trade site blocks cloud sessions; the built-in browser needs Eric to pass its bot check once | Steps in `docs/trading/README.md` (untested) |
 
 ## Verify after the 1.0 release (check daily until each is closed)
 
@@ -35,6 +40,9 @@ Record the answer and the source here, then fix the doc it belongs to.
 | 4 | 1.0 unique mods (69 new without data, 126 changed) | PoB 1.0 data, then rebuild | `data/uniques/` via rebuild |
 | 5 | Class-specific tree nodes still match | PoB 1.0 tree (`class_variants`) | `docs/tree/README.md` |
 | 6 | Character import of items and skills | First real API response through `scripts/pob.py import` | `docs/pob.md` |
+| 7 | Pinnacle bosses: 3 Atlas points (1.0 notes say "previously 6"; the pre-1.0 wiki already says 3) | In game, or the wiki after launch | `docs/endgame/README.md` "Atlas passive trees" |
+| 8 | Map revives with an unmodded waystone (wiki: 5 or 6) and the 1.0 core Atlas tree (75 points) | In game | `docs/endgame/README.md` |
+| 9 | Unique price types on poe.ninja for the 1.0 league (`scripts/prices.py` uniques file not empty) | First `prices.py` run after poe.ninja indexes the league | `docs/trading/README.md` |
 
 Decided (Eric, 2026-12-10): enemy defences stay generic, as Path of Building's default pinnacle boss (level 82,
 50% elemental resistance, 0% chaos). This is the neutral target for comparing builds; no per-boss data is planned.
