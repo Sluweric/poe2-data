@@ -20,6 +20,7 @@ data** wherever they disagree. Each doc's "1.0" section lists the known differen
 | Topic | Start here | Data |
 | --- | --- | --- |
 | Crafting rules, currency, omens, methods | `docs/crafting/README.md` | `data/items/currency.jsonl`, `data/mods/`, `data/items/essences.jsonl`, `data/items/socketables.jsonl` |
+| Classes and ascendancies (incl. 1.0 Duelist, Shadow) | `docs/classes/README.md` | `data/tree/classes.json`, `data/tree/nodes.jsonl` (`ascendancy`) |
 | Passive tree | `docs/tree/README.md` | `data/tree/nodes.jsonl`, `graph.json`, `classes.json` |
 | Skills, supports, tags | `docs/skills/README.md` | `data/skills/*.jsonl`, `indexes/support-compat.json` |
 | Damage, ailments, defences | `docs/mechanics/README.md` | `data/keywords.jsonl` (game glossary) |

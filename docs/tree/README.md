@@ -20,7 +20,8 @@ sources: data/tree/*, scripts/tree.py, sources/patch-notes/1.0.0.md "Passive Ski
 | 61525 | Templar*, Druid | 11 / 7 / 11 |
 
 \* Marauder and Templar are not playable yet. Duelist (Knight, Master at Arms) and Shadow (Assassin,
-Infiltrator) arrive in 1.0; their ascendancies are not in the 0.5 export.
+Infiltrator) arrive in 1.0; their ascendancies are not in the 0.5 export. Classes, ascendancies and their 1.0
+changes: `docs/classes/README.md`.
 
 - Node kinds (`kind` field): `small` (2,813 in 0.5), `notable` (968), `keystone` (33), `attribute` (293),
   `jewel_socket`, `mastery` (art/group markers, not allocatable on the main path), `class_start`,
