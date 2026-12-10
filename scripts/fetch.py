@@ -24,7 +24,8 @@ POB_UNIQUES = """amulet axe belt body boots bow claw crossbow dagger fishing fla
 incursionlimb jewel mace quiver ring sceptre shield soulcore spear staff sword talisman tincture traptool wand""".split()
 POB_UNIQUES_SPECIAL = "Generated New WatchersEye race".split()
 POB_LUA = ["Modules/CalcTools.lua", "Modules/CalcOffence.lua", "Modules/CalcDefence.lua",
-           "Modules/CalcPerform.lua", "Modules/ModParser.lua", "Data/Global.lua"]
+           "Modules/CalcPerform.lua", "Modules/ModParser.lua", "Data/Global.lua",
+           "Data/Skills/act_int.lua"]  # act_int: gem level requirement table
 
 
 def get(url, retries=3):

@@ -1,0 +1,21 @@
+# Crafting currency limits that the game files do not state in text (poe2db.tw item pages, pre-1.0; also in
+# docs/crafting/currency.md). build.py copies them into data/items/currency.jsonl as min_mod_level / max_item_level.
+# min_mod_level: the mod it adds has at least this level (filter pool.min_ilvl >= it).
+# max_item_level: only works on items up to this item level.
+# Columns: name|min_mod_level|max_item_level
+Greater Orb of Transmutation|44|
+Perfect Orb of Transmutation|70|
+Greater Orb of Augmentation|44|
+Perfect Orb of Augmentation|70|
+Greater Regal Orb|35|
+Perfect Regal Orb|50|
+Greater Exalted Orb|35|
+Perfect Exalted Orb|50|
+Greater Chaos Orb|35|
+Perfect Chaos Orb|50|
+Ancient Rib|40|
+Ancient Jawbone|40|
+Ancient Collarbone|40|
+Gnawed Rib||64
+Gnawed Jawbone||64
+Gnawed Collarbone||64

@@ -22,16 +22,18 @@ data** wherever they disagree. Each doc's "1.0" section lists the known differen
 | Crafting rules, currency, omens, methods | `docs/crafting/README.md` | `data/items/currency.jsonl`, `data/mods/`, `data/items/essences.jsonl`, `data/items/socketables.jsonl` |
 | Classes and ascendancies (incl. 1.0 Duelist, Shadow) | `docs/classes/README.md` | `data/tree/classes.json`, `data/tree/nodes.jsonl` (`ascendancy`) |
 | Passive tree | `docs/tree/README.md` | `data/tree/nodes.jsonl`, `graph.json`, `classes.json` |
-| Skills, supports, tags | `docs/skills/README.md` | `data/skills/*.jsonl`, `indexes/support-compat.json` |
+| Skills, supports, tags | `docs/skills/README.md` | `data/skills/*.jsonl` (per-level numbers: `gem_levels.jsonl`), `indexes/support-compat.json` |
 | Damage, ailments, defences | `docs/mechanics/README.md` | `data/keywords.jsonl` (game glossary) |
 | Uniques and how to get them | `docs/uniques/README.md` | `data/uniques/uniques.jsonl` |
 | Prices (currency, uniques), rares via the trade site | `docs/trading/README.md` | `data/market/`, `scripts/trade.js` (Claude in Chrome, else built-in browser) |
 | Endgame: Atlas, waystones, tablets, pinnacle bosses | `docs/endgame/README.md` | `data/mods/pools/Waystones.json`, `data/mods/pools/Tablet.json` |
 | What strong players run (weekly meta) | `docs/meta/README.md` | |
 | How a skill's damage scales (read first for any build question) | `docs/scaling.md` | |
+| Synergies: what makes, spends or pays off on a mechanic (charges, Infusions, ailments, Combo, ...) | `docs/synergy.md` | `data/synergy/`, `sources/synergy/`, `sources/wiki/interactions.jsonl` |
 | Plan a build step by step | `docs/build-planning.md` (skill: `.claude/skills/plan-build/SKILL.md`) | |
 | Eric's own characters | `docs/my-characters.md` | `my-builds/` |
 | Base items | | `data/items/bases.jsonl` |
+| Data layout, keys, SQL database, coverage | `docs/data-model.md` | `scripts/db.py` (builds `db/poe2.sqlite`), `data/stats.jsonl` |
 | Currency farming (current best) | `docs/farming/README.md` | `data/market/` |
 | Path of Building checks (exact DPS/defence numbers) | `docs/pob.md` | `bash pob/setup.sh` once per machine |
 | Update after a patch | `docs/update-workflow.md` | `scripts/update.sh` |
@@ -55,6 +57,11 @@ python3 -I scripts/treemap.py "<code>" --to "<new code>" --png map.png  # draw w
 python3 -I scripts/odds.py "<base>" <ilvl> [--prefix|--suffix] [--min-level N] [--exclude G1,G2]
 python3 -I scripts/prices.py [auto|"<League>"]             # poe.ninja snapshot: exchange items and uniques
 python3 -I scripts/my_builds.py check|next <name>          # Eric's saved builds: recalculate, best next nodes
+python3 -I scripts/db.py sql "<SELECT ...>"                 # SQL over all data (tables: db.py tables; guide: docs/data-model.md)
+python3 -I scripts/db.py scales "<Skill>"                  # stats that can scale a skill, by damage layer (PoB flags; rough)
+python3 -I scripts/db.py links                             # broken links between tables + coverage per table
+python3 -I scripts/synergy.py skill "<Skill>"              # mechanics a skill makes/spends/needs + nodes, uniques, supports on the other side
+python3 -I scripts/synergy.py mechanic "<Mechanic>" | asc "<Ascendancy>" | queue   # by mechanic, by ascendancy, lines to research
 python3 -I scripts/check.py [--base origin/main]           # sanity checks; run before every push (CI runs it too)
 grep '"name":"Fireball"' data/skills/actives.jsonl        # JSONL: one entity per line, grep returns the whole record
 python3 -I -c "import json;print(json.load(open('indexes/support-compat.json'))['Fireball'])"
@@ -67,3 +74,9 @@ python3 -I -c "import json;print(json.load(open('indexes/support-compat.json'))[
   `sources/`). Text markup like `[Hit|Hits]` is cleaned to plain words.
 - `tags` on tree nodes and uniques are derived from stat text by `scripts/common.py` (keyword match). Use them
   for searching, not as game truth.
+- Game stat ids are the shared key: mods, gems and supports carry them from the export; tree nodes
+  (`stat_values`) and uniques (`implicit_stats`, `explicit_stats`) get them by exact template match
+  (`scripts/stattext.py`). `data/stats.jsonl` classifies each by damage layer, from Path of Building's own parser
+  where it reads the stat (`class_source`). `pob_unread` marks node/unique lines PoB's math ignores. See
+  `docs/data-model.md`.
+- `db/poe2.sqlite` (gitignored) is built from `data/` by `scripts/db.py` and rebuilds itself when data changes.

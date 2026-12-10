@@ -1,7 +1,7 @@
 ---
 verified_patch: 0.5.5 formulas (game glossary, Path of Building) + 1.0.0 notes
 confidence: the method is general; numbers in examples come from one PoB run (2026-12-10) and are illustrations
-sources: docs/mechanics/README.md, data/keywords.jsonl, data/skills/*.jsonl, docs/pob.md, sources/patch-notes/1.0.0.md
+sources: docs/mechanics/README.md, data/keywords.jsonl, data/skills/*.jsonl, docs/pob.md, docs/synergy.md, sources/patch-notes/1.0.0.md
 ---
 # How a skill's damage scales: start every build here
 
@@ -111,6 +111,10 @@ This is where builds go above their intended power. The patterns to look for:
    Critical Weakness multiply all damage of their kind and need no items in your damage slots.
 5. **One effect, several layers.** A support whose "more" also adds area, or a buff that gives both speed and
    damage, counts in each layer it touches.
+6. **A mechanic the skill makes, paid off elsewhere.** A skill that Shocks, spends an Infusion or builds Combo opens a
+   second set of nodes, ascendancy notables, uniques and supports that need, spend or scale that mechanic. Find them
+   with `python3 -I scripts/synergy.py skill "<Skill>"` (and `asc "<Ascendancy>"`), keep the ones that land in your
+   weakest layer, and check each condition holds for how the skill is used (`docs/synergy.md`).
 
 A combo that GGG later patches by name in the notes was above intended. Treat such combos as temporary and
 re-check them after every patch.

@@ -1,7 +1,7 @@
 ---
 verified_patch: 1.0 procedure (written 2026-12-10, before launch)
 confidence: a procedure that strings together the repo's tools; each step's facts come from the doc it links
-sources: docs/skills/README.md, docs/tree/README.md, docs/pob.md, docs/crafting/methods.md, docs/uniques/README.md, docs/trading/README.md, docs/meta/README.md, docs/endgame/README.md, docs/my-characters.md
+sources: docs/synergy.md, docs/skills/README.md, docs/tree/README.md, docs/pob.md, docs/crafting/methods.md, docs/uniques/README.md, docs/trading/README.md, docs/meta/README.md, docs/endgame/README.md, docs/my-characters.md
 ---
 # Planning a build, step by step
 
@@ -43,6 +43,10 @@ hits and uses per second), measure each layer, and invest in the smallest. Every
 
 - Start positions and shared starts: `docs/tree/README.md`. Ascendancy nodes: `data/tree/nodes.jsonl`
   (`ascendancy` field), plus the 1.0 notes "Ascendancy Changes".
+- Synergies: `python3 -I scripts/synergy.py skill "<Skill>"` lists the mechanics the skill makes, spends or needs
+  and the ascendancy nodes, keystones, uniques and supports on the other side; `synergy.py asc "<Ascendancy>"`
+  does the same per ascendancy node. Derived links: confirm each with the game text and the 1.0 notes
+  (`docs/synergy.md`).
 - Rank classes for the skill: `python3 -I scripts/pob.py nodes <Class> "<Skill>"` for each candidate class
   (attack skills need `--weapon "<base>"`).
 

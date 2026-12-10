@@ -12,7 +12,10 @@ conflicts in `docs/known-gaps.md` and ask Eric about them.
 Mindset first: `docs/scaling.md`. Damage is a product of layers. Bonuses add inside a layer and multiply
 between layers, so put the next investment in the layer with the best exchange rate. Look for interactions that
 multiply a layer (flat stats under stacked increases, delivery multipliers, stat-to-damage converters, enemy
-debuffs) before scanning items one by one. Say which layer each recommendation feeds.
+debuffs) before scanning items one by one. Say which layer each recommendation feeds. For the skill's mechanics
+(charges, Infusions, ailments, Combo, Glory, ...) run `python3 -I scripts/synergy.py skill "<Skill>"` and
+`asc "<Ascendancy>"` to find what makes, spends or pays off on them (`docs/synergy.md`); these links are derived
+candidates, so quote the exact line and check the 1.0 notes before recommending one.
 
 Before step 1:
 

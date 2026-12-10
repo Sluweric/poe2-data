@@ -22,6 +22,12 @@ sources: build review on 2026-12-10
 | Currency list | Game files include PoE1 leftovers; `traded_on_ninja` flags what is actually traded | Prefer items with the flag |
 | Tree class variants | GGG export lacks class-specific node replacements; taken from PoB's tree (72 nodes) | Recheck when PoB ships the 1.0 tree |
 | Path of Building | PoB is on tree 0_5 until it ships 1.0; default config assumes a pinnacle boss | See `docs/pob.md`; trust the game over PoB |
+| Minion and utility gem numbers | 32 active gems (minions, banners, Parry, Time Freeze, ...) have no per-level damage in `gem_levels.jsonl`: minion damage lives in monster data, not in the export | Path of Building (`scripts/pob.py`) |
+| Stat classification | 46% of stats are classified by Path of Building's parser; the rest (map, monster, utility stats) from stat-id words, so some are misfiled; `db.py scales` is a rough list | Confirm with `scripts/pob.py weights` |
+| Lines PoB ignores | About 14% of tree node and unique lines are not read by PoB's ModParser (`pob_unread`), so PoB DPS/defence numbers leave them out | `unique_lines.pob_reads = 0`; check those lines by hand |
+| Unmapped unique lines | About 3.5% of unique lines match no game text template (PoB wording, jewel radius variants); they have no stat ids | `scripts/db.py links` lists coverage; read the line text |
+| Passive attribute stat ids | The tree export has text only; "+5 to Strength" maps to `additional_strength` (the id item mods use). Passives may use `base_strength` in game files; both are flat Strength | None needed for planning |
+| Unique bases | 3 uniques name bases not in 0.5 data (Vampiric Longsword, Twilight Longsword, Rotwood Oar) | Rebuild after the 1.0 export |
 | Masteries | Tree export has mastery nodes without stats | Treated as non-allocatable |
 | Atlas passive tree | No machine-readable Atlas tree (not in GGG's export or RePoE); 1.0 rebuilds the core tree | In-game tree; `docs/endgame/README.md` |
 | Map revives | poe2wiki disagrees with itself: Atlas page says 5 revives with 0-1 waystone mods, Waystone page says 6 with none | Check in game (row 8 below) |
@@ -32,6 +38,7 @@ sources: build review on 2026-12-10
 | PoB: Hollow Form | PoB has no special model for Hollow Form: DPS is one image stream, image count and power-charge images are not counted, and attack speed changes nothing for Whirling Assault under it | Use PoB for relative comparisons of hit damage only; verify speed effects in game |
 | PoB default config | Default config leaves charges, "crit recently", full life and dazed off; for charge/crit builds DPS is about half of real | Set them with `scripts/pob.py --config` (or in the build) before ranking nodes |
 | PoB: weapon set 2 | PoB calculates with weapon set 1 active: weapon set 2 passives read 0, and buffs from skills used in weapon set 2 (e.g. Rend's damage gained as Lightning) are not applied to the main skill | Ask what each weapon set is for; never call weapon set 2 nodes useless from PoB alone (`docs/pob.md`) |
+| Synergy links | `data/synergy/links.jsonl` roles are derived from stat id words, PoB's reading and skill text; some roles are wrong, and 138 lines (0.5 data) no rule explains. Built from 0.5 ascendancy nodes | Quote the exact line before recommending; `synergy.py queue`; curate after the 1.0 export (`docs/synergy.md`) |
 | PoB: Spirit over-reservation | PoB lets reservations exceed Spirit (test character: 150 of 100) and still applies every buff | Check `pob.py value` spirit lines and ask which buffs really run |
 
 ## Verify after the 1.0 release (check daily until each is closed)

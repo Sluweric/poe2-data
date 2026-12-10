@@ -12,6 +12,9 @@ Checks:
   - every file in sources/patch-notes/ has front matter with source and fetched
   - every repo path named in backticks in CLAUDE.md exists
   - every script in scripts/ compiles
+  - data/synergy/ matches what scripts/synergy.py build generates now, and curated entries are complete
+  - links between tables (scripts/db.py, built in memory): a link that points nowhere is an ERROR when it
+    means a build bug, a WARN when it is a known source gap; coverage per table is printed
 Exit code 1 if any ERROR; WARN lines do not fail the check.
 """
 import json, re, subprocess, sys
@@ -158,6 +161,40 @@ def check_scripts():
             err(f"{rel(p)} does not compile: {e}")
 
 
+def check_synergy():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    try:
+        import synergy
+        files = synergy.build(write=False)
+    except Exception as e:  # noqa: BLE001
+        return err(f"scripts/synergy.py could not build: {e!r}")
+    for name, text in files.items():
+        p = ROOT / "data" / "synergy" / name
+        if not p.exists() or p.read_text(encoding="utf-8") != text:
+            err(f"{rel(p)} is stale: run  python3 -I scripts/synergy.py build")
+    mech = {m["id"] for m in synergy.load_mechanics()}
+    if synergy.CURATED.exists():
+        for i, line in enumerate(synergy.CURATED.read_text(encoding="utf-8").splitlines(), 1):
+            c = json.loads(line)
+            miss = [k for k in ("id", "title", "chain", "how", "source", "patch", "status") if not c.get(k)]
+            bad = [p.get("mechanic") for p in c.get("chain") or [] if p.get("mechanic") and p["mechanic"] not in mech]
+            if miss or bad:
+                err(f"{rel(synergy.CURATED)}:{i}: missing {miss} or unknown mechanic {bad}")
+
+
+def check_links():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    try:
+        import db
+        problems, cov = db.link_report(db.build(":memory:"))
+    except Exception as e:  # noqa: BLE001
+        return err(f"scripts/db.py could not build the database: {e!r}")
+    for sev, desc, n, ex in problems:
+        (err if sev == "error" else warn)(f"links: {desc}: {n} (e.g. {'; '.join(map(str, ex[:5]))})")
+    for desc, hit, tot in cov:
+        print(f"COVER {100 * hit / tot if tot else 0:5.1f}% {hit}/{tot} {desc}")
+
+
 def main():
     base = None
     if "--base" in sys.argv:
@@ -170,6 +207,8 @@ def main():
     check_docs()
     check_claude_md()
     check_scripts()
+    check_synergy()
+    check_links()
     for w in warnings:
         print("WARN ", w)
     for e in errors:

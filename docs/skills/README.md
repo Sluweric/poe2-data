@@ -9,8 +9,10 @@ sources: data/skills/*, indexes/support-compat.json, raw pob-src/Modules/CalcToo
 
 | File | Holds |
 | --- | --- |
-| `data/skills/actives.jsonl` | Active and spirit (persistent) gems: `gem_tags`, `skill_types`, `minion_types`, `weapon_restrictions`, `levels` (stat lines at level 1 and 20 per stat set), `granted_skills` |
-| `data/skills/supports.jsonl` | Support gems: `allowed_types`, `excluded_types`, `added_types`, `effects`, `tier`, `family`, `lineage` |
+| `data/skills/actives.jsonl` | Active and spirit (persistent) gems: `gem_tags`, `skill_types`, `minion_types`, `weapon_restrictions`, `levels` (stat lines at level 1 and 20 per stat set), `stat_sets` (crit chance, attack damage %, constant stats), `granted_skills` |
+| `data/skills/gem_levels.jsonl` | One line per gem level (1-40, every granted skill): `level_req`, `costs`, `cooldown`, `reservations`, and each stat set's stat ids with numbers (base damage etc.). SQL: `gem_level_stats` view in `docs/data-model.md` |
+| `data/skills/gem_level_requirements.json` | Gem level -> character level needed (shared table, from Path of Building) |
+| `data/skills/supports.jsonl` | Support gems: `allowed_types`, `excluded_types`, `added_types`, `effects` (text), `effect_stats` (stat ids and values), `tier`, `family`, `lineage` |
 | `indexes/support-compat.json` | Active gem name -> every support that can legally support it |
 | `indexes/skill-type-to-actives.json`, `indexes/gem-tag-to-gems.json` | Reverse lookups |
 | `data/skills/excluded_gems.json` | Gems in the files that players cannot obtain (placeholders, monster skills) |
