@@ -1,0 +1,22 @@
+---
+name: plan-build
+description: Plan or improve a Path of Exile 2 build with this repo's data and tools, in a fixed order. Use when asked to plan, theorycraft, compare or improve a build or character.
+---
+# Plan a PoE2 build
+
+Follow `docs/build-planning.md` from step 0 to step 9, in order, and do not skip a step: say "not needed"
+and why instead. Rules from `CLAUDE.md` apply throughout: look facts up in the repo, cite file and id, quote game
+text, mark estimates (Craft of Exile weights, poe.ninja prices, Path of Building on the 0.5 tree), and log
+conflicts in `docs/known-gaps.md` and ask Eric about them.
+
+Before step 1:
+
+1. Read `VERSION`, the "1.0" sections the steps point to, and `docs/known-gaps.md` (especially "Verify after
+   the 1.0 release").
+2. If Path of Building is needed (steps 2 to 4 and 8), set it up once: `bash pob/setup.sh`. If apt cannot find
+   packages, run `sudo apt-get update` first.
+3. For Eric's own character, get a PoB code (`docs/my-characters.md`) and run
+   `python3 -I scripts/my_builds.py check <name>` before suggesting changes.
+
+Answer with one line per step (decision and source), then the open questions and a "Not verified" list. Keep the
+full reasoning out of the reply unless Eric asks for it.
