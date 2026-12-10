@@ -44,8 +44,12 @@ the morning that day and got the Cloudflare check a few hours later. If a check 
 it by hand; Claude never solves these checks. Never click a sign-in or permission page (for example a Steam
 "Sign into Path of Exile" prompt): searches work without login, so leave the tab and tell Eric.
 
-poe.ninja does not index Standard, so for a Standard character the trade site is the only price source,
-currency included (`tradeRate` below; a divine was about 100 to 300 exalted on Standard on 2026-12-10).
+Standard: since the evening of 2026-12-10 poe.ninja indexes Standard and Hardcore exchange items (the Early
+Access leagues left its list), so `prices.py` writes `ninja-standard.jsonl`. Its uniques pages for Standard were
+still empty, so unique and rare prices on Standard come from the trade site. The two sources disagree on the
+divine rate: poe.ninja said 1,197 exalted per divine (low exalted volume, 176 divine in 7 days), trade-site
+listings said about 100 to 300 exalted (`tradeRate` below), both 2026-12-10. Check `tradeRate` before a
+currency trade on Standard.
 
 **On-demand price check (tested 2026-12-10):**
 
