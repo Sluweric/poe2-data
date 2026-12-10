@@ -58,6 +58,7 @@ Record the answer and the source here, then fix the doc it belongs to.
 | 8 | Map revives with an unmodded waystone (wiki: 5 or 6) and the 1.0 core Atlas tree (75 points) | In game | `docs/endgame/README.md` |
 | 9 | Unique price types on poe.ninja for the 1.0 league (`scripts/prices.py` uniques file not empty) | First `prices.py` run after poe.ninja indexes the league | `docs/trading/README.md` |
 | 10 | Master-at-Arms playable at launch; Duelist and Shadow base attributes (0.5 export: 11/11/7 and 7/11/11); which acts give the trial quests now the Interludes are gone | In game, or the 1.0 tree export | `docs/classes/README.md` |
+| 11 | Synergy catalogue on 1.0 data, MVP pace (Eric, 2026-12-10: part of these checkups, no separate project). After each rebuild: `synergy.py build`, read the new `queue` lines; each day, curate a few combos (ascendancy notables first) into `sources/synergy/curated.jsonl` with a source, and re-check existing entries against new notes | `docs/synergy.md`; 1.0 notes, game text, wiki, build write-ups | `sources/synergy/curated.jsonl`, `sources/synergy/mechanics.json` |
 
 Decided (Eric, 2026-12-10): enemy defences stay generic, as Path of Building's default pinnacle boss (level 82,
 50% elemental resistance, 0% chaos). This is the neutral target for comparing builds; no per-boss data is planned.

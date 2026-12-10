@@ -37,7 +37,8 @@ in step with patches and hotfixes, refreshes prices, and tracks the current best
      header / version).
 2. If either is newer than `VERSION`, run `scripts/update.sh "<current league>"`, read the changelog it writes,
    run `python3 -I scripts/stale_docs.py`, and update the listed docs. Re-run the checks in
-   `docs/validation.md` and record results there. Never hand-edit generated files.
+   `docs/validation.md` and record results there. Never hand-edit generated files. `update.sh` also rebuilds the
+   synergy links: read the new lines in `python3 -I scripts/synergy.py queue` (`docs/synergy.md`).
 
 ## 3. Prices
 
