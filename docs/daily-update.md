@@ -16,6 +16,7 @@ in step with patches and hotfixes, refreshes prices, and tracks the current best
   branch; it is the only branch a run pushes to). If `origin/daily-update` exists, check it out and merge the
   latest `main` into it; otherwise create it from `main`.
 - Read `VERSION`, `docs/known-gaps.md` and the newest file in `sources/patch-notes/`.
+- Scripts and docs marked "(when it exists)" below arrive with other PRs; skip a step whose file is missing.
 
 ## 1. Patches and hotfixes
 
@@ -40,8 +41,29 @@ in step with patches and hotfixes, refreshes prices, and tracks the current best
 
 ## 3. Prices
 
-Run `python3 -I scripts/prices.py "<current league>"` (1.0 league: "Conquerors of Wraeclast"; use "Standard"
-until poe.ninja indexes it). If poe.ninja refuses, note it in the PR and move on.
+Run `python3 -I scripts/prices.py` with no argument: it picks the current league from poe.ninja and also writes
+`data/market/ninja-<league>-uniques.jsonl`. (Older copies of the script need the league name: "Conquerors of
+Wraeclast", or "Standard" until poe.ninja indexes it.) If poe.ninja refuses, note it in the run log and move on.
+
+## 3b. Path of Building and Eric's builds
+
+1. Run `python3 -I scripts/pob_check.py` (when it exists). Commit `sources/pob-state.json` if it changed.
+2. After a new patch or hotfix in step 1, or when `pob_check.py` exits 10 or 20: run `bash pob/setup.sh`, then
+   `python3 -I scripts/my_builds.py check`. Put any change to Eric's saved builds (`my-builds/`) in the run log.
+   Changes under `my-builds/` block auto-merge on purpose, so Eric sees them. Exit 20 also means a rebuild
+   (step 2) is due.
+
+## 3c. Open 1.0 checks
+
+Read the "Verify after the 1.0 release" table in `docs/known-gaps.md`. For each row the sources found today
+can close (game, official notes, PoB 1.0, or the wiki citing the game), record the answer and source there,
+fix the doc named in "Fix in", and list the closed rows in the run log. List rows still open in one line.
+
+## 3d. Meta snapshot (weekly, and on league days 1, 3 and 7)
+
+On Mondays and on league days 1, 3 and 7 (1.0 league starts 2026-12-11), refresh the snapshot in
+`docs/meta/README.md` (when it exists) as that doc describes. It needs the built-in browser; if this session
+has none, skip and say so in the run log.
 
 ## 4. Currency farms
 
