@@ -14,6 +14,10 @@ Write the answer as a short plan with one line per step and cite files and ids (
 - Goal: league start, mapping, bossing, a specific skill or unique, or "improve my character".
 - Budget (in divines) and whether trading is allowed (SSF changes steps 5 to 7).
 - For an existing character, load it first: `docs/my-characters.md`, then `scripts/my_builds.py check <name>`.
+  Set the main skill and combat config before reading any number (`docs/pob.md`, `--main` and `--config`), and
+  follow "Reviewing a real character" there: `pob.py value`, `respec`, `swap`, `scripts/treemap.py`.
+- Ask what each weapon set is for before judging its passives: PoB calculates with weapon set 1 only, so
+  weapon set 2 nodes (and buffs from skills used there) read 0 even when they matter.
 - Read `docs/known-gaps.md` and the newest file in `sources/patch-notes/`, and say which facts are pre-1.0.
 
 ## 1. Skill and its tags
@@ -44,6 +48,9 @@ Write the answer as a short plan with one line per step and cite files and ids (
   and resistances come before more damage.
 - Verify the set: `scripts/pob.py make <Class> "<Skill>" <level> <ids>` then `stats` with `+id`/`-id` to test
   swaps. Remember the PoB limits in `docs/pob.md` (no gear in bare mode, default pinnacle-boss enemy).
+- Changing an existing tree: `scripts/pob.py respec <build> --refund <ids> --mode main|ws1|ws2` picks the
+  replacements and checks orphans; `scripts/treemap.py <old> --to <new> --png map.png` draws what to refund
+  (red) and take (green), numbered in respec order. Give Eric the PNG and the new PoB code.
 
 ## 5. Uniques worth building around
 
@@ -56,7 +63,10 @@ Write the answer as a short plan with one line per step and cite files and ids (
 - Per slot: the base (`data/items/bases.jsonl`) and the mods to aim for (`data/mods/pools/<Item class>.json`,
   `data/mods/mods.jsonl`). Elemental resistances to their maximum (75% by default, glossary
   `MaximumResistances`) before more damage; the glossary entry `Resistances` says they drop as the campaign goes on.
-- Spirit budget: persistent skills and auras must fit the build's Spirit (`stats` shows it).
+- Spirit budget: persistent skills and auras must fit the build's Spirit (`stats` shows it; `value` lists
+  each skill's reservation). PoB does not stop over-reservation, so a build can show buffs the game would not run.
+- Upgrades for an existing character: price on the trade site (`scripts/trade.js`) and test with
+  `scripts/pob.py swap`; rank by gain per divine.
 
 ## 7. Craft or buy
 

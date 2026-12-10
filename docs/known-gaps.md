@@ -25,7 +25,12 @@ sources: build review on 2026-12-10
 | Map revives | poe2wiki disagrees with itself: Atlas page says 5 revives with 0-1 waystone mods, Waystone page says 6 with none | Check in game (row 8 below) |
 | Fate fragments | Cowardly / Deadly / Victorious Fate and Call of the Shadows: what they open is not documented in the sources used | Ask Eric or check the wiki after launch |
 | Meta builds | poe.ninja builds data is internal; `docs/meta/README.md` is read by hand in the built-in browser | Skipped when Eric's computer is offline |
-| Rare item prices | Trade site blocks cloud sessions; the built-in browser needs Eric to pass its bot check once | Steps in `docs/trading/README.md` (untested) |
+| Rare item prices | Trade site blocks cloud sessions (curl) | Works from the built-in browser without login or bot check (tested 2026-12-10, Standard): `scripts/trade.js` in `docs/trading/README.md` |
+| Standard prices | poe.ninja does not index Standard (economy or builds) as of 2026-12-10 | Official trade API (`/api/trade2/search/poe2/Standard`) from the in-app browser; no login needed. Divine:exalted there is thin (listings 120-300 ex) |
+| PoB: Hollow Form | PoB has no special model for Hollow Form: DPS is one image stream, image count and power-charge images are not counted, and attack speed changes nothing for Whirling Assault under it | Use PoB for relative comparisons of hit damage only; verify speed effects in game |
+| PoB default config | Default config leaves charges, "crit recently", full life and dazed off; for charge/crit builds DPS is about half of real | Set them with `scripts/pob.py --config` (or in the build) before ranking nodes |
+| PoB: weapon set 2 | PoB calculates with weapon set 1 active: weapon set 2 passives read 0, and buffs from skills used in weapon set 2 (e.g. Rend's damage gained as Lightning) are not applied to the main skill | Ask what each weapon set is for; never call weapon set 2 nodes useless from PoB alone (`docs/pob.md`) |
+| PoB: Spirit over-reservation | PoB lets reservations exceed Spirit (test character: 150 of 100) and still applies every buff | Check `pob.py value` spirit lines and ask which buffs really run |
 
 ## Verify after the 1.0 release (check daily until each is closed)
 

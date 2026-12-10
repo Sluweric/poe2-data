@@ -24,7 +24,7 @@ data** wherever they disagree. Each doc's "1.0" section lists the known differen
 | Skills, supports, tags | `docs/skills/README.md` | `data/skills/*.jsonl`, `indexes/support-compat.json` |
 | Damage, ailments, defences | `docs/mechanics/README.md` | `data/keywords.jsonl` (game glossary) |
 | Uniques and how to get them | `docs/uniques/README.md` | `data/uniques/uniques.jsonl` |
-| Prices (currency, uniques), rares via the trade site | `docs/trading/README.md` | `data/market/` |
+| Prices (currency, uniques), rares via the trade site | `docs/trading/README.md` | `data/market/`, `scripts/trade.js` (built-in browser) |
 | Endgame: Atlas, waystones, tablets, pinnacle bosses | `docs/endgame/README.md` | `data/mods/pools/Waystones.json`, `data/mods/pools/Tablet.json` |
 | What strong players run (weekly meta) | `docs/meta/README.md` | |
 | Plan a build step by step | `docs/build-planning.md` (skill: `.claude/skills/plan-build/SKILL.md`) | |
@@ -46,6 +46,9 @@ python3 -I scripts/tree.py find "<stat text>"             # nodes with a stat
 python3 -I scripts/tree.py skill "<Skill>" [<Class> <pts>] # nodes that probably scale a skill (rough)
 python3 -I scripts/pob.py nodes <Class> "<Skill>"          # exact: Path of Building ranks nodes for a skill
 python3 -I scripts/pob.py nodes|stats "<PoB code>"         # best next nodes / stats of a real build
+python3 -I scripts/pob.py --main "<Skill>" --config usePowerCharges=true stats "<code>"  # real main skill + combat config
+python3 -I scripts/pob.py value|swap|respec "<code>" ...    # worth of each passive and item / test items / refund and re-pick
+python3 -I scripts/treemap.py "<code>" --to "<new code>" --png map.png  # draw what to refund and take
 python3 -I scripts/odds.py "<base>" <ilvl> [--prefix|--suffix] [--min-level N] [--exclude G1,G2]
 python3 -I scripts/prices.py [auto|"<League>"]             # poe.ninja snapshot: exchange items and uniques
 python3 -I scripts/my_builds.py check|next <name>          # Eric's saved builds: recalculate, best next nodes
