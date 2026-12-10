@@ -11,6 +11,8 @@ explaining any keyword. Path of Building's calculation code is saved under `raw/
 
 ## Damage order of operations (hits)
 
+For how to use this to decide what to invest in, see `docs/scaling.md`.
+
 1. **Base damage**: weapon (attacks) or gem level (spells), plus flat added damage.
 2. **Conversion, then gain**, in two steps: first conversion built into the skill, then conversion from all other
    sources. Order of types: Physical, Lightning, Cold, Fire, Chaos. "Gain X% of damage as extra Y" happens in the

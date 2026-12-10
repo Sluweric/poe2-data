@@ -24,9 +24,10 @@ data** wherever they disagree. Each doc's "1.0" section lists the known differen
 | Skills, supports, tags | `docs/skills/README.md` | `data/skills/*.jsonl`, `indexes/support-compat.json` |
 | Damage, ailments, defences | `docs/mechanics/README.md` | `data/keywords.jsonl` (game glossary) |
 | Uniques and how to get them | `docs/uniques/README.md` | `data/uniques/uniques.jsonl` |
-| Prices (currency, uniques), rares via the trade site | `docs/trading/README.md` | `data/market/`, `scripts/trade.js` (built-in browser) |
+| Prices (currency, uniques), rares via the trade site | `docs/trading/README.md` | `data/market/`, `scripts/trade.js` (Claude in Chrome, else built-in browser) |
 | Endgame: Atlas, waystones, tablets, pinnacle bosses | `docs/endgame/README.md` | `data/mods/pools/Waystones.json`, `data/mods/pools/Tablet.json` |
 | What strong players run (weekly meta) | `docs/meta/README.md` | |
+| How a skill's damage scales (read first for any build question) | `docs/scaling.md` | |
 | Plan a build step by step | `docs/build-planning.md` (skill: `.claude/skills/plan-build/SKILL.md`) | |
 | Eric's own characters | `docs/my-characters.md` | `my-builds/` |
 | Base items | | `data/items/bases.jsonl` |
@@ -48,6 +49,7 @@ python3 -I scripts/pob.py nodes <Class> "<Skill>"          # exact: Path of Buil
 python3 -I scripts/pob.py nodes|stats "<PoB code>"         # best next nodes / stats of a real build
 python3 -I scripts/pob.py --main "<Skill>" --config usePowerCharges=true stats "<code>"  # real main skill + combat config
 python3 -I scripts/pob.py value|swap|respec "<code>" ...    # worth of each passive and item / test items / refund and re-pick
+python3 -I scripts/pob.py weights|supports|uniques "<code>"  # what scales the main skill / best supports / drop-in uniques
 python3 -I scripts/treemap.py "<code>" --to "<new code>" --png map.png  # draw what to refund and take
 python3 -I scripts/odds.py "<base>" <ilvl> [--prefix|--suffix] [--min-level N] [--exclude G1,G2]
 python3 -I scripts/prices.py [auto|"<League>"]             # poe.ninja snapshot: exchange items and uniques

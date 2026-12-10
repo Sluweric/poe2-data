@@ -42,6 +42,9 @@ after a check so the next run compares against it.
 | `python3 -I scripts/pob.py value <build> [--top 25]` | What each part of a real build is worth: every allocated passive (DPS/EHP lost without it, main tree or weapon set, leaf or path node), every item slot, Spirit reserved per skill (warns when over-reserved), points spent, attribute requirements. |
 | `python3 -I scripts/pob.py swap <build> <items.txt>` | DPS, EHP, life, ES, Spirit with each candidate item in its slot; flags resistances that drop below cap and attributes below requirements. File format in `pob/build_value.lua` (SLOT/LABEL lines, then the item text, blocks split by `====`). |
 | `python3 -I scripts/pob.py respec <build> [--refund id,..] [--points N] [--ehp-weight W] [--mode main\|ws1\|ws2] [--out new.xml]` | Refund nodes, spend points greedily on the best paths (W = how much 1% EHP is worth against 1% DPS), reload the result to verify it, print its PoB code. Warns about nodes a refund cuts off. |
+| `python3 -I scripts/pob.py weights <build> [--try "line\|line"]` | What the main skill's damage is built from (increased, more and base totals with sources) and the gain from one more generic modifier of each kind: which factor is under-invested. |
+| `python3 -I scripts/pob.py supports <build> [--all]` | Every support gem in place of the main skill's weakest support (`--all`: every slot, ~9 minutes). |
+| `python3 -I scripts/pob.py uniques <build>` | Every unique in PoB's list, one at a time in each matching slot (median rolls), with resistance and attribute warnings. |
 | `python3 -I scripts/treemap.py <build> --to <new build> [--png out.png]` | A map of a tree change: refunds red, new nodes green (numbered, names listed at the side), main tree gold, weapon set 1 blue, weapon set 2 purple. Attach the PNG for Eric. |
 
 Every command that takes a build also takes `--main "<Skill>"` (make that the main skill; a gem inside a meta
@@ -65,6 +68,32 @@ defaults showed about half the DPS (11.8k against 27.2k on the test character).
    `scripts/treemap.py --to`, and give Eric the PNG plus the PoB code to import.
 5. Gear: price candidates on the trade site (`docs/trading/README.md`, `scripts/trade.js`), paste them into an
    items file and run `pob.py swap`. A swap that loses resistance or attributes needs that stat replaced elsewhere.
+
+## Finding what scales a skill (combos worth working towards)
+
+Work top-down before scanning items: first find which damage factor is under-invested, then look for pieces that
+push it. The mindset behind these steps is in `docs/scaling.md`. Tested on a Whirling Assault / Hollow Form character on 2026-12-10.
+
+1. `pob.py weights <build>`: what the main skill's damage is made of and what one more generic modifier of each
+   kind adds. A factor with a big increased total on a small base pays most per flat point. Example: 360% increased
+   Critical Damage Bonus on the base 100% made "+20% to Critical Damage Bonus" worth +13.7%, while "10% increased
+   Damage" was worth +2.7%. Add your own lines with `--try "line|line"`.
+2. `pob.py supports <build>`: every support gem in place of the weakest one (`--all` tries every slot, ~9 minutes).
+   Read each top gem's text and the newest patch notes: PoB assumes combo, distance to you, "empowered" and
+   similar conditions that a skill used by images, totems or minions may never meet.
+3. `pob.py uniques <build>`: every unique, one at a time per slot. It finds drop-in upgrades only; a unique that
+   needs a tree or gear change to work does not show.
+4. Search for sources of the under-invested factor across the data: `data/mods/mods.jsonl` (`text`),
+   `data/mods/pools/<item class>.json`, `data/uniques/uniques.jsonl`, `data/items/socketables.jsonl`,
+   `data/tree/nodes.jsonl` (notables and keystones).
+5. Test the best pieces together (`pob.py swap` for items; a support or item at a time compounds), then check each
+   against `sources/patch-notes/` before recommending it.
+
+Items with chosen rolls: PoB builds a unique from its own list with median rolls. Variant uniques (Mageblood's Mage's
+Legacies, Megalomaniac) need the variant lines set; PoB applies Mageblood's legacies once each, scaled up by every
+duplicate. A whole-tree change (a patch removing a stat from the tree) can be estimated with a negative custom
+modifier: write it as "187% reduced ...", because "-187% increased ..." does not parse, and set Custom Modifiers
+after the build has finished loading (one `OnFrame`), or loading overwrites it.
 
 ### Weapon sets: read this before calling any passive useless
 
@@ -92,6 +121,8 @@ through PoB's own importer but have not been tested with a real API response yet
 login (PoB on his PC has it); a cloud session cannot fetch it on its own.
 
 ## What the numbers mean, and their limits
+
+- **Some skills show damage per use, not per second.** Skills flagged "show average damage instead of DPS" (Whirling Assault, and so the Hollow Form images that use it) report the average damage of one use as their DPS. Compare them only with each other; uses per second are not in the number.
 
 - **Bare-character mode is relative to a character with no gear.** Percentages are inflated compared to a geared
   build (one "20% increased" node is worth more when you have little else). Use it to see *which* nodes matter;
@@ -121,7 +152,7 @@ login (PoB on his PC has it); a cloud session cannot fetch it on its own.
 
 - `pob/run.sh`: runs a Lua script inside PoB's `src/` with the right Lua paths; keeps only lines starting `@@`.
 - `pob/node_power.lua`, `pob/build_stats.lua`, `pob/make_build.lua`, `pob/build_value.lua` (value, swap),
-  `pob/respec.lua`: the Lua side. They use PoB's
+  `pob/respec.lua`, `pob/build_scan.lua` (weights, supports, uniques): the Lua side. They use PoB's
   `HeadlessWrapper.lua`, `newBuild()`, `loadBuildFromXML()` and `build.calcsTab:GetMiscCalculator()`
   (the same calculator PoB uses for its tree hover tooltips).
 - `pob/setup.sh`: installer.
