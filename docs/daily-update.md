@@ -44,18 +44,15 @@ until poe.ninja indexes it). If poe.ninja refuses, note it in the PR and move on
 
 ## 4. Currency farms
 
-Research the current best currency farming strategies and update `docs/farming/README.md`.
+Keep Eric informed about the strategies people currently rate as the best currency farms, in
+`docs/farming/README.md`.
 
-- Search (WebSearch, `extended` mode) for current-patch farming guides. Prefer, in order: official GGG posts;
-  established guide sites with dated, patch-tagged pages (maxroll.gg, mobalytics.gg, poe-vault.com, poe2db);
-  well-known content creators with numbers (YouTube or Twitch, with profit per hour shown); r/PathOfExile2 threads
-  with data. Ignore currency-selling (RMT) sites, content farms and pages with no patch or date.
-- Only keep a strategy if its source names the current patch or league, or is dated after the newest patch.
-  Record the source URL, its date, the patch it claims, and the claimed profit (an estimate unless measured).
-- Cross-check: the mechanics a farm relies on must still exist in the latest patch notes; prices it relies on
-  should match `data/market/`. Flag disagreements instead of picking one.
-- Move strategies that a patch nerfed or that no source has backed for 14 days to the "Retired" table.
-- Add any newly found reliable source to the "References" list in `docs/farming/README.md`.
+- Search (WebSearch, `extended` mode) for current farming guides and discussion: established guide sites
+  (maxroll.gg, mobalytics.gg, poe-vault.com), well-known content creators, r/PathOfExile2. Skip currency-selling
+  (RMT) sites and content farms.
+- For each strategy: a short description, the source link, and whether it has been hotfixed (yes or no; if yes,
+  which hotfix and one line on what changed). Check the hotfix against the patch notes from step 1.
+- Add new strategies, update the hotfixed column, and remove a row only when no source mentions it any more.
 
 ## 5. Finish
 

@@ -1,26 +1,16 @@
 ---
-verified_patch: none yet (created 2026-12-10, before 1.0 launch)
-confidence: strategies are community claims; profit figures are estimates unless marked measured
+verified_patch: 1.0 (list started 2026-12-10, before launch)
+confidence: community claims, not tested; profit figures are the source's estimates
 sources: maintained by docs/daily-update.md
 ---
-# Currency farming: current best strategies
+# Currency farming: what people are running
 
-Updated by the daily routine ([../daily-update.md](../daily-update.md)). Every row needs a source, its date and
-the patch it claims. Profit figures are estimates from the source, not measurements. Check prices against
-`data/market/` before committing currency to a strategy.
+Updated every morning by the daily routine ([../daily-update.md](../daily-update.md)). An overview of the
+strategies people currently rate highly, and whether a hotfix has hit them.
 
-## Current strategies
-
-| Strategy | Content / mechanic | Patch | Claimed profit | Source (date) | Confidence | Notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| (none yet: 1.0 launches 2026-12-11; pre-1.0 guides are retired by the 1.0 changes) | | | | | | |
-
-## Retired
-
-Strategies nerfed by a patch or no longer backed by a current source.
-
-| Strategy | Retired on | Why |
-| --- | --- | --- |
+| Strategy | What you do | Hotfixed? | Source |
+| --- | --- | --- | --- |
+| (none yet: 1.0 launches 2026-12-11) | | | |
 
 ## References
 
@@ -28,4 +18,4 @@ Sources found useful for farming information. Add new ones with a one-line note 
 
 - poe.ninja (`https://poe.ninja/poe2/economy`): live prices; `scripts/prices.py` snapshots them.
 - maxroll.gg currency meta (`https://maxroll.gg/poe2/meta/currency-meta`): page last updated 2024-12-23 when
-  checked on 2026-12-10, so treat as outdated until it shows a 1.0 date.
+  checked on 2026-12-10, so outdated until it is refreshed for 1.0.
