@@ -36,7 +36,8 @@ per run; poe.ninja refreshes PoE2 prices about hourly, so more frequent runs gai
 
 Rare items, specific unique rolls and anything else player-priced need the official trade site
 (`https://www.pathofexile.com/trade2/search/poe2/<League>`). Cloud sessions cannot reach it (Cloudflare). The
-Claude app's built-in browser can: on 2026-12-10 (Standard) it needed no login and showed no bot check. If a
+Claude app's built-in browser can: on 2026-12-10 (Standard) it first needed no login and showed no bot check,
+but a few hours later the same pane got the Cloudflare check again. If a
 check does show up, Eric passes it by hand once; Claude never solves these checks.
 
 poe.ninja does not index Standard, so for a Standard character the trade site is the only price source,

@@ -26,6 +26,8 @@ Write the answer as a short plan with one line per step and cite files and ids (
   stats at level 1 and 20. Check the 1.0 notes ("Skill Changes", "Support Gem Changes") for the skill.
 - What players run with it: `docs/meta/README.md` (popularity, not power).
 - Damage type, conversion and what scales it: `docs/mechanics/README.md`.
+- For a real build, find the under-invested factor before looking at items: `scripts/pob.py weights`, then
+  `supports` and `uniques` (`docs/pob.md`, "Finding what scales a skill").
 
 ## 2. Supports
 

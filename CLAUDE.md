@@ -48,6 +48,7 @@ python3 -I scripts/pob.py nodes <Class> "<Skill>"          # exact: Path of Buil
 python3 -I scripts/pob.py nodes|stats "<PoB code>"         # best next nodes / stats of a real build
 python3 -I scripts/pob.py --main "<Skill>" --config usePowerCharges=true stats "<code>"  # real main skill + combat config
 python3 -I scripts/pob.py value|swap|respec "<code>" ...    # worth of each passive and item / test items / refund and re-pick
+python3 -I scripts/pob.py weights|supports|uniques "<code>"  # what scales the main skill / best supports / drop-in uniques
 python3 -I scripts/treemap.py "<code>" --to "<new code>" --png map.png  # draw what to refund and take
 python3 -I scripts/odds.py "<base>" <ilvl> [--prefix|--suffix] [--min-level N] [--exclude G1,G2]
 python3 -I scripts/prices.py [auto|"<League>"]             # poe.ninja snapshot: exchange items and uniques

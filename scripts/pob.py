@@ -23,8 +23,15 @@
                                    [--mode main|ws1|ws2] [--out new.xml]
         Refund nodes, spend N points greedily (score = %DPS + W x %EHP per point), save the new build, reload it to
         verify, and print its PoB code. Without --points: the points refunded.
+  python3 -I scripts/pob.py weights <pob code | file.xml> [--try "line|line"]
+        What the main skill's damage is built from (increased/more/base totals and their sources) and the damage
+        change from adding one generic modifier at a time: shows which factors are under-invested.
+  python3 -I scripts/pob.py supports <pob code | file.xml> [--all] [--top 25]
+        Every support gem in place of the main skill's weakest support (--all: in place of each; ~9 minutes).
+  python3 -I scripts/pob.py uniques <pob code | file.xml> [--top 30]
+        Every unique in PoB's list, one at a time in each matching gear slot (weapon of the same type, jewels).
 
-Options for every command that takes a build (stats, nodes, value, swap, respec):
+Options for every command that takes a build (stats, nodes, value, swap, respec, weights, supports, uniques):
   --main "<Skill>"         make that skill the main skill (a gem socketed in a meta gem such as Hollow Form works)
   --config name=value,...  set Configuration inputs, e.g. usePowerCharges=true,conditionCritRecently=true
                            (names: Modules/ConfigOptions.lua in PoB; docs/pob.md lists common ones)
@@ -236,6 +243,66 @@ def respec_cmd(argv):
     print(f"saved {out}\nPoB code:\n{to_code(out.read_text(encoding='utf-8'))}")
 
 
+def weights_cmd(argv):
+    ap = argparse.ArgumentParser(); ap.add_argument("build")
+    ap.add_argument("--try", dest="extra", default="", help='more modifier lines to test, separated by "|"')
+    a = ap.parse_args(argv)
+    d = run("build_scan.lua", str(build_xml(a.build, OPTS)), "weights", a.extra)[0]
+    o = d["output"]
+    print(f"main skill: {d['skill']}  DPS {d['base']['dps']:,.0f}  crit {o.get('CritChance') or 0:.1f}%  "
+          f"crit x{o.get('CritMultiplier') or 0:.2f}  uses/s {o.get('Speed') or 0:.2f}")
+    print("\nWhat the damage is built from (a big increased total on a small base = flat additions pay most):")
+    for f in d["factors"]:
+        t = f["total"]
+        if (f["type"] == "MORE" and abs(t - 1) < 1e-9) or (f["type"] != "MORE" and not t):
+            continue
+        shown = f"x{t:.2f}" if f["type"] == "MORE" else f"{t:g}"
+        print(f"  {f['type']:<4} {f['stat']:<30} {shown:>8}   " + ", ".join(f["sources"][:6])
+              + (" ..." if len(f["sources"]) > 6 else ""))
+    print("\nAdding one modifier at a time (damage change of the main skill):")
+    for w in sorted(d["weights"], key=lambda w: -w["pct"]):
+        print(f"  {w['pct']:+7.2f}%  {w['mod']}")
+    print("\n0 means PoB sees no change for this skill, not that the stat does nothing in game (docs/pob.md).")
+
+
+def supports_cmd(argv):
+    ap = argparse.ArgumentParser(); ap.add_argument("build"); ap.add_argument("--all", action="store_true")
+    ap.add_argument("--top", type=int, default=25)
+    a = ap.parse_args(argv)
+    d = run("build_scan.lua", str(build_xml(a.build, OPTS)), "supports", "all" if a.all else "")[0]
+    print(f"main skill: {d['skill']}  DPS {d['base']['dps']:,.0f}")
+    print("current supports (damage without it):", ", ".join(f"{c['gem']} {c['without']:+.1f}%" for c in d["current"]))
+    best = {}
+    for r in d["rows"]:
+        if r["gem"] not in best or r["pct"] > best[r["gem"]]["pct"]:
+            best[r["gem"]] = r
+    print(f"\nBest {a.top} replacements:")
+    for r in sorted(best.values(), key=lambda r: -r["pct"])[:a.top]:
+        print(f"  {r['pct']:+6.1f}%  {r['gem']} (instead of {r['replaces']})")
+    print("\nCheck each gem's text and the newest patch notes: PoB assumes conditions (combo, distance, empowered)"
+          " that a skill used by images or totems may never meet.")
+
+
+def uniques_cmd(argv):
+    ap = argparse.ArgumentParser(); ap.add_argument("build"); ap.add_argument("--top", type=int, default=30)
+    a = ap.parse_args(argv)
+    d = run("build_scan.lua", str(build_xml(a.build, OPTS)), "uniques")[0]
+    b = d["base"]
+    best = {}
+    for r in d["rows"]:
+        r["d"], r["e"] = pct(r["dps"], b["dps"]), pct(r["ehp"], b["ehp"])
+        if r["name"] not in best or r["d"] + r["e"] / 2 > best[r["name"]]["d"] + best[r["name"]]["e"] / 2:
+            best[r["name"]] = r
+    print(f"{len(best)} uniques tested in their slots (median rolls). Best by damage:")
+    for r in sorted(best.values(), key=lambda r: -r["d"])[:a.top]:
+        warn = [f"{k} {r[k]}%" for k in ("fire", "cold", "lightning") if r[k] < 75 and r[k] < b[k]]
+        warn += [f"{k} {r[k]}<{r['req_' + k]}" for k in ("str", "dex", "int") if r[k] < r["req_" + k]]
+        print(f"  dps {r['d']:+6.1f}%  ehp {r['e']:+6.1f}%  {r['slot']:<12} {r['name']} ({r['base_type']})"
+              + (f"  CHECK: {', '.join(warn)}" if warn else ""))
+    print("\nOne item at a time: a unique that needs a tree or gear change to work will not show here. "
+          "Check data/uniques/uniques.jsonl patch_changes before buying.")
+
+
 OPTS = {}
 
 
@@ -244,8 +311,10 @@ def main():
     OPTS, sys.argv[1:] = pop_build_opts(sys.argv[1:])
     if len(sys.argv) < 2:
         sys.exit(__doc__)
-    if sys.argv[1] in ("value", "swap", "respec"):
-        {"value": value_cmd, "swap": swap_cmd, "respec": respec_cmd}[sys.argv[1]](sys.argv[2:])
+    cmds = {"value": value_cmd, "swap": swap_cmd, "respec": respec_cmd, "weights": weights_cmd,
+            "supports": supports_cmd, "uniques": uniques_cmd}
+    if sys.argv[1] in cmds:
+        cmds[sys.argv[1]](sys.argv[2:])
         return
     if sys.argv[1] == "nodes":
         ap = argparse.ArgumentParser(); ap.add_argument("cmd"); ap.add_argument("cls"); ap.add_argument("skill", nargs="?")
