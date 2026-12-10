@@ -30,9 +30,9 @@ def main():
     lua = urllib.request.urlopen(RAW, timeout=60).read().decode("utf-8", "replace")
     trees = re.findall(r'"([0-9]+_[0-9]+)"', re.search(r"treeVersionList = \{([^}]*)\}", lua).group(1))
     dev = git_ls_remote(REPO, "refs/heads/dev")
-    # the repo also carries PoE1 PoB tags (v2.x); PoE2 releases are v0.x (and v1.x once it reaches 1.0)
+    # the repo also carries old PoE1 PoB tags (v1.4.x.y, v2.x); PoE2 releases are v0.x.y, later maybe v1.x.y
     tags = [t for t in (r.rsplit("/", 1)[-1] for _, r in git_ls_remote("--tags", "--refs", REPO))
-            if re.match(r"v[01]\.", t)]
+            if re.fullmatch(r"v0\.\d+\.\d+", t) or (re.fullmatch(r"v1\.\d+\.\d+", t) and not t.startswith("v1.4."))]
     now = {"dev_commit": dev[0][0] if dev else None, "latest_release": max(tags, key=vkey) if tags else None,
            "latest_tree": trees[-1] if trees else None}
     # tree our data was built from (scripts/fetch.py records it in the manifest)
