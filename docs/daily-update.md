@@ -12,9 +12,9 @@ in step with patches and hotfixes, refreshes prices, and tracks the current best
 
 ## 0. Start
 
-- Work from the latest `main`. If an earlier "Daily update" PR is still open (check
-  `gh api "repos/Sluweric/poe2-data/pulls?state=open"`), base your branch on its head so changes stack, and
-  say in your PR that it supersedes that one. Do not close or merge anything.
+- All runs share one rolling branch, `daily-update`, and one open PR to `main` (Eric approved pushing to this
+  branch; it is the only branch a run pushes to). If `origin/daily-update` exists, check it out and merge the
+  latest `main` into it; otherwise create it from `main`.
 - Read `VERSION`, `docs/known-gaps.md` and the newest file in `sources/patch-notes/`.
 
 ## 1. Patches and hotfixes
@@ -57,8 +57,12 @@ Keep Eric informed about the strategies people currently rate as the best curren
 
 ## 5. Finish
 
-- If nothing changed, make no commit and no PR. End with a one-line summary.
-- Otherwise commit (message starts with "Daily update YYYY-MM-DD"), push, and open a PR to `main` titled
-  "Daily update YYYY-MM-DD: <main change>". PR body: what changed with sources, conflicts or gaps that need
-  Eric's decision (also logged in `docs/known-gaps.md`), and anything that failed (blocked hosts, missing data).
-- Add Sluweric as assignee and request his review (best effort).
+- If nothing changed, make no commit. End with a one-line summary.
+- Otherwise run `python3 -I scripts/check.py` (when it exists) and fix what it reports. Commit with a message
+  starting "Daily update YYYY-MM-DD HH:MM", then push to `daily-update`.
+- If an open PR from `daily-update` exists (`gh api "repos/Sluweric/poe2-data/pulls?state=open&head=Sluweric:daily-update"`),
+  add a dated entry at the top of its body's "Run log" section. Otherwise open one titled "Daily update" with
+  a "Run log" section. Each entry: what changed with sources, conflicts or gaps that need Eric's decision
+  (also logged in `docs/known-gaps.md`), and anything that failed (blocked hosts, missing data).
+- New PR only: assign Sluweric. An auto-merge workflow merges the PR when it touches only `data/market/` and
+  `docs/farming/` and the check passes; anything else waits for Eric.
