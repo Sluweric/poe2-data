@@ -24,7 +24,7 @@ data** wherever they disagree. Each doc's "1.0" section lists the known differen
 | Skills, supports, tags | `docs/skills/README.md` | `data/skills/*.jsonl`, `indexes/support-compat.json` |
 | Damage, ailments, defences | `docs/mechanics/README.md` | `data/keywords.jsonl` (game glossary) |
 | Uniques and how to get them | `docs/uniques/README.md` | `data/uniques/uniques.jsonl` |
-| Prices (currency, uniques), rares via the trade site | `docs/trading/README.md` | `data/market/`, `scripts/trade.js` (built-in browser) |
+| Prices (currency, uniques), rares via the trade site | `docs/trading/README.md` | `data/market/`, `scripts/trade.js` (Claude in Chrome, else built-in browser) |
 | Endgame: Atlas, waystones, tablets, pinnacle bosses | `docs/endgame/README.md` | `data/mods/pools/Waystones.json`, `data/mods/pools/Tablet.json` |
 | What strong players run (weekly meta) | `docs/meta/README.md` | |
 | How a skill's damage scales (read first for any build question) | `docs/scaling.md` | |

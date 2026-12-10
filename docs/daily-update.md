@@ -62,8 +62,8 @@ fix the doc named in "Fix in", and list the closed rows in the run log. List row
 ## 3d. Meta snapshot (weekly, and on league days 1, 3 and 7)
 
 On Mondays and on league days 1, 3 and 7 (1.0 league starts 2026-12-11), refresh the snapshot in
-`docs/meta/README.md` (when it exists) as that doc describes. It needs the built-in browser; if this session
-has none, skip and say so in the run log.
+`docs/meta/README.md` (when it exists) as that doc describes. It needs a browser (Claude in Chrome first, else the built-in
+browser); if this session has neither, skip and say so in the run log.
 
 ## 4. Currency farms
 

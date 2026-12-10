@@ -1,6 +1,6 @@
 ---
 verified_patch: 0.5.5 (market snapshot from the last 0.5 league); unique prices and trade-site steps added 2026-12-10
-confidence: point-in-time prices; refresh before any decision. Trade-site API steps tested 2026-12-10 on Standard (built-in browser)
+confidence: point-in-time prices; refresh before any decision. Trade-site API steps tested 2026-12-10 on Standard (Claude in Chrome, built-in browser)
 sources: https://poe.ninja/poe2/economy, https://poe.ninja/docs/api, scripts/prices.py
 ---
 # Trading and "is it worth it"
@@ -35,18 +35,22 @@ per run; poe.ninja refreshes PoE2 prices about hourly, so more frequent runs gai
 ## Rares and anything poe.ninja does not list: the trade site
 
 Rare items, specific unique rolls and anything else player-priced need the official trade site
-(`https://www.pathofexile.com/trade2/search/poe2/<League>`). Cloud sessions cannot reach it (Cloudflare). The
-Claude app's built-in browser can: on 2026-12-10 (Standard) it first needed no login and showed no bot check,
-but a few hours later the same pane got the Cloudflare check again. If a
-check does show up, Eric passes it by hand once; Claude never solves these checks.
+(`https://www.pathofexile.com/trade2/search/poe2/<League>`). Cloud sessions cannot reach it (Cloudflare).
+
+**Which browser: Claude in Chrome first** (Eric's choice, 2026-12-10). Use the Chrome extension (`claude-in-chrome`
+tools) in a new tab of Claude's own tab group. It runs in Eric's real Chrome, so the site sees a normal browser
+and passed without a bot check on 2026-12-10. The Claude app's built-in browser is the fallback; it passed in
+the morning that day and got the Cloudflare check a few hours later. If a check shows up in either, Eric passes
+it by hand; Claude never solves these checks. Never click a sign-in or permission page (for example a Steam
+"Sign into Path of Exile" prompt): searches work without login, so leave the tab and tell Eric.
 
 poe.ninja does not index Standard, so for a Standard character the trade site is the only price source,
 currency included (`tradeRate` below; a divine was about 100 to 300 exalted on Standard on 2026-12-10).
 
 **On-demand price check (tested 2026-12-10):**
 
-1. Open the trade site in the browser pane, run the text of `scripts/trade.js` with the pane's JavaScript tool,
-   then call its functions in the same tool:
+1. Open the trade site in a Claude in Chrome tab (or the built-in browser), run the text of `scripts/trade.js`
+   with the JavaScript tool, then call its functions in the same tool:
    - `await tradeStats(/Spirit$/)`: stat ids for filters (the trade site's own ids, e.g. `explicit.stat_...`).
    - `await tradeSearch("Standard", query, 10)`: the official search API (POST `/api/trade2/search/...`, then
      GET `/api/trade2/fetch/...`), returns price, base, item level and all mods as plain text.
@@ -59,6 +63,14 @@ currency included (`tradeRate` below; a divine was about 100 to 300 exalted on S
 4. Test the real gain: paste the item text (`mods` from `tradeSearch`, with the base name on the second line)
    into an items file and run `python3 -I scripts/pob.py swap <build> <items file>` (`docs/pob.md`).
 5. Report: the search used, the listing count, the median and range, the PoB gain, and the time of the check.
+
+Quirks found 2026-12-10:
+
+- Option-type stats (Mageblood's "Legacy of X" is `explicit.stat_264262054` with an `option` per legacy) return 0
+  results as search filters. Search by name, fetch the cheapest online listings and filter their mods in the page.
+- Ten fetches in a row with 1.5 s gaps got an HTML page instead of JSON, and the tab then moved to a sign-in page.
+  Space fetches by 3 s or more and stop at about 50 items per question.
+- Cheapest listings include bait: "1 exalted -> 1 divine" sits next to "1400 exalted -> 1 divine" on the exchange.
 
 Keep it to a few searches per question (the helper waits between search and fetch). The trade site
 rate-limits per account and IP and can lock searches out for minutes after bursts. Never automate this in the

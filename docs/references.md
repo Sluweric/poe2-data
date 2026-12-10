@@ -33,7 +33,9 @@ Useful Cargo query (unique list with drop flags):
 
 - Allowed in the environment's network settings: repoe-fork.github.io, raw.githubusercontent.com, github.com,
   poe2db.tw, poe.ninja, www.craftofexile.com, www.poe2wiki.net, pathofexile2.com, www.pathofexile.com.
-- Cloudflare-blocked from the container even when allowed: poe2wiki, pathofexile.com forum. Use the built-in browser.
+- Cloudflare-blocked from the container even when allowed: poe2wiki, pathofexile.com forum and trade site. Use
+  Claude in Chrome (Eric's default since 2026-12-10), or the built-in browser if Chrome is not connected. Both need
+  Eric's computer online, so the scheduled routine cannot rely on them.
 - Path of Building: `bash pob/setup.sh` (about a minute) gives a fresh dev copy; a local Windows copy is not needed.
 
 ## Where each source is used

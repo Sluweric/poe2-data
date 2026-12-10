@@ -13,7 +13,7 @@ character. Saved builds live in `my-builds/` and `scripts/my_builds.py` recalcul
 | Route | How | Fresh? | Works from a cloud session? |
 | --- | --- | --- | --- |
 | 1. PoB code from your PoB | In PoB on your PC: Import/Export Build, import the character (your PoB is already linked to your account), then "Generate" and copy the code. Paste it in the chat or run `my_builds.py add <name> "<code>"` | As fresh as your last import | Yes, once pasted |
-| 2. poe.ninja character page | Link your account once on `https://poe.ninja/account`; poe.ninja then lists your characters (refresh button on the account page). Give Claude the character's poe.ninja URL; Claude opens it in the Claude app's browser and copies the PoB code from the page | As fresh as your last refresh on poe.ninja | Only with your computer online (built-in browser) |
+| 2. poe.ninja character page | Link your account once on `https://poe.ninja/account`; poe.ninja then lists your characters (refresh button on the account page). Give Claude the character's poe.ninja URL; Claude opens it in Claude in Chrome (or the Claude app's browser) and copies the PoB code from the page | As fresh as your last refresh on poe.ninja | Only with your computer online (Claude in Chrome or built-in browser) |
 | 3. Official character API | `GET https://api.pathofexile.com/character/poe2/<name>` returns the character JSON; `scripts/pob.py import <file.json>` turns it into a build | Live | No, see below |
 
 ## Why not live from the official API
