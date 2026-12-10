@@ -37,6 +37,7 @@ after a check so the next run compares against it.
 | `python3 -I scripts/pob.py nodes <Class> "<Skill>" [--asc X] [--weapon "<base>"] [--level 90] [--gem 20]` | Which passive nodes affect this skill, and by how much (% damage), plus life/ES per node. Bare character, no gear. |
 | `python3 -I scripts/pob.py nodes <PoB code or build.xml> [--by path\|node]` | Best next nodes for an existing build: points to reach each one and % damage per point (`--by path`, default). |
 | `python3 -I scripts/pob.py stats <PoB code or build.xml> [+nodeId ...] [-nodeId ...]` | A build's DPS, hit, crit, life, ES, resistances, EHP; with node ids, the same after adding/removing them. |
+| `python3 -I scripts/pob.py import <character.json> [--code]` | A PoB build from the official character API JSON (`GET https://api.pathofexile.com/character/poe2/<name>`, OAuth; the same response PoB's Import tab downloads). Feed the result to `stats` or `nodes`. |
 | `python3 -I scripts/pob.py make <Class> "<Skill>" <level> <nodeId,...> > build.xml` | A bare test build with those nodes (and the paths to them) allocated, to feed into `stats` or `nodes`. |
 
 A PoB code is the string from PoB's Export (or pobb.in / poe.ninja builds "Copy PoB code"). Node ids are the
@@ -44,6 +45,10 @@ A PoB code is the string from PoB's Export (or pobb.in / poe.ninja builds "Copy 
 
 Example (Sorceress, Frostbolt, level 90, gem 20, no gear): Glaciation +44%, Heavy Ammunition +40% (Frostbolt is a
 projectile), 405 nodes raise its damage, 11 lower it.
+
+Character import status: the passive tree import is tested (synthetic character). Items, jewels and skills go
+through PoB's own importer but have not been tested with a real API response yet. Getting the JSON needs Eric's
+login (PoB on his PC has it); a cloud session cannot fetch it on its own.
 
 ## What the numbers mean, and their limits
 

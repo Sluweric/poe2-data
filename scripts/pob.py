@@ -9,6 +9,9 @@
         reach each one and the gain of the whole path (path_cost, % per point).
   python3 -I scripts/pob.py stats <pob code | file.xml> [+nodeId ...] [-nodeId ...]
         Calculated stats of a build; with node ids, also the stats after adding/removing those nodes.
+  python3 -I scripts/pob.py import <character.json> [--code] > build.xml
+        Turn the official character API JSON (api.pathofexile.com/character/poe2/<name>, what PoB downloads)
+        into a PoB build (XML, or a share code with --code), using PoB's own importer.
   python3 -I scripts/pob.py make <Class> "<Skill>" <level> <nodeId,...> > build.xml
         Make a bare test build (no gear) with those nodes and the paths to them allocated.
 """
@@ -84,6 +87,12 @@ def main():
     elif sys.argv[1] == "stats":
         xml = to_xml(sys.argv[2])
         print(json.dumps(run("build_stats.lua", str(xml), *sys.argv[3:])[0], indent=1))
+    elif sys.argv[1] == "import":
+        xml = run("import_character.lua", str(Path(sys.argv[2]).resolve()), raw=True)
+        if "--code" in sys.argv:
+            print(base64.urlsafe_b64encode(zlib.compress(xml.encode("utf-8"))).decode())
+        else:
+            print(xml)
     elif sys.argv[1] == "make":
         a = sys.argv[2:] + [""] * 4
         print(run("make_build.lua", a[0], a[1], a[2] or "90", a[3], raw=True))
