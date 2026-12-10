@@ -12,6 +12,8 @@ Checks:
   - every file in sources/patch-notes/ has front matter with source and fetched
   - every repo path named in backticks in CLAUDE.md exists
   - every script in scripts/ compiles
+  - links between tables (scripts/db.py, built in memory): a link that points nowhere is an ERROR when it
+    means a build bug, a WARN when it is a known source gap; coverage per table is printed
 Exit code 1 if any ERROR; WARN lines do not fail the check.
 """
 import json, re, subprocess, sys
@@ -158,6 +160,19 @@ def check_scripts():
             err(f"{rel(p)} does not compile: {e}")
 
 
+def check_links():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    try:
+        import db
+        problems, cov = db.link_report(db.build(":memory:"))
+    except Exception as e:  # noqa: BLE001
+        return err(f"scripts/db.py could not build the database: {e!r}")
+    for sev, desc, n, ex in problems:
+        (err if sev == "error" else warn)(f"links: {desc}: {n} (e.g. {'; '.join(map(str, ex[:5]))})")
+    for desc, hit, tot in cov:
+        print(f"COVER {100 * hit / tot if tot else 0:5.1f}% {hit}/{tot} {desc}")
+
+
 def main():
     base = None
     if "--base" in sys.argv:
@@ -170,6 +185,7 @@ def main():
     check_docs()
     check_claude_md()
     check_scripts()
+    check_links()
     for w in warnings:
         print("WARN ", w)
     for e in errors:

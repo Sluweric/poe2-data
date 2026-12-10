@@ -22,6 +22,10 @@ sources: build review on 2026-12-10
 | Currency list | Game files include PoE1 leftovers; `traded_on_ninja` flags what is actually traded | Prefer items with the flag |
 | Tree class variants | GGG export lacks class-specific node replacements; taken from PoB's tree (72 nodes) | Recheck when PoB ships the 1.0 tree |
 | Path of Building | PoB is on tree 0_5 until it ships 1.0; default config assumes a pinnacle boss | See `docs/pob.md`; trust the game over PoB |
+| Minion and utility gem numbers | 32 active gems (minions, banners, Parry, Time Freeze, ...) have no per-level damage in `gem_levels.jsonl`: minion damage lives in monster data, not in the export | Path of Building (`scripts/pob.py`) |
+| Stat classification | `data/stats.jsonl` `kind`/`scopes` come from stat-id words (`scripts/stattext.py`), so some stats are misfiled; `db.py scales` is a rough list | Confirm with `scripts/pob.py weights` |
+| Unmapped unique lines | About 5% of unique lines match no game text template (PoB wording, split lines); they have no stat ids | `scripts/db.py links` lists coverage; read the line text |
+| Unique bases | 3 uniques name bases not in 0.5 data (Vampiric Longsword, Twilight Longsword, Rotwood Oar) | Rebuild after the 1.0 export |
 | Masteries | Tree export has mastery nodes without stats | Treated as non-allocatable |
 | Atlas passive tree | No machine-readable Atlas tree (not in GGG's export or RePoE); 1.0 rebuilds the core tree | In-game tree; `docs/endgame/README.md` |
 | Map revives | poe2wiki disagrees with itself: Atlas page says 5 revives with 0-1 waystone mods, Waystone page says 6 with none | Check in game (row 8 below) |
