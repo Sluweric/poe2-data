@@ -57,7 +57,11 @@ def main():
     jobs += [(POB + f"Uniques/Special/{f}.json", f"pob/Uniques/Special/{f}.json") for f in POB_UNIQUES_SPECIAL]
     jobs += [(GGG_TREE, "ggg/data.json")]
     jobs += [(POB_SRC + f, "pob-src/" + f) for f in POB_LUA]
-    manifest = {"label": label, "repoe_game_version": version,
+    # PoB's own tree (latest version): has class-specific node variants ("options") the GGG export lacks.
+    tv = re.search(r'treeVersionList = \{([^}]*)\}', get(POB_SRC + "GameVersions.lua").decode())
+    pob_tree = re.findall(r'"([0-9_]+)"', tv.group(1))[-1] if tv else "0_5"
+    jobs += [(POB_SRC + f"TreeData/{pob_tree}/tree.json", "pob-src/tree.json")]
+    manifest = {"label": label, "repoe_game_version": version, "pob_tree_version": pob_tree,
                 "fetched_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "files": []}
     for url, rel in jobs:
         dest = out / rel

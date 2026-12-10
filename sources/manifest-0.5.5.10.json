@@ -464,6 +464,13 @@
    "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Data/Global.lua",
    "bytes": 18651,
    "sha256": "1482a574c9b8a06a4734577e549bd87917e5cd631523708d6f2c2fa62d62db2c"
+  },
+  {
+   "path": "pob-src/tree.json",
+   "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/TreeData/0_5/tree.json",
+   "bytes": 2052797,
+   "sha256": "9839df342fa3a52fa7dd7c8bc790919f606ab85d52d9d6984249ad73e57fa7ec"
   }
- ]
+ ],
+ "pob_tree_version": "0_5"
 }

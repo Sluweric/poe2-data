@@ -16,4 +16,6 @@ sources: build review on 2026-12-10
 | League material | Conquerors of Wraeclast reforging material: name and rules not published | Update after launch |
 | Unique acquisition | Pre-1.0 wiki data; 38 restricted uniques have no documented source | Ask the user / check wiki after launch |
 | Currency list | Game files include PoE1 leftovers; `traded_on_ninja` flags what is actually traded | Prefer items with the flag |
+| Tree class variants | GGG export lacks class-specific node replacements; taken from PoB's tree (72 nodes) | Recheck when PoB ships the 1.0 tree |
+| Path of Building | PoB is on tree 0_5 until it ships 1.0; default config assumes a pinnacle boss | See `docs/pob.md`; trust the game over PoB |
 | Masteries | Tree export has mastery nodes without stats | Treated as non-allocatable |

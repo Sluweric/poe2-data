@@ -17,6 +17,13 @@ sources: data/skills/*, indexes/support-compat.json, raw pob-src/Modules/CalcToo
 
 Only gems that Path of Building lists as obtainable are kept: 370 active, 29 spirit, 567 support in 0.5.5.
 
+## What scales a skill (tree, supports, gear)
+
+- Nodes: `python3 -I scripts/pob.py nodes <Class> "<Skill>"` ranks every passive node by its effect on that skill
+  with Path of Building's math (`docs/pob.md`). `scripts/tree.py skill "<Skill>"` is the rough, no-setup version.
+- Supports: `indexes/support-compat.json` lists what can support it; to see how much a support adds, add the
+  support to a build in PoB and compare with `scripts/pob.py stats`.
+
 ## Two kinds of tags: do not mix them up
 
 - **Gem tags** (`gem_tags`, e.g. Spell, AoE, Projectile, Fire) are what the tooltip shows. Good for reading.

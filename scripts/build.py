@@ -23,8 +23,26 @@ def load(rel):
 
 
 # ---------------------------------------------------------------- tree
+def pob_class_variants():
+    """Class-specific node variants from PoB's tree (node is replaced for that class/ascendancy)."""
+    path = RAW / "pob-src" / "tree.json"
+    if not path.exists():
+        return {}
+    t = json.loads(path.read_text(encoding="utf-8"))
+    out = {}
+    for nid, n in t["nodes"].items():
+        opts = n.get("options") if isinstance(n, dict) else None
+        if isinstance(opts, dict):
+            v = {cl: {"name": clean(o.get("name", "")), "stats": [clean(x) for x in o.get("stats", [])]}
+                 for cl, o in opts.items() if "stats" in o}
+            if v:
+                out[str(nid)] = v
+    return out
+
+
 def build_tree():
     g = load("ggg/data.json")
+    variants = pob_class_variants()
     classes = g["classes"]
     nodes = g["nodes"]
     asc_names = {}
@@ -79,6 +97,11 @@ def build_tree():
         if n.get("grantedSkill"):
             gs = n["grantedSkill"]
             rec["grants_skill"] = clean(gs.get("typeLine") or gs.get("baseType") or gs.get("name") or "")
+        if nid in variants:
+            # e.g. Witch sees "Power of the Dead" here instead of "Elemental Force" (source: PoB tree.json)
+            rec["class_variants"] = variants[nid]
+            for v in variants[nid].values():
+                v["tags"] = derive_tags(" ".join(v["stats"]))
         rec["xy"] = [round(n.get("x", 0)), round(n.get("y", 0))]
         out.append(rec)
     out.sort(key=lambda r: int(r["id"]))

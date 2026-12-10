@@ -26,6 +26,7 @@ data** wherever they disagree. Each doc's "1.0" section lists the known differen
 | Uniques and how to get them | `docs/uniques/README.md` | `data/uniques/uniques.jsonl` |
 | Prices, worth-it checks | `docs/trading/README.md` | `data/market/` |
 | Base items | | `data/items/bases.jsonl` |
+| Path of Building checks (exact DPS/defence numbers) | `docs/pob.md` | `bash pob/setup.sh` once per machine |
 | Update after a patch | `docs/update-workflow.md` | `scripts/update.sh` |
 | What is missing or uncertain | `docs/known-gaps.md` | |
 
@@ -35,6 +36,9 @@ data** wherever they disagree. Each doc's "1.0" section lists the known differen
 python3 -I scripts/tree.py near <Class> <points>         # notables/keystones within N points
 python3 -I scripts/tree.py path <Class> "<node>"          # cheapest path and cost
 python3 -I scripts/tree.py find "<stat text>"             # nodes with a stat
+python3 -I scripts/tree.py skill "<Skill>" [<Class> <pts>] # nodes that probably scale a skill (rough)
+python3 -I scripts/pob.py nodes <Class> "<Skill>"          # exact: Path of Building ranks nodes for a skill
+python3 -I scripts/pob.py nodes|stats "<PoB code>"         # best next nodes / stats of a real build
 python3 -I scripts/odds.py "<base>" <ilvl> [--prefix|--suffix] [--min-level N] [--exclude G1,G2]
 grep '"name":"Fireball"' data/skills/actives.jsonl        # JSONL: one entity per line, grep returns the whole record
 python3 -I -c "import json;print(json.load(open('indexes/support-compat.json'))['Fireball'])"
