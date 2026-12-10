@@ -21,6 +21,9 @@ sources: build review on 2026-12-10
 | Tree class variants | GGG export lacks class-specific node replacements; taken from PoB's tree (72 nodes) | Recheck when PoB ships the 1.0 tree |
 | Path of Building | PoB is on tree 0_5 until it ships 1.0; default config assumes a pinnacle boss | See `docs/pob.md`; trust the game over PoB |
 | Masteries | Tree export has mastery nodes without stats | Treated as non-allocatable |
+| Standard prices | poe.ninja does not index Standard (economy or builds) as of 2026-12-10 | Official trade API (`/api/trade2/search/poe2/Standard`) from the in-app browser; no login needed. Divine:exalted there is thin (listings 120-300 ex) |
+| PoB: Hollow Form | PoB has no special model for Hollow Form: DPS is one image stream, image count and power-charge images are not counted, and attack speed changes nothing for Whirling Assault under it | Use PoB for relative comparisons of hit damage only; verify speed effects in game |
+| PoB default config | Default config leaves charges, "crit recently", full life and dazed off; for charge/crit builds DPS is about half of real | Set the Configuration inputs in the build before ranking nodes |
 
 ## Verify after the 1.0 release (check daily until each is closed)
 
