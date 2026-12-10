@@ -22,6 +22,14 @@ so a local Windows copy of PoB is not needed for these tools.
 
 Override paths with `POB_HOME`, or `POB_DIR` plus `LUAJIT`.
 
+## Is PoB up to date?
+
+`python3 -I scripts/pob_check.py` compares PoB's GitHub (dev commit, latest v0.x/v1.x release, newest passive tree
+in `GameVersions.lua`) with `sources/pob-state.json` and with the tree our data was built from. Exit code 0 =
+nothing new, 10 = new commit or release (re-run `pob/setup.sh`, or pass `--update`), 20 = PoB has a newer tree
+than our data (the 1.0 signal: run `scripts/update.sh`, re-run setup, recheck docs). Commit `sources/pob-state.json`
+after a check so the next run compares against it.
+
 ## Commands
 
 | Command | Answers |
