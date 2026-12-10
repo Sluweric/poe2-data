@@ -38,6 +38,7 @@ sources: build review on 2026-12-10
 | PoB: Hollow Form | PoB has no special model for Hollow Form: DPS is one image stream, image count and power-charge images are not counted, and attack speed changes nothing for Whirling Assault under it | Use PoB for relative comparisons of hit damage only; verify speed effects in game |
 | PoB default config | Default config leaves charges, "crit recently", full life and dazed off; for charge/crit builds DPS is about half of real | Set them with `scripts/pob.py --config` (or in the build) before ranking nodes |
 | PoB: weapon set 2 | PoB calculates with weapon set 1 active: weapon set 2 passives read 0, and buffs from skills used in weapon set 2 (e.g. Rend's damage gained as Lightning) are not applied to the main skill | Ask what each weapon set is for; never call weapon set 2 nodes useless from PoB alone (`docs/pob.md`) |
+| Synergy links | `data/synergy/links.jsonl` roles are derived from stat id words, PoB's reading and skill text; some roles are wrong, and 138 lines (0.5 data) no rule explains. Built from 0.5 ascendancy nodes | Quote the exact line before recommending; `synergy.py queue`; curate after the 1.0 export (`docs/synergy.md`) |
 | PoB: Spirit over-reservation | PoB lets reservations exceed Spirit (test character: 150 of 100) and still applies every buff | Check `pob.py value` spirit lines and ask which buffs really run |
 
 ## Verify after the 1.0 release (check daily until each is closed)

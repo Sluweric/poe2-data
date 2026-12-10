@@ -287,6 +287,8 @@ def build(path=DB):
         con = sqlite3.connect(":memory:")
     con.executescript(SCHEMA)
     load(con)
+    import synergy  # synergy catalogue tables (mechanics, synergy_links, synergy_queue); docs/synergy.md
+    synergy.load_db(con)
     con.commit()
     if str(path) != ":memory:":
         con.close()
@@ -364,12 +366,15 @@ COVERAGE = [
 def link_report(con, limit=8):
     """Return (problems, coverage): problems = [(severity, description, count, examples)]."""
     problems = []
-    for desc, sql, sev in LINKS:
+    import synergy
+    has_syn = con.execute("SELECT 1 FROM sqlite_master WHERE name = 'synergy_links'").fetchone()
+    links, coverage = (LINKS + synergy.LINKS, COVERAGE + synergy.COVERAGE) if has_syn else (LINKS, COVERAGE)
+    for desc, sql, sev in links:
         rows = [r[0] for r in con.execute(sql)]
         if rows:
             problems.append((sev, desc, len(rows), rows[:limit]))
     cov = []
-    for desc, hit_sql, tot_sql in COVERAGE:
+    for desc, hit_sql, tot_sql in coverage:
         hit, tot = con.execute(hit_sql).fetchone()[0], con.execute(tot_sql).fetchone()[0]
         cov.append((desc, hit, tot))
     return problems, cov

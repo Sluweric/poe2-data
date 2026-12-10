@@ -12,6 +12,7 @@ python3 -I scripts/prices.py "$LEAGUE"
 python3 -I scripts/build.py "$LABEL"
 # Path of Building's reading of every stat line and gem stat (classifies data/stats.jsonl), then rebuild with it
 if python3 -I scripts/pob_modparse.py "$LABEL"; then python3 -I scripts/build.py "$LABEL"; else echo "WARN: PoB not set up; stats classified from stat id words only"; fi
+python3 -I scripts/synergy.py build   # synergy links and research queue (docs/synergy.md)
 python3 -I scripts/coe_weights.py
 mkdir -p changelog
 python3 -I scripts/diff.py HEAD > "changelog/$LABEL.md"

@@ -29,6 +29,7 @@ data** wherever they disagree. Each doc's "1.0" section lists the known differen
 | Endgame: Atlas, waystones, tablets, pinnacle bosses | `docs/endgame/README.md` | `data/mods/pools/Waystones.json`, `data/mods/pools/Tablet.json` |
 | What strong players run (weekly meta) | `docs/meta/README.md` | |
 | How a skill's damage scales (read first for any build question) | `docs/scaling.md` | |
+| Synergies: what makes, spends or pays off on a mechanic (charges, Infusions, ailments, Combo, ...) | `docs/synergy.md` | `data/synergy/`, `sources/synergy/`, `sources/wiki/interactions.jsonl` |
 | Plan a build step by step | `docs/build-planning.md` (skill: `.claude/skills/plan-build/SKILL.md`) | |
 | Eric's own characters | `docs/my-characters.md` | `my-builds/` |
 | Base items | | `data/items/bases.jsonl` |
@@ -59,6 +60,8 @@ python3 -I scripts/my_builds.py check|next <name>          # Eric's saved builds
 python3 -I scripts/db.py sql "<SELECT ...>"                 # SQL over all data (tables: db.py tables; guide: docs/data-model.md)
 python3 -I scripts/db.py scales "<Skill>"                  # stats that can scale a skill, by damage layer (PoB flags; rough)
 python3 -I scripts/db.py links                             # broken links between tables + coverage per table
+python3 -I scripts/synergy.py skill "<Skill>"              # mechanics a skill makes/spends/needs + nodes, uniques, supports on the other side
+python3 -I scripts/synergy.py mechanic "<Mechanic>" | asc "<Ascendancy>" | queue   # by mechanic, by ascendancy, lines to research
 python3 -I scripts/check.py [--base origin/main]           # sanity checks; run before every push (CI runs it too)
 grep '"name":"Fireball"' data/skills/actives.jsonl        # JSONL: one entity per line, grep returns the whole record
 python3 -I -c "import json;print(json.load(open('indexes/support-compat.json'))['Fireball'])"

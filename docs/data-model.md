@@ -79,6 +79,7 @@ These classes match the layers in `docs/scaling.md`. They are search aids: confi
 | Uniques | `uniques` (base_id, requires_level, acquisition, 1.0 change), `unique_lines` (`pob_reads` 0 = PoB ignores the line), `unique_stats`, `unique_tags` (keyword-derived) | `uniques.id` (row number; names repeat, e.g. Grand Spectrum) |
 | Tree | `nodes`, `node_lines` (`pob_reads`), `node_stats`, `node_links`, `node_tags` (keyword-derived), `classes`, `ascendancies` | `nodes.id` (GGG node hash as text) |
 | Stats | `stats` (kind, conditions, class_source, pob_mods_json), `stat_damage_types`, `stat_scopes`, view `stat_sources` (every mod, node, unique and support that grants a stat) | `stats.id` |
+| Synergy (`scripts/synergy.py`, `docs/synergy.md`) | `mechanics`, `synergy_links` (role of each skill, support, node and unique towards a mechanic; **derived**), `synergy_queue` (lines nothing explains yet) | `synergy_links.entity_id` = `gems.id`, `nodes.id`, or `<unique name>#<row>` |
 | Market | `prices` (poe.ninja snapshot, per league) | joined by `name` |
 | Glossary | `keywords` | |
 

@@ -23,7 +23,7 @@ Use this when data is missing, looks wrong, or a patch lands. "Trust" says what 
 | Source | What | Access | Quirks |
 | --- | --- | --- | --- |
 | Official patch notes | Every change per patch | Forum: `https://www.pathofexile.com/forum/view-thread/4023062` (1.0.0). Mirror: `https://poe2db.tw/us/Version_<patch>` (e.g. `Version_1.0.0`) | The forum and pathofexile2.com are blocked or JS-only for cloud sessions; poe2db's mirror is plain HTML. Saved copy: `sources/patch-notes/` |
-| poe2wiki | Mechanics pages, unique acquisition, item and mod tables | `https://www.poe2wiki.net/w/api.php` (MediaWiki API: `action=parse`, and `action=cargoquery` for tables such as `items`) | Cloudflare blocks cloud sessions: open any wiki page in the built-in browser, then call `fetch('/w/api.php?...')` from that page. Cargo limit 500 rows per call (use `offset`). License CC BY-NC-SA 3.0 |
+| poe2wiki | Mechanics pages, unique acquisition, item and mod tables, skill "functions and interactions" notes (`sources/wiki/interactions.jsonl`, refresh steps in `docs/synergy.md`) | `https://www.poe2wiki.net/w/api.php` (MediaWiki API: `action=parse`, and `action=cargoquery` for tables such as `items`) | Cloudflare blocks cloud sessions: open any wiki page in the built-in browser, then call `fetch('/w/api.php?...')` from that page. Cargo limit 500 rows per call (use `offset`). License CC BY-NC-SA 3.0 |
 | poe2db.tw | Item lists, mod tables, unique pages, patch-note mirror | `https://poe2db.tw/us/<Page>` (e.g. `Unique_item`, `Version_1.0.0`) | Reachable directly. Often shows new-patch items first. Page markup changes; parse loosely |
 
 Useful Cargo query (unique list with drop flags):

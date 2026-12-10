@@ -1,0 +1,138 @@
+{"type":"node","id":"41076","name":"Embrace the Darkness","detail":"Acolyte of Chayula","line":"Darkness Reservation lasts for 5 seconds","mechanics":[]}
+{"type":"node","id":"55796","name":"Predatory Instinct","detail":"Amazon","line":"Reveal Weaknesses against Rare and Unique enemies","mechanics":[]}
+{"type":"node","id":"10987","name":"Now and Again","detail":"Chronomancer","line":"Cascadable Spells have 20% chance to Echo","mechanics":[]}
+{"type":"node","id":"10987","name":"Now and Again","detail":"Chronomancer","line":"Repeatable Spells have 20% chance to Repeat","mechanics":[]}
+{"type":"node","id":"28153","name":"Phased Form","detail":"Chronomancer","line":"4 seconds after being Damaged by an Enemy Hit, take Damage equal to 30% of that Hit's Damage","mechanics":[]}
+{"type":"node","id":"27990","name":"Slow Effect","detail":"Chronomancer","line":"Debuffs you inflict have 6% increased Slow Magnitude","mechanics":[]}
+{"type":"node","id":"17788","name":"Crystalline Phylactery","detail":"Lich","line":"100% increased Effect of bonuses gained from Socketed Jewel","mechanics":[]}
+{"type":"node","id":"17788","name":"Crystalline Phylactery","detail":"Lich","line":"Can Socket a non-Unique Basic Jewel into the Phylactery","mechanics":[]}
+{"type":"node","id":"39595","name":"Way of the Stonefist","detail":"Martial Artist","line":"Ignore Attribute Requirements to equip Gloves","mechanics":[]}
+{"type":"node","id":"5571","name":"The Unseen Path","detail":"Oracle","line":"Walk the Paths Not Taken","mechanics":[]}
+{"type":"node","id":"52374","name":"Unnamed Heartwood","detail":"Oracle","line":"Totems die 6 seconds after their Life is reduced to 0","mechanics":["totem"]}
+{"type":"node","id":"61983","name":"Avatar of Evolution","detail":"Shaman","line":"Adaptations have a duration of 5 seconds","mechanics":[]}
+{"type":"node","id":"61983","name":"Avatar of Evolution","detail":"Shaman","line":"Double Adaptation Effect","mechanics":[]}
+{"type":"node","id":"58646","name":"Reactive Growth","detail":"Shaman","line":"Adapt to the highest Elemental Damage Type of each Hit you take","mechanics":[]}
+{"type":"node","id":"28254","name":"Sacred Unity","detail":"Spirit Walker","line":"Vivid Stags leap towards enemies","mechanics":[]}
+{"type":"node","id":"4367","name":"The Mhacha's Gift","detail":"Spirit Walker","line":"Gain Owl Feathers 50% faster","mechanics":[]}
+{"type":"node","id":"27773","name":"The Mórrigan's Guidance","detail":"Spirit Walker","line":"Gain a Vivid Wisp when Vivid Stampede ends","mechanics":[]}
+{"type":"node","id":"27773","name":"The Mórrigan's Guidance","detail":"Spirit Walker","line":"Stags deal 20% more damage per leap","mechanics":[]}
+{"type":"node","id":"39887","name":"The Natural Order","detail":"Spirit Walker","line":"Unique Tamed Beasts are Possessed by random Azmeri Spirits, changing every 20 seconds","mechanics":[]}
+{"type":"node","id":"39887","name":"The Natural Order","detail":"Spirit Walker","line":"Unique Tamed Beasts have 30% increased movement speed","mechanics":[]}
+{"type":"node","id":"60634","name":"Colossal Capacity","detail":"Titan","line":"Carry a Chest which adds 20 Inventory Slots","mechanics":[]}
+{"type":"node","id":"59372","name":"Crushing Impacts","detail":"Titan","line":"Your Hits are Crushing Blows","mechanics":[]}
+{"type":"node","id":"17646","name":"Judge, Jury, and Executioner","detail":"Witchhunter","line":"Decimating Strike","mechanics":[]}
+{"type":"node","id":"3704","name":"Witchbane","detail":"Witchhunter","line":"Break enemy Concentration on Hit equal to 100% of Damage Dealt","mechanics":[]}
+{"type":"node","id":"3704","name":"Witchbane","detail":"Witchhunter","line":"Enemies regain 10% of Concentration every second if they haven't lost Concentration in the past 5 seconds","mechanics":[]}
+{"type":"node","id":"33979","name":"Conduit","detail":"keystone","line":"If you would gain a Charge, Allies in your Presence gain that Charge instead","mechanics":["charge"]}
+{"type":"node","id":"12822","name":"Adaptable Assault","detail":"notable","line":"Projectiles have 25% chance to Fork if you've dealt a Melee Hit in the past eight seconds","mechanics":[]}
+{"type":"node","id":"62431","name":"Anticipation","detail":"notable","line":"Sealed Skills have 25% increased Seal gain frequency","mechanics":[]}
+{"type":"node","id":"15114","name":"Boundless Growth","detail":"notable","line":"Plants have a 20% chance to immediately Overgrow","mechanics":[]}
+{"type":"node","id":"63541","name":"Brush Off","detail":"notable","line":"Prevent +15% of Damage from Deflected Critical Hits","mechanics":[]}
+{"type":"node","id":"39990","name":"Chronomancy","detail":"notable","line":"Debuffs you inflict have 10% increased Slow Magnitude","mechanics":[]}
+{"type":"node","id":"57805","name":"Clear Space","detail":"notable","line":"20% chance to Knock Enemies Back with Hits at Close Range","mechanics":[]}
+{"type":"node","id":"38479","name":"Close Confines","detail":"notable","line":"50% chance for Projectiles to Pierce Enemies within 3m distance of you","mechanics":[]}
+{"type":"node","id":"54640","name":"Constricting","detail":"notable","line":"Debuffs you inflict have 5% increased Slow Magnitude","mechanics":[]}
+{"type":"node","id":"49769","name":"Corruption Endures","detail":"notable","line":"7% chance to Avoid Death from Hits","mechanics":[]}
+{"type":"node","id":"14343","name":"Deterioration","detail":"notable","line":"Damaging Ailments Cannot Be inflicted on you while you already have one","mechanics":[]}
+{"type":"node","id":"7302","name":"Echoing Pulse","detail":"notable","line":"Echoed Spells have 25% increased Area of Effect","mechanics":[]}
+{"type":"node","id":"59438","name":"Flow of Life","detail":"notable","line":"20% increased speed of Recoup Effects","mechanics":[]}
+{"type":"node","id":"32128","name":"Flow of Time","detail":"notable","line":"20% increased speed of Recoup Effects","mechanics":[]}
+{"type":"node","id":"33852","name":"Flurry","detail":"notable","line":"5% reduced Movement Speed Penalty from using Cold Skills while moving","mechanics":[]}
+{"type":"node","id":"45751","name":"Frightening Shield","detail":"notable","line":"Apply Debilitate to Enemies 30 Metres in front of you while your Shield is raised","mechanics":[]}
+{"type":"node","id":"54805","name":"Hindered Capabilities","detail":"notable","line":"Debuffs you inflict have 10% increased Slow Magnitude","mechanics":[]}
+{"type":"node","id":"60273","name":"Hindering Obstacles","detail":"notable","line":"Debuffs inflicted by Hazards have 30% increased Slow Magnitude","mechanics":[]}
+{"type":"node","id":"48617","name":"Hunter","detail":"notable","line":"50% increased Duration of Ailments on Beasts","mechanics":[]}
+{"type":"node","id":"4091","name":"Left Ventricle","detail":"notable","line":"20% increased speed of Recoup Effects","mechanics":[]}
+{"type":"node","id":"35046","name":"Mystic Avalanche","detail":"notable","line":"Final Echo of Cascadable Spells also Cascades to either side of the targeted Area along a random axis","mechanics":[]}
+{"type":"node","id":"17330","name":"Perforation","detail":"notable","line":"40% increased Jagged Ground Duration","mechanics":[]}
+{"type":"node","id":"38111","name":"Pliable Flesh","detail":"notable","line":"25% increased speed of Recoup Effects","mechanics":[]}
+{"type":"node","id":"62210","name":"Puppet Master chance","detail":"notable","line":"+1 maximum stacks of Puppet Master","mechanics":[]}
+{"type":"node","id":"14258","name":"Puppet Master chance","detail":"notable","line":"35% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill","mechanics":[]}
+{"type":"node","id":"14265","name":"Pyromancer","detail":"notable","line":"5% reduced Movement Speed Penalty from using Fire Skills while moving","mechanics":[]}
+{"type":"node","id":"21251","name":"Replenishing Horde","detail":"notable","line":"25% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill","mechanics":[]}
+{"type":"node","id":"53566","name":"Run and Gun","detail":"notable","line":"Projectile Attacks have a 12% chance to fire two additional Projectiles while moving","mechanics":[]}
+{"type":"node","id":"42302","name":"Split Shot","detail":"notable","line":"Projectiles have 75% chance for an additional Projectile when Forking","mechanics":[]}
+{"type":"node","id":"13980","name":"Split the Earth","detail":"notable","line":"Strike Skills you use yourself with Maces have 10% chance to deal Splash Damage","mechanics":[]}
+{"type":"node","id":"20251","name":"Splitting Ground","detail":"notable","line":"Skills which create Fissures have a 20% chance to create an additional Fissure","mechanics":[]}
+{"type":"node","id":"26479","name":"Steadfast Resolve","detail":"notable","line":"You cannot be Light Stunned if you've been Stunned Recently","mechanics":[]}
+{"type":"node","id":"11774","name":"The Spring Hare","detail":"notable","line":"20% chance for Damage of Enemies Hitting you to be Unlucky","mechanics":[]}
+{"type":"node","id":"24240","name":"Time Manipulation","detail":"notable","line":"Debuffs you inflict have 10% increased Slow Magnitude","mechanics":[]}
+{"type":"node","id":"750","name":"Tribal Fury","detail":"notable","line":"Strikes deal Splash Damage","mechanics":[]}
+{"type":"unique","id":"Immaculate Adherence#202","name":"Immaculate Adherence","detail":"amulet","line":"(0-100)% increased maximum Divinity","mechanics":[]}
+{"type":"unique","id":"Immaculate Adherence#202","name":"Immaculate Adherence","detail":"amulet","line":"20% reduced maximum Divinity per Corrupted Item Equipped","mechanics":[]}
+{"type":"unique","id":"Yoke of Suffering#480","name":"Yoke of Suffering","detail":"amulet","line":"your Ailments on them","mechanics":[]}
+{"type":"unique","id":"Mageblood#234","name":"Mageblood","detail":"belt","line":"Allow Duplicate Variants: true","mechanics":[]}
+{"type":"unique","id":"Dustbloom#125","name":"Dustbloom","detail":"body","line":"Gain 1 Fragile Regrowth each second","mechanics":[]}
+{"type":"unique","id":"Dustbloom#125","name":"Dustbloom","detail":"body","line":"Lose all Fragile Regrowth when Hit","mechanics":[]}
+{"type":"unique","id":"Dustbloom#125","name":"Dustbloom","detail":"body","line":"Maximum 10 Fragile Regrowth","mechanics":[]}
+{"type":"unique","id":"Gloomform#166","name":"Gloomform","detail":"body","line":"You have a Smoke Cloud around you while stationary","mechanics":[]}
+{"type":"unique","id":"Loreweave#231","name":"Loreweave","detail":"body","line":"Has Alt Variant Two: true","mechanics":[]}
+{"type":"unique","id":"Morior Invictus#252","name":"Morior Invictus","detail":"body","line":"Has Alt Variant Three: true","mechanics":[]}
+{"type":"unique","id":"Morior Invictus#252","name":"Morior Invictus","detail":"body","line":"Has Alt Variant Two: true","mechanics":[]}
+{"type":"unique","id":"Queen of the Forest#289","name":"Queen of the Forest","detail":"body","line":"Other Modifiers to Movement Speed except for Sprinting do not apply","mechanics":[]}
+{"type":"unique","id":"Reverie#301","name":"Reverie","detail":"body","line":"Non-Unique Life Flasks apply their Effects constantly","mechanics":["flask"]}
+{"type":"unique","id":"Reverie#301","name":"Reverie","detail":"body","line":"Recovery from Life Flasks cannot be Instant","mechanics":["flask"]}
+{"type":"unique","id":"Reverie#301","name":"Reverie","detail":"body","line":"Recovery from your Life Flasks cannot be applied to anything other than you","mechanics":["flask"]}
+{"type":"unique","id":"The Auspex#365","name":"The Auspex","detail":"body","line":"Raven-Touched","mechanics":[]}
+{"type":"unique","id":"The Barrow Dweller#366","name":"The Barrow Dweller","detail":"body","line":"50% chance to Avoid Death from Hits","mechanics":[]}
+{"type":"unique","id":"The Sunken Vessel#415","name":"The Sunken Vessel","detail":"body","line":"Physical Damage of Enemies Hitting you is Unlucky","mechanics":[]}
+{"type":"unique","id":"The Unleashed#420","name":"The Unleashed","detail":"body","line":"Gain 1 Runic Binding on Hit with Spells, no more than once every 0.5 seconds","mechanics":[]}
+{"type":"unique","id":"The Unleashed#420","name":"The Unleashed","detail":"body","line":"Lose all Runic Bindings when you Shapeshift to gain that much Unbound Potential","mechanics":["shapeshift"]}
+{"type":"unique","id":"Waveshaper#466","name":"Waveshaper","detail":"body","line":"apply to Energy Shield Recharge Rate","mechanics":[]}
+{"type":"unique","id":"Widow's Reign#468","name":"Widow's Reign","detail":"body","line":"until you take no Damage to Life for 3 seconds","mechanics":[]}
+{"type":"unique","id":"Ab Aeterno#0","name":"Ab Aeterno","detail":"boots","line":"Your speed is Unaffected by Slows while Sprinting","mechanics":[]}
+{"type":"unique","id":"Atziri's Step#25","name":"Atziri's Step","detail":"boots","line":"Cannot be Light Stunned by Deflected Hits","mechanics":[]}
+{"type":"unique","id":"Decree of Flight#106","name":"Decree of Flight","detail":"boots","line":"Divine Flight","mechanics":[]}
+{"type":"unique","id":"The Infinite Pursuit#396","name":"The Infinite Pursuit","detail":"boots","line":"(80-100)% increased Chance to be afflicted by Ailments when Hit","mechanics":[]}
+{"type":"unique","id":"Trampletoe#436","name":"Trampletoe","detail":"boots","line":"Deal 30% of Overkill damage to enemies within 2 metres of the enemy killed","mechanics":[]}
+{"type":"unique","id":"Lioneye's Glare#229","name":"Lioneye's Glare","detail":"bow","line":"Repeatable Attacks with this Bow Repeat +2 times if no enemies are in your Presence","mechanics":[]}
+{"type":"unique","id":"Rampart Raptor#293","name":"Rampart Raptor","detail":"crossbow","line":"expend Ammunition if you've Reloaded Recently","mechanics":[]}
+{"type":"unique","id":"Redemption#298","name":"Redemption","detail":"crossbow","line":"Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds","mechanics":[]}
+{"type":"unique","id":"Aerisvane's Wings#3","name":"Aerisvane's Wings","detail":"gloves","line":"Decimating Strike","mechanics":[]}
+{"type":"unique","id":"Atziri's Acuity#20","name":"Atziri's Acuity","detail":"gloves","line":"Vaal Pact","mechanics":[]}
+{"type":"unique","id":"Dreadfist#119","name":"Dreadfist","detail":"gloves","line":"Critical Hits cannot Extract Impale","mechanics":[]}
+{"type":"unique","id":"Dreadfist#119","name":"Dreadfist","detail":"gloves","line":"Critical Hits inflict Impale","mechanics":[]}
+{"type":"unique","id":"Gravebind#173","name":"Gravebind","detail":"gloves","line":"Enemies in your Presence killed by anyone count as being killed by you instead","mechanics":[]}
+{"type":"unique","id":"Gravebind#173","name":"Gravebind","detail":"gloves","line":"Your other Modifiers to Rarity of Items found do not apply","mechanics":[]}
+{"type":"unique","id":"Horror's Flight#193","name":"Horror's Flight","detail":"gloves","line":"Raven-Touched","mechanics":[]}
+{"type":"unique","id":"Killjoy#217","name":"Killjoy","detail":"gloves","line":"On-Kill Effects happen twice","mechanics":[]}
+{"type":"unique","id":"The Prisoner's Manacles#407","name":"The Prisoner's Manacles","detail":"gloves","line":"Debuffs you inflict have (20-30)% increased Slow Magnitude","mechanics":[]}
+{"type":"unique","id":"Cornathaum#83","name":"Cornathaum","detail":"helmet","line":"5% increased Experience gain","mechanics":[]}
+{"type":"unique","id":"Crown of the Pale King#93","name":"Crown of the Pale King","detail":"helmet","line":"Thorns can Retaliate against all Hits","mechanics":[]}
+{"type":"unique","id":"Glimpse of Chaos#164","name":"Glimpse of Chaos","detail":"helmet","line":"Can be modified while Corrupted","mechanics":[]}
+{"type":"unique","id":"Greymake#175","name":"Greymake","detail":"helmet","line":"Has 4 Augment Sockets","mechanics":[]}
+{"type":"unique","id":"Indigon#203","name":"Indigon","detail":"helmet","line":"Mana Recovery other than Regeneration cannot Recover Mana","mechanics":[]}
+{"type":"unique","id":"Keeper of the Arc#216","name":"Keeper of the Arc","detail":"helmet","line":"Alternating every 5 seconds:","mechanics":[]}
+{"type":"unique","id":"Keeper of the Arc#216","name":"Keeper of the Arc","detail":"helmet","line":"Take 40% less Damage from Hits","mechanics":[]}
+{"type":"unique","id":"Scold's Bridle#319","name":"Scold's Bridle","detail":"helmet","line":"Take (25-100)% of Mana Costs you pay for Skills as Physical Damage","mechanics":[]}
+{"type":"unique","id":"The Bringer of Rain#373","name":"The Bringer of Rain","detail":"helmet","line":"Has 4 Augment Sockets","mechanics":[]}
+{"type":"unique","id":"Vestige of Darkness#453","name":"Vestige of Darkness","detail":"helmet","line":"The Bodach haunts your Presence","mechanics":[]}
+{"type":"unique","id":"Heart of the Well#186","name":"Heart of the Well","detail":"jewel","line":"Has Alt Variant Three: true","mechanics":[]}
+{"type":"unique","id":"Heart of the Well#186","name":"Heart of the Well","detail":"jewel","line":"Has Alt Variant Two: true","mechanics":[]}
+{"type":"unique","id":"Heroic Tragedy#189","name":"Heroic Tragedy","detail":"jewel","line":"Historic","mechanics":[]}
+{"type":"unique","id":"Heroic Tragedy#189","name":"Heroic Tragedy","detail":"jewel","line":"Passives in radius are Conquered by the Kalguur","mechanics":[]}
+{"type":"unique","id":"The Adorned#363","name":"The Adorned","detail":"jewel","line":"(0-150)% increased Effect of Jewel Socket Passive Skills","mechanics":[]}
+{"type":"unique","id":"The Adorned#363","name":"The Adorned","detail":"jewel","line":"containing Corrupted Magic Jewels","mechanics":[]}
+{"type":"unique","id":"Undying Hate#444","name":"Undying Hate","detail":"jewel","line":"Historic","mechanics":[]}
+{"type":"unique","id":"Undying Hate#444","name":"Undying Hate","detail":"jewel","line":"Passives in radius are Conquered by the Abyssals","mechanics":[]}
+{"type":"unique","id":"Olrovasara#267","name":"Olrovasara","detail":"mace","line":"the enemy's Power for 20 seconds, up to a total of 500","mechanics":[]}
+{"type":"unique","id":"The Hammer of Faith#394","name":"The Hammer of Faith","detail":"mace","line":"Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds","mechanics":[]}
+{"type":"unique","id":"Berek's Grip#32","name":"Berek's Grip","detail":"ring","line":"as being boosted by Shocked Ground","mechanics":["shock","shocked_ground"]}
+{"type":"unique","id":"Berek's Pass#33","name":"Berek's Pass","detail":"ring","line":"as being boosted by Chilled Ground","mechanics":["chill","chilled_ground"]}
+{"type":"unique","id":"Berek's Respite#34","name":"Berek's Respite","detail":"ring","line":"as being boosted by Ignited Ground","mechanics":["ignite","ignited_ground"]}
+{"type":"unique","id":"Grip of Kulemak#176","name":"Grip of Kulemak","detail":"ring","line":"Has Alt Variant Three: true","mechanics":[]}
+{"type":"unique","id":"Kalandra's Touch#211","name":"Kalandra's Touch","detail":"ring","line":"Mirrored","mechanics":[]}
+{"type":"unique","id":"Kalandra's Touch#211","name":"Kalandra's Touch","detail":"ring","line":"Reflects opposite Ring","mechanics":[]}
+{"type":"unique","id":"The Taming#417","name":"The Taming","detail":"ring","line":"as being boosted by Ignited, Shocked, and Chilled Ground","mechanics":["chill","chilled_ground","ignite","shock"]}
+{"type":"unique","id":"Font of Power#148","name":"Font of Power","detail":"sceptre","line":"Sacrifice 20% of Mana and they Leech that Mana","mechanics":[]}
+{"type":"unique","id":"Bloodbarrier#49","name":"Bloodbarrier","detail":"shield","line":"your maximum Life as Physical damage per second","mechanics":[]}
+{"type":"unique","id":"Eyes of the Runefather#140","name":"Eyes of the Runefather","detail":"shield","line":"Gain 1 Runefather's Boast per Power of targets affected by Runefather's Challenge you kill","mechanics":[]}
+{"type":"unique","id":"Eyes of the Runefather#140","name":"Eyes of the Runefather","detail":"shield","line":"Inflicts Runefather's Challenge on enemies 6 metres in front of you when raised, no more than once every 2 seconds","mechanics":[]}
+{"type":"unique","id":"Window to Paradise#470","name":"Window to Paradise","detail":"shield","line":"for 4 seconds, every 0.25 seconds while raised","mechanics":[]}
+{"type":"unique","id":"Chainsting#72","name":"Chainsting","detail":"spear","line":"+(100-150) to Accuracy Rating","mechanics":[]}
+{"type":"unique","id":"Tyranny's Grip#441","name":"Tyranny's Grip","detail":"spear","line":"Cannot use Projectile Attacks","mechanics":[]}
+{"type":"unique","id":"Tyranny's Grip#441","name":"Tyranny's Grip","detail":"spear","line":"Knocks Back Enemies on Hit","mechanics":[]}
+{"type":"unique","id":"Surge of the Tide#355","name":"Surge of the Tide","detail":"talisman","line":"Every second Strike Skill you use while Shapeshifted is Ancestrally Boosted","mechanics":["ancestral_boost","shapeshift"]}
+{"type":"unique","id":"The Flesh Poppet#391","name":"The Flesh Poppet","detail":"talisman","line":"Copy a random Modifier from each enemy in your Presence when","mechanics":[]}
+{"type":"unique","id":"The Flesh Poppet#391","name":"The Flesh Poppet","detail":"talisman","line":"Modifiers gained this way are lost after 30 seconds or when you next Shapeshift","mechanics":["shapeshift"]}
+{"type":"unique","id":"The Flesh Poppet#391","name":"The Flesh Poppet","detail":"talisman","line":"you Shapeshift to an Animal form","mechanics":["shapeshift"]}
