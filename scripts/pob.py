@@ -21,13 +21,7 @@ from common import read_jsonl  # noqa: E402
 
 
 def run(script, *args, raw=False):
-    env = dict(os.environ)
-    if "POB_DIR" not in env or "LUAJIT" not in env:
-        # Default install location of pob/setup.sh, then older manual locations.
-        for base in [Path(env.get("POB_HOME", Path.home() / ".poe2-pob")), Path.home(), Path("/home/user")]:
-            pob, lj = base / "pathofbuildingcommunity/pathofbuilding-poe2", base / "luajit-src/src/luajit"
-            if pob.is_dir() and lj.exists():
-                env.setdefault("POB_DIR", str(pob)); env.setdefault("LUAJIT", str(lj)); break
+    env = dict(os.environ)  # pob/run.sh finds the install (POB_HOME / POB_DIR / LUAJIT)
     r = subprocess.run(["bash", str(ROOT / "pob/run.sh"), script, *args], capture_output=True, text=True, env=env)
     lines = [l for l in r.stdout.splitlines() if l.strip()]
     if raw and lines:

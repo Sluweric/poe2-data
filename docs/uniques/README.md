@@ -1,11 +1,14 @@
 ---
 verified_patch: 0.5.5 (Path of Building unique list) + 1.0.0 notes
 confidence: mods from Path of Building data; acquisition from poe2wiki (pre-1.0)
-sources: data/uniques/uniques.jsonl, sources/wiki/unique-acquisition.txt
+sources: data/uniques/uniques.jsonl, sources/wiki/unique-acquisition.txt, sources/wiki/uniques-not-in-pob.txt,
+  indexes/uniques-changes-1.0.0.json
 ---
 # Unique items
 
-`data/uniques/uniques.jsonl`, one line per unique (435 in 0.5.5):
+`data/uniques/uniques.jsonl`, one line per unique: 485 records. 443 have full mods (Path of Building 0.5.5,
+including 8 jewels/rings PoB generates at runtime such as Megalomaniac); 42 are name-only stubs
+(`mods_known: false`) for uniques only the wiki has (1.0 additions, renames, tablets, relics).
 
 | Field | Meaning |
 | --- | --- |
@@ -15,6 +18,22 @@ sources: data/uniques/uniques.jsonl, sources/wiki/unique-acquisition.txt
 | `tags` | Mod tags plus derived tags (fire, minion, life ...) for searching |
 | `acquisition` | `drop_restricted`, `drop_enabled`, `how` (boss, area, runeforging, quest), `source` |
 | `in_game_data` | Name also present in the mined unique list |
+| `mods_known`, `stub_note` | `false` on stubs; the note says why (1.0-new, 1.0-rename, non-gear, pob-missing) |
+| `patch_changes` | `{"1.0.0": {"change": "new/reworked/rebalanced", "line": N}}`: the mods here are outdated, read that line of `sources/patch-notes/1.0.0.md` |
+| `renamed` | New name in a patch (e.g. Infernoclasp becomes Molten Tenet in 1.0) |
+
+## Completeness check (2026-12-10)
+
+| Source | Uniques | Result |
+| --- | --- | --- |
+| Path of Building data (mods) | 433 names + 8 generated | Base of this file |
+| RePoE `uniques.json` (game files) | 441 names | All 441 present. The 8 PoB lacked were the runtime-generated ones, now added |
+| poe2db.tw Unique_item | 447 names | Differences: 15 tablets (non-gear), 2 new 1.0 items already shown (Kaom's Roots, Siegebreaker), 8 drop-disabled legacy items it hides |
+| poe2wiki Cargo `items` | 479 names | 42 not in PoB: 16 new in 1.0, 4 renamed in 1.0, 6 pre-1.0 uniques missing from PoB and RePoE, 16 tablets/relics. Added as stubs |
+
+`indexes/uniques-changes-1.0.0.json` lists every unique the 1.0 notes call new (69 without data), reworked or
+rebalanced (126 in this file), with the line number in the notes. Before using a unique's mods, check
+`patch_changes`.
 
 ## How uniques are obtained
 
@@ -31,6 +50,6 @@ Price check with the trade site or poe.ninja before farming a restricted unique 
 
 ## 1.0
 
-Many new uniques (Duelist swords, Shadow daggers/traps and others) and many reworks: see section
+Path of Building and RePoE still have 0.5 data; poe2db and the wiki have started adding 1.0 items. Many new uniques (Duelist swords, Shadow daggers/traps and others) and many reworks: see section
 "Unique Items" in `sources/patch-notes/1.0.0.md` (about 740 lines). New uniques are not in the 0.5 data. Some
 existing uniques need a Divine Orb to receive new values.

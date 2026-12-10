@@ -29,6 +29,7 @@ data** wherever they disagree. Each doc's "1.0" section lists the known differen
 | Path of Building checks (exact DPS/defence numbers) | `docs/pob.md` | `bash pob/setup.sh` once per machine |
 | Update after a patch | `docs/update-workflow.md` | `scripts/update.sh` |
 | What is missing or uncertain | `docs/known-gaps.md` | |
+| Sources, URLs, access quirks | `docs/references.md` | `sources/manifest-*.json` |
 
 ## Tools (run from the repo root, Python 3, no dependencies)
 

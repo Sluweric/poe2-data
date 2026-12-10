@@ -14,6 +14,7 @@ sources: build review on 2026-12-10
 | Gem rules | "Each support once per character" not confirmed from data | Verify in game |
 | Conversion scaling | How converted damage is scaled in PoE2 not documented here | Check Path of Building `CalcOffence.lua` |
 | League material | Conquerors of Wraeclast reforging material: name and rules not published | Update after launch |
+| Unique mods | 42 uniques are name-only stubs (1.0-new, renamed, tablets, relics, 6 missing from PoB/RePoE); 126 have outdated mods per the 1.0 notes (`patch_changes`) | Read the patch-note line; rebuild after PoB updates |
 | Unique acquisition | Pre-1.0 wiki data; 38 restricted uniques have no documented source | Ask the user / check wiki after launch |
 | Currency list | Game files include PoE1 leftovers; `traded_on_ninja` flags what is actually traded | Prefer items with the flag |
 | Tree class variants | GGG export lacks class-specific node replacements; taken from PoB's tree (72 nodes) | Recheck when PoB ships the 1.0 tree |

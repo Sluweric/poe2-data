@@ -470,6 +470,12 @@
    "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/TreeData/0_5/tree.json",
    "bytes": 2052797,
    "sha256": "9839df342fa3a52fa7dd7c8bc790919f606ab85d52d9d6984249ad73e57fa7ec"
+  },
+  {
+   "path": "pob-generated/Generated.json",
+   "url": "local Path of Building: data.uniques.generated",
+   "bytes": 126711,
+   "sha256": "a50015e2296a8dd2ff522baff0e51a7dfdf2b9c4950d44cd807517b9684af663"
   }
  ],
  "pob_tree_version": "0_5"
