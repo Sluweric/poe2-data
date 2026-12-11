@@ -18,7 +18,8 @@ Checks that the generated data matches independent sources. Re-run the spirit of
 | Iron Rune on wand/staff | 20/25/30/35% before 1.0 (notes) | Lesser 20, normal 25, Greater 30, Perfect 35 | match |
 | Greater/Perfect orb min mod levels | poe2db item pages | 35/50 (Exalt, Chaos, Regal), 44/70 (Transmute, Augment), Ancient bones 40 | recorded in docs |
 | Mod tiers vs Craft of Exile | same group, level and ranges | 12,000 of 19,332 CoE tiers matched one-to-one; most unmatched are weight-1 placeholders | ok |
-| Tree pathing | path cost from class start | Warrior to Avatar of Fire 16 points, Sorceress 25 | plausible, not checked in game |
+| Tree pathing | path cost from class start | Warrior to Avatar of Fire 16 points, Sorceress 25 (same on the 1.0 tree, 2026-12-11); Shadow to Embrace the Night 14 | plausible, not checked in game |
+| 1.0 tree export (2026-12-11) | patch notes "Passive Skill Tree Changes" | new keystones present (Emergency Aid, Trarthan Ingenuity, Arcane Archery, Withering Disintegration, Indomitable Will, Embrace the Night); Dance with Death and the removed ascendancy nodes (Gore Spike, Inner Turmoil, ...) absent; all revealed Knight/Master at Arms/Assassin/Infiltrator notable names present | match |
 | Support compatibility | Path of Building rule (CalcTools.lua) | Fork supports Fireball and Spark; projectile supports absent from melee | spot-checked |
 
 Not yet validated in game: tree path costs, support compatibility edge cases (types added by other supports).

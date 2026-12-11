@@ -977,8 +977,37 @@
 {"mod_id":"AbyssModJewelSuffixIncreasedDexterity","coe_base":"68","weight":1,"coe_text":"#% increased Dexterity"}
 {"mod_id":"AbyssModJewelSuffixIncreasedIntelligence","coe_base":"68","weight":1,"coe_text":"#% increased Intelligence"}
 {"mod_id":"AbyssModJewelSuffixIncreasedStrength","coe_base":"68","weight":1,"coe_text":"#% increased Strength"}
-{"mod_id":"GenesisTreeBeltSpellElementalAilmentMagnitude","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
-{"mod_id":"HandWrapsDecayInfluencePoisonMagnitude2","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerAbyss4AdditionalChance","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"Abysses have a #% chance to contain 4 additional Pits"}
+{"mod_id":"TowerAbyssAdditionalChance","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"Your Maps contain an additional Abyss"}
+{"mod_id":"TowerAbyssDepthsChance","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"Abysses have #% increased chance to lead to an Abyssal Depths"}
+{"mod_id":"TowerAbyssEffectivenessPerChasm","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"Abyssal Monsters have #% increased Effectiveness for each closed Pit, up to 100%"}
+{"mod_id":"TowerAbyssExtraModifiers","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased chance for Abyssal monsters to have Abyssal Modifiers"}
+{"mod_id":"TowerAbyssExtraTickets","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased chance to find Desecrated Currency"}
+{"mod_id":"TowerAbyssIncreasedRewards","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"Abyss Pits in Area are twice as likely to have Rewards"}
+{"mod_id":"TowerAbyssMonsterIncrease","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"Abysses spawn #% increased Monsters"}
+{"mod_id":"TowerAbyssRareMonsterIncrease","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"# additional Rare Monsters are spawned from Abysses"}
+{"mod_id":"TowerAdditionalAzmeriWisp1","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"Area contains # additional Azmeri Spirit"}
+{"mod_id":"TowerAdditionalEssence1","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"Your Maps contain an additional Essence"}
+{"mod_id":"TowerAdditionalEssenceChance","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased chance of Essences"}
+{"mod_id":"TowerAdditionalExile1","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"Your Maps are inhabited by # additional Rogue Exile"}
+{"mod_id":"TowerAdditionalExileChance","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased chance of Rogue Exiles"}
+{"mod_id":"TowerAdditionalShrineChance","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased chance of Shrines"}
+{"mod_id":"TowerAdditionalSpiritChance","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased chance of Azmeri Spirits"}
+{"mod_id":"TowerAdditionalStoneCircle","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"Area contains an additional Summoning Circle"}
+{"mod_id":"TowerAdditionalStrongboxChance","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased chance of Strongboxes"}
+{"mod_id":"TowerDroppedGoldIncrease1","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased Gold found in your Maps"}
+{"mod_id":"TowerDroppedItemRarityIncrease1","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased Rarity of Items found"}
+{"mod_id":"TowerExperienceGainIncrease1","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased Experience gain in your Maps"}
+{"mod_id":"TowerMagicPackIncrease1","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased Magic Monsters"}
+{"mod_id":"TowerMapAdditionalModifier","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"Your Maps have # additional random Modifier"}
+{"mod_id":"TowerMapAdditionalUniqueMonsterModifier","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"Unique Monsters in your Maps have # additional Rare Modifier"}
+{"mod_id":"TowerMapDroppedMapsIncrease","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
+{"mod_id":"TowerMonsterEffectiveness1","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased Effectiveness of Monsters in your Maps"}
+{"mod_id":"TowerMonsterRarityIncrease1","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerPackSizeIncrease1","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased Pack Size"}
+{"mod_id":"TowerRareChestCount1","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"Your Maps contain # additional Rare Chests"}
+{"mod_id":"TowerRarePackIncrease1","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased Rare Monsters"}
+{"mod_id":"TowerStoneCircleChance","coe_base":"Abyss Precursor Tablet","weight":1,"coe_text":"#% increased chance of Summoning Circles"}
 {"mod_id":"AbyssModAmuletAmanamuPrefixArmourFromEquippedBody","coe_base":"Amulet","weight":1,"coe_text":"#% increased Armour from Equipped Body Armour"}
 {"mod_id":"AbyssModAmuletAmanamuPrefixGlobalDefences","coe_base":"Amulet","weight":1,"coe_text":"#% increased Global Armour, Evasion and Energy Shield"}
 {"mod_id":"AbyssModAmuletAmanamuSuffixAuraMagnitude","coe_base":"Amulet","weight":1,"coe_text":"Aura Skills have #% increased Magnitudes"}
@@ -3385,8 +3414,34 @@
 {"mod_id":"WeaponElementalDamage4","coe_base":"Bow","weight":500,"coe_text":"#% increased Elemental Damage with Attacks"}
 {"mod_id":"WeaponElementalDamage5","coe_base":"Bow","weight":500,"coe_text":"#% increased Elemental Damage with Attacks"}
 {"mod_id":"WeaponElementalDamage6_","coe_base":"Bow","weight":500,"coe_text":"#% increased Elemental Damage with Attacks"}
-{"mod_id":"GenesisTreeBeltSpellElementalAilmentMagnitude","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
-{"mod_id":"HandWrapsDecayInfluencePoisonMagnitude2","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerAdditionalAzmeriWisp1","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"Area contains # additional Azmeri Spirit"}
+{"mod_id":"TowerAdditionalEssence1","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"Your Maps contain an additional Essence"}
+{"mod_id":"TowerAdditionalEssenceChance","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased chance of Essences"}
+{"mod_id":"TowerAdditionalExile1","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"Your Maps are inhabited by # additional Rogue Exile"}
+{"mod_id":"TowerAdditionalExileChance","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased chance of Rogue Exiles"}
+{"mod_id":"TowerAdditionalShrineChance","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased chance of Shrines"}
+{"mod_id":"TowerAdditionalSpiritChance","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased chance of Azmeri Spirits"}
+{"mod_id":"TowerAdditionalStoneCircle","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"Area contains an additional Summoning Circle"}
+{"mod_id":"TowerAdditionalStrongboxChance","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased chance of Strongboxes"}
+{"mod_id":"TowerBreachAdditionalRares","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"Unstable Breaches spawn # additional Rare Monsters when Stabilised"}
+{"mod_id":"TowerBreachBossChance","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"Unstable Breaches have #% increased chance to contain Vruun, Marshal of Xesht"}
+{"mod_id":"TowerBreachHivebloodQuantity","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Hiveblood found"}
+{"mod_id":"TowerBreachMonsterQuantity","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"Breaches have #% increased Monster density"}
+{"mod_id":"TowerBreachRareMonsterPotency","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Effectiveness of Rare Breach Monsters"}
+{"mod_id":"TowerBreachWombgiftQuantity","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Wombgifts found"}
+{"mod_id":"TowerDroppedGoldIncrease1","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Gold found in your Maps"}
+{"mod_id":"TowerDroppedItemRarityIncrease1","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Rarity of Items found"}
+{"mod_id":"TowerExperienceGainIncrease1","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Experience gain in your Maps"}
+{"mod_id":"TowerMagicPackIncrease1","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Magic Monsters"}
+{"mod_id":"TowerMapAdditionalModifier","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"Your Maps have # additional random Modifier"}
+{"mod_id":"TowerMapAdditionalUniqueMonsterModifier","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"Unique Monsters in your Maps have # additional Rare Modifier"}
+{"mod_id":"TowerMapDroppedMapsIncrease","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
+{"mod_id":"TowerMonsterEffectiveness1","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Effectiveness of Monsters in your Maps"}
+{"mod_id":"TowerMonsterRarityIncrease1","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerPackSizeIncrease1","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Pack Size"}
+{"mod_id":"TowerRareChestCount1","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"Your Maps contain # additional Rare Chests"}
+{"mod_id":"TowerRarePackIncrease1","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Rare Monsters"}
+{"mod_id":"TowerStoneCircleChance","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased chance of Summoning Circles"}
 {"mod_id":"AbyssModStaffAmanamuPrefixFlatSpirit","coe_base":"Chaos Staff","weight":1,"coe_text":"+# to Spirit"}
 {"mod_id":"AbyssModStaffAmanamuPrefixSpellDamageWithSpellsThatCostLife","coe_base":"Chaos Staff","weight":1,"coe_text":"#% increased Spell Damage with Spells that cost Life"}
 {"mod_id":"AbyssModStaffAmanamuSuffixArchonDuration","coe_base":"Chaos Staff","weight":1,"coe_text":"#% increased Archon Buff duration"}
@@ -4249,8 +4304,36 @@
 {"mod_id":"WeaponElementalDamage4","coe_base":"Dagger","weight":1,"coe_text":"#% increased Elemental Damage with Attacks"}
 {"mod_id":"WeaponElementalDamage5","coe_base":"Dagger","weight":1,"coe_text":"#% increased Elemental Damage with Attacks"}
 {"mod_id":"WeaponElementalDamage6_","coe_base":"Dagger","weight":1,"coe_text":"#% increased Elemental Damage with Attacks"}
-{"mod_id":"GenesisTreeBeltSpellElementalAilmentMagnitude","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
-{"mod_id":"HandWrapsDecayInfluencePoisonMagnitude2","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerAdditionalAzmeriWisp1","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"Area contains # additional Azmeri Spirit"}
+{"mod_id":"TowerAdditionalEssence1","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"Your Maps contain an additional Essence"}
+{"mod_id":"TowerAdditionalEssenceChance","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased chance of Essences"}
+{"mod_id":"TowerAdditionalExile1","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"Your Maps are inhabited by # additional Rogue Exile"}
+{"mod_id":"TowerAdditionalExileChance","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased chance of Rogue Exiles"}
+{"mod_id":"TowerAdditionalShrineChance","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased chance of Shrines"}
+{"mod_id":"TowerAdditionalSpiritChance","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased chance of Azmeri Spirits"}
+{"mod_id":"TowerAdditionalStoneCircle","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"Area contains an additional Summoning Circle"}
+{"mod_id":"TowerAdditionalStrongboxChance","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased chance of Strongboxes"}
+{"mod_id":"TowerDeliriumBossChance","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased chance to manifest additional Unique Boss Shards within Delirium Fog"}
+{"mod_id":"TowerDeliriumDifficultyIncrease","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"Delirium in your Maps increases #% faster with distance from the mirror"}
+{"mod_id":"TowerDeliriumDoodadsIncrease","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased Fracturing Mirrors manifested within Delirium Fog"}
+{"mod_id":"TowerDeliriumFogDissipationDelayNew","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"Delirium Fog in your Maps lasts # additional seconds before dissipating"}
+{"mod_id":"TowerDeliriumFogPersistence","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"Delirium Fog dissipates #% slower"}
+{"mod_id":"TowerDeliriumMonsterSplinterIncrease","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased Stack size of Simulacrum Splinters found in your Maps"}
+{"mod_id":"TowerDeliriumPackSizeIncrease","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"Delirium Monsters in your Maps have #% increased Pack Size"}
+{"mod_id":"TowerDeliriumRareMonsterPause","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"Slaying Rare Monsters in your Maps pauses the Delirium Mirror Timer for # seconds"}
+{"mod_id":"TowerDroppedGoldIncrease1","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased Gold found in your Maps"}
+{"mod_id":"TowerDroppedItemRarityIncrease1","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased Rarity of Items found"}
+{"mod_id":"TowerExperienceGainIncrease1","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased Experience gain in your Maps"}
+{"mod_id":"TowerMagicPackIncrease1","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased Magic Monsters"}
+{"mod_id":"TowerMapAdditionalModifier","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"Your Maps have # additional random Modifier"}
+{"mod_id":"TowerMapAdditionalUniqueMonsterModifier","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"Unique Monsters in your Maps have # additional Rare Modifier"}
+{"mod_id":"TowerMapDroppedMapsIncrease","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
+{"mod_id":"TowerMonsterEffectiveness1","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased Effectiveness of Monsters in your Maps"}
+{"mod_id":"TowerMonsterRarityIncrease1","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerPackSizeIncrease1","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased Pack Size"}
+{"mod_id":"TowerRareChestCount1","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"Your Maps contain # additional Rare Chests"}
+{"mod_id":"TowerRarePackIncrease1","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased Rare Monsters"}
+{"mod_id":"TowerStoneCircleChance","coe_base":"Delirium Precursor Tablet","weight":1,"coe_text":"#% increased chance of Summoning Circles"}
 {"mod_id":"AbyssModJewelPrefixAbyssalWastingEffect","coe_base":"Emerald","weight":1,"coe_text":"#% increased Magnitude of Abyssal Wasting you inflict"}
 {"mod_id":"AbyssModJewelPrefixAttackDamageArmour","coe_base":"Emerald","weight":1,"coe_text":"#% increased Armour, #% increased Attack Damage"}
 {"mod_id":"AbyssModJewelPrefixAuraSkillEffectPresenceAreaOfEffect","coe_base":"Emerald","weight":1,"coe_text":"Aura Skills have #% increased Magnitudes, #% increased Presence Area of Effect"}
@@ -4348,8 +4431,31 @@
 {"mod_id":"JewelStunThresholdDuringParry","coe_base":"Emerald","weight":100,"coe_text":"#% increased Stun Threshold while Parrying"}
 {"mod_id":"JewelStunThresholdIfNotStunnedRecently","coe_base":"Emerald","weight":100,"coe_text":"#% increased Stun Threshold if you haven't been Stunned Recently"}
 {"mod_id":"FishingRarity","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased number of Rare Expedition Monsters"}
-{"mod_id":"GenesisTreeBeltSpellElementalAilmentMagnitude","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
-{"mod_id":"HandWrapsDecayInfluencePoisonMagnitude2","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerAdditionalAzmeriWisp1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"Area contains # additional Azmeri Spirit"}
+{"mod_id":"TowerAdditionalEssence1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"Your Maps contain an additional Essence"}
+{"mod_id":"TowerAdditionalEssenceChance","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased chance of Essences"}
+{"mod_id":"TowerAdditionalExile1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"Your Maps are inhabited by # additional Rogue Exile"}
+{"mod_id":"TowerAdditionalExileChance","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased chance of Rogue Exiles"}
+{"mod_id":"TowerAdditionalShrineChance","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased chance of Shrines"}
+{"mod_id":"TowerAdditionalSpiritChance","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased chance of Azmeri Spirits"}
+{"mod_id":"TowerAdditionalStoneCircle","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"Area contains an additional Summoning Circle"}
+{"mod_id":"TowerAdditionalStrongboxChance","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased chance of Strongboxes"}
+{"mod_id":"TowerDroppedGoldIncrease1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased Gold found in your Maps"}
+{"mod_id":"TowerDroppedItemRarityIncrease1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased Rarity of Items found"}
+{"mod_id":"TowerExpeditionExplosionRadius","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased Expedition Explosive Radius"}
+{"mod_id":"TowerExpeditionLogbookIncrease","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Expedition Logbooks dropped by Runic Monsters in your Maps"}
+{"mod_id":"TowerExpeditionRunicMonsters","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased number of Runic Monster Markers"}
+{"mod_id":"TowerExperienceGainIncrease1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased Experience gain in your Maps"}
+{"mod_id":"TowerMagicPackIncrease1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased Magic Monsters"}
+{"mod_id":"TowerMapAdditionalModifier","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"Your Maps have # additional random Modifier"}
+{"mod_id":"TowerMapAdditionalUniqueMonsterModifier","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"Unique Monsters in your Maps have # additional Rare Modifier"}
+{"mod_id":"TowerMapDroppedMapsIncrease","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
+{"mod_id":"TowerMonsterEffectiveness1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased Effectiveness of Monsters in your Maps"}
+{"mod_id":"TowerMonsterRarityIncrease1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerPackSizeIncrease1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased Pack Size"}
+{"mod_id":"TowerRareChestCount1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"Your Maps contain # additional Rare Chests"}
+{"mod_id":"TowerRarePackIncrease1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased Rare Monsters"}
+{"mod_id":"TowerStoneCircleChance","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased chance of Summoning Circles"}
 {"mod_id":"AbyssModStaffAmanamuPrefixFlatSpirit","coe_base":"Fire Staff","weight":1,"coe_text":"+# to Spirit"}
 {"mod_id":"AbyssModStaffAmanamuPrefixSpellDamageWithSpellsThatCostLife","coe_base":"Fire Staff","weight":1,"coe_text":"#% increased Spell Damage with Spells that cost Life"}
 {"mod_id":"AbyssModStaffAmanamuSuffixArchonDuration","coe_base":"Fire Staff","weight":1,"coe_text":"#% increased Archon Buff duration"}
@@ -7711,8 +7817,28 @@
 {"mod_id":"SpellDamageOnWeapon6","coe_base":"Ice Wand","weight":200,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"SpellDamageOnWeapon7","coe_base":"Ice Wand","weight":100,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"SpellDamageOnWeapon8_","coe_base":"Ice Wand","weight":50,"coe_text":"#% increased Spell Damage"}
-{"mod_id":"GenesisTreeBeltSpellElementalAilmentMagnitude","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
-{"mod_id":"HandWrapsDecayInfluencePoisonMagnitude2","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerAdditionalAzmeriWisp1","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"Area contains # additional Azmeri Spirit"}
+{"mod_id":"TowerAdditionalEssence1","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"Your Maps contain an additional Essence"}
+{"mod_id":"TowerAdditionalEssenceChance","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased chance of Essences"}
+{"mod_id":"TowerAdditionalExile1","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"Your Maps are inhabited by # additional Rogue Exile"}
+{"mod_id":"TowerAdditionalExileChance","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased chance of Rogue Exiles"}
+{"mod_id":"TowerAdditionalShrineChance","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased chance of Shrines"}
+{"mod_id":"TowerAdditionalSpiritChance","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased chance of Azmeri Spirits"}
+{"mod_id":"TowerAdditionalStoneCircle","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"Area contains an additional Summoning Circle"}
+{"mod_id":"TowerAdditionalStrongboxChance","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased chance of Strongboxes"}
+{"mod_id":"TowerDroppedGoldIncrease1","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased Gold found in your Maps"}
+{"mod_id":"TowerDroppedItemRarityIncrease1","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased Rarity of Items found"}
+{"mod_id":"TowerExperienceGainIncrease1","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased Experience gain in your Maps"}
+{"mod_id":"TowerMagicPackIncrease1","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased Magic Monsters"}
+{"mod_id":"TowerMapAdditionalModifier","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"Your Maps have # additional random Modifier"}
+{"mod_id":"TowerMapAdditionalUniqueMonsterModifier","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"Unique Monsters in your Maps have # additional Rare Modifier"}
+{"mod_id":"TowerMapDroppedMapsIncrease","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
+{"mod_id":"TowerMonsterEffectiveness1","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased Effectiveness of Monsters in your Maps"}
+{"mod_id":"TowerMonsterRarityIncrease1","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerPackSizeIncrease1","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased Pack Size"}
+{"mod_id":"TowerRareChestCount1","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"Your Maps contain # additional Rare Chests"}
+{"mod_id":"TowerRarePackIncrease1","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased Rare Monsters"}
+{"mod_id":"TowerStoneCircleChance","coe_base":"Irradiated Precursor Tablet","weight":1,"coe_text":"#% increased chance of Summoning Circles"}
 {"mod_id":"FlaskChanceRechargeOnKill1","coe_base":"Life Flask","weight":1000,"coe_text":"#% Chance to gain a Charge when you kill an enemy"}
 {"mod_id":"FlaskChanceRechargeOnKill2","coe_base":"Life Flask","weight":1000,"coe_text":"#% Chance to gain a Charge when you kill an enemy"}
 {"mod_id":"FlaskChanceRechargeOnKill3","coe_base":"Life Flask","weight":1000,"coe_text":"#% Chance to gain a Charge when you kill an enemy"}
@@ -8091,8 +8217,18 @@
 {"mod_id":"SpellDamageOnWeapon6","coe_base":"Lightning Wand","weight":200,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"SpellDamageOnWeapon7","coe_base":"Lightning Wand","weight":100,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"SpellDamageOnWeapon8_","coe_base":"Lightning Wand","weight":50,"coe_text":"#% increased Spell Damage"}
-{"mod_id":"HandWrapsUniqueMutatedVaalGlobalChanceToBlindOnHit","coe_base":"Low Tier (1-5)","weight":1,"coe_text":"Players are Cursed with Elemental Weakness, #% increased Waystones found in Area"}
-{"mod_id":"MapAbyssModManaSiphonGround","coe_base":"Low Tier (1-5)","weight":1,"coe_text":"Area has patches of Chilled Ground, #% increased Waystones found in Area"}
+{"mod_id":"MapMonsterArmoured1","coe_base":"Low Tier (1-5)","weight":1,"coe_text":"Monsters are Armoured, #% increased Waystones found in Area"}
+{"mod_id":"MapMonsterEvasive1","coe_base":"Low Tier (1-5)","weight":1,"coe_text":"Monsters are Evasive, #% increased Waystones found in Area"}
+{"mod_id":"MapPlayerElementalWeakness1","coe_base":"Low Tier (1-5)","weight":1,"coe_text":"Players are Cursed with Elemental Weakness, #% increased Waystones found in Area"}
+{"mod_id":"MapPlayerEnfeeble1","coe_base":"Low Tier (1-5)","weight":1,"coe_text":"Players are Cursed with Enfeeble, #% increased Waystones found in Area"}
+{"mod_id":"MapPlayerTemporalChains1","coe_base":"Low Tier (1-5)","weight":1,"coe_text":"Players are Cursed with Temporal Chains, #% increased Waystones found in Area"}
+{"mod_id":"TowerAdditionalEssence1","coe_base":"Low Tier (1-5)","weight":1,"coe_text":"Area contains an additional Essence"}
+{"mod_id":"TowerDroppedGoldIncrease1","coe_base":"Low Tier (1-5)","weight":1,"coe_text":"#% increased Gold found in this Area"}
+{"mod_id":"TowerDroppedItemRarityIncrease1","coe_base":"Low Tier (1-5)","weight":1,"coe_text":"#% increased Rarity of Items found in this Area"}
+{"mod_id":"TowerExperienceGainIncrease1","coe_base":"Low Tier (1-5)","weight":1,"coe_text":"#% increased Experience gain"}
+{"mod_id":"TowerMagicPackIncrease1","coe_base":"Low Tier (1-5)","weight":1,"coe_text":"#% increased Magic Monsters"}
+{"mod_id":"TowerPackSizeIncrease1","coe_base":"Low Tier (1-5)","weight":1,"coe_text":"#% increased Pack size"}
+{"mod_id":"TowerRarePackIncrease1","coe_base":"Low Tier (1-5)","weight":1,"coe_text":"#% increased number of Rare Monsters"}
 {"mod_id":"FlaskChanceRechargeOnKill1","coe_base":"Mana Flask","weight":1000,"coe_text":"#% Chance to gain a Charge when you kill an enemy"}
 {"mod_id":"FlaskChanceRechargeOnKill2","coe_base":"Mana Flask","weight":1000,"coe_text":"#% Chance to gain a Charge when you kill an enemy"}
 {"mod_id":"FlaskChanceRechargeOnKill3","coe_base":"Mana Flask","weight":1000,"coe_text":"#% Chance to gain a Charge when you kill an enemy"}
@@ -8145,8 +8281,18 @@
 {"mod_id":"FlaskPartialInstantRecovery1","coe_base":"Mana Flask","weight":700,"coe_text":"#% of Recovery applied Instantly"}
 {"mod_id":"FlaskPartialInstantRecovery2","coe_base":"Mana Flask","weight":700,"coe_text":"#% of Recovery applied Instantly"}
 {"mod_id":"FlaskPartialInstantRecovery3","coe_base":"Mana Flask","weight":700,"coe_text":"#% of Recovery applied Instantly"}
-{"mod_id":"HandWrapsUniqueMutatedVaalGlobalChanceToBlindOnHit","coe_base":"Mid Tier (6-10)","weight":1,"coe_text":"Players are Cursed with Elemental Weakness, #% increased Waystones found in Area"}
-{"mod_id":"MapAbyssModManaSiphonGround","coe_base":"Mid Tier (6-10)","weight":1,"coe_text":"Area has patches of Chilled Ground, #% increased Waystones found in Area"}
+{"mod_id":"MapMonsterArmoured1","coe_base":"Mid Tier (6-10)","weight":1,"coe_text":"Monsters are Armoured, #% increased Waystones found in Area"}
+{"mod_id":"MapMonsterEvasive1","coe_base":"Mid Tier (6-10)","weight":1,"coe_text":"Monsters are Evasive, #% increased Waystones found in Area"}
+{"mod_id":"MapPlayerElementalWeakness1","coe_base":"Mid Tier (6-10)","weight":1,"coe_text":"Players are Cursed with Elemental Weakness, #% increased Waystones found in Area"}
+{"mod_id":"MapPlayerEnfeeble1","coe_base":"Mid Tier (6-10)","weight":1,"coe_text":"Players are Cursed with Enfeeble, #% increased Waystones found in Area"}
+{"mod_id":"MapPlayerTemporalChains1","coe_base":"Mid Tier (6-10)","weight":1,"coe_text":"Players are Cursed with Temporal Chains, #% increased Waystones found in Area"}
+{"mod_id":"TowerAdditionalEssence1","coe_base":"Mid Tier (6-10)","weight":1,"coe_text":"Area contains an additional Essence"}
+{"mod_id":"TowerDroppedGoldIncrease1","coe_base":"Mid Tier (6-10)","weight":1,"coe_text":"#% increased Gold found in this Area"}
+{"mod_id":"TowerDroppedItemRarityIncrease1","coe_base":"Mid Tier (6-10)","weight":1,"coe_text":"#% increased Rarity of Items found in this Area"}
+{"mod_id":"TowerExperienceGainIncrease1","coe_base":"Mid Tier (6-10)","weight":1,"coe_text":"#% increased Experience gain"}
+{"mod_id":"TowerMagicPackIncrease1","coe_base":"Mid Tier (6-10)","weight":1,"coe_text":"#% increased Magic Monsters"}
+{"mod_id":"TowerPackSizeIncrease1","coe_base":"Mid Tier (6-10)","weight":1,"coe_text":"#% increased Pack size"}
+{"mod_id":"TowerRarePackIncrease1","coe_base":"Mid Tier (6-10)","weight":1,"coe_text":"#% increased number of Rare Monsters"}
 {"mod_id":"AbyssModAllMacesKurgalSuffixCostEfficiencyOfAttackSkills","coe_base":"One Hand Axe","weight":1,"coe_text":"#% increased Cost Efficiency of Attacks"}
 {"mod_id":"AbyssModGenWeaponAmanamuPrefixFirePenetration","coe_base":"One Hand Axe","weight":1,"coe_text":"Attacks with this Weapon Penetrate #% Fire Resistance"}
 {"mod_id":"AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency","coe_base":"One Hand Axe","weight":1,"coe_text":"#% increased Spirit Reservation Efficiency of Skills"}
@@ -8668,8 +8814,36 @@
 {"mod_id":"WeaponElementalDamage4","coe_base":"One Hand Sword","weight":1,"coe_text":"#% increased Elemental Damage with Attacks"}
 {"mod_id":"WeaponElementalDamage5","coe_base":"One Hand Sword","weight":1,"coe_text":"#% increased Elemental Damage with Attacks"}
 {"mod_id":"WeaponElementalDamage6_","coe_base":"One Hand Sword","weight":1,"coe_text":"#% increased Elemental Damage with Attacks"}
-{"mod_id":"GenesisTreeBeltSpellElementalAilmentMagnitude","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
-{"mod_id":"HandWrapsDecayInfluencePoisonMagnitude2","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerAdditionalAzmeriWisp1","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"Area contains # additional Azmeri Spirit"}
+{"mod_id":"TowerAdditionalEssence1","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"Your Maps contain an additional Essence"}
+{"mod_id":"TowerAdditionalEssenceChance","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased chance of Essences"}
+{"mod_id":"TowerAdditionalExile1","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"Your Maps are inhabited by # additional Rogue Exile"}
+{"mod_id":"TowerAdditionalExileChance","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased chance of Rogue Exiles"}
+{"mod_id":"TowerAdditionalShrineChance","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased chance of Shrines"}
+{"mod_id":"TowerAdditionalSpiritChance","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased chance of Azmeri Spirits"}
+{"mod_id":"TowerAdditionalStoneCircle","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"Area contains an additional Summoning Circle"}
+{"mod_id":"TowerAdditionalStrongboxChance","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased chance of Strongboxes"}
+{"mod_id":"TowerDroppedGoldIncrease1","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Gold found in your Maps"}
+{"mod_id":"TowerDroppedItemRarityIncrease1","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Rarity of Items found"}
+{"mod_id":"TowerExperienceGainIncrease1","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Experience gain in your Maps"}
+{"mod_id":"TowerMagicPackIncrease1","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Magic Monsters"}
+{"mod_id":"TowerMapAdditionalModifier","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"Your Maps have # additional random Modifier"}
+{"mod_id":"TowerMapAdditionalUniqueMonsterModifier","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"Unique Monsters in your Maps have # additional Rare Modifier"}
+{"mod_id":"TowerMapBossAdditionalEssence","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"Areas with Powerful Map Bosses contain # additional Essences"}
+{"mod_id":"TowerMapBossAdditionalShrine","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"Areas with Powerful Map Bosses contain # additional Shrines"}
+{"mod_id":"TowerMapBossAdditionalSpirit","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"Areas with Powerful Map Bosses contain # additional Azmeri Spirits"}
+{"mod_id":"TowerMapBossAdditionalStrongbox","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"Areas with Powerful Map Bosses contain # additional Strongboxes"}
+{"mod_id":"TowerMapBossExperience","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"Map Bosses grant #% increased Experience"}
+{"mod_id":"TowerMapBossQuantity","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Items dropped by Map Bosses"}
+{"mod_id":"TowerMapBossRarity","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Rarity of Items dropped by Map Bosses"}
+{"mod_id":"TowerMapBossWaystoneChance","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones dropped by Map Bosses"}
+{"mod_id":"TowerMapDroppedMapsIncrease","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
+{"mod_id":"TowerMonsterEffectiveness1","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Effectiveness of Monsters in your Maps"}
+{"mod_id":"TowerMonsterRarityIncrease1","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerPackSizeIncrease1","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Pack Size"}
+{"mod_id":"TowerRareChestCount1","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"Your Maps contain # additional Rare Chests"}
+{"mod_id":"TowerRarePackIncrease1","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Rare Monsters"}
+{"mod_id":"TowerStoneCircleChance","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased chance of Summoning Circles"}
 {"mod_id":"AbyssModStaffAmanamuPrefixFlatSpirit","coe_base":"Physical Staff","weight":1,"coe_text":"+# to Spirit"}
 {"mod_id":"AbyssModStaffAmanamuPrefixSpellDamageWithSpellsThatCostLife","coe_base":"Physical Staff","weight":1,"coe_text":"#% increased Spell Damage with Spells that cost Life"}
 {"mod_id":"AbyssModStaffAmanamuSuffixArchonDuration","coe_base":"Physical Staff","weight":1,"coe_text":"#% increased Archon Buff duration"}
@@ -8981,9 +9155,27 @@
 {"mod_id":"SpellDamageOnWeapon6","coe_base":"Physical Wand","weight":200,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"SpellDamageOnWeapon7","coe_base":"Physical Wand","weight":100,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"SpellDamageOnWeapon8_","coe_base":"Physical Wand","weight":50,"coe_text":"#% increased Spell Damage"}
-{"mod_id":"FishingCastDistance","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
-{"mod_id":"GenesisTreeBeltArchonUndeathOnOfferingUse","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased chance of Rogue Exiles"}
-{"mod_id":"LifeLeechPermyriadLocalEssence1","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased Magic Monsters"}
+{"mod_id":"TowerAdditionalAzmeriWisp1","coe_base":"Precursor Tablet","weight":1,"coe_text":"Area contains # additional Azmeri Spirit"}
+{"mod_id":"TowerAdditionalEssence1","coe_base":"Precursor Tablet","weight":1,"coe_text":"Your Maps contain an additional Essence"}
+{"mod_id":"TowerAdditionalEssenceChance","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased chance of Essences"}
+{"mod_id":"TowerAdditionalExile1","coe_base":"Precursor Tablet","weight":1,"coe_text":"Your Maps are inhabited by # additional Rogue Exile"}
+{"mod_id":"TowerAdditionalExileChance","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased chance of Rogue Exiles"}
+{"mod_id":"TowerAdditionalShrineChance","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased chance of Shrines"}
+{"mod_id":"TowerAdditionalSpiritChance","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased chance of Azmeri Spirits"}
+{"mod_id":"TowerAdditionalStoneCircle","coe_base":"Precursor Tablet","weight":1,"coe_text":"Area contains an additional Summoning Circle"}
+{"mod_id":"TowerAdditionalStrongboxChance","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased chance of Strongboxes"}
+{"mod_id":"TowerDroppedGoldIncrease1","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased Gold found in your Maps"}
+{"mod_id":"TowerDroppedItemRarityIncrease1","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased Rarity of Items found"}
+{"mod_id":"TowerExperienceGainIncrease1","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased Experience gain in your Maps"}
+{"mod_id":"TowerMagicPackIncrease1","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased Magic Monsters"}
+{"mod_id":"TowerMapAdditionalModifier","coe_base":"Precursor Tablet","weight":1,"coe_text":"Your Maps have # additional random Modifier"}
+{"mod_id":"TowerMapAdditionalUniqueMonsterModifier","coe_base":"Precursor Tablet","weight":1,"coe_text":"Unique Monsters in your Maps have # additional Rare Modifier"}
+{"mod_id":"TowerMapDroppedMapsIncrease","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
+{"mod_id":"TowerMonsterEffectiveness1","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased Effectiveness of Monsters in your Maps"}
+{"mod_id":"TowerPackSizeIncrease1","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased Pack Size"}
+{"mod_id":"TowerRareChestCount1","coe_base":"Precursor Tablet","weight":1,"coe_text":"Your Maps contain # additional Rare Chests"}
+{"mod_id":"TowerRarePackIncrease1","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased Rare Monsters"}
+{"mod_id":"TowerStoneCircleChance","coe_base":"Precursor Tablet","weight":1,"coe_text":"#% increased chance of Summoning Circles"}
 {"mod_id":"AbyssModFourCatKurgalSuffixManaCostEfficiency","coe_base":"Quiver","weight":1,"coe_text":"#% increased Mana Cost Efficiency"}
 {"mod_id":"AbyssModQuiverAmanamuPrefixProjectileDamageCloseRange","coe_base":"Quiver","weight":1,"coe_text":"Projectiles deal #% increased Damage with Hits against Enemies within 2m"}
 {"mod_id":"AbyssModQuiverAmanamuSuffixProjectileCriticalHitDamageCloseRange","coe_base":"Quiver","weight":1,"coe_text":"Projectiles have #% increased Critical Damage Bonus against Enemies within 2m"}
@@ -9332,9 +9524,37 @@
 {"mod_id":"Strength6","coe_base":"Ring","weight":1000,"coe_text":"+# to Strength"}
 {"mod_id":"Strength7","coe_base":"Ring","weight":1000,"coe_text":"+# to Strength"}
 {"mod_id":"Strength8","coe_base":"Ring","weight":1000,"coe_text":"+# to Strength"}
-{"mod_id":"FishingRarity","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Favours Deferred at Ritual Altars in your Maps reappear #% sooner"}
-{"mod_id":"GenesisTreeBeltSpellElementalAilmentMagnitude","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
-{"mod_id":"HandWrapsDecayInfluencePoisonMagnitude2","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerAdditionalAzmeriWisp1","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Area contains # additional Azmeri Spirit"}
+{"mod_id":"TowerAdditionalEssence1","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Your Maps contain an additional Essence"}
+{"mod_id":"TowerAdditionalEssenceChance","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased chance of Essences"}
+{"mod_id":"TowerAdditionalExile1","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Your Maps are inhabited by # additional Rogue Exile"}
+{"mod_id":"TowerAdditionalExileChance","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased chance of Rogue Exiles"}
+{"mod_id":"TowerAdditionalShrineChance","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased chance of Shrines"}
+{"mod_id":"TowerAdditionalSpiritChance","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased chance of Azmeri Spirits"}
+{"mod_id":"TowerAdditionalStoneCircle","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Area contains an additional Summoning Circle"}
+{"mod_id":"TowerAdditionalStrongboxChance","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased chance of Strongboxes"}
+{"mod_id":"TowerDroppedGoldIncrease1","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased Gold found in your Maps"}
+{"mod_id":"TowerDroppedItemRarityIncrease1","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased Rarity of Items found"}
+{"mod_id":"TowerExperienceGainIncrease1","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased Experience gain in your Maps"}
+{"mod_id":"TowerMagicPackIncrease1","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased Magic Monsters"}
+{"mod_id":"TowerMapAdditionalModifier","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Your Maps have # additional random Modifier"}
+{"mod_id":"TowerMapAdditionalUniqueMonsterModifier","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Unique Monsters in your Maps have # additional Rare Modifier"}
+{"mod_id":"TowerMapDroppedMapsIncrease","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
+{"mod_id":"TowerMonsterEffectiveness1","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased Effectiveness of Monsters in your Maps"}
+{"mod_id":"TowerMonsterRarityIncrease1","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerPackSizeIncrease1","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased Pack Size"}
+{"mod_id":"TowerRareChestCount1","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Your Maps contain # additional Rare Chests"}
+{"mod_id":"TowerRarePackIncrease1","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased Rare Monsters"}
+{"mod_id":"TowerRitualAdditionalReroll","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Ritual Altars allow rerolling Favours # additional times"}
+{"mod_id":"TowerRitualChanceForNoCost","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Favours Rerolled at Ritual Altars in your Maps have #% chance to cost no Tribute"}
+{"mod_id":"TowerRitualDeferCostIncrease","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Deferring Favours at Ritual Altars in your Maps costs #% reduced Tribute"}
+{"mod_id":"TowerRitualDeferSpeed","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Favours Deferred at Ritual Altars in your Maps reappear #% sooner"}
+{"mod_id":"TowerRitualMagicMonsters","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Revived Monsters from Ritual Altars have #% increased chance to be Rare"}
+{"mod_id":"TowerRitualOmenChance","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Ritual Favours in your Maps have #% increased chance to be Omens"}
+{"mod_id":"TowerRitualRareMonsters","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Revived Monsters from Ritual Altars have #% increased chance to be Magic"}
+{"mod_id":"TowerRitualRerollCostIncrease","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Rerolling Favours at Ritual Altars costs #% reduced Tribute"}
+{"mod_id":"TowerRitualTributeIncrease","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"Monsters Sacrificed at Ritual Altars grant #% increased Tribute"}
+{"mod_id":"TowerStoneCircleChance","coe_base":"Ritual Precursor Tablet","weight":1,"coe_text":"#% increased chance of Summoning Circles"}
 {"mod_id":"AbyssModJewelPrefixAbyssalWastingEffect","coe_base":"Ruby","weight":1,"coe_text":"#% increased Magnitude of Abyssal Wasting you inflict"}
 {"mod_id":"AbyssModJewelPrefixAttackDamageArmour","coe_base":"Ruby","weight":1,"coe_text":"#% increased Armour, #% increased Attack Damage"}
 {"mod_id":"AbyssModJewelPrefixAuraSkillEffectPresenceAreaOfEffect","coe_base":"Ruby","weight":1,"coe_text":"Aura Skills have #% increased Magnitudes, #% increased Presence Area of Effect"}
@@ -10858,10 +11078,42 @@
 {"mod_id":"WeaponElementalDamageOnTwohandWeapon4","coe_base":"Talisman","weight":500,"coe_text":"#% increased Elemental Damage with Attacks"}
 {"mod_id":"WeaponElementalDamageOnTwohandWeapon5","coe_base":"Talisman","weight":500,"coe_text":"#% increased Elemental Damage with Attacks"}
 {"mod_id":"WeaponElementalDamageOnTwohandWeapon6","coe_base":"Talisman","weight":500,"coe_text":"#% increased Elemental Damage with Attacks"}
-{"mod_id":"GenesisTreeBeltSpellElementalAilmentMagnitude","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
-{"mod_id":"HandWrapsDecayInfluencePoisonMagnitude2","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
-{"mod_id":"HandWrapsUniqueMutatedVaalGlobalChanceToBlindOnHit","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"Players are Cursed with Elemental Weakness, #% increased Waystones found in Area"}
-{"mod_id":"MapAbyssModManaSiphonGround","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"Area has patches of Chilled Ground, #% increased Waystones found in Area"}
+{"mod_id":"TowerAdditionalAzmeriWisp1","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"Area contains # additional Azmeri Spirit"}
+{"mod_id":"TowerAdditionalEssence1","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"Your Maps contain an additional Essence"}
+{"mod_id":"TowerAdditionalEssenceChance","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased chance of Essences"}
+{"mod_id":"TowerAdditionalExile1","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"Your Maps are inhabited by # additional Rogue Exile"}
+{"mod_id":"TowerAdditionalExileChance","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased chance of Rogue Exiles"}
+{"mod_id":"TowerAdditionalShrineChance","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased chance of Shrines"}
+{"mod_id":"TowerAdditionalSpiritChance","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased chance of Azmeri Spirits"}
+{"mod_id":"TowerAdditionalStoneCircle","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"Area contains an additional Summoning Circle"}
+{"mod_id":"TowerAdditionalStrongboxChance","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased chance of Strongboxes"}
+{"mod_id":"TowerDroppedGoldIncrease1","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased Gold found in your Maps"}
+{"mod_id":"TowerDroppedItemRarityIncrease1","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased Rarity of Items found"}
+{"mod_id":"TowerExperienceGainIncrease1","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased Experience gain in your Maps"}
+{"mod_id":"TowerIncursionSecondaryEncounters","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased chance Vaal Beacons summon additional Monsters"}
+{"mod_id":"TowerMagicPackIncrease1","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased Magic Monsters"}
+{"mod_id":"TowerMapAdditionalModifier","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"Your Maps have # additional random Modifier"}
+{"mod_id":"TowerMapAdditionalUniqueMonsterModifier","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"Unique Monsters in your Maps have # additional Rare Modifier"}
+{"mod_id":"TowerMapDroppedMapsIncrease","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased Quantity of Waystones found"}
+{"mod_id":"TowerMonsterEffectiveness1","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased Effectiveness of Monsters in your Maps"}
+{"mod_id":"TowerMonsterRarityIncrease1","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased Monster Rarity"}
+{"mod_id":"TowerPackSizeIncrease1","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased Pack Size"}
+{"mod_id":"TowerRareChestCount1","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"Your Maps contain # additional Rare Chests"}
+{"mod_id":"TowerRarePackIncrease1","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased Rare Monsters"}
+{"mod_id":"TowerStoneCircleChance","coe_base":"Temple Precursor Tablet","weight":1,"coe_text":"#% increased chance of Summoning Circles"}
+{"mod_id":"MapMonsterArmoured1","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"Monsters are Armoured, #% increased Waystones found in Area"}
+{"mod_id":"MapMonsterEvasive1","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"Monsters are Evasive, #% increased Waystones found in Area"}
+{"mod_id":"MapPlayerElementalWeakness1","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"Players are Cursed with Elemental Weakness, #% increased Waystones found in Area"}
+{"mod_id":"MapPlayerEnfeeble1","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"Players are Cursed with Enfeeble, #% increased Waystones found in Area"}
+{"mod_id":"MapPlayerTemporalChains1","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"Players are Cursed with Temporal Chains, #% increased Waystones found in Area"}
+{"mod_id":"SanctumMaximumHonourMedium1","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"Area contains # additional packs of Beasts"}
+{"mod_id":"TowerAdditionalEssence1","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"Area contains an additional Essence"}
+{"mod_id":"TowerDroppedGoldIncrease1","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"#% increased Gold found in this Area"}
+{"mod_id":"TowerDroppedItemRarityIncrease1","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"#% increased Rarity of Items found in this Area"}
+{"mod_id":"TowerExperienceGainIncrease1","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"#% increased Experience gain"}
+{"mod_id":"TowerMagicPackIncrease1","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"#% increased Magic Monsters"}
+{"mod_id":"TowerPackSizeIncrease1","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"#% increased Pack size"}
+{"mod_id":"TowerRarePackIncrease1","coe_base":"Top Tier (11-15)","weight":1,"coe_text":"#% increased number of Rare Monsters"}
 {"mod_id":"AbyssModAllMacesKurgalSuffixCostEfficiencyOfAttackSkills","coe_base":"Two Hand Axe","weight":1,"coe_text":"#% increased Cost Efficiency of Attacks"}
 {"mod_id":"AbyssModGenWeaponAmanamuPrefixFirePenetration","coe_base":"Two Hand Axe","weight":1,"coe_text":"Attacks with this Weapon Penetrate #% Fire Resistance"}
 {"mod_id":"AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency","coe_base":"Two Hand Axe","weight":1,"coe_text":"#% increased Spirit Reservation Efficiency of Skills"}

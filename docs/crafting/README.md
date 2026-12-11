@@ -51,7 +51,16 @@ lands, so these override the data:
 
 - Spell-level mods on staves, wands and foci are now **prefixes** (were suffixes) and lower: staff +4 all
   spells / +5 specific type, wand +3 / +4, focus +1. Caster % damage prefixes became "more damage" mods.
-  New caster suffixes were announced without final values.
+  Highest more-damage tiers: wand 52-57% and staff 88-99% (Runic), focus 20-21% (Occultist's);
+  hybrid "more Spell Damage & maximum Mana" tiers up to Lich's. Focus spell levels max +1 (was +2).
+- New caster suffixes (wands and staves): Curse effect, Decay amount, 10-20% chance for spells to fire
+  2 additional projectiles, +1/+2 maximum Elemental Infusions, Exposure effect, Withered magnitude, chance to
+  gain an additional Power Charge; sceptres: Puppet Master stack chance on Command skills. Full tier list in
+  the section "Updates for 11/12/26 (NZT)" at the end of `sources/patch-notes/1.0.0.md` (GGG addendum, fetched 2026-12-11).
+- The "of Amanamu" desecrated suffix on foci (+1-2 minion skill levels) is now an Amanamu prefix (+1).
+- New implicits on many bow, spear, quarterstaff and crossbow bases (e.g. Striking Spear +20 Spirit, Helix
+  Spear "Physical Damage with Hits is Lucky", Varnished/Engraved Crossbow loads an additional bolt); existing
+  items keep the old implicit. Stout Crossbow can no longer be obtained. Same addendum.
 - Fracturing Orb now needs at least 4 **fracturable** mods. Desecrated mods cannot be fractured.
 - Fluxes (Chilling/Blazing/Crackling/Void) now convert **one random** resistance mod, not all of them.
 - Critical Hit Chance on martial weapons is now local increased % (T1 57-66%). Gloves lose Crit Damage Bonus

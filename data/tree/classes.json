@@ -60,7 +60,7 @@
    {
     "id": "Ranger2",
     "name": null,
-    "start_node": "24665"
+    "start_node": null
    },
    {
     "id": "Ranger3",
@@ -78,7 +78,23 @@
    "dex": 11,
    "int": 7
   },
-  "ascendancies": []
+  "ascendancies": [
+   {
+    "id": "Duelist1",
+    "name": "Master at Arms",
+    "start_node": "62386"
+   },
+   {
+    "id": "Duelist2",
+    "name": "Knight",
+    "start_node": "39383"
+   },
+   {
+    "id": "Duelist3",
+    "name": null,
+    "start_node": null
+   }
+  ]
  },
  {
   "index": 4,
@@ -89,7 +105,23 @@
    "dex": 11,
    "int": 11
   },
-  "ascendancies": []
+  "ascendancies": [
+   {
+    "id": "Shadow1",
+    "name": "Assassin",
+    "start_node": "5162"
+   },
+   {
+    "id": "Shadow2",
+    "name": "Infiltrator",
+    "start_node": "45406"
+   },
+   {
+    "id": "Shadow3",
+    "name": null,
+    "start_node": null
+   }
+  ]
  },
  {
   "index": 5,
@@ -260,7 +292,7 @@
    {
     "id": "Druid3",
     "name": null,
-    "start_node": "24665"
+    "start_node": null
    }
   ]
  }

@@ -1,575 +1,550 @@
-{"category":"Abyss","id":"tecrods-gaze","name":"Tecrod's Gaze","divine_value":52.32,"volume_divine":218.0,"change_7d_pct":-40.55}
-{"category":"Abyss","id":"ancient-jawbone","name":"Ancient Jawbone","divine_value":49.26,"volume_divine":4269,"change_7d_pct":112.3}
-{"category":"Abyss","id":"ancient-collarbone","name":"Ancient Collarbone","divine_value":28.91,"volume_divine":1725,"change_7d_pct":-36.71}
-{"category":"Abyss","id":"amanamus-gaze","name":"Amanamu's Gaze","divine_value":28.38,"volume_divine":37.83,"change_7d_pct":13.5}
-{"category":"Abyss","id":"altered-collarbone","name":"Altered Collarbone","divine_value":20.51,"volume_divine":140.2,"change_7d_pct":-61.66}
-{"category":"Abyss","id":"preserved-cranium","name":"Preserved Cranium","divine_value":19.21,"volume_divine":2713,"change_7d_pct":-47.06}
-{"category":"Abyss","id":"kurgals-gaze","name":"Kurgal's Gaze","divine_value":16.2,"volume_divine":27.0,"change_7d_pct":-49.38}
-{"category":"Abyss","id":"ancient-rib","name":"Ancient Rib","divine_value":13.57,"volume_divine":1434,"change_7d_pct":26.31}
-{"category":"Abyss","id":"ulamans-gaze","name":"Ulaman's Gaze","divine_value":3.4,"volume_divine":2.83,"change_7d_pct":-87.41}
-{"category":"Abyss","id":"gnawed-jawbone","name":"Gnawed Jawbone","divine_value":1,"volume_divine":5.5,"change_7d_pct":-75}
-{"category":"Abyss","id":"gnawed-rib","name":"Gnawed Rib","divine_value":1,"volume_divine":2.33,"change_7d_pct":-33.33}
-{"category":"Abyss","id":"preserved-vertebrae","name":"Preserved Vertebrae","divine_value":0.3382,"volume_divine":26.83,"change_7d_pct":-88.97}
-{"category":"Abyss","id":"preserved-collarbone","name":"Preserved Collarbone","divine_value":0.185,"volume_divine":11.5,"change_7d_pct":47.99}
-{"category":"Abyss","id":"preserved-rib","name":"Preserved Rib","divine_value":0.1742,"volume_divine":7.67,"change_7d_pct":49.11}
-{"category":"Abyss","id":"preserved-jawbone","name":"Preserved Jawbone","divine_value":0.1408,"volume_divine":11.33,"change_7d_pct":205.8}
-{"category":"Abyss","id":"gnawed-collarbone","name":"Gnawed Collarbone","divine_value":0.0006511,"volume_divine":0.0007596,"change_7d_pct":0}
-{"category":"Breach","id":"refined-sibilant-catalyst","name":"Refined Sibilant Catalyst","divine_value":90.35,"volume_divine":1777,"change_7d_pct":-6.32}
-{"category":"Breach","id":"refined-reaver-catalyst","name":"Refined Reaver Catalyst","divine_value":81.75,"volume_divine":2507,"change_7d_pct":-1.0}
-{"category":"Breach","id":"refined-necrotic-catalyst","name":"Refined Necrotic Catalyst","divine_value":19.48,"volume_divine":967.7,"change_7d_pct":77.12}
-{"category":"Breach","id":"refined-eshs-catalyst","name":"Refined Esh's Catalyst","divine_value":7.4,"volume_divine":160.3,"change_7d_pct":270.0}
-{"category":"Breach","id":"refined-skittering-catalyst","name":"Refined Skittering Catalyst","divine_value":4.07,"volume_divine":55.67,"change_7d_pct":225.8}
-{"category":"Breach","id":"refined-tuls-catalyst","name":"Refined Tul's Catalyst","divine_value":2.78,"volume_divine":66.67,"change_7d_pct":38.89}
-{"category":"Breach","id":"refined-carapace-catalyst","name":"Refined Carapace Catalyst","divine_value":2.68,"volume_divine":145.2,"change_7d_pct":-64.69}
-{"category":"Breach","id":"refined-adaptive-catalyst","name":"Refined Adaptive Catalyst","divine_value":2.56,"volume_divine":61.5,"change_7d_pct":-6.82}
-{"category":"Breach","id":"refined-xophs-catalyst","name":"Refined Xoph's Catalyst","divine_value":2.47,"volume_divine":41.17,"change_7d_pct":-7.38}
-{"category":"Breach","id":"refined-chayulas-catalyst","name":"Refined Chayula's Catalyst","divine_value":2.03,"volume_divine":10.83,"change_7d_pct":-70.98}
-{"category":"Breach","id":"refined-uul-netols-catalyst","name":"Refined Uul-Netol's Catalyst","divine_value":1.35,"volume_divine":17.5,"change_7d_pct":-32.69}
-{"category":"Breach","id":"refined-flesh-catalyst","name":"Refined Flesh Catalyst","divine_value":1.24,"volume_divine":24.5,"change_7d_pct":-69.12}
-{"category":"Breach","id":"reaver-catalyst","name":"Reaver Catalyst","divine_value":1.16,"volume_divine":579.7,"change_7d_pct":221.5}
-{"category":"Breach","id":"breachstone","name":"Breachstone","divine_value":0.989,"volume_divine":60.0,"change_7d_pct":-71.09}
-{"category":"Breach","id":"chayulas-catalyst","name":"Chayula's Catalyst","divine_value":0.7533,"volume_divine":47.83,"change_7d_pct":-60.96}
-{"category":"Breach","id":"necrotic-catalyst","name":"Necrotic Catalyst","divine_value":0.722,"volume_divine":51.5,"change_7d_pct":68.77}
-{"category":"Breach","id":"refined-neural-catalyst","name":"Refined Neural Catalyst","divine_value":0.7135,"volume_divine":20.33,"change_7d_pct":-78.99}
-{"category":"Breach","id":"sibilant-catalyst","name":"Sibilant Catalyst","divine_value":0.4803,"volume_divine":156.2,"change_7d_pct":-52.89}
-{"category":"Breach","id":"eshs-catalyst","name":"Esh's Catalyst","divine_value":0.4137,"volume_divine":21.17,"change_7d_pct":-74.95}
-{"category":"Breach","id":"skittering-catalyst","name":"Skittering Catalyst","divine_value":0.359,"volume_divine":2.33,"change_7d_pct":114.7}
-{"category":"Breach","id":"tuls-catalyst","name":"Tul's Catalyst","divine_value":0.3451,"volume_divine":47.17,"change_7d_pct":3.54}
-{"category":"Breach","id":"xophs-catalyst","name":"Xoph's Catalyst","divine_value":0.196,"volume_divine":18.17,"change_7d_pct":-1.98}
-{"category":"Breach","id":"neural-catalyst","name":"Neural Catalyst","divine_value":0.09847,"volume_divine":7.5,"change_7d_pct":18.16}
-{"category":"Breach","id":"flesh-catalyst","name":"Flesh Catalyst","divine_value":0.08609,"volume_divine":16.5,"change_7d_pct":15.22}
-{"category":"Breach","id":"adaptive-catalyst","name":"Adaptive Catalyst","divine_value":0.06461,"volume_divine":7.67,"change_7d_pct":-52.06}
-{"category":"Breach","id":"uul-netols-catalyst","name":"Uul-Netol's Catalyst","divine_value":0.0515,"volume_divine":4.0,"change_7d_pct":-22.75}
-{"category":"Breach","id":"carapace-catalyst","name":"Carapace Catalyst","divine_value":0.03363,"volume_divine":3.17,"change_7d_pct":-63.43}
-{"category":"Breach","id":"breach-splinter","name":"Breach Splinter","divine_value":0.003333,"volume_divine":1.33,"change_7d_pct":33.33}
-{"category":"Currency","id":"mirror","name":"Mirror of Kalandra","divine_value":12308,"volume_divine":178461,"change_7d_pct":28.55}
-{"category":"Currency","id":"hinekoras-lock","name":"Hinekora's Lock","divine_value":8509,"volume_divine":59563,"change_7d_pct":42.05}
-{"category":"Currency","id":"vaal-catalysing-infuser","name":"Vaal Catalysing Infuser","divine_value":97,"volume_divine":1051,"change_7d_pct":34.72}
-{"category":"Currency","id":"fracturing-orb","name":"Fracturing Orb","divine_value":22.23,"volume_divine":3842,"change_7d_pct":-46.27}
-{"category":"Currency","id":"vaal-blacksmiths-infuser","name":"Vaal Blacksmith's Infuser","divine_value":8.67,"volume_divine":470.8,"change_7d_pct":-50.3}
-{"category":"Currency","id":"orb-of-extraction","name":"Orb of Extraction","divine_value":7.68,"volume_divine":167.7,"change_7d_pct":-41.92}
-{"category":"Currency","id":"crystallised-corruption","name":"Crystallised Corruption","divine_value":6.1,"volume_divine":326.3,"change_7d_pct":-9.38}
-{"category":"Currency","id":"architects-orb","name":"Architect's Orb","divine_value":4.74,"volume_divine":1059,"change_7d_pct":23.15}
-{"category":"Currency","id":"kopecs-orb-of-sacrifice","name":"Kopec's Orb of Sacrifice","divine_value":3.53,"volume_divine":11.17,"change_7d_pct":-93.97}
-{"category":"Currency","id":"kamasas-orb-of-sacrifice","name":"Kamasa's Orb of Sacrifice","divine_value":3.18,"volume_divine":14.83,"change_7d_pct":-71.1}
-{"category":"Currency","id":"perfect-chaos-orb","name":"Perfect Chaos Orb","divine_value":3.03,"volume_divine":3881,"change_7d_pct":-19.81}
-{"category":"Currency","id":"yaomacs-orb-of-sacrifice","name":"Yaomac's Orb of Sacrifice","divine_value":1.84,"volume_divine":5.83,"change_7d_pct":-88.05}
-{"category":"Currency","id":"cryptic-key","name":"Cryptic Key","divine_value":1.81,"volume_divine":71.5,"change_7d_pct":-24.18}
-{"category":"Currency","id":"vaal-cultivation-orb","name":"Vaal Cultivation Orb","divine_value":1.51,"volume_divine":171.3,"change_7d_pct":-26.97}
-{"category":"Currency","id":"perfect-jewellers-orb","name":"Perfect Jeweller's Orb","divine_value":1.34,"volume_divine":481.5,"change_7d_pct":-14.26}
-{"category":"Currency","id":"vaal-armourers-infuser","name":"Vaal Armourer's Infuser","divine_value":1.24,"volume_divine":146.7,"change_7d_pct":-40.48}
-{"category":"Currency","id":"ancient-infuser","name":"Ancient Infuser","divine_value":1.21,"volume_divine":21.83,"change_7d_pct":-84.18}
-{"category":"Currency","id":"yuguls-orb-of-sacrifice","name":"Yugul's Orb of Sacrifice","divine_value":1.16,"volume_divine":3.67,"change_7d_pct":-76.84}
-{"category":"Currency","id":"divine","name":"Divine Orb","divine_value":1,"volume_divine":7160,"change_7d_pct":120.6}
-{"category":"Currency","id":"greater-chaos-orb","name":"Greater Chaos Orb","divine_value":0.8034,"volume_divine":1350,"change_7d_pct":-36.41}
-{"category":"Currency","id":"perfect-exalted-orb","name":"Perfect Exalted Orb","divine_value":0.4403,"volume_divine":1279,"change_7d_pct":-59.93}
-{"category":"Currency","id":"perfect-orb-of-augmentation","name":"Perfect Orb of Augmentation","divine_value":0.2447,"volume_divine":291.0,"change_7d_pct":-3.32}
-{"category":"Currency","id":"core-destabiliser","name":"Core Destabiliser","divine_value":0.2379,"volume_divine":8.17,"change_7d_pct":-76.89}
-{"category":"Currency","id":"vaal-arcanists-infuser","name":"Vaal Arcanist's Infuser","divine_value":0.2258,"volume_divine":3.5,"change_7d_pct":-95.48}
-{"category":"Currency","id":"chaos","name":"Chaos Orb","divine_value":0.2053,"volume_divine":7159,"change_7d_pct":-54.68}
-{"category":"Currency","id":"annul","name":"Orb of Annulment","divine_value":0.172,"volume_divine":1135,"change_7d_pct":-42.49}
-{"category":"Currency","id":"perfect-regal-orb","name":"Perfect Regal Orb","divine_value":0.1541,"volume_divine":25.17,"change_7d_pct":-66.61}
-{"category":"Currency","id":"greater-exalted-orb","name":"Greater Exalted Orb","divine_value":0.08798,"volume_divine":48.17,"change_7d_pct":85.43}
-{"category":"Currency","id":"gcp","name":"Gemcutter's Prism","divine_value":0.08307,"volume_divine":52.83,"change_7d_pct":-71.62}
-{"category":"Currency","id":"chance","name":"Orb of Chance","divine_value":0.07811,"volume_divine":135.8,"change_7d_pct":-35.13}
-{"category":"Currency","id":"vaal-siphoner","name":"Vaal Siphoner","divine_value":0.0625,"volume_divine":0.1667,"change_7d_pct":-81.25}
-{"category":"Currency","id":"bauble","name":"Glassblower's Bauble","divine_value":0.0467,"volume_divine":38.0,"change_7d_pct":-28.76}
-{"category":"Currency","id":"etcher","name":"Arcanist's Etcher","divine_value":0.04288,"volume_divine":18.33,"change_7d_pct":54.39}
-{"category":"Currency","id":"perfect-orb-of-transmutation","name":"Perfect Orb of Transmutation","divine_value":0.03903,"volume_divine":16.17,"change_7d_pct":-45.35}
-{"category":"Currency","id":"regal-shard","name":"Regal Shard","divine_value":0.03256,"volume_divine":0.005426,"change_7d_pct":72.41}
-{"category":"Currency","id":"greater-regal-orb","name":"Greater Regal Orb","divine_value":0.03135,"volume_divine":5.0,"change_7d_pct":-90.6}
-{"category":"Currency","id":"greater-jewellers-orb","name":"Greater Jeweller's Orb","divine_value":0.01386,"volume_divine":0.8591,"change_7d_pct":-71.62}
-{"category":"Currency","id":"artificers","name":"Artificer's Orb","divine_value":0.009295,"volume_divine":3.17,"change_7d_pct":-52.59}
-{"category":"Currency","id":"whetstone","name":"Blacksmith's Whetstone","divine_value":0.008403,"volume_divine":4.17,"change_7d_pct":-19.52}
-{"category":"Currency","id":"scrap","name":"Armourer's Scrap","divine_value":0.006876,"volume_divine":15.5,"change_7d_pct":-69.93}
-{"category":"Currency","id":"vaal","name":"Vaal Orb","divine_value":0.005214,"volume_divine":36.17,"change_7d_pct":-97.06}
-{"category":"Currency","id":"regal","name":"Regal Orb","divine_value":0.003092,"volume_divine":5.83,"change_7d_pct":-60.76}
-{"category":"Currency","id":"aug","name":"Orb of Augmentation","divine_value":0.003036,"volume_divine":3.67,"change_7d_pct":-84.52}
-{"category":"Currency","id":"alch","name":"Orb of Alchemy","divine_value":0.002439,"volume_divine":5.0,"change_7d_pct":-75.61}
-{"category":"Currency","id":"greater-orb-of-augmentation","name":"Greater Orb of Augmentation","divine_value":0.002027,"volume_divine":0.7528,"change_7d_pct":-99.51}
-{"category":"Currency","id":"greater-orb-of-transmutation","name":"Greater Orb of Transmutation","divine_value":0.0008333,"volume_divine":0.8333,"change_7d_pct":-82.5}
-{"category":"Currency","id":"chance-shard","name":"Chance Shard","divine_value":0.0006511,"volume_divine":0.002713,"change_7d_pct":-75}
-{"category":"Currency","id":"exalted","name":"Exalted Orb","divine_value":0.0006511,"volume_divine":80.0,"change_7d_pct":-72.15}
-{"category":"Currency","id":"transmute","name":"Orb of Transmutation","divine_value":0.0006452,"volume_divine":0.3333,"change_7d_pct":-96.44}
-{"category":"Currency","id":"wisdom","name":"Scroll of Wisdom","divine_value":0.0002727,"volume_divine":0.8333,"change_7d_pct":-80.36}
-{"category":"Currency","id":"transmutation-shard","name":"Transmutation Shard","divine_value":0.0001302,"volume_divine":0.0001085,"change_7d_pct":-99.9}
-{"category":"Currency","id":"lesser-jewellers-orb","name":"Lesser Jeweller's Orb","divine_value":5.59e-05,"volume_divine":0.02897,"change_7d_pct":-1.46}
-{"category":"Delirium","id":"ancient-potent-liquid-contempt","name":"Ancient Potent Liquid Contempt","divine_value":59.89,"volume_divine":1308,"change_7d_pct":-67.41}
-{"category":"Delirium","id":"potent-liquid-ferocity","name":"Potent Liquid Ferocity","divine_value":34.85,"volume_divine":2416,"change_7d_pct":-81.57}
-{"category":"Delirium","id":"concentrated-liquid-isolation","name":"Concentrated Liquid Isolation","divine_value":6.25,"volume_divine":115.7,"change_7d_pct":30.64}
-{"category":"Delirium","id":"potent-liquid-contempt","name":"Potent Liquid Contempt","divine_value":6.07,"volume_divine":246.8,"change_7d_pct":-91.27}
-{"category":"Delirium","id":"ancient-potent-liquid-melancholy","name":"Ancient Potent Liquid Melancholy","divine_value":2.01,"volume_divine":23.5,"change_7d_pct":-70.24}
-{"category":"Delirium","id":"ancient-concentrated-liquid-isolation","name":"Ancient Concentrated Liquid Isolation","divine_value":1,"volume_divine":2.33,"change_7d_pct":-93.33}
-{"category":"Delirium","id":"ancient-liquid-disgust","name":"Ancient Liquid Disgust","divine_value":1,"volume_divine":0.3333,"change_7d_pct":0}
-{"category":"Delirium","id":"ancient-concentrated-liquid-suffering","name":"Ancient Concentrated Liquid Suffering","divine_value":0.9,"volume_divine":1.5,"change_7d_pct":-40}
-{"category":"Delirium","id":"concentrated-liquid-suffering","name":"Concentrated Liquid Suffering","divine_value":0.6377,"volume_divine":7.33,"change_7d_pct":-68.12}
-{"category":"Delirium","id":"concentrated-liquid-fear","name":"Concentrated Liquid Fear","divine_value":0.5455,"volume_divine":3.0,"change_7d_pct":-8.67}
-{"category":"Delirium","id":"ancient-potent-liquid-ferocity","name":"Ancient Potent Liquid Ferocity","divine_value":0.5,"volume_divine":0.5,"change_7d_pct":-50.0}
-{"category":"Delirium","id":"ancient-liquid-despair","name":"Ancient Liquid Despair","divine_value":0.4906,"volume_divine":4.33,"change_7d_pct":-76.45}
-{"category":"Delirium","id":"potent-liquid-melancholy","name":"Potent Liquid Melancholy","divine_value":0.4627,"volume_divine":5.17,"change_7d_pct":-47.12}
-{"category":"Delirium","id":"liquid-disgust","name":"Liquid Disgust","divine_value":0.35,"volume_divine":2.33,"change_7d_pct":5.0}
-{"category":"Delirium","id":"ancient-concentrated-liquid-fear","name":"Ancient Concentrated Liquid Fear","divine_value":0.2053,"volume_divine":0.2395,"change_7d_pct":0}
-{"category":"Delirium","id":"liquid-despair","name":"Liquid Despair","divine_value":0.1343,"volume_divine":1.5,"change_7d_pct":-20.82}
-{"category":"Delirium","id":"liquid-envy","name":"Liquid Envy","divine_value":0.0991,"volume_divine":1.83,"change_7d_pct":-55.96}
-{"category":"Delirium","id":"ancient-diluted-liquid-guilt","name":"Ancient Diluted Liquid Guilt","divine_value":0.05,"volume_divine":0.1667,"change_7d_pct":75.0}
-{"category":"Delirium","id":"liquid-paranoia","name":"Liquid Paranoia","divine_value":0.04,"volume_divine":0.1667,"change_7d_pct":-52.0}
-{"category":"Delirium","id":"diluted-liquid-greed","name":"Diluted Liquid Greed","divine_value":0.03333,"volume_divine":0.1667,"change_7d_pct":-90.0}
-{"category":"Delirium","id":"ancient-diluted-liquid-ire","name":"Ancient Diluted Liquid Ire","divine_value":0.02632,"volume_divine":1.67,"change_7d_pct":-81.58}
-{"category":"Delirium","id":"diluted-liquid-guilt","name":"Diluted Liquid Guilt","divine_value":0.0003256,"volume_divine":0.001085,"change_7d_pct":400}
-{"category":"Delirium","id":"diluted-liquid-ire","name":"Diluted Liquid Ire","divine_value":6.563e-05,"volume_divine":0.01107,"change_7d_pct":-79.84}
-{"category":"Essences","id":"lesser-essence-of-abrasion","name":"Lesser Essence of Abrasion","divine_value":15.25,"volume_divine":10.17,"change_7d_pct":177.3}
-{"category":"Essences","id":"greater-essence-of-opulence","name":"Greater Essence of Opulence","divine_value":7.5,"volume_divine":12.5,"change_7d_pct":150.0}
-{"category":"Essences","id":"essence-of-thawing","name":"Essence of Thawing","divine_value":7,"volume_divine":1.17,"change_7d_pct":40}
-{"category":"Essences","id":"essence-of-delirium","name":"Essence of Delirium","divine_value":5.82,"volume_divine":118.3,"change_7d_pct":-53.44}
-{"category":"Essences","id":"essence-of-hysteria","name":"Essence of Hysteria","divine_value":5.25,"volume_divine":10.5,"change_7d_pct":-41.87}
-{"category":"Essences","id":"lesser-essence-of-haste","name":"Lesser Essence of Haste","divine_value":3.75,"volume_divine":2.5,"change_7d_pct":-25.0}
-{"category":"Essences","id":"essence-of-the-breach","name":"Essence of the Breach","divine_value":3.58,"volume_divine":59.67,"change_7d_pct":-75.18}
-{"category":"Essences","id":"essence-of-horror","name":"Essence of Horror","divine_value":3.55,"volume_divine":6.5,"change_7d_pct":-60.61}
-{"category":"Essences","id":"perfect-essence-of-seeking","name":"Perfect Essence of Seeking","divine_value":2.75,"volume_divine":1.83,"change_7d_pct":175.0}
-{"category":"Essences","id":"essence-of-insanity","name":"Essence of Insanity","divine_value":2,"volume_divine":8.33,"change_7d_pct":-33.33}
-{"category":"Essences","id":"perfect-essence-of-ice","name":"Perfect Essence of Ice","divine_value":2,"volume_divine":0.3333,"change_7d_pct":500.0}
-{"category":"Essences","id":"perfect-essence-of-battle","name":"Perfect Essence of Battle","divine_value":1.73,"volume_divine":29.17,"change_7d_pct":-13.37}
-{"category":"Essences","id":"greater-essence-of-ice","name":"Greater Essence of Ice","divine_value":1.03,"volume_divine":0.3422,"change_7d_pct":0}
-{"category":"Essences","id":"greater-essence-of-abrasion","name":"Greater Essence of Abrasion","divine_value":1,"volume_divine":19.5,"change_7d_pct":242.9}
-{"category":"Essences","id":"greater-essence-of-ruin","name":"Greater Essence of Ruin","divine_value":1,"volume_divine":2.83,"change_7d_pct":100}
-{"category":"Essences","id":"lesser-essence-of-alacrity","name":"Lesser Essence of Alacrity","divine_value":1,"volume_divine":0.1667,"change_7d_pct":0}
-{"category":"Essences","id":"lesser-essence-of-electricity","name":"Lesser Essence of Electricity","divine_value":1,"volume_divine":0.1667,"change_7d_pct":0}
-{"category":"Essences","id":"lesser-essence-of-grounding","name":"Lesser Essence of Grounding","divine_value":1,"volume_divine":0.1667,"change_7d_pct":0}
-{"category":"Essences","id":"lesser-essence-of-opulence","name":"Lesser Essence of Opulence","divine_value":1,"volume_divine":0.1667,"change_7d_pct":0}
+{"category":"Abyss","id":"ancient-jawbone","name":"Ancient Jawbone","divine_value":57.32,"volume_divine":5799,"change_7d_pct":229.4}
+{"category":"Abyss","id":"altered-collarbone","name":"Altered Collarbone","divine_value":45.92,"volume_divine":99.5,"change_7d_pct":-19.43}
+{"category":"Abyss","id":"tecrods-gaze","name":"Tecrod's Gaze","divine_value":39.63,"volume_divine":125.5,"change_7d_pct":-39.35}
+{"category":"Abyss","id":"amanamus-gaze","name":"Amanamu's Gaze","divine_value":23.71,"volume_divine":27.67,"change_7d_pct":9.45}
+{"category":"Abyss","id":"ancient-collarbone","name":"Ancient Collarbone","divine_value":22.65,"volume_divine":1004,"change_7d_pct":-44.29}
+{"category":"Abyss","id":"preserved-cranium","name":"Preserved Cranium","divine_value":21.06,"volume_divine":6212,"change_7d_pct":-41.23}
+{"category":"Abyss","id":"kurgals-gaze","name":"Kurgal's Gaze","divine_value":19.57,"volume_divine":22.83,"change_7d_pct":-62.36}
+{"category":"Abyss","id":"ancient-rib","name":"Ancient Rib","divine_value":9.92,"volume_divine":612.0,"change_7d_pct":-13.15}
+{"category":"Abyss","id":"gnawed-jawbone","name":"Gnawed Jawbone","divine_value":2.91,"volume_divine":5.33,"change_7d_pct":-27.27}
+{"category":"Abyss","id":"gnawed-collarbone","name":"Gnawed Collarbone","divine_value":2.57,"volume_divine":3.0,"change_7d_pct":-48.57}
+{"category":"Abyss","id":"gnawed-rib","name":"Gnawed Rib","divine_value":1.35,"volume_divine":0.6751,"change_7d_pct":-26.92}
+{"category":"Abyss","id":"ulamans-gaze","name":"Ulaman's Gaze","divine_value":1.17,"volume_divine":1.17,"change_7d_pct":-95.83}
+{"category":"Abyss","id":"preserved-vertebrae","name":"Preserved Vertebrae","divine_value":0.7234,"volume_divine":106.3,"change_7d_pct":-75.89}
+{"category":"Abyss","id":"preserved-collarbone","name":"Preserved Collarbone","divine_value":0.2387,"volume_divine":8.83,"change_7d_pct":-11.09}
+{"category":"Abyss","id":"preserved-rib","name":"Preserved Rib","divine_value":0.1654,"volume_divine":7.0,"change_7d_pct":3.09}
+{"category":"Abyss","id":"preserved-jawbone","name":"Preserved Jawbone","divine_value":0.1362,"volume_divine":6.33,"change_7d_pct":201.1}
+{"category":"Breach","id":"refined-sibilant-catalyst","name":"Refined Sibilant Catalyst","divine_value":99.69,"volume_divine":5665,"change_7d_pct":14.21}
+{"category":"Breach","id":"refined-reaver-catalyst","name":"Refined Reaver Catalyst","divine_value":81.77,"volume_divine":5165,"change_7d_pct":-2.84}
+{"category":"Breach","id":"refined-necrotic-catalyst","name":"Refined Necrotic Catalyst","divine_value":18.46,"volume_divine":212.3,"change_7d_pct":169.3}
+{"category":"Breach","id":"refined-eshs-catalyst","name":"Refined Esh's Catalyst","divine_value":10.16,"volume_divine":64.33,"change_7d_pct":36.04}
+{"category":"Breach","id":"refined-carapace-catalyst","name":"Refined Carapace Catalyst","divine_value":9.91,"volume_divine":540.3,"change_7d_pct":188.4}
+{"category":"Breach","id":"refined-skittering-catalyst","name":"Refined Skittering Catalyst","divine_value":6.97,"volume_divine":69.67,"change_7d_pct":441.8}
+{"category":"Breach","id":"refined-tuls-catalyst","name":"Refined Tul's Catalyst","divine_value":6.73,"volume_divine":96.5,"change_7d_pct":152.5}
+{"category":"Breach","id":"refined-chayulas-catalyst","name":"Refined Chayula's Catalyst","divine_value":6.58,"volume_divine":201.7,"change_7d_pct":-6.06}
+{"category":"Breach","id":"refined-xophs-catalyst","name":"Refined Xoph's Catalyst","divine_value":3.98,"volume_divine":68.33,"change_7d_pct":-42.22}
+{"category":"Breach","id":"refined-flesh-catalyst","name":"Refined Flesh Catalyst","divine_value":3.05,"volume_divine":40.17,"change_7d_pct":52.53}
+{"category":"Breach","id":"refined-uul-netols-catalyst","name":"Refined Uul-Netol's Catalyst","divine_value":3.04,"volume_divine":52.67,"change_7d_pct":51.92}
+{"category":"Breach","id":"refined-neural-catalyst","name":"Refined Neural Catalyst","divine_value":2.69,"volume_divine":61.33,"change_7d_pct":26.41}
+{"category":"Breach","id":"refined-adaptive-catalyst","name":"Refined Adaptive Catalyst","divine_value":2,"volume_divine":17.33,"change_7d_pct":-33.33}
+{"category":"Breach","id":"reaver-catalyst","name":"Reaver Catalyst","divine_value":1.18,"volume_divine":467.8,"change_7d_pct":68.42}
+{"category":"Breach","id":"breachstone","name":"Breachstone","divine_value":1,"volume_divine":42.33,"change_7d_pct":-71.43}
+{"category":"Breach","id":"necrotic-catalyst","name":"Necrotic Catalyst","divine_value":0.8488,"volume_divine":36.5,"change_7d_pct":80.21}
+{"category":"Breach","id":"sibilant-catalyst","name":"Sibilant Catalyst","divine_value":0.6743,"volume_divine":235.7,"change_7d_pct":8.58}
+{"category":"Breach","id":"eshs-catalyst","name":"Esh's Catalyst","divine_value":0.207,"volume_divine":15.67,"change_7d_pct":-65.49}
+{"category":"Breach","id":"chayulas-catalyst","name":"Chayula's Catalyst","divine_value":0.1991,"volume_divine":7.33,"change_7d_pct":-86.08}
+{"category":"Breach","id":"tuls-catalyst","name":"Tul's Catalyst","divine_value":0.1174,"volume_divine":8.33,"change_7d_pct":-78.51}
+{"category":"Breach","id":"flesh-catalyst","name":"Flesh Catalyst","divine_value":0.09921,"volume_divine":4.17,"change_7d_pct":9.13}
+{"category":"Breach","id":"xophs-catalyst","name":"Xoph's Catalyst","divine_value":0.07808,"volume_divine":8.67,"change_7d_pct":-79.77}
+{"category":"Breach","id":"skittering-catalyst","name":"Skittering Catalyst","divine_value":0.07083,"volume_divine":2.83,"change_7d_pct":-6.74}
+{"category":"Breach","id":"adaptive-catalyst","name":"Adaptive Catalyst","divine_value":0.05792,"volume_divine":5.67,"change_7d_pct":-76.44}
+{"category":"Breach","id":"neural-catalyst","name":"Neural Catalyst","divine_value":0.04988,"volume_divine":44.67,"change_7d_pct":-40.15}
+{"category":"Breach","id":"carapace-catalyst","name":"Carapace Catalyst","divine_value":0.03333,"volume_divine":2.0,"change_7d_pct":-64.17}
+{"category":"Breach","id":"uul-netols-catalyst","name":"Uul-Netol's Catalyst","divine_value":0.02017,"volume_divine":1.17,"change_7d_pct":-69.74}
+{"category":"Breach","id":"breach-splinter","name":"Breach Splinter","divine_value":0.003232,"volume_divine":2.33,"change_7d_pct":-74.15}
+{"category":"Currency","id":"mirror","name":"Mirror of Kalandra","divine_value":12428,"volume_divine":115999,"change_7d_pct":29.8}
+{"category":"Currency","id":"hinekoras-lock","name":"Hinekora's Lock","divine_value":8660,"volume_divine":36083,"change_7d_pct":44.57}
+{"category":"Currency","id":"vaal-catalysing-infuser","name":"Vaal Catalysing Infuser","divine_value":95.45,"volume_divine":4582,"change_7d_pct":5.9}
+{"category":"Currency","id":"fracturing-orb","name":"Fracturing Orb","divine_value":22.98,"volume_divine":3117,"change_7d_pct":-39.35}
+{"category":"Currency","id":"vaal-blacksmiths-infuser","name":"Vaal Blacksmith's Infuser","divine_value":12.05,"volume_divine":307.3,"change_7d_pct":0.76}
+{"category":"Currency","id":"kopecs-orb-of-sacrifice","name":"Kopec's Orb of Sacrifice","divine_value":8.62,"volume_divine":18.67,"change_7d_pct":330.8}
+{"category":"Currency","id":"orb-of-extraction","name":"Orb of Extraction","divine_value":8.38,"volume_divine":58.67,"change_7d_pct":-42.86}
+{"category":"Currency","id":"crystallised-corruption","name":"Crystallised Corruption","divine_value":6.95,"volume_divine":129.7,"change_7d_pct":-10.49}
+{"category":"Currency","id":"architects-orb","name":"Architect's Orb","divine_value":4.72,"volume_divine":742.8,"change_7d_pct":-26.31}
+{"category":"Currency","id":"kamasas-orb-of-sacrifice","name":"Kamasa's Orb of Sacrifice","divine_value":3.29,"volume_divine":3.83,"change_7d_pct":-97.16}
+{"category":"Currency","id":"yuguls-orb-of-sacrifice","name":"Yugul's Orb of Sacrifice","divine_value":3.26,"volume_divine":10.33,"change_7d_pct":-34.74}
+{"category":"Currency","id":"ancient-infuser","name":"Ancient Infuser","divine_value":3.06,"volume_divine":36.17,"change_7d_pct":-67.9}
+{"category":"Currency","id":"perfect-chaos-orb","name":"Perfect Chaos Orb","divine_value":2.86,"volume_divine":4203,"change_7d_pct":-21.37}
+{"category":"Currency","id":"yaomacs-orb-of-sacrifice","name":"Yaomac's Orb of Sacrifice","divine_value":2.11,"volume_divine":3.17,"change_7d_pct":-87.7}
+{"category":"Currency","id":"cryptic-key","name":"Cryptic Key","divine_value":1.97,"volume_divine":71.5,"change_7d_pct":-42.35}
+{"category":"Currency","id":"vaal-armourers-infuser","name":"Vaal Armourer's Infuser","divine_value":1.86,"volume_divine":225.2,"change_7d_pct":-31.51}
+{"category":"Currency","id":"vaal-cultivation-orb","name":"Vaal Cultivation Orb","divine_value":1.55,"volume_divine":122.0,"change_7d_pct":12.54}
+{"category":"Currency","id":"perfect-jewellers-orb","name":"Perfect Jeweller's Orb","divine_value":1.24,"volume_divine":404.2,"change_7d_pct":-1.06}
+{"category":"Currency","id":"divine","name":"Divine Orb","divine_value":1,"volume_divine":6835,"change_7d_pct":98.44}
+{"category":"Currency","id":"greater-chaos-orb","name":"Greater Chaos Orb","divine_value":0.9462,"volume_divine":654.0,"change_7d_pct":-6.68}
+{"category":"Currency","id":"perfect-exalted-orb","name":"Perfect Exalted Orb","divine_value":0.492,"volume_divine":746.5,"change_7d_pct":-48.75}
+{"category":"Currency","id":"core-destabiliser","name":"Core Destabiliser","divine_value":0.4306,"volume_divine":5.17,"change_7d_pct":-57.95}
+{"category":"Currency","id":"vaal-arcanists-infuser","name":"Vaal Arcanist's Infuser","divine_value":0.425,"volume_divine":5.67,"change_7d_pct":-90.56}
+{"category":"Currency","id":"perfect-orb-of-augmentation","name":"Perfect Orb of Augmentation","divine_value":0.2434,"volume_divine":115.5,"change_7d_pct":50.33}
+{"category":"Currency","id":"chaos","name":"Chaos Orb","divine_value":0.2132,"volume_divine":6835,"change_7d_pct":-49.71}
+{"category":"Currency","id":"transmutation-shard","name":"Transmutation Shard","divine_value":0.2132,"volume_divine":0.03553,"change_7d_pct":100}
+{"category":"Currency","id":"annul","name":"Orb of Annulment","divine_value":0.179,"volume_divine":743.8,"change_7d_pct":-37.48}
+{"category":"Currency","id":"greater-jewellers-orb","name":"Greater Jeweller's Orb","divine_value":0.1676,"volume_divine":5.17,"change_7d_pct":0.54}
+{"category":"Currency","id":"chance","name":"Orb of Chance","divine_value":0.1396,"volume_divine":23.33,"change_7d_pct":21.62}
+{"category":"Currency","id":"greater-exalted-orb","name":"Greater Exalted Orb","divine_value":0.1293,"volume_divine":50.0,"change_7d_pct":-35.34}
+{"category":"Currency","id":"gcp","name":"Gemcutter's Prism","divine_value":0.09884,"volume_divine":44.17,"change_7d_pct":-43.66}
+{"category":"Currency","id":"perfect-regal-orb","name":"Perfect Regal Orb","divine_value":0.08723,"volume_divine":37.0,"change_7d_pct":-79.97}
+{"category":"Currency","id":"bauble","name":"Glassblower's Bauble","divine_value":0.07117,"volume_divine":6.5,"change_7d_pct":-27.53}
+{"category":"Currency","id":"vaal-siphoner","name":"Vaal Siphoner","divine_value":0.06452,"volume_divine":0.3333,"change_7d_pct":-80.65}
+{"category":"Currency","id":"perfect-orb-of-transmutation","name":"Perfect Orb of Transmutation","divine_value":0.0344,"volume_divine":17.67,"change_7d_pct":-49.77}
+{"category":"Currency","id":"greater-regal-orb","name":"Greater Regal Orb","divine_value":0.02669,"volume_divine":2.5,"change_7d_pct":-91.99}
+{"category":"Currency","id":"etcher","name":"Arcanist's Etcher","divine_value":0.02476,"volume_divine":4.33,"change_7d_pct":-78.58}
+{"category":"Currency","id":"artificers","name":"Artificer's Orb","divine_value":0.01507,"volume_divine":3.17,"change_7d_pct":-23.16}
+{"category":"Currency","id":"whetstone","name":"Blacksmith's Whetstone","divine_value":0.01,"volume_divine":2.83,"change_7d_pct":-74.48}
+{"category":"Currency","id":"vaal","name":"Vaal Orb","divine_value":0.006483,"volume_divine":15.17,"change_7d_pct":-93.41}
+{"category":"Currency","id":"scrap","name":"Armourer's Scrap","divine_value":0.006197,"volume_divine":11.67,"change_7d_pct":-90.03}
+{"category":"Currency","id":"alch","name":"Orb of Alchemy","divine_value":0.002471,"volume_divine":2.5,"change_7d_pct":-75.29}
+{"category":"Currency","id":"greater-orb-of-augmentation","name":"Greater Orb of Augmentation","divine_value":0.002,"volume_divine":0.5,"change_7d_pct":-92}
+{"category":"Currency","id":"greater-orb-of-transmutation","name":"Greater Orb of Transmutation","divine_value":0.0008333,"volume_divine":0.3333,"change_7d_pct":-82.5}
+{"category":"Currency","id":"chance-shard","name":"Chance Shard","divine_value":0.0005082,"volume_divine":0.0004235,"change_7d_pct":-75}
+{"category":"Currency","id":"exalted","name":"Exalted Orb","divine_value":0.0005082,"volume_divine":51.0,"change_7d_pct":-79.73}
+{"category":"Currency","id":"transmute","name":"Orb of Transmutation","divine_value":0.0004,"volume_divine":0.1667,"change_7d_pct":-97.79}
+{"category":"Currency","id":"lesser-jewellers-orb","name":"Lesser Jeweller's Orb","divine_value":5.829e-05,"volume_divine":0.00271,"change_7d_pct":35.85}
+{"category":"Currency","id":"regal","name":"Regal Orb","divine_value":3.704e-05,"volume_divine":0.01448,"change_7d_pct":-94.53}
+{"category":"Currency","id":"wisdom","name":"Scroll of Wisdom","divine_value":1.548e-06,"volume_divine":0.008893,"change_7d_pct":-39.09}
+{"category":"Currency","id":"aug","name":"Orb of Augmentation","divine_value":1.016e-06,"volume_divine":0.0005929,"change_7d_pct":-92.81}
+{"category":"Delirium","id":"ancient-potent-liquid-contempt","name":"Ancient Potent Liquid Contempt","divine_value":65.35,"volume_divine":1231,"change_7d_pct":-62.9}
+{"category":"Delirium","id":"potent-liquid-ferocity","name":"Potent Liquid Ferocity","divine_value":41.3,"volume_divine":3745,"change_7d_pct":-78.91}
+{"category":"Delirium","id":"concentrated-liquid-isolation","name":"Concentrated Liquid Isolation","divine_value":6.4,"volume_divine":71.5,"change_7d_pct":-15.83}
+{"category":"Delirium","id":"potent-liquid-contempt","name":"Potent Liquid Contempt","divine_value":5.33,"volume_divine":302.2,"change_7d_pct":-92.66}
+{"category":"Delirium","id":"ancient-potent-liquid-melancholy","name":"Ancient Potent Liquid Melancholy","divine_value":2.85,"volume_divine":22.33,"change_7d_pct":-59.4}
+{"category":"Delirium","id":"ancient-concentrated-liquid-isolation","name":"Ancient Concentrated Liquid Isolation","divine_value":1,"volume_divine":1,"change_7d_pct":-93.33}
+{"category":"Delirium","id":"ancient-concentrated-liquid-suffering","name":"Ancient Concentrated Liquid Suffering","divine_value":0.9474,"volume_divine":3.0,"change_7d_pct":-5.26}
+{"category":"Delirium","id":"concentrated-liquid-suffering","name":"Concentrated Liquid Suffering","divine_value":0.6389,"volume_divine":19.17,"change_7d_pct":-68.06}
+{"category":"Delirium","id":"ancient-potent-liquid-ferocity","name":"Ancient Potent Liquid Ferocity","divine_value":0.6,"volume_divine":2.5,"change_7d_pct":-40.0}
+{"category":"Delirium","id":"concentrated-liquid-fear","name":"Concentrated Liquid Fear","divine_value":0.5278,"volume_divine":6.33,"change_7d_pct":-29.63}
+{"category":"Delirium","id":"ancient-liquid-despair","name":"Ancient Liquid Despair","divine_value":0.5,"volume_divine":0.3333,"change_7d_pct":-75.0}
+{"category":"Delirium","id":"potent-liquid-melancholy","name":"Potent Liquid Melancholy","divine_value":0.4068,"volume_divine":4.0,"change_7d_pct":-59.32}
+{"category":"Delirium","id":"liquid-disgust","name":"Liquid Disgust","divine_value":0.3256,"volume_divine":2.33,"change_7d_pct":-2.33}
+{"category":"Delirium","id":"ancient-concentrated-liquid-fear","name":"Ancient Concentrated Liquid Fear","divine_value":0.2,"volume_divine":0.3333,"change_7d_pct":-96.25}
+{"category":"Delirium","id":"ancient-diluted-liquid-greed","name":"Ancient Diluted Liquid Greed","divine_value":0.2,"volume_divine":0.1667,"change_7d_pct":-40.0}
+{"category":"Delirium","id":"liquid-despair","name":"Liquid Despair","divine_value":0.1538,"volume_divine":1.33,"change_7d_pct":-21.68}
+{"category":"Delirium","id":"liquid-paranoia","name":"Liquid Paranoia","divine_value":0.04,"volume_divine":0.3333,"change_7d_pct":-52.0}
+{"category":"Delirium","id":"liquid-envy","name":"Liquid Envy","divine_value":0.02703,"volume_divine":0.5,"change_7d_pct":-87.99}
+{"category":"Delirium","id":"ancient-diluted-liquid-guilt","name":"Ancient Diluted Liquid Guilt","divine_value":0.02287,"volume_divine":0.03811,"change_7d_pct":12.5}
+{"category":"Delirium","id":"diluted-liquid-greed","name":"Diluted Liquid Greed","divine_value":0.007614,"volume_divine":0.1066,"change_7d_pct":7.14}
+{"category":"Delirium","id":"diluted-liquid-ire","name":"Diluted Liquid Ire","divine_value":0.001,"volume_divine":0.1667,"change_7d_pct":-97.0}
+{"category":"Delirium","id":"diluted-liquid-guilt","name":"Diluted Liquid Guilt","divine_value":0.0002476,"volume_divine":0.004828,"change_7d_pct":387.2}
+{"category":"Essences","id":"lesser-essence-of-abrasion","name":"Lesser Essence of Abrasion","divine_value":20,"volume_divine":13.33,"change_7d_pct":1900}
+{"category":"Essences","id":"essence-of-abrasion","name":"Essence of Abrasion","divine_value":7,"volume_divine":7,"change_7d_pct":-24.32}
+{"category":"Essences","id":"greater-essence-of-opulence","name":"Greater Essence of Opulence","divine_value":6.93,"volume_divine":16.17,"change_7d_pct":131.0}
+{"category":"Essences","id":"lesser-essence-of-electricity","name":"Lesser Essence of Electricity","divine_value":5,"volume_divine":1.67,"change_7d_pct":400}
+{"category":"Essences","id":"essence-of-insulation","name":"Essence of Insulation","divine_value":4.5,"volume_divine":1.5,"change_7d_pct":-10.0}
+{"category":"Essences","id":"essence-of-horror","name":"Essence of Horror","divine_value":3.4,"volume_divine":23.83,"change_7d_pct":-62.17}
+{"category":"Essences","id":"essence-of-delirium","name":"Essence of Delirium","divine_value":3.08,"volume_divine":79.5,"change_7d_pct":-75.38}
+{"category":"Essences","id":"essence-of-the-breach","name":"Essence of the Breach","divine_value":2.49,"volume_divine":59.0,"change_7d_pct":-79.74}
+{"category":"Essences","id":"perfect-essence-of-ruin","name":"Perfect Essence of Ruin","divine_value":1.71,"volume_divine":0.2842,"change_7d_pct":-20}
+{"category":"Essences","id":"perfect-essence-of-battle","name":"Perfect Essence of Battle","divine_value":1.42,"volume_divine":22.5,"change_7d_pct":-24.77}
+{"category":"Essences","id":"greater-essence-of-ruin","name":"Greater Essence of Ruin","divine_value":1,"volume_divine":0.8333,"change_7d_pct":100}
 {"category":"Essences","id":"lesser-essence-of-sorcery","name":"Lesser Essence of Sorcery","divine_value":1,"volume_divine":0.1667,"change_7d_pct":-97.39}
-{"category":"Essences","id":"perfect-essence-of-electricity","name":"Perfect Essence of Electricity","divine_value":1,"volume_divine":0.3333,"change_7d_pct":59.09}
-{"category":"Essences","id":"perfect-essence-of-enhancement","name":"Perfect Essence of Enhancement","divine_value":1,"volume_divine":1.67,"change_7d_pct":36.36}
-{"category":"Essences","id":"perfect-essence-of-ruin","name":"Perfect Essence of Ruin","divine_value":1,"volume_divine":0.3333,"change_7d_pct":-45.45}
-{"category":"Essences","id":"perfect-essence-of-abrasion","name":"Perfect Essence of Abrasion","divine_value":0.875,"volume_divine":3.5,"change_7d_pct":200.0}
-{"category":"Essences","id":"perfect-essence-of-haste","name":"Perfect Essence of Haste","divine_value":0.5476,"volume_divine":3.83,"change_7d_pct":-84.35}
+{"category":"Essences","id":"perfect-essence-of-alacrity","name":"Perfect Essence of Alacrity","divine_value":1,"volume_divine":0.5,"change_7d_pct":-87.5}
+{"category":"Essences","id":"perfect-essence-of-ice","name":"Perfect Essence of Ice","divine_value":1,"volume_divine":0.1667,"change_7d_pct":200.0}
+{"category":"Essences","id":"perfect-essence-of-abrasion","name":"Perfect Essence of Abrasion","divine_value":0.8889,"volume_divine":4.0,"change_7d_pct":190.9}
+{"category":"Essences","id":"essence-of-hysteria","name":"Essence of Hysteria","divine_value":0.8205,"volume_divine":5.33,"change_7d_pct":-90.88}
+{"category":"Essences","id":"perfect-essence-of-haste","name":"Perfect Essence of Haste","divine_value":0.6667,"volume_divine":2.67,"change_7d_pct":-77.78}
+{"category":"Essences","id":"perfect-essence-of-sorcery","name":"Perfect Essence of Sorcery","divine_value":0.5385,"volume_divine":1.17,"change_7d_pct":115.4}
 {"category":"Essences","id":"essence-of-enhancement","name":"Essence of Enhancement","divine_value":0.5,"volume_divine":0.1667,"change_7d_pct":0}
-{"category":"Essences","id":"greater-essence-of-command","name":"Greater Essence of Command","divine_value":0.5,"volume_divine":0.6667,"change_7d_pct":-82.58}
-{"category":"Essences","id":"greater-essence-of-seeking","name":"Greater Essence of Seeking","divine_value":0.5,"volume_divine":4.0,"change_7d_pct":-83.33}
-{"category":"Essences","id":"perfect-essence-of-sorcery","name":"Perfect Essence of Sorcery","divine_value":0.4878,"volume_divine":3.33,"change_7d_pct":95.12}
-{"category":"Essences","id":"greater-essence-of-grounding","name":"Greater Essence of Grounding","divine_value":0.3556,"volume_divine":2.67,"change_7d_pct":6.67}
-{"category":"Essences","id":"essence-of-the-abyss","name":"Essence of the Abyss","divine_value":0.3242,"volume_divine":13.83,"change_7d_pct":-63.98}
-{"category":"Essences","id":"perfect-essence-of-the-mind","name":"Perfect Essence of the Mind","divine_value":0.2267,"volume_divine":6.5,"change_7d_pct":-65.99}
-{"category":"Essences","id":"essence-of-ice","name":"Essence of Ice","divine_value":0.2053,"volume_divine":0.06844,"change_7d_pct":0}
-{"category":"Essences","id":"greater-essence-of-the-body","name":"Greater Essence of the Body","divine_value":0.2053,"volume_divine":0.03422,"change_7d_pct":-50}
-{"category":"Essences","id":"perfect-essence-of-the-body","name":"Perfect Essence of the Body","divine_value":0.2053,"volume_divine":0.03422,"change_7d_pct":-33.33}
-{"category":"Essences","id":"greater-essence-of-electricity","name":"Greater Essence of Electricity","divine_value":0.2,"volume_divine":0.1667,"change_7d_pct":-50}
-{"category":"Essences","id":"greater-essence-of-insulation","name":"Greater Essence of Insulation","divine_value":0.125,"volume_divine":0.6667,"change_7d_pct":-62.5}
-{"category":"Essences","id":"greater-essence-of-sorcery","name":"Greater Essence of Sorcery","divine_value":0.1,"volume_divine":0.1667,"change_7d_pct":-10.0}
-{"category":"Essences","id":"greater-essence-of-the-infinite","name":"Greater Essence of the Infinite","divine_value":0.08333,"volume_divine":0.1667,"change_7d_pct":-41.67}
+{"category":"Essences","id":"greater-essence-of-abrasion","name":"Greater Essence of Abrasion","divine_value":0.4615,"volume_divine":2.0,"change_7d_pct":38.46}
+{"category":"Essences","id":"essence-of-the-abyss","name":"Essence of the Abyss","divine_value":0.3188,"volume_divine":3.67,"change_7d_pct":-60.14}
+{"category":"Essences","id":"perfect-essence-of-enhancement","name":"Perfect Essence of Enhancement","divine_value":0.3077,"volume_divine":0.6667,"change_7d_pct":53.85}
+{"category":"Essences","id":"essence-of-insanity","name":"Essence of Insanity","divine_value":0.2,"volume_divine":0.1667,"change_7d_pct":-93.33}
+{"category":"Essences","id":"greater-essence-of-alacrity","name":"Greater Essence of Alacrity","divine_value":0.1667,"volume_divine":0.3333,"change_7d_pct":-66.67}
+{"category":"Essences","id":"greater-essence-of-electricity","name":"Greater Essence of Electricity","divine_value":0.1667,"volume_divine":0.6667,"change_7d_pct":-58.33}
+{"category":"Essences","id":"greater-essence-of-insulation","name":"Greater Essence of Insulation","divine_value":0.125,"volume_divine":0.5,"change_7d_pct":-62.5}
+{"category":"Essences","id":"greater-essence-of-sorcery","name":"Greater Essence of Sorcery","divine_value":0.1176,"volume_divine":0.6667,"change_7d_pct":5.88}
+{"category":"Essences","id":"essence-of-electricity","name":"Essence of Electricity","divine_value":0.1,"volume_divine":0.3333,"change_7d_pct":0}
+{"category":"Essences","id":"perfect-essence-of-the-body","name":"Perfect Essence of the Body","divine_value":0.09091,"volume_divine":0.1667,"change_7d_pct":-9.09}
+{"category":"Essences","id":"greater-essence-of-the-body","name":"Greater Essence of the Body","divine_value":0.07692,"volume_divine":0.1667,"change_7d_pct":100.0}
 {"category":"Essences","id":"greater-essence-of-enhancement","name":"Greater Essence of Enhancement","divine_value":0.07143,"volume_divine":0.3333,"change_7d_pct":0}
-{"category":"Essences","id":"greater-essence-of-thawing","name":"Greater Essence of Thawing","divine_value":0.06667,"volume_divine":0.5,"change_7d_pct":-80.0}
-{"category":"Essences","id":"greater-essence-of-haste","name":"Greater Essence of Haste","divine_value":0.01302,"volume_divine":0.07162,"change_7d_pct":1900}
-{"category":"Essences","id":"perfect-essence-of-flames","name":"Perfect Essence of Flames","divine_value":0.01302,"volume_divine":0.00217,"change_7d_pct":0}
-{"category":"Essences","id":"greater-essence-of-alacrity","name":"Greater Essence of Alacrity","divine_value":0.01298,"volume_divine":0.03028,"change_7d_pct":-0.36}
-{"category":"Essences","id":"essence-of-electricity","name":"Essence of Electricity","divine_value":0.009767,"volume_divine":0.001628,"change_7d_pct":7.14}
-{"category":"Essences","id":"essence-of-haste","name":"Essence of Haste","divine_value":0.007162,"volume_divine":0.001194,"change_7d_pct":1000}
-{"category":"Essences","id":"greater-essence-of-flames","name":"Greater Essence of Flames","divine_value":0.006511,"volume_divine":0.005426,"change_7d_pct":-65.52}
-{"category":"Essences","id":"perfect-essence-of-the-infinite","name":"Perfect Essence of the Infinite","divine_value":0.003907,"volume_divine":0.02018,"change_7d_pct":-88}
-{"category":"Essences","id":"perfect-essence-of-thawing","name":"Perfect Essence of Thawing","divine_value":0.003798,"volume_divine":0.01139,"change_7d_pct":483.3}
-{"category":"Essences","id":"lesser-essence-of-flames","name":"Lesser Essence of Flames","divine_value":0.003256,"volume_divine":0.0005426,"change_7d_pct":-50}
-{"category":"Essences","id":"perfect-essence-of-opulence","name":"Perfect Essence of Opulence","divine_value":0.003256,"volume_divine":0.003798,"change_7d_pct":-3.47}
-{"category":"Essences","id":"essence-of-abrasion","name":"Essence of Abrasion","divine_value":0.001953,"volume_divine":0.0003256,"change_7d_pct":200}
-{"category":"Essences","id":"essence-of-the-body","name":"Essence of the Body","divine_value":0.0006511,"volume_divine":0.00217,"change_7d_pct":400}
-{"category":"Essences","id":"essence-of-the-mind","name":"Essence of the Mind","divine_value":0.0006511,"volume_divine":0.00293,"change_7d_pct":0}
-{"category":"Essences","id":"lesser-essence-of-enhancement","name":"Lesser Essence of Enhancement","divine_value":0.0006511,"volume_divine":0.000217,"change_7d_pct":-90}
-{"category":"Essences","id":"perfect-essence-of-insulation","name":"Perfect Essence of Insulation","divine_value":0.0006511,"volume_divine":0.001085,"change_7d_pct":0}
-{"category":"Expedition","id":"aldurs-saga","name":"Aldur's Saga","divine_value":461.2,"volume_divine":2536,"change_7d_pct":-3.07}
-{"category":"Expedition","id":"perfect-flux","name":"Perfect Flux","divine_value":342.1,"volume_divine":1198,"change_7d_pct":-27.2}
-{"category":"Expedition","id":"voranas-saga","name":"Vorana's Saga","divine_value":8.4,"volume_divine":7.0,"change_7d_pct":236}
-{"category":"Expedition","id":"thaumaturgic-flux-20","name":"Thaumaturgic Flux (Level 20)","divine_value":7.33,"volume_divine":3.67,"change_7d_pct":-63.33}
-{"category":"Expedition","id":"uhtreds-saga","name":"Uhtred's Saga","divine_value":4.87,"volume_divine":121.0,"change_7d_pct":-87.93}
-{"category":"Expedition","id":"void-flux","name":"Void Flux","divine_value":3.5,"volume_divine":12.83,"change_7d_pct":-50.0}
-{"category":"Expedition","id":"expedition-logbook","name":"Expedition Logbook","divine_value":3.13,"volume_divine":573.8,"change_7d_pct":-36.63}
-{"category":"Expedition","id":"medveds-saga","name":"Medved's Saga","divine_value":3,"volume_divine":1.5,"change_7d_pct":-57.14}
-{"category":"Expedition","id":"blazing-flux","name":"Blazing Flux","divine_value":2.64,"volume_divine":11.0,"change_7d_pct":-54.74}
-{"category":"Expedition","id":"chilling-flux","name":"Chilling Flux","divine_value":2.14,"volume_divine":5.0,"change_7d_pct":-66.6}
-{"category":"Expedition","id":"crackling-flux","name":"Crackling Flux","divine_value":1,"volume_divine":2,"change_7d_pct":-66.13}
-{"category":"Expedition","id":"olroths-saga","name":"Olroth's Saga","divine_value":1,"volume_divine":1.67,"change_7d_pct":-88.89}
-{"category":"Expedition","id":"thaumaturgic-flux-12","name":"Thaumaturgic Flux (Level 12)","divine_value":1,"volume_divine":0.1667,"change_7d_pct":0}
-{"category":"Expedition","id":"thaumaturgic-flux-19","name":"Thaumaturgic Flux (Level 19)","divine_value":1,"volume_divine":0.1667,"change_7d_pct":0}
-{"category":"Expedition","id":"thaumaturgic-flux-18","name":"Thaumaturgic Flux (Level 18)","divine_value":0.5,"volume_divine":0.5,"change_7d_pct":-50.0}
-{"category":"Expedition","id":"thaumaturgic-flux-15","name":"Thaumaturgic Flux (Level 15)","divine_value":0.01302,"volume_divine":0.00217,"change_7d_pct":150}
-{"category":"Fragments","id":"tangmazus-reliquary-key","name":"Tangmazu's Reliquary Key","divine_value":172.3,"volume_divine":172.3,"change_7d_pct":-31.07}
-{"category":"Fragments","id":"breachlord-sac","name":"Breachlord Sac","divine_value":137.7,"volume_divine":1055,"change_7d_pct":177.2}
-{"category":"Fragments","id":"origin-core","name":"Origin Core","divine_value":66.37,"volume_divine":918.2,"change_7d_pct":-24.58}
-{"category":"Fragments","id":"xeshts-reliquary-key","name":"Xesht's Reliquary Key","divine_value":34,"volume_divine":5.67,"change_7d_pct":-37.04}
+{"category":"Essences","id":"greater-essence-of-thawing","name":"Greater Essence of Thawing","divine_value":0.03333,"volume_divine":0.5,"change_7d_pct":-90.0}
+{"category":"Essences","id":"essence-of-ice","name":"Essence of Ice","divine_value":0.02287,"volume_divine":0.003811,"change_7d_pct":1571}
+{"category":"Essences","id":"perfect-essence-of-the-mind","name":"Perfect Essence of the Mind","divine_value":0.01986,"volume_divine":0.1821,"change_7d_pct":30.3}
+{"category":"Essences","id":"greater-essence-of-command","name":"Greater Essence of Command","divine_value":0.01016,"volume_divine":0.005082,"change_7d_pct":0}
+{"category":"Essences","id":"greater-essence-of-seeking","name":"Greater Essence of Seeking","divine_value":0.01016,"volume_divine":0.005082,"change_7d_pct":0}
+{"category":"Essences","id":"essence-of-haste","name":"Essence of Haste","divine_value":0.00559,"volume_divine":0.0009317,"change_7d_pct":1000}
+{"category":"Essences","id":"greater-essence-of-flames","name":"Greater Essence of Flames","divine_value":0.005082,"volume_divine":0.000847,"change_7d_pct":-65.52}
+{"category":"Essences","id":"greater-essence-of-the-infinite","name":"Greater Essence of the Infinite","divine_value":0.005082,"volume_divine":0.001694,"change_7d_pct":7.67}
+{"category":"Essences","id":"lesser-essence-of-haste","name":"Lesser Essence of Haste","divine_value":0.005082,"volume_divine":0.001694,"change_7d_pct":0}
+{"category":"Essences","id":"perfect-essence-of-the-infinite","name":"Perfect Essence of the Infinite","divine_value":0.004542,"volume_divine":0.02422,"change_7d_pct":-82.12}
+{"category":"Essences","id":"greater-essence-of-ice","name":"Greater Essence of Ice","divine_value":0.003742,"volume_divine":0.00686,"change_7d_pct":-70.55}
+{"category":"Essences","id":"perfect-essence-of-opulence","name":"Perfect Essence of Opulence","divine_value":0.002541,"volume_divine":0.002117,"change_7d_pct":0}
+{"category":"Essences","id":"greater-essence-of-grounding","name":"Greater Essence of Grounding","divine_value":0.0005082,"volume_divine":0.002456,"change_7d_pct":-95}
+{"category":"Essences","id":"greater-essence-of-haste","name":"Greater Essence of Haste","divine_value":0.0005082,"volume_divine":0.00144,"change_7d_pct":0}
+{"category":"Essences","id":"lesser-essence-of-alacrity","name":"Lesser Essence of Alacrity","divine_value":0.0005082,"volume_divine":8.47e-05,"change_7d_pct":0}
+{"category":"Essences","id":"lesser-essence-of-enhancement","name":"Lesser Essence of Enhancement","divine_value":0.0005082,"volume_divine":0.0004235,"change_7d_pct":-88.89}
+{"category":"Essences","id":"perfect-essence-of-flames","name":"Perfect Essence of Flames","divine_value":0.0005082,"volume_divine":0.000847,"change_7d_pct":-90.48}
+{"category":"Essences","id":"perfect-essence-of-command","name":"Perfect Essence of Command","divine_value":0.0003909,"volume_divine":0.000847,"change_7d_pct":0}
+{"category":"Essences","id":"perfect-essence-of-grounding","name":"Perfect Essence of Grounding","divine_value":0.0003909,"volume_divine":0.000847,"change_7d_pct":-23.08}
+{"category":"Essences","id":"perfect-essence-of-electricity","name":"Perfect Essence of Electricity","divine_value":2.541e-05,"volume_divine":8.47e-05,"change_7d_pct":-99.87}
+{"category":"Expedition","id":"aldurs-saga","name":"Aldur's Saga","divine_value":421.7,"volume_divine":3514,"change_7d_pct":-5.63}
+{"category":"Expedition","id":"perfect-flux","name":"Perfect Flux","divine_value":337.2,"volume_divine":2079,"change_7d_pct":-28.1}
+{"category":"Expedition","id":"uhtreds-saga","name":"Uhtred's Saga","divine_value":9.93,"volume_divine":243.3,"change_7d_pct":-74.83}
+{"category":"Expedition","id":"thaumaturgic-flux-20","name":"Thaumaturgic Flux (Level 20)","divine_value":6.25,"volume_divine":4.17,"change_7d_pct":-68.75}
+{"category":"Expedition","id":"olroths-saga","name":"Olroth's Saga","divine_value":4.31,"volume_divine":25.83,"change_7d_pct":-52.16}
+{"category":"Expedition","id":"voranas-saga","name":"Vorana's Saga","divine_value":4,"volume_divine":4,"change_7d_pct":33.33}
+{"category":"Expedition","id":"expedition-logbook","name":"Expedition Logbook","divine_value":2.92,"volume_divine":228.0,"change_7d_pct":-25.37}
+{"category":"Expedition","id":"chilling-flux","name":"Chilling Flux","divine_value":2.86,"volume_divine":6.67,"change_7d_pct":-59.9}
+{"category":"Expedition","id":"void-flux","name":"Void Flux","divine_value":2.83,"volume_divine":2.83,"change_7d_pct":-59.52}
+{"category":"Expedition","id":"blazing-flux","name":"Blazing Flux","divine_value":2.6,"volume_divine":4.33,"change_7d_pct":-35.0}
+{"category":"Expedition","id":"crackling-flux","name":"Crackling Flux","divine_value":1,"volume_divine":2,"change_7d_pct":-65.29}
+{"category":"Expedition","id":"medveds-saga","name":"Medved's Saga","divine_value":1,"volume_divine":1,"change_7d_pct":-87.88}
+{"category":"Expedition","id":"thaumaturgic-flux-13","name":"Thaumaturgic Flux (Level 13)","divine_value":1,"volume_divine":0.1667,"change_7d_pct":0}
+{"category":"Expedition","id":"thaumaturgic-flux-17","name":"Thaumaturgic Flux (Level 17)","divine_value":1,"volume_divine":0.3333,"change_7d_pct":0}
+{"category":"Expedition","id":"thaumaturgic-flux-15","name":"Thaumaturgic Flux (Level 15)","divine_value":0.2132,"volume_divine":0.03553,"change_7d_pct":0}
+{"category":"Expedition","id":"thaumaturgic-flux-19","name":"Thaumaturgic Flux (Level 19)","divine_value":0.127,"volume_divine":0.02117,"change_7d_pct":-37.34}
+{"category":"Expedition","id":"thaumaturgic-flux-18","name":"Thaumaturgic Flux (Level 18)","divine_value":0.03659,"volume_divine":0.01829,"change_7d_pct":1340}
+{"category":"Fragments","id":"xeshts-reliquary-key","name":"Xesht's Reliquary Key","divine_value":343.3,"volume_divine":171.7,"change_7d_pct":535.8}
+{"category":"Fragments","id":"tangmazus-reliquary-key","name":"Tangmazu's Reliquary Key","divine_value":200,"volume_divine":33.33,"change_7d_pct":-20}
+{"category":"Fragments","id":"breachlord-sac","name":"Breachlord Sac","divine_value":88.76,"volume_divine":621.3,"change_7d_pct":139.9}
+{"category":"Fragments","id":"origin-core","name":"Origin Core","divine_value":68.65,"volume_divine":686.5,"change_7d_pct":-22.34}
+{"category":"Fragments","id":"olroths-reliquary-key","name":"Olroth's Reliquary Key","divine_value":40.5,"volume_divine":13.5,"change_7d_pct":-59.5}
 {"category":"Fragments","id":"the-arbiters-reliquary-key","name":"The Arbiter's Reliquary Key","divine_value":23,"volume_divine":3.83,"change_7d_pct":130}
-{"category":"Fragments","id":"ritualistic-reliquary-key","name":"Ritualistic Reliquary Key","divine_value":19.1,"volume_divine":66.83,"change_7d_pct":-4.52}
-{"category":"Fragments","id":"origin-cradle","name":"Origin Cradle","divine_value":18.64,"volume_divine":419.5,"change_7d_pct":-47.26}
-{"category":"Fragments","id":"origin-spark","name":"Origin Spark","divine_value":16.51,"volume_divine":407.3,"change_7d_pct":-63.18}
-{"category":"Fragments","id":"deadly-fate","name":"Deadly Fate","divine_value":13.43,"volume_divine":436.5,"change_7d_pct":-38.01}
-{"category":"Fragments","id":"faded-crisis-fragment","name":"Faded Crisis Fragment","divine_value":12.67,"volume_divine":982.2,"change_7d_pct":24.91}
-{"category":"Fragments","id":"kulemaks-invitation","name":"Kulemak's Invitation","divine_value":10.52,"volume_divine":1224,"change_7d_pct":-7.62}
-{"category":"Fragments","id":"victorious-fate","name":"Victorious Fate","divine_value":9.11,"volume_divine":241.5,"change_7d_pct":-44.48}
-{"category":"Fragments","id":"simulacrum","name":"Simulacrum","divine_value":8.82,"volume_divine":474.7,"change_7d_pct":-65.71}
-{"category":"Fragments","id":"cowardly-fate","name":"Cowardly Fate","divine_value":8.72,"volume_divine":234.0,"change_7d_pct":-60.33}
-{"category":"Fragments","id":"weathered-crisis-fragment","name":"Weathered Crisis Fragment","divine_value":4.33,"volume_divine":353.2,"change_7d_pct":-36.81}
-{"category":"Fragments","id":"the-triskelion-reforged","name":"The Triskelion Reforged","divine_value":4,"volume_divine":14.0,"change_7d_pct":-61.9}
-{"category":"Fragments","id":"shattered-triskelion","name":"Shattered Triskelion","divine_value":3.41,"volume_divine":9.67,"change_7d_pct":-70.76}
-{"category":"Fragments","id":"ancient-crisis-fragment","name":"Ancient Crisis Fragment","divine_value":1.79,"volume_divine":154.7,"change_7d_pct":-74.98}
-{"category":"Fragments","id":"call-of-the-shadows","name":"Call of the Shadows","divine_value":1.54,"volume_divine":348.8,"change_7d_pct":-24.52}
-{"category":"Fragments","id":"ravens-reflection","name":"Raven's Reflection","divine_value":1.13,"volume_divine":127.8,"change_7d_pct":-41.56}
-{"category":"Fragments","id":"twilight-reliquary-key","name":"Twilight Reliquary Key","divine_value":1.02,"volume_divine":1116,"change_7d_pct":103.2}
-{"category":"Fragments","id":"simulacrum-splinter","name":"Simulacrum Splinter","divine_value":0.002124,"volume_divine":0.308,"change_7d_pct":3.45}
-{"category":"Idols","id":"carved-majesty","name":"Carved Majesty","divine_value":1299,"volume_divine":433.0,"change_7d_pct":-30.84}
-{"category":"Idols","id":"idol-of-sirrius","name":"Idol of Sirrius","divine_value":62,"volume_divine":361.7,"change_7d_pct":207.4}
-{"category":"Idols","id":"carved-tenacity","name":"Carved Tenacity","divine_value":46.4,"volume_divine":38.67,"change_7d_pct":-66.86}
-{"category":"Idols","id":"idol-of-eramir","name":"Idol of Eramir","divine_value":33.22,"volume_divine":49.83,"change_7d_pct":1007}
-{"category":"Idols","id":"carved-mischief","name":"Carved Mischief","divine_value":27,"volume_divine":13.5,"change_7d_pct":-42.55}
-{"category":"Idols","id":"fox-idol","name":"Fox Idol","divine_value":10.23,"volume_divine":102.3,"change_7d_pct":-55.51}
-{"category":"Idols","id":"idol-of-ralakesh","name":"Idol of Ralakesh","divine_value":7.43,"volume_divine":8.67,"change_7d_pct":395.2}
-{"category":"Idols","id":"idol-of-eeshta","name":"Idol of Eeshta","divine_value":6.78,"volume_divine":30.5,"change_7d_pct":-60.13}
-{"category":"Idols","id":"idol-of-alira","name":"Idol of Alira","divine_value":6.25,"volume_divine":8.33,"change_7d_pct":525.0}
-{"category":"Idols","id":"idol-of-maxarius","name":"Idol of Maxarius","divine_value":5.2,"volume_divine":4.33,"change_7d_pct":-57.26}
-{"category":"Idols","id":"stoat-idol","name":"Stoat Idol","divine_value":5,"volume_divine":2.5,"change_7d_pct":-16.67}
-{"category":"Idols","id":"idol-of-kraityn","name":"Idol of Kraityn","divine_value":4,"volume_divine":2.0,"change_7d_pct":0}
-{"category":"Idols","id":"rabbit-idol","name":"Rabbit Idol","divine_value":2.81,"volume_divine":12.17,"change_7d_pct":40.38}
-{"category":"Idols","id":"idol-of-thruldana","name":"Idol of Thruldana","divine_value":2.8,"volume_divine":2.33,"change_7d_pct":-72.0}
-{"category":"Idols","id":"idol-of-the-sycophant","name":"Idol of the Sycophant","divine_value":2.6,"volume_divine":2.17,"change_7d_pct":-67.5}
-{"category":"Idols","id":"idol-of-oak","name":"Idol of Oak","divine_value":1.17,"volume_divine":1.17,"change_7d_pct":-26.32}
-{"category":"Idols","id":"idol-of-yeena","name":"Idol of Yeena","divine_value":1.09,"volume_divine":2.0,"change_7d_pct":-72.73}
-{"category":"Idols","id":"boar-idol","name":"Boar Idol","divine_value":1.03,"volume_divine":0.3422,"change_7d_pct":7.14}
-{"category":"Idols","id":"carved-cunning","name":"Carved Cunning","divine_value":1,"volume_divine":0.1667,"change_7d_pct":-90}
-{"category":"Idols","id":"cat-idol","name":"Cat Idol","divine_value":1,"volume_divine":0.1667,"change_7d_pct":100}
-{"category":"Idols","id":"hawk-idol","name":"Hawk Idol","divine_value":1,"volume_divine":2.17,"change_7d_pct":-50}
-{"category":"Idols","id":"idol-of-egrin","name":"Idol of Egrin","divine_value":1,"volume_divine":0.8333,"change_7d_pct":-77.78}
-{"category":"Idols","id":"idol-of-greust","name":"Idol of Greust","divine_value":1,"volume_divine":0.3333,"change_7d_pct":-87.5}
-{"category":"Idols","id":"idol-of-silk","name":"Idol of Silk","divine_value":1,"volume_divine":0.3333,"change_7d_pct":0}
-{"category":"Idols","id":"idol-of-the-martyr","name":"Idol of the Martyr","divine_value":1,"volume_divine":0.6667,"change_7d_pct":-66.67}
-{"category":"Idols","id":"idol-of-the-pharisee","name":"Idol of the Pharisee","divine_value":1,"volume_divine":0.1667,"change_7d_pct":-50}
-{"category":"Idols","id":"ox-idol","name":"Ox Idol","divine_value":1,"volume_divine":1,"change_7d_pct":100}
-{"category":"Idols","id":"wolf-idol","name":"Wolf Idol","divine_value":1,"volume_divine":0.3333,"change_7d_pct":-50}
-{"category":"Idols","id":"panther-idol","name":"Panther Idol","divine_value":0.7778,"volume_divine":1.17,"change_7d_pct":-74.07}
-{"category":"Idols","id":"owl-idol","name":"Owl Idol","divine_value":0.5,"volume_divine":0.6667,"change_7d_pct":-40.0}
-{"category":"Idols","id":"primate-idol","name":"Primate Idol","divine_value":0.3913,"volume_divine":1.5,"change_7d_pct":-60.87}
-{"category":"Idols","id":"idol-of-grold","name":"Idol of Grold","divine_value":0.3333,"volume_divine":0.6667,"change_7d_pct":-88.89}
-{"category":"Idols","id":"bear-idol","name":"Bear Idol","divine_value":0.3077,"volume_divine":0.6667,"change_7d_pct":-91.61}
-{"category":"Idols","id":"snake-idol","name":"Snake Idol","divine_value":0.25,"volume_divine":0.5,"change_7d_pct":-75.0}
-{"category":"Idols","id":"stag-idol","name":"Stag Idol","divine_value":0.006511,"volume_divine":0.001085,"change_7d_pct":-80}
-{"category":"LineageSupportGems","id":"uul-netols-embrace","name":"Uul-Netol's Embrace","divine_value":1271,"volume_divine":3177,"change_7d_pct":108.6}
-{"category":"LineageSupportGems","id":"atziris-communion","name":"Atziri's Communion","divine_value":905.9,"volume_divine":4228,"change_7d_pct":-82.87}
-{"category":"LineageSupportGems","id":"seraphs-heart","name":"Seraph's Heart","divine_value":860.2,"volume_divine":1434,"change_7d_pct":-71.33}
-{"category":"LineageSupportGems","id":"her-declaration","name":"Her Declaration","divine_value":587.6,"volume_divine":1567,"change_7d_pct":-80.73}
-{"category":"LineageSupportGems","id":"garukhans-resolve","name":"Garukhan's Resolve","divine_value":443.1,"volume_divine":5169,"change_7d_pct":-52.23}
-{"category":"LineageSupportGems","id":"breachlords-rift","name":"Breachlord's Rift","divine_value":353,"volume_divine":235.3,"change_7d_pct":-79.24}
-{"category":"LineageSupportGems","id":"tuls-stillness","name":"Tul's Stillness","divine_value":187.2,"volume_divine":592.8,"change_7d_pct":40.41}
-{"category":"LineageSupportGems","id":"eshs-radiance","name":"Esh's Radiance","divine_value":172.8,"volume_divine":749.0,"change_7d_pct":-39.35}
-{"category":"LineageSupportGems","id":"uhtreds-augury","name":"Uhtred's Augury","divine_value":172.6,"volume_divine":374.0,"change_7d_pct":-53.41}
-{"category":"LineageSupportGems","id":"voranas-siege","name":"Vorana's Siege","divine_value":171.8,"volume_divine":830.3,"change_7d_pct":-50.56}
-{"category":"LineageSupportGems","id":"breachlords-amalgam","name":"Breachlord's Amalgam","divine_value":170.4,"volume_divine":397.5,"change_7d_pct":-91.48}
-{"category":"LineageSupportGems","id":"olroths-conviction","name":"Olroth's Conviction","divine_value":135.6,"volume_divine":316.3,"change_7d_pct":-39.75}
-{"category":"LineageSupportGems","id":"rakiatas-flow","name":"Rakiata's Flow","divine_value":123.9,"volume_divine":2912,"change_7d_pct":-64.87}
-{"category":"LineageSupportGems","id":"styrns-ferocity","name":"Styrn's Ferocity","divine_value":99,"volume_divine":16.5,"change_7d_pct":1065}
-{"category":"LineageSupportGems","id":"xophs-pyre","name":"Xoph's Pyre","divine_value":86.64,"volume_divine":202.2,"change_7d_pct":368.3}
-{"category":"LineageSupportGems","id":"zarokhs-revolt","name":"Zarokh's Revolt","divine_value":81.33,"volume_divine":81.33,"change_7d_pct":-72.8}
-{"category":"LineageSupportGems","id":"uhtreds-exodus","name":"Uhtred's Exodus","divine_value":76.58,"volume_divine":242.5,"change_7d_pct":206.3}
-{"category":"LineageSupportGems","id":"cathas-brilliance","name":"Catha's Brilliance","divine_value":68.42,"volume_divine":273.7,"change_7d_pct":-29.22}
-{"category":"LineageSupportGems","id":"rigwalds-ferocity","name":"Rigwald's Ferocity","divine_value":58.6,"volume_divine":586.0,"change_7d_pct":3.66}
-{"category":"LineageSupportGems","id":"uhtreds-omen","name":"Uhtred's Omen","divine_value":32.38,"volume_divine":172.7,"change_7d_pct":-69.36}
-{"category":"LineageSupportGems","id":"atziris-allure","name":"Atziri's Allure","divine_value":27.57,"volume_divine":32.17,"change_7d_pct":-52.05}
-{"category":"LineageSupportGems","id":"arbiters-reach","name":"Arbiter's Reach","divine_value":26,"volume_divine":17.33,"change_7d_pct":-48}
-{"category":"LineageSupportGems","id":"ataluis-bloodletting","name":"Atalui's Bloodletting","divine_value":23.91,"volume_divine":127.5,"change_7d_pct":-50.37}
-{"category":"LineageSupportGems","id":"prototype-seventeen","name":"Prototype Seventeen","divine_value":20,"volume_divine":6.67,"change_7d_pct":-50}
-{"category":"LineageSupportGems","id":"khatals-rejuvenation","name":"Khatal's Rejuvenation","divine_value":18.56,"volume_divine":154.7,"change_7d_pct":-80.07}
-{"category":"LineageSupportGems","id":"ahns-citadel","name":"Ahn's Citadel","divine_value":17.27,"volume_divine":43.17,"change_7d_pct":-4.07}
-{"category":"LineageSupportGems","id":"eshs-prowess","name":"Esh's Prowess","divine_value":14.19,"volume_divine":37.83,"change_7d_pct":-95.91}
-{"category":"LineageSupportGems","id":"amanamus-tithe","name":"Amanamu's Tithe","divine_value":14,"volume_divine":44.33,"change_7d_pct":-64.1}
-{"category":"LineageSupportGems","id":"ixchels-torment","name":"Ixchel's Torment","divine_value":9.88,"volume_divine":13.17,"change_7d_pct":-45.14}
-{"category":"LineageSupportGems","id":"uhtreds-rite","name":"Uhtred's Rite","divine_value":9.83,"volume_divine":9.83,"change_7d_pct":9.26}
-{"category":"LineageSupportGems","id":"olroths-hubris","name":"Olroth's Hubris","divine_value":8.67,"volume_divine":13.0,"change_7d_pct":-74.13}
-{"category":"LineageSupportGems","id":"hayoxis-fulmination","name":"Hayoxi's Fulmination","divine_value":8.33,"volume_divine":8.33,"change_7d_pct":-41.52}
-{"category":"LineageSupportGems","id":"siones-temper","name":"Sione's Temper","divine_value":7.44,"volume_divine":22.33,"change_7d_pct":-29.1}
-{"category":"LineageSupportGems","id":"zarokhs-refrain","name":"Zarokh's Refrain","divine_value":7.33,"volume_divine":11.0,"change_7d_pct":-36.23}
-{"category":"LineageSupportGems","id":"tricksters-shard","name":"Trickster's Shard","divine_value":7.2,"volume_divine":18.0,"change_7d_pct":44.0}
-{"category":"LineageSupportGems","id":"kaoms-madness","name":"Kaom's Madness","divine_value":7.16,"volume_divine":29.83,"change_7d_pct":-27.19}
-{"category":"LineageSupportGems","id":"brutus-brain","name":"Brutus' Brain","divine_value":7.01,"volume_divine":114.5,"change_7d_pct":-27.48}
-{"category":"LineageSupportGems","id":"uhtreds-constellation","name":"Uhtred's Constellation","divine_value":6.71,"volume_divine":7.83,"change_7d_pct":-83.93}
-{"category":"LineageSupportGems","id":"eonyrs-thunder","name":"Eonyr's Thunder","divine_value":6.58,"volume_divine":13.17,"change_7d_pct":-87.64}
-{"category":"LineageSupportGems","id":"arbiters-ignition","name":"Arbiter's Ignition","divine_value":6.42,"volume_divine":20.33,"change_7d_pct":-50.61}
-{"category":"LineageSupportGems","id":"rathas-assault","name":"Ratha's Assault","divine_value":6.14,"volume_divine":7.17,"change_7d_pct":145.7}
-{"category":"LineageSupportGems","id":"tuls-avalanche","name":"Tul's Avalanche","divine_value":5.33,"volume_divine":2.67,"change_7d_pct":-80.25}
-{"category":"LineageSupportGems","id":"medveds-felling","name":"Medved's Felling","divine_value":5,"volume_divine":10,"change_7d_pct":-83.87}
-{"category":"LineageSupportGems","id":"zerphis-infamy","name":"Zerphi's Infamy","divine_value":4.84,"volume_divine":15.33,"change_7d_pct":-53.88}
-{"category":"LineageSupportGems","id":"diallas-desire","name":"Dialla's Desire","divine_value":4.52,"volume_divine":50.5,"change_7d_pct":-24.63}
-{"category":"LineageSupportGems","id":"morganas-tempest","name":"Morgana's Tempest","divine_value":3.33,"volume_divine":1.67,"change_7d_pct":-76.19}
-{"category":"LineageSupportGems","id":"ailiths-chimes","name":"Ailith's Chimes","divine_value":3.2,"volume_divine":28.83,"change_7d_pct":15.0}
-{"category":"LineageSupportGems","id":"einhars-beastrite","name":"Einhar's Beastrite","divine_value":3,"volume_divine":2.0,"change_7d_pct":0}
-{"category":"LineageSupportGems","id":"dominus-grasp","name":"Dominus' Grasp","divine_value":2.33,"volume_divine":5.83,"change_7d_pct":-12.5}
-{"category":"LineageSupportGems","id":"styrns-mountain","name":"Styrn's Mountain","divine_value":2.27,"volume_divine":4.17,"change_7d_pct":-87.37}
-{"category":"LineageSupportGems","id":"xibaquas-rending","name":"Xibaqua's Rending","divine_value":2,"volume_divine":0.3333,"change_7d_pct":100}
-{"category":"LineageSupportGems","id":"mórrigans-insight","name":"Mórrigan's Insight","divine_value":1.71,"volume_divine":4.83,"change_7d_pct":-98.74}
-{"category":"LineageSupportGems","id":"doedres-undoing","name":"Doedre's Undoing","divine_value":1.67,"volume_divine":17.0,"change_7d_pct":-92.19}
-{"category":"LineageSupportGems","id":"tangmazus-thurible","name":"Tangmazu's Thurible","divine_value":1.67,"volume_divine":0.8333,"change_7d_pct":66.67}
-{"category":"LineageSupportGems","id":"atziris-impatience","name":"Atziri's Impatience","divine_value":1.25,"volume_divine":0.8333,"change_7d_pct":-78.26}
-{"category":"LineageSupportGems","id":"tecrods-revenge","name":"Tecrod's Revenge","divine_value":1.25,"volume_divine":0.8333,"change_7d_pct":25.0}
-{"category":"LineageSupportGems","id":"arjuns-medal","name":"Arjun's Medal","divine_value":1,"volume_divine":1.33,"change_7d_pct":-25.0}
-{"category":"LineageSupportGems","id":"guatelitzis-ablation","name":"Guatelitzi's Ablation","divine_value":1,"volume_divine":0.1667,"change_7d_pct":-33.33}
-{"category":"LineageSupportGems","id":"kalisas-crescendo","name":"Kalisa's Crescendo","divine_value":1,"volume_divine":0.3333,"change_7d_pct":-50}
-{"category":"LineageSupportGems","id":"kurgals-leash","name":"Kurgal's Leash","divine_value":1,"volume_divine":0.6667,"change_7d_pct":0}
-{"category":"LineageSupportGems","id":"oisins-oath","name":"Oisín's Oath","divine_value":1,"volume_divine":1.83,"change_7d_pct":-33.33}
-{"category":"LineageSupportGems","id":"varashtas-blessing","name":"Varashta's Blessing","divine_value":1,"volume_divine":0.1667,"change_7d_pct":0}
-{"category":"LineageSupportGems","id":"vruuns-aftermath","name":"Vruun's Aftermath","divine_value":1,"volume_divine":0.3333,"change_7d_pct":100}
-{"category":"LineageSupportGems","id":"paquates-pact","name":"Paquate's Pact","divine_value":0.5,"volume_divine":0.1667,"change_7d_pct":-66.67}
-{"category":"LineageSupportGems","id":"daressos-passion","name":"Daresso's Passion","divine_value":0.4667,"volume_divine":1.17,"change_7d_pct":-44.0}
-{"category":"LineageSupportGems","id":"kulemaks-dominion","name":"Kulemak's Dominion","divine_value":0.2053,"volume_divine":0.03422,"change_7d_pct":0}
-{"category":"LineageSupportGems","id":"tasalios-rhythm","name":"Tasalio's Rhythm","divine_value":0.1953,"volume_divine":0.06511,"change_7d_pct":139.8}
-{"category":"LineageSupportGems","id":"tacatis-ire","name":"Tacati's Ire","divine_value":0.1,"volume_divine":0.1667,"change_7d_pct":-60}
-{"category":"LineageSupportGems","id":"cirels-cultivation","name":"Cirel's Cultivation","divine_value":0.02604,"volume_divine":0.004341,"change_7d_pct":-20}
-{"category":"LineageSupportGems","id":"uruks-smelting","name":"Uruk's Smelting","divine_value":0.01221,"volume_divine":0.0509,"change_7d_pct":-97.79}
-{"category":"LineageSupportGems","id":"vilentas-propulsion","name":"Vilenta's Propulsion","divine_value":0.001262,"volume_divine":0.003364,"change_7d_pct":-98.06}
-{"category":"LineageSupportGems","id":"bhatairs-vengeance","name":"Bhatair's Vengeance","divine_value":0.0007553,"volume_divine":0.003147,"change_7d_pct":-96.13}
-{"category":"LineageSupportGems","id":"arakaalis-lust","name":"Arakaali's Lust","divine_value":0.0006511,"volume_divine":0.0006511,"change_7d_pct":-88.89}
-{"category":"LineageSupportGems","id":"helbryms-hide","name":"Helbrym's Hide","divine_value":0.0006511,"volume_divine":0.0001085,"change_7d_pct":-98}
-{"category":"LineageSupportGems","id":"romiras-requital","name":"Romira's Requital","divine_value":0.0006511,"volume_divine":0.001302,"change_7d_pct":0}
-{"category":"LineageSupportGems","id":"tawhoas-tending","name":"Tawhoa's Tending","divine_value":0.0006511,"volume_divine":0.0007596,"change_7d_pct":-95}
-{"category":"LineageSupportGems","id":"vruuns-inevitability","name":"Vruun's Inevitability","divine_value":0.0006511,"volume_divine":0.000217,"change_7d_pct":-97.78}
-{"category":"Ritual","id":"omen-of-sinistral-erasure","name":"Omen of Sinistral Erasure","divine_value":220.1,"volume_divine":11521,"change_7d_pct":69.34}
-{"category":"Ritual","id":"omen-of-sinistral-annulment","name":"Omen of Sinistral Annulment","divine_value":186.7,"volume_divine":11796,"change_7d_pct":8.69}
-{"category":"Ritual","id":"omen-of-whittling","name":"Omen of Whittling","divine_value":122.2,"volume_divine":32189,"change_7d_pct":44.78}
-{"category":"Ritual","id":"omen-of-dextral-annulment","name":"Omen of Dextral Annulment","divine_value":92.88,"volume_divine":3963,"change_7d_pct":-12.96}
-{"category":"Ritual","id":"omen-of-dextral-erasure","name":"Omen of Dextral Erasure","divine_value":91.85,"volume_divine":5297,"change_7d_pct":-20.67}
-{"category":"Ritual","id":"omen-of-light","name":"Omen of Light","divine_value":68.83,"volume_divine":20717,"change_7d_pct":11.76}
-{"category":"Ritual","id":"omen-of-chance","name":"Omen of Chance","divine_value":56.64,"volume_divine":236.0,"change_7d_pct":-21.33}
-{"category":"Ritual","id":"omen-of-sanctification","name":"Omen of Sanctification","divine_value":9.45,"volume_divine":228.3,"change_7d_pct":-44.24}
-{"category":"Ritual","id":"head-of-the-king","name":"Head of the King","divine_value":5.53,"volume_divine":280.3,"change_7d_pct":-76.31}
-{"category":"Ritual","id":"omen-of-secret-compartments","name":"Omen of Secret Compartments","divine_value":4.23,"volume_divine":43.67,"change_7d_pct":102.8}
-{"category":"Ritual","id":"omen-of-the-blessed","name":"Omen of the Blessed","divine_value":3.52,"volume_divine":136.5,"change_7d_pct":-15.15}
-{"category":"Ritual","id":"omen-of-answered-prayers","name":"Omen of Answered Prayers","divine_value":3,"volume_divine":0.5,"change_7d_pct":-85}
-{"category":"Ritual","id":"omen-of-chaotic-quantity","name":"Omen of Chaotic Quantity","divine_value":1.78,"volume_divine":311.0,"change_7d_pct":17.24}
-{"category":"Ritual","id":"omen-of-sinistral-crystallisation","name":"Omen of Sinistral Crystallisation","divine_value":1.18,"volume_divine":53.67,"change_7d_pct":-29.39}
-{"category":"Ritual","id":"omen-of-dextral-crystallisation","name":"Omen of Dextral Crystallisation","divine_value":1.13,"volume_divine":73.33,"change_7d_pct":29.84}
-{"category":"Ritual","id":"omen-of-the-blackblooded","name":"Omen of the Blackblooded","divine_value":0.9821,"volume_divine":9.17,"change_7d_pct":2846}
-{"category":"Ritual","id":"omen-of-chaotic-effectiveness","name":"Omen of Chaotic Effectiveness","divine_value":0.9025,"volume_divine":223.7,"change_7d_pct":-38.26}
-{"category":"Ritual","id":"omen-of-chaotic-rarity","name":"Omen of Chaotic Rarity","divine_value":0.577,"volume_divine":147.3,"change_7d_pct":-40.7}
-{"category":"Ritual","id":"omen-of-dextral-exaltation","name":"Omen of Dextral Exaltation","divine_value":0.5551,"volume_divine":62.17,"change_7d_pct":-19.37}
-{"category":"Ritual","id":"omen-of-the-hunt","name":"Omen of the Hunt","divine_value":0.5263,"volume_divine":1.67,"change_7d_pct":-97.81}
-{"category":"Ritual","id":"omen-of-bartering","name":"Omen of Bartering","divine_value":0.5053,"volume_divine":428.7,"change_7d_pct":-13.7}
-{"category":"Ritual","id":"omen-of-abyssal-echoes","name":"Omen of Abyssal Echoes","divine_value":0.3706,"volume_divine":214.8,"change_7d_pct":-21.64}
-{"category":"Ritual","id":"omen-of-catalysing-exaltation","name":"Omen of Catalysing Exaltation","divine_value":0.3676,"volume_divine":8.33,"change_7d_pct":-81.62}
-{"category":"Ritual","id":"omen-of-chaotic-monsters","name":"Omen of Chaotic Monsters","divine_value":0.3185,"volume_divine":143.0,"change_7d_pct":-17.19}
-{"category":"Ritual","id":"sacred-bloom","name":"Sacred Bloom","divine_value":0.3043,"volume_divine":2.33,"change_7d_pct":-92.72}
-{"category":"Ritual","id":"omen-of-sinistral-exaltation","name":"Omen of Sinistral Exaltation","divine_value":0.2951,"volume_divine":82.0,"change_7d_pct":-75.13}
-{"category":"Ritual","id":"omen-of-amelioration","name":"Omen of Amelioration","divine_value":0.2405,"volume_divine":15.83,"change_7d_pct":-92.38}
-{"category":"Ritual","id":"an-audience-with-the-king","name":"An Audience with the King","divine_value":0.2252,"volume_divine":5.67,"change_7d_pct":-77.48}
-{"category":"Ritual","id":"omen-of-the-ancients","name":"Omen of the Ancients","divine_value":0.1263,"volume_divine":16.5,"change_7d_pct":-83.16}
-{"category":"Ritual","id":"omen-of-greater-exaltation","name":"Omen of Greater Exaltation","divine_value":0.09399,"volume_divine":18.5,"change_7d_pct":-74.94}
-{"category":"Ritual","id":"omen-of-putrefaction","name":"Omen of Putrefaction","divine_value":0.09162,"volume_divine":11.67,"change_7d_pct":83.25}
-{"category":"Ritual","id":"omen-of-dextral-necromancy","name":"Omen of Dextral Necromancy","divine_value":0.07328,"volume_divine":2.83,"change_7d_pct":18.29}
-{"category":"Ritual","id":"omen-of-the-sovereign","name":"Omen of the Sovereign","divine_value":0.06199,"volume_divine":8.83,"change_7d_pct":209.9}
-{"category":"Ritual","id":"omen-of-resurgence","name":"Omen of Resurgence","divine_value":0.04272,"volume_divine":3.67,"change_7d_pct":-88.5}
-{"category":"Ritual","id":"omen-of-the-liege","name":"Omen of the Liege","divine_value":0.01,"volume_divine":0.8333,"change_7d_pct":10.0}
-{"category":"Ritual","id":"omen-of-refreshment","name":"Omen of Refreshment","divine_value":0.001302,"volume_divine":0.0102,"change_7d_pct":-55.56}
-{"category":"Ritual","id":"omen-of-sinistral-necromancy","name":"Omen of Sinistral Necromancy","divine_value":0.001065,"volume_divine":0.1397,"change_7d_pct":-93.46}
-{"category":"Ritual","id":"omen-of-reinforcements","name":"Omen of Reinforcements","divine_value":0.0006511,"volume_divine":0.0001085,"change_7d_pct":-99.29}
-{"category":"Ritual","id":"omen-of-gambling","name":"Omen of Gambling","divine_value":8.818e-05,"volume_divine":0.009333,"change_7d_pct":-94.86}
-{"category":"Runes","id":"aldurs-legacy","name":"Aldur's Legacy","divine_value":3518,"volume_divine":8210,"change_7d_pct":-41.36}
-{"category":"Runes","id":"emergent-possibility","name":"Emergent Possibility","divine_value":432.7,"volume_divine":216.3,"change_7d_pct":-60.43}
-{"category":"Runes","id":"perfect-desert-rune","name":"Perfect Desert Rune","divine_value":95.5,"volume_divine":191.0,"change_7d_pct":6.7}
-{"category":"Runes","id":"perfect-storm-rune","name":"Perfect Storm Rune","divine_value":80.92,"volume_divine":175.3,"change_7d_pct":-71.44}
-{"category":"Runes","id":"perfect-vision-rune","name":"Perfect Vision Rune","divine_value":67.5,"volume_divine":135.0,"change_7d_pct":-43.75}
-{"category":"Runes","id":"perfect-charging-rune","name":"Perfect Charging Rune","divine_value":60,"volume_divine":20.0,"change_7d_pct":306.8}
-{"category":"Runes","id":"serles-triumph","name":"Serle's Triumph","divine_value":58.64,"volume_divine":215.0,"change_7d_pct":-16.61}
-{"category":"Runes","id":"perfect-resolve-rune","name":"Perfect Resolve Rune","divine_value":56.56,"volume_divine":84.83,"change_7d_pct":-77.38}
-{"category":"Runes","id":"perfect-mind-rune","name":"Perfect Mind Rune","divine_value":55.58,"volume_divine":222.3,"change_7d_pct":-72.21}
-{"category":"Runes","id":"emergent-vigour","name":"Emergent Vigour","divine_value":52,"volume_divine":8.67,"change_7d_pct":82.1}
-{"category":"Runes","id":"perfect-glacial-rune","name":"Perfect Glacial Rune","divine_value":51.38,"volume_divine":137.0,"change_7d_pct":-51.07}
-{"category":"Runes","id":"perfect-body-rune","name":"Perfect Body Rune","divine_value":47.96,"volume_divine":183.8,"change_7d_pct":-43.58}
-{"category":"Runes","id":"ancient-rune-of-shattering","name":"Ancient Rune of Shattering","divine_value":45,"volume_divine":7.5,"change_7d_pct":800}
-{"category":"Runes","id":"perfect-robust-rune","name":"Perfect Robust Rune","divine_value":44.62,"volume_divine":59.5,"change_7d_pct":-32.68}
-{"category":"Runes","id":"perfect-ward-rune","name":"Perfect Ward Rune","divine_value":41.43,"volume_divine":48.33,"change_7d_pct":-53.97}
-{"category":"Runes","id":"perfect-adept-rune","name":"Perfect Adept Rune","divine_value":39.75,"volume_divine":53.0,"change_7d_pct":-73.5}
-{"category":"Runes","id":"perfect-iron-rune","name":"Perfect Iron Rune","divine_value":35.08,"volume_divine":578.8,"change_7d_pct":-57.63}
-{"category":"Runes","id":"perfect-inspiration-rune","name":"Perfect Inspiration Rune","divine_value":34.71,"volume_divine":40.5,"change_7d_pct":-61.43}
-{"category":"Runes","id":"warding-rune-of-heart","name":"Warding Rune of Heart","divine_value":27,"volume_divine":22.5,"change_7d_pct":125}
-{"category":"Runes","id":"greater-rune-of-leadership","name":"Greater Rune of Leadership","divine_value":24.5,"volume_divine":8.17,"change_7d_pct":104.2}
-{"category":"Runes","id":"astrids-creativity","name":"Astrid's Creativity","divine_value":21.53,"volume_divine":258.3,"change_7d_pct":-54.92}
-{"category":"Runes","id":"greater-rune-of-alacrity","name":"Greater Rune of Alacrity","divine_value":17.42,"volume_divine":69.67,"change_7d_pct":-51.62}
-{"category":"Runes","id":"cadigans-epiphany","name":"Cadigan's Epiphany","divine_value":16.07,"volume_divine":158.0,"change_7d_pct":-59.83}
-{"category":"Runes","id":"emergent-instinct","name":"Emergent Instinct","divine_value":10,"volume_divine":1.67,"change_7d_pct":-77.78}
+{"category":"Fragments","id":"origin-cradle","name":"Origin Cradle","divine_value":22.38,"volume_divine":339.5,"change_7d_pct":22.1}
+{"category":"Fragments","id":"ritualistic-reliquary-key","name":"Ritualistic Reliquary Key","divine_value":20,"volume_divine":43.33,"change_7d_pct":0}
+{"category":"Fragments","id":"deadly-fate","name":"Deadly Fate","divine_value":17.32,"volume_divine":710.0,"change_7d_pct":-22.88}
+{"category":"Fragments","id":"victorious-fate","name":"Victorious Fate","divine_value":17.13,"volume_divine":608.0,"change_7d_pct":-10.67}
+{"category":"Fragments","id":"origin-spark","name":"Origin Spark","divine_value":16.7,"volume_divine":247.7,"change_7d_pct":-65.11}
+{"category":"Fragments","id":"faded-crisis-fragment","name":"Faded Crisis Fragment","divine_value":15.84,"volume_divine":662.5,"change_7d_pct":47.32}
+{"category":"Fragments","id":"cowardly-fate","name":"Cowardly Fate","divine_value":14.41,"volume_divine":533.0,"change_7d_pct":-34.52}
+{"category":"Fragments","id":"kulemaks-invitation","name":"Kulemak's Invitation","divine_value":12.08,"volume_divine":1063,"change_7d_pct":23.19}
+{"category":"Fragments","id":"simulacrum","name":"Simulacrum","divine_value":7.54,"volume_divine":622.2,"change_7d_pct":-71.98}
+{"category":"Fragments","id":"the-triskelion-reforged","name":"The Triskelion Reforged","divine_value":5,"volume_divine":12.5,"change_7d_pct":-75}
+{"category":"Fragments","id":"weathered-crisis-fragment","name":"Weathered Crisis Fragment","divine_value":3.96,"volume_divine":361.2,"change_7d_pct":-45.07}
+{"category":"Fragments","id":"shattered-triskelion","name":"Shattered Triskelion","divine_value":3.85,"volume_divine":8.33,"change_7d_pct":-23.08}
+{"category":"Fragments","id":"ancient-crisis-fragment","name":"Ancient Crisis Fragment","divine_value":2.2,"volume_divine":187.0,"change_7d_pct":-70.51}
+{"category":"Fragments","id":"call-of-the-shadows","name":"Call of the Shadows","divine_value":2.06,"volume_divine":200.0,"change_7d_pct":-54.46}
+{"category":"Fragments","id":"twilight-reliquary-key","name":"Twilight Reliquary Key","divine_value":1.37,"volume_divine":45.37,"change_7d_pct":-72.1}
+{"category":"Fragments","id":"ravens-reflection","name":"Raven's Reflection","divine_value":0.9804,"volume_divine":125.0,"change_7d_pct":-24.91}
+{"category":"Fragments","id":"simulacrum-splinter","name":"Simulacrum Splinter","divine_value":0.002132,"volume_divine":0.07106,"change_7d_pct":0}
+{"category":"Idols","id":"carved-majesty","name":"Carved Majesty","divine_value":1450,"volume_divine":966.5,"change_7d_pct":-0.28}
+{"category":"Idols","id":"idol-of-eramir","name":"Idol of Eramir","divine_value":51.86,"volume_divine":60.5,"change_7d_pct":1113}
+{"category":"Idols","id":"carved-tenacity","name":"Carved Tenacity","divine_value":33.67,"volume_divine":16.83,"change_7d_pct":-75.95}
+{"category":"Idols","id":"carved-mischief","name":"Carved Mischief","divine_value":29,"volume_divine":4.83,"change_7d_pct":-38.3}
+{"category":"Idols","id":"idol-of-sirrius","name":"Idol of Sirrius","divine_value":11.3,"volume_divine":81.0,"change_7d_pct":-44.87}
+{"category":"Idols","id":"idol-of-eeshta","name":"Idol of Eeshta","divine_value":9.71,"volume_divine":11.33,"change_7d_pct":-40.52}
+{"category":"Idols","id":"fox-idol","name":"Fox Idol","divine_value":9.68,"volume_divine":54.83,"change_7d_pct":-58.6}
+{"category":"Idols","id":"idol-of-alira","name":"Idol of Alira","divine_value":8.62,"volume_divine":11.5,"change_7d_pct":762.5}
+{"category":"Idols","id":"idol-of-ralakesh","name":"Idol of Ralakesh","divine_value":7.62,"volume_divine":10.17,"change_7d_pct":-21.12}
+{"category":"Idols","id":"idol-of-maxarius","name":"Idol of Maxarius","divine_value":5,"volume_divine":3.33,"change_7d_pct":-60}
+{"category":"Idols","id":"idol-of-the-sycophant","name":"Idol of the Sycophant","divine_value":4.5,"volume_divine":3.0,"change_7d_pct":-43.75}
+{"category":"Idols","id":"idol-of-kraityn","name":"Idol of Kraityn","divine_value":4,"volume_divine":3.33,"change_7d_pct":-33.33}
+{"category":"Idols","id":"stoat-idol","name":"Stoat Idol","divine_value":4,"volume_divine":0.6667,"change_7d_pct":-36.84}
+{"category":"Idols","id":"idol-of-thruldana","name":"Idol of Thruldana","divine_value":3.86,"volume_divine":4.5,"change_7d_pct":-61.43}
+{"category":"Idols","id":"rabbit-idol","name":"Rabbit Idol","divine_value":2.69,"volume_divine":16.17,"change_7d_pct":34.72}
+{"category":"Idols","id":"idol-of-oak","name":"Idol of Oak","divine_value":2.4,"volume_divine":2.0,"change_7d_pct":105.7}
+{"category":"Idols","id":"idol-of-yeena","name":"Idol of Yeena","divine_value":2,"volume_divine":1.0,"change_7d_pct":-50}
+{"category":"Idols","id":"idol-of-egrin","name":"Idol of Egrin","divine_value":1.2,"volume_divine":1.0,"change_7d_pct":-73.33}
+{"category":"Idols","id":"cat-idol","name":"Cat Idol","divine_value":1,"volume_divine":0.5,"change_7d_pct":100}
+{"category":"Idols","id":"hawk-idol","name":"Hawk Idol","divine_value":1,"volume_divine":1.67,"change_7d_pct":-50}
+{"category":"Idols","id":"idol-of-greust","name":"Idol of Greust","divine_value":1,"volume_divine":0.5,"change_7d_pct":-87.5}
+{"category":"Idols","id":"idol-of-silk","name":"Idol of Silk","divine_value":1,"volume_divine":0.1667,"change_7d_pct":0}
+{"category":"Idols","id":"idol-of-the-martyr","name":"Idol of the Martyr","divine_value":0.8333,"volume_divine":0.8333,"change_7d_pct":-72.22}
+{"category":"Idols","id":"primate-idol","name":"Primate Idol","divine_value":0.7692,"volume_divine":3.33,"change_7d_pct":-23.08}
+{"category":"Idols","id":"panther-idol","name":"Panther Idol","divine_value":0.7,"volume_divine":1.17,"change_7d_pct":-76.67}
+{"category":"Idols","id":"ox-idol","name":"Ox Idol","divine_value":0.5385,"volume_divine":1.17,"change_7d_pct":7.69}
+{"category":"Idols","id":"bear-idol","name":"Bear Idol","divine_value":0.5,"volume_divine":1.33,"change_7d_pct":-83.33}
+{"category":"Idols","id":"owl-idol","name":"Owl Idol","divine_value":0.4,"volume_divine":0.6667,"change_7d_pct":-60.0}
+{"category":"Idols","id":"boar-idol","name":"Boar Idol","divine_value":0.3333,"volume_divine":0.1667,"change_7d_pct":-33.33}
+{"category":"Idols","id":"idol-of-grold","name":"Idol of Grold","divine_value":0.3333,"volume_divine":1.0,"change_7d_pct":-88.89}
+{"category":"Idols","id":"snake-idol","name":"Snake Idol","divine_value":0.3077,"volume_divine":0.6667,"change_7d_pct":-69.23}
+{"category":"LineageSupportGems","id":"uul-netols-embrace","name":"Uul-Netol's Embrace","divine_value":1206,"volume_divine":2613,"change_7d_pct":115.0}
+{"category":"LineageSupportGems","id":"atziris-communion","name":"Atziri's Communion","divine_value":985.3,"volume_divine":2135,"change_7d_pct":-79.89}
+{"category":"LineageSupportGems","id":"seraphs-heart","name":"Seraph's Heart","divine_value":796.1,"volume_divine":1194,"change_7d_pct":-73.46}
+{"category":"LineageSupportGems","id":"her-declaration","name":"Her Declaration","divine_value":596.6,"volume_divine":994.3,"change_7d_pct":-76.6}
+{"category":"LineageSupportGems","id":"garukhans-resolve","name":"Garukhan's Resolve","divine_value":453.7,"volume_divine":2268,"change_7d_pct":-54.64}
+{"category":"LineageSupportGems","id":"voranas-siege","name":"Vorana's Siege","divine_value":191.1,"volume_divine":477.7,"change_7d_pct":-42.79}
+{"category":"LineageSupportGems","id":"tuls-stillness","name":"Tul's Stillness","divine_value":181.4,"volume_divine":211.7,"change_7d_pct":159.9}
+{"category":"LineageSupportGems","id":"breachlords-amalgam","name":"Breachlord's Amalgam","divine_value":173.1,"volume_divine":259.7,"change_7d_pct":-91.34}
+{"category":"LineageSupportGems","id":"uhtreds-augury","name":"Uhtred's Augury","divine_value":169.7,"volume_divine":339.3,"change_7d_pct":-72.37}
+{"category":"LineageSupportGems","id":"eshs-radiance","name":"Esh's Radiance","divine_value":154.6,"volume_divine":180.3,"change_7d_pct":-44.89}
+{"category":"LineageSupportGems","id":"olroths-conviction","name":"Olroth's Conviction","divine_value":113.1,"volume_divine":207.3,"change_7d_pct":-49.74}
+{"category":"LineageSupportGems","id":"rakiatas-flow","name":"Rakiata's Flow","divine_value":111.0,"volume_divine":1573,"change_7d_pct":-77.23}
+{"category":"LineageSupportGems","id":"xophs-pyre","name":"Xoph's Pyre","divine_value":86.08,"volume_divine":186.5,"change_7d_pct":-12.17}
+{"category":"LineageSupportGems","id":"cathas-brilliance","name":"Catha's Brilliance","divine_value":65.42,"volume_divine":130.8,"change_7d_pct":-32.33}
+{"category":"LineageSupportGems","id":"uhtreds-exodus","name":"Uhtred's Exodus","divine_value":58.5,"volume_divine":136.5,"change_7d_pct":3.54}
+{"category":"LineageSupportGems","id":"rigwalds-ferocity","name":"Rigwald's Ferocity","divine_value":55.71,"volume_divine":325.0,"change_7d_pct":66.31}
+{"category":"LineageSupportGems","id":"arbiters-reach","name":"Arbiter's Reach","divine_value":45,"volume_divine":7.5,"change_7d_pct":-10}
+{"category":"LineageSupportGems","id":"atziris-allure","name":"Atziri's Allure","divine_value":36.6,"volume_divine":30.5,"change_7d_pct":-36.35}
+{"category":"LineageSupportGems","id":"uhtreds-omen","name":"Uhtred's Omen","divine_value":35.62,"volume_divine":77.17,"change_7d_pct":-68.55}
+{"category":"LineageSupportGems","id":"prototype-seventeen","name":"Prototype Seventeen","divine_value":34,"volume_divine":5.67,"change_7d_pct":-15}
+{"category":"LineageSupportGems","id":"styrns-ferocity","name":"Styrn's Ferocity","divine_value":31,"volume_divine":20.67,"change_7d_pct":264.7}
+{"category":"LineageSupportGems","id":"kaoms-madness","name":"Kaom's Madness","divine_value":23.73,"volume_divine":87.0,"change_7d_pct":122.4}
+{"category":"LineageSupportGems","id":"ataluis-bloodletting","name":"Atalui's Bloodletting","divine_value":22.74,"volume_divine":87.17,"change_7d_pct":-54.06}
+{"category":"LineageSupportGems","id":"khatals-rejuvenation","name":"Khatal's Rejuvenation","divine_value":22.62,"volume_divine":79.17,"change_7d_pct":-82.37}
+{"category":"LineageSupportGems","id":"brutus-brain","name":"Brutus' Brain","divine_value":21.06,"volume_divine":228.2,"change_7d_pct":110.6}
+{"category":"LineageSupportGems","id":"olroths-hubris","name":"Olroth's Hubris","divine_value":18,"volume_divine":9.0,"change_7d_pct":-46.27}
+{"category":"LineageSupportGems","id":"eshs-prowess","name":"Esh's Prowess","divine_value":17.75,"volume_divine":11.83,"change_7d_pct":-94.62}
+{"category":"LineageSupportGems","id":"ahns-citadel","name":"Ahn's Citadel","divine_value":15.82,"volume_divine":44.83,"change_7d_pct":-24.65}
+{"category":"LineageSupportGems","id":"amanamus-tithe","name":"Amanamu's Tithe","divine_value":13.69,"volume_divine":29.67,"change_7d_pct":-51.1}
+{"category":"LineageSupportGems","id":"styrns-mountain","name":"Styrn's Mountain","divine_value":8.53,"volume_divine":1.42,"change_7d_pct":627.3}
+{"category":"LineageSupportGems","id":"medveds-felling","name":"Medved's Felling","divine_value":7.85,"volume_divine":17.0,"change_7d_pct":-79.75}
+{"category":"LineageSupportGems","id":"zerphis-infamy","name":"Zerphi's Infamy","divine_value":7.7,"volume_divine":25.67,"change_7d_pct":-33.04}
+{"category":"LineageSupportGems","id":"eonyrs-thunder","name":"Eonyr's Thunder","divine_value":7.6,"volume_divine":6.33,"change_7d_pct":-87.12}
+{"category":"LineageSupportGems","id":"hayoxis-fulmination","name":"Hayoxi's Fulmination","divine_value":7,"volume_divine":1.17,"change_7d_pct":600}
+{"category":"LineageSupportGems","id":"kalisas-crescendo","name":"Kalisa's Crescendo","divine_value":6.18,"volume_divine":2.06,"change_7d_pct":2800}
+{"category":"LineageSupportGems","id":"siones-temper","name":"Sione's Temper","divine_value":6.17,"volume_divine":12.33,"change_7d_pct":-62.05}
+{"category":"LineageSupportGems","id":"uhtreds-rite","name":"Uhtred's Rite","divine_value":5.83,"volume_divine":5.83,"change_7d_pct":483.3}
+{"category":"LineageSupportGems","id":"zarokhs-refrain","name":"Zarokh's Refrain","divine_value":5.5,"volume_divine":3.67,"change_7d_pct":-52.17}
+{"category":"LineageSupportGems","id":"diallas-desire","name":"Dialla's Desire","divine_value":4.38,"volume_divine":55.5,"change_7d_pct":-45.23}
+{"category":"LineageSupportGems","id":"tuls-avalanche","name":"Tul's Avalanche","divine_value":4.33,"volume_divine":2.17,"change_7d_pct":-83.95}
+{"category":"LineageSupportGems","id":"atziris-impatience","name":"Atziri's Impatience","divine_value":4.25,"volume_divine":5.67,"change_7d_pct":-39.29}
+{"category":"LineageSupportGems","id":"uhtreds-constellation","name":"Uhtred's Constellation","divine_value":4.23,"volume_divine":9.17,"change_7d_pct":-92.77}
+{"category":"LineageSupportGems","id":"rathas-assault","name":"Ratha's Assault","divine_value":4,"volume_divine":4.67,"change_7d_pct":60}
+{"category":"LineageSupportGems","id":"einhars-beastrite","name":"Einhar's Beastrite","divine_value":3,"volume_divine":1.5,"change_7d_pct":0}
+{"category":"LineageSupportGems","id":"tricksters-shard","name":"Trickster's Shard","divine_value":3,"volume_divine":2.5,"change_7d_pct":-64.71}
+{"category":"LineageSupportGems","id":"ailiths-chimes","name":"Ailith's Chimes","divine_value":2.5,"volume_divine":9.17,"change_7d_pct":-20.9}
+{"category":"LineageSupportGems","id":"doedres-undoing","name":"Doedre's Undoing","divine_value":2.39,"volume_divine":11.17,"change_7d_pct":-87.41}
+{"category":"LineageSupportGems","id":"tangmazus-thurible","name":"Tangmazu's Thurible","divine_value":2,"volume_divine":0.3333,"change_7d_pct":33.33}
+{"category":"LineageSupportGems","id":"mórrigans-insight","name":"Mórrigan's Insight","divine_value":1.9,"volume_divine":3.17,"change_7d_pct":-97.89}
+{"category":"LineageSupportGems","id":"arbiters-ignition","name":"Arbiter's Ignition","divine_value":1.67,"volume_divine":3.33,"change_7d_pct":-87.65}
+{"category":"LineageSupportGems","id":"dominus-grasp","name":"Dominus' Grasp","divine_value":1.6,"volume_divine":2.67,"change_7d_pct":-20.0}
+{"category":"LineageSupportGems","id":"tecrods-revenge","name":"Tecrod's Revenge","divine_value":1.43,"volume_divine":1.67,"change_7d_pct":42.86}
+{"category":"LineageSupportGems","id":"kurgals-leash","name":"Kurgal's Leash","divine_value":1,"volume_divine":0.3333,"change_7d_pct":0}
+{"category":"LineageSupportGems","id":"morganas-tempest","name":"Morgana's Tempest","divine_value":1,"volume_divine":0.5,"change_7d_pct":-92.86}
+{"category":"LineageSupportGems","id":"oisins-oath","name":"Oisín's Oath","divine_value":1,"volume_divine":1.33,"change_7d_pct":0}
+{"category":"LineageSupportGems","id":"paquates-pact","name":"Paquate's Pact","divine_value":1,"volume_divine":1.67,"change_7d_pct":-33.33}
+{"category":"LineageSupportGems","id":"tasalios-rhythm","name":"Tasalio's Rhythm","divine_value":1,"volume_divine":0.1667,"change_7d_pct":0}
+{"category":"LineageSupportGems","id":"vruuns-inevitability","name":"Vruun's Inevitability","divine_value":0.75,"volume_divine":0.5,"change_7d_pct":-25.0}
+{"category":"LineageSupportGems","id":"uruks-smelting","name":"Uruk's Smelting","divine_value":0.5556,"volume_divine":0.8333,"change_7d_pct":-44.44}
+{"category":"LineageSupportGems","id":"arjuns-medal","name":"Arjun's Medal","divine_value":0.5,"volume_divine":0.1667,"change_7d_pct":-66.67}
+{"category":"LineageSupportGems","id":"daressos-passion","name":"Daresso's Passion","divine_value":0.5,"volume_divine":0.3333,"change_7d_pct":-40.0}
+{"category":"LineageSupportGems","id":"bhatairs-vengeance","name":"Bhatair's Vengeance","divine_value":0.001525,"volume_divine":0.001525,"change_7d_pct":-90.69}
+{"category":"LineageSupportGems","id":"guatelitzis-ablation","name":"Guatelitzi's Ablation","divine_value":0.001525,"volume_divine":0.001525,"change_7d_pct":-14.41}
+{"category":"LineageSupportGems","id":"vilentas-propulsion","name":"Vilenta's Propulsion","divine_value":0.001407,"volume_divine":0.003049,"change_7d_pct":-97.23}
+{"category":"LineageSupportGems","id":"helbryms-hide","name":"Helbrym's Hide","divine_value":0.0005082,"volume_divine":8.47e-05,"change_7d_pct":-98}
+{"category":"LineageSupportGems","id":"romiras-requital","name":"Romira's Requital","divine_value":0.0005082,"volume_divine":0.0007623,"change_7d_pct":0}
+{"category":"LineageSupportGems","id":"tacatis-ire","name":"Tacati's Ire","divine_value":0.0005082,"volume_divine":0.0003388,"change_7d_pct":0}
+{"category":"LineageSupportGems","id":"tawhoas-tending","name":"Tawhoa's Tending","divine_value":0.0005082,"volume_divine":0.0004235,"change_7d_pct":-95}
+{"category":"LineageSupportGems","id":"vruuns-aftermath","name":"Vruun's Aftermath","divine_value":0.0005082,"volume_divine":0.0003388,"change_7d_pct":-90}
+{"category":"LineageSupportGems","id":"arakaalis-lust","name":"Arakaali's Lust","divine_value":0.0004235,"volume_divine":0.0004235,"change_7d_pct":-90.74}
+{"category":"Ritual","id":"omen-of-sinistral-annulment","name":"Omen of Sinistral Annulment","divine_value":189.3,"volume_divine":8582,"change_7d_pct":8.23}
+{"category":"Ritual","id":"omen-of-sinistral-erasure","name":"Omen of Sinistral Erasure","divine_value":170.1,"volume_divine":5612,"change_7d_pct":23.98}
+{"category":"Ritual","id":"omen-of-whittling","name":"Omen of Whittling","divine_value":108.9,"volume_divine":16857,"change_7d_pct":31.61}
+{"category":"Ritual","id":"omen-of-dextral-annulment","name":"Omen of Dextral Annulment","divine_value":97.81,"volume_divine":3945,"change_7d_pct":-9.17}
+{"category":"Ritual","id":"omen-of-dextral-erasure","name":"Omen of Dextral Erasure","divine_value":92.12,"volume_divine":3255,"change_7d_pct":-27.39}
+{"category":"Ritual","id":"omen-of-light","name":"Omen of Light","divine_value":66.99,"volume_divine":20387,"change_7d_pct":15.74}
+{"category":"Ritual","id":"omen-of-chance","name":"Omen of Chance","divine_value":59.83,"volume_divine":59.83,"change_7d_pct":231.1}
+{"category":"Ritual","id":"omen-of-sanctification","name":"Omen of Sanctification","divine_value":7.95,"volume_divine":116.7,"change_7d_pct":-51.88}
+{"category":"Ritual","id":"head-of-the-king","name":"Head of the King","divine_value":5.96,"volume_divine":2868,"change_7d_pct":-82.98}
+{"category":"Ritual","id":"omen-of-secret-compartments","name":"Omen of Secret Compartments","divine_value":4.99,"volume_divine":58.17,"change_7d_pct":-46.93}
+{"category":"Ritual","id":"omen-of-the-blessed","name":"Omen of the Blessed","divine_value":3.79,"volume_divine":292.2,"change_7d_pct":-56.17}
+{"category":"Ritual","id":"omen-of-the-hunt","name":"Omen of the Hunt","divine_value":3.78,"volume_divine":17.0,"change_7d_pct":-84.26}
+{"category":"Ritual","id":"omen-of-sinistral-crystallisation","name":"Omen of Sinistral Crystallisation","divine_value":1.24,"volume_divine":35.5,"change_7d_pct":147.7}
+{"category":"Ritual","id":"omen-of-chaotic-quantity","name":"Omen of Chaotic Quantity","divine_value":1.22,"volume_divine":77.17,"change_7d_pct":-6.08}
+{"category":"Ritual","id":"omen-of-dextral-crystallisation","name":"Omen of Dextral Crystallisation","divine_value":0.8968,"volume_divine":56.5,"change_7d_pct":22.29}
+{"category":"Ritual","id":"omen-of-dextral-exaltation","name":"Omen of Dextral Exaltation","divine_value":0.5872,"volume_divine":44.33,"change_7d_pct":-0.77}
+{"category":"Ritual","id":"sacred-bloom","name":"Sacred Bloom","divine_value":0.5175,"volume_divine":9.83,"change_7d_pct":-83.6}
+{"category":"Ritual","id":"omen-of-catalysing-exaltation","name":"Omen of Catalysing Exaltation","divine_value":0.4891,"volume_divine":30.0,"change_7d_pct":-49.61}
+{"category":"Ritual","id":"omen-of-abyssal-echoes","name":"Omen of Abyssal Echoes","divine_value":0.4514,"volume_divine":244.5,"change_7d_pct":-4.33}
+{"category":"Ritual","id":"omen-of-sinistral-necromancy","name":"Omen of Sinistral Necromancy","divine_value":0.4129,"volume_divine":18.17,"change_7d_pct":-13.67}
+{"category":"Ritual","id":"omen-of-sinistral-exaltation","name":"Omen of Sinistral Exaltation","divine_value":0.4011,"volume_divine":81.83,"change_7d_pct":-75.71}
+{"category":"Ritual","id":"omen-of-chaotic-effectiveness","name":"Omen of Chaotic Effectiveness","divine_value":0.3829,"volume_divine":28.33,"change_7d_pct":-67.66}
+{"category":"Ritual","id":"omen-of-chaotic-rarity","name":"Omen of Chaotic Rarity","divine_value":0.3688,"volume_divine":17.33,"change_7d_pct":-59.81}
+{"category":"Ritual","id":"omen-of-bartering","name":"Omen of Bartering","divine_value":0.3616,"volume_divine":96.5,"change_7d_pct":-32.44}
+{"category":"Ritual","id":"omen-of-the-blackblooded","name":"Omen of the Blackblooded","divine_value":0.3333,"volume_divine":0.1667,"change_7d_pct":900.0}
+{"category":"Ritual","id":"omen-of-greater-exaltation","name":"Omen of Greater Exaltation","divine_value":0.3107,"volume_divine":79.5,"change_7d_pct":-7.6}
+{"category":"Ritual","id":"an-audience-with-the-king","name":"An Audience with the King","divine_value":0.2945,"volume_divine":7.17,"change_7d_pct":-57.93}
+{"category":"Ritual","id":"omen-of-chaotic-monsters","name":"Omen of Chaotic Monsters","divine_value":0.2699,"volume_divine":24.33,"change_7d_pct":-53.21}
+{"category":"Ritual","id":"omen-of-amelioration","name":"Omen of Amelioration","divine_value":0.247,"volume_divine":13.67,"change_7d_pct":-93.76}
+{"category":"Ritual","id":"omen-of-resurgence","name":"Omen of Resurgence","divine_value":0.1064,"volume_divine":1.67,"change_7d_pct":-73.19}
+{"category":"Ritual","id":"omen-of-putrefaction","name":"Omen of Putrefaction","divine_value":0.09309,"volume_divine":5.17,"change_7d_pct":30.33}
+{"category":"Ritual","id":"omen-of-the-ancients","name":"Omen of the Ancients","divine_value":0.07443,"volume_divine":3.83,"change_7d_pct":-82.94}
+{"category":"Ritual","id":"omen-of-dextral-necromancy","name":"Omen of Dextral Necromancy","divine_value":0.0726,"volume_divine":5.17,"change_7d_pct":-42.05}
+{"category":"Ritual","id":"omen-of-gambling","name":"Omen of Gambling","divine_value":0.04706,"volume_divine":0.6667,"change_7d_pct":-62.82}
+{"category":"Ritual","id":"omen-of-refreshment","name":"Omen of Refreshment","divine_value":0.003557,"volume_divine":0.008893,"change_7d_pct":55.56}
+{"category":"Ritual","id":"omen-of-the-liege","name":"Omen of the Liege","divine_value":0.0002033,"volume_divine":0.0003388,"change_7d_pct":-20}
+{"category":"Ritual","id":"omen-of-the-sovereign","name":"Omen of the Sovereign","divine_value":8.47e-05,"volume_divine":0.0001694,"change_7d_pct":-83.33}
+{"category":"Runes","id":"aldurs-legacy","name":"Aldur's Legacy","divine_value":3794,"volume_divine":10750,"change_7d_pct":-36.76}
+{"category":"Runes","id":"emergent-possibility","name":"Emergent Possibility","divine_value":549,"volume_divine":91.5,"change_7d_pct":-49.79}
+{"category":"Runes","id":"emergent-vigour","name":"Emergent Vigour","divine_value":266,"volume_divine":133.0,"change_7d_pct":4333}
+{"category":"Runes","id":"perfect-vision-rune","name":"Perfect Vision Rune","divine_value":115.4,"volume_divine":269.2,"change_7d_pct":-23.1}
+{"category":"Runes","id":"lesser-ward-rune","name":"Lesser Ward Rune","divine_value":100,"volume_divine":16.67,"change_7d_pct":9900}
+{"category":"Runes","id":"perfect-desert-rune","name":"Perfect Desert Rune","divine_value":93.33,"volume_divine":46.67,"change_7d_pct":-5.72}
+{"category":"Runes","id":"perfect-storm-rune","name":"Perfect Storm Rune","divine_value":69,"volume_divine":69,"change_7d_pct":-75.65}
+{"category":"Runes","id":"perfect-glacial-rune","name":"Perfect Glacial Rune","divine_value":64.9,"volume_divine":108.2,"change_7d_pct":-38.19}
+{"category":"Runes","id":"perfect-mind-rune","name":"Perfect Mind Rune","divine_value":63,"volume_divine":73.5,"change_7d_pct":-68.5}
+{"category":"Runes","id":"emergent-instinct","name":"Emergent Instinct","divine_value":60.33,"volume_divine":30.17,"change_7d_pct":34.07}
+{"category":"Runes","id":"perfect-charging-rune","name":"Perfect Charging Rune","divine_value":60,"volume_divine":10.0,"change_7d_pct":306.8}
+{"category":"Runes","id":"serles-triumph","name":"Serle's Triumph","divine_value":50.62,"volume_divine":67.5,"change_7d_pct":68.75}
+{"category":"Runes","id":"perfect-resolve-rune","name":"Perfect Resolve Rune","divine_value":50,"volume_divine":8.33,"change_7d_pct":-80}
+{"category":"Runes","id":"perfect-stone-rune","name":"Perfect Stone Rune","divine_value":49,"volume_divine":8.17,"change_7d_pct":-63.43}
+{"category":"Runes","id":"perfect-robust-rune","name":"Perfect Robust Rune","divine_value":48,"volume_divine":8.0,"change_7d_pct":-27.59}
+{"category":"Runes","id":"perfect-ward-rune","name":"Perfect Ward Rune","divine_value":45,"volume_divine":7.5,"change_7d_pct":-50}
+{"category":"Runes","id":"perfect-body-rune","name":"Perfect Body Rune","divine_value":44,"volume_divine":7.33,"change_7d_pct":-46.67}
+{"category":"Runes","id":"perfect-adept-rune","name":"Perfect Adept Rune","divine_value":40,"volume_divine":6.67,"change_7d_pct":-73.33}
+{"category":"Runes","id":"perfect-iron-rune","name":"Perfect Iron Rune","divine_value":37.88,"volume_divine":429.3,"change_7d_pct":-52.05}
+{"category":"Runes","id":"greater-rune-of-leadership","name":"Greater Rune of Leadership","divine_value":35.4,"volume_divine":29.5,"change_7d_pct":172.3}
+{"category":"Runes","id":"astrids-creativity","name":"Astrid's Creativity","divine_value":30.09,"volume_divine":376.2,"change_7d_pct":-34.65}
+{"category":"Runes","id":"warding-rune-of-heart","name":"Warding Rune of Heart","divine_value":27,"volume_divine":4.5,"change_7d_pct":125}
+{"category":"Runes","id":"greater-rune-of-alacrity","name":"Greater Rune of Alacrity","divine_value":19.5,"volume_divine":45.5,"change_7d_pct":-50.0}
+{"category":"Runes","id":"cadigans-epiphany","name":"Cadigan's Epiphany","divine_value":15.75,"volume_divine":94.5,"change_7d_pct":-60.62}
+{"category":"Runes","id":"greater-rune-of-tithing","name":"Greater Rune of Tithing","divine_value":14.55,"volume_divine":48.5,"change_7d_pct":142.5}
+{"category":"Runes","id":"warding-rune-of-disintegration","name":"Warding Rune of Disintegration","divine_value":13.67,"volume_divine":13.67,"change_7d_pct":-8.89}
 {"category":"Runes","id":"lesser-robust-rune","name":"Lesser Robust Rune","divine_value":10,"volume_divine":3.33,"change_7d_pct":3900}
-{"category":"Runes","id":"lesser-ward-rune","name":"Lesser Ward Rune","divine_value":9.67,"volume_divine":4.83,"change_7d_pct":866.7}
-{"category":"Runes","id":"rune-of-acrobatics","name":"Rune of Acrobatics","divine_value":9.67,"volume_divine":9.67,"change_7d_pct":-22.67}
-{"category":"Runes","id":"masterwork-rune","name":"Masterwork Rune","divine_value":9.66,"volume_divine":645.8,"change_7d_pct":-58.69}
-{"category":"Runes","id":"emergent-protection","name":"Emergent Protection","divine_value":9.33,"volume_divine":4.67,"change_7d_pct":-89.02}
-{"category":"Runes","id":"warding-rune-of-equinox","name":"Warding Rune of Equinox","divine_value":8.33,"volume_divine":4.17,"change_7d_pct":-19.35}
+{"category":"Runes","id":"warding-rune-of-armature","name":"Warding Rune of Armature","divine_value":10,"volume_divine":3.33,"change_7d_pct":42.86}
+{"category":"Runes","id":"emergent-protection","name":"Emergent Protection","divine_value":9,"volume_divine":4.5,"change_7d_pct":-89.41}
+{"category":"Runes","id":"warding-rune-of-equinox","name":"Warding Rune of Equinox","divine_value":9,"volume_divine":1.5,"change_7d_pct":0}
+{"category":"Runes","id":"rune-of-acrobatics","name":"Rune of Acrobatics","divine_value":8.8,"volume_divine":7.33,"change_7d_pct":-29.6}
+{"category":"Runes","id":"masterwork-rune","name":"Masterwork Rune","divine_value":8.51,"volume_divine":387.3,"change_7d_pct":-55.93}
 {"category":"Runes","id":"rune-of-reach","name":"Rune of Reach","divine_value":8.25,"volume_divine":5.5,"change_7d_pct":65.0}
-{"category":"Runes","id":"rune-of-the-blossom","name":"Rune of the Blossom","divine_value":8,"volume_divine":8,"change_7d_pct":-19.6}
-{"category":"Runes","id":"thane-grannells-rune-of-mastery","name":"Thane Grannell's Rune of Mastery","divine_value":7.07,"volume_divine":16.5,"change_7d_pct":41.43}
-{"category":"Runes","id":"iron-rune","name":"Iron Rune","divine_value":6.65,"volume_divine":18.83,"change_7d_pct":-68.35}
-{"category":"Runes","id":"greater-rune-of-tithing","name":"Greater Rune of Tithing","divine_value":6.62,"volume_divine":28.67,"change_7d_pct":-37.0}
-{"category":"Runes","id":"courtesan-mannans-rune-of-cruelty","name":"Courtesan Mannan's Rune of Cruelty","divine_value":6.55,"volume_divine":12.0,"change_7d_pct":35.42}
-{"category":"Runes","id":"warding-rune-of-armature","name":"Warding Rune of Armature","divine_value":6.43,"volume_divine":7.5,"change_7d_pct":-8.16}
-{"category":"Runes","id":"greater-ward-rune","name":"Greater Ward Rune","divine_value":6.33,"volume_divine":6.33,"change_7d_pct":-63.81}
-{"category":"Runes","id":"lesser-iron-rune","name":"Lesser Iron Rune","divine_value":6.26,"volume_divine":24.0,"change_7d_pct":-74.96}
-{"category":"Runes","id":"thruds-might","name":"Thrud's Might","divine_value":6,"volume_divine":1.0,"change_7d_pct":-57.14}
-{"category":"Runes","id":"rune-of-accumulation","name":"Rune of Accumulation","divine_value":5.5,"volume_divine":3.67,"change_7d_pct":16.81}
-{"category":"Runes","id":"ancient-rune-of-the-titan","name":"Ancient Rune of the Titan","divine_value":5,"volume_divine":0.8333,"change_7d_pct":400}
-{"category":"Runes","id":"rune-of-vitality","name":"Rune of Vitality","divine_value":5,"volume_divine":1.67,"change_7d_pct":0}
-{"category":"Runes","id":"the-greatwolfs-rune-of-willpower","name":"The Greatwolf's Rune of Willpower","divine_value":5,"volume_divine":10,"change_7d_pct":-64.29}
+{"category":"Runes","id":"rune-of-the-blossom","name":"Rune of the Blossom","divine_value":7.75,"volume_divine":5.17,"change_7d_pct":-50.64}
+{"category":"Runes","id":"warding-rune-of-reinforcement","name":"Warding Rune of Reinforcement","divine_value":7.2,"volume_divine":12.0,"change_7d_pct":24.96}
+{"category":"Runes","id":"medveds-tending","name":"Medved's Tending","divine_value":7,"volume_divine":15.17,"change_7d_pct":7.69}
+{"category":"Runes","id":"courtesan-mannans-rune-of-cruelty","name":"Courtesan Mannan's Rune of Cruelty","divine_value":6.5,"volume_divine":4.33,"change_7d_pct":40.54}
+{"category":"Runes","id":"ancient-rune-of-splinters","name":"Ancient Rune of Splinters","divine_value":6.38,"volume_divine":13.83,"change_7d_pct":-1.78}
+{"category":"Runes","id":"rune-of-renown","name":"Rune of Renown","divine_value":6.17,"volume_divine":6.17,"change_7d_pct":-5.13}
+{"category":"Runes","id":"thane-grannells-rune-of-mastery","name":"Thane Grannell's Rune of Mastery","divine_value":6.12,"volume_divine":8.17,"change_7d_pct":22.5}
+{"category":"Runes","id":"ancient-rune-of-the-titan","name":"Ancient Rune of the Titan","divine_value":6,"volume_divine":1.0,"change_7d_pct":500}
+{"category":"Runes","id":"rune-of-accumulation","name":"Rune of Accumulation","divine_value":6,"volume_divine":1.0,"change_7d_pct":260.0}
+{"category":"Runes","id":"kolrs-hunt","name":"Kolr's Hunt","divine_value":5.88,"volume_divine":15.67,"change_7d_pct":-73.3}
+{"category":"Runes","id":"thruds-might","name":"Thrud's Might","divine_value":5.5,"volume_divine":1.83,"change_7d_pct":175.0}
+{"category":"Runes","id":"rune-of-foundations","name":"Rune of Foundations","divine_value":5.17,"volume_divine":20.67,"change_7d_pct":-22.24}
+{"category":"Runes","id":"rune-of-vitality","name":"Rune of Vitality","divine_value":5,"volume_divine":0.8333,"change_7d_pct":0}
+{"category":"Runes","id":"the-greatwolfs-rune-of-willpower","name":"The Greatwolf's Rune of Willpower","divine_value":5,"volume_divine":8.33,"change_7d_pct":-64.29}
 {"category":"Runes","id":"ward-rune","name":"Ward Rune","divine_value":5,"volume_divine":0.8333,"change_7d_pct":-48.28}
-{"category":"Runes","id":"warding-rune-of-stability","name":"Warding Rune of Stability","divine_value":5,"volume_divine":0.8333,"change_7d_pct":-52.38}
-{"category":"Runes","id":"countess-seskes-rune-of-archery","name":"Countess Seske's Rune of Archery","divine_value":4.89,"volume_divine":44.0,"change_7d_pct":2.92}
-{"category":"Runes","id":"rune-of-foundations","name":"Rune of Foundations","divine_value":4.89,"volume_divine":15.5,"change_7d_pct":-26.58}
-{"category":"Runes","id":"rune-of-the-hunt","name":"Rune of the Hunt","divine_value":4.75,"volume_divine":3.17,"change_7d_pct":-32.14}
-{"category":"Runes","id":"charging-rune","name":"Charging Rune","divine_value":4.52,"volume_divine":0.7528,"change_7d_pct":0}
-{"category":"Runes","id":"kolrs-hunt","name":"Kolr's Hunt","divine_value":4.51,"volume_divine":32.33,"change_7d_pct":-24.81}
-{"category":"Runes","id":"betrayal-of-aldur","name":"Betrayal of Aldur","divine_value":4.5,"volume_divine":4.5,"change_7d_pct":-55.0}
-{"category":"Runes","id":"saqawals-rune-of-the-sky","name":"Saqawal's Rune of the Sky","divine_value":4.35,"volume_divine":47.83,"change_7d_pct":-36.36}
-{"category":"Runes","id":"rune-of-the-prism","name":"Rune of the Prism","divine_value":4.33,"volume_divine":2.17,"change_7d_pct":-21.21}
-{"category":"Runes","id":"katlas-gloom","name":"Katla's Gloom","divine_value":4.22,"volume_divine":16.17,"change_7d_pct":-2.68}
-{"category":"Runes","id":"rune-of-renown","name":"Rune of Renown","divine_value":4.11,"volume_divine":12.33,"change_7d_pct":-46.38}
-{"category":"Runes","id":"farruls-rune-of-the-chase","name":"Farrul's Rune of the Chase","divine_value":4.08,"volume_divine":25.17,"change_7d_pct":36.04}
-{"category":"Runes","id":"ancient-rune-of-splinters","name":"Ancient Rune of Splinters","divine_value":4,"volume_divine":10.0,"change_7d_pct":-40}
-{"category":"Runes","id":"medveds-tending","name":"Medved's Tending","divine_value":3.56,"volume_divine":5.33,"change_7d_pct":-45.3}
-{"category":"Runes","id":"warding-rune-of-hollowing","name":"Warding Rune of Hollowing","divine_value":3.5,"volume_divine":1.17,"change_7d_pct":-58.82}
-{"category":"Runes","id":"rune-of-confrontation","name":"Rune of Confrontation","divine_value":3,"volume_divine":0.5,"change_7d_pct":200}
-{"category":"Runes","id":"fenumus-rune-of-draining","name":"Fenumus' Rune of Draining","divine_value":2.67,"volume_divine":4.0,"change_7d_pct":33.33}
-{"category":"Runes","id":"fenumus-rune-of-spinning","name":"Fenumus' Rune of Spinning","divine_value":2.54,"volume_divine":10.17,"change_7d_pct":1.67}
-{"category":"Runes","id":"fenumus-rune-of-agony","name":"Fenumus' Rune of Agony","divine_value":2.5,"volume_divine":9.17,"change_7d_pct":-59.18}
-{"category":"Runes","id":"craiceanns-rune-of-recovery","name":"Craiceann's Rune of Recovery","divine_value":2.38,"volume_divine":3.17,"change_7d_pct":18.75}
-{"category":"Runes","id":"saqawals-rune-of-memory","name":"Saqawal's Rune of Memory","divine_value":2.33,"volume_divine":1.17,"change_7d_pct":-70.83}
-{"category":"Runes","id":"uhtreds-sidereus","name":"Uhtred's Sidereus","divine_value":2.05,"volume_divine":3.42,"change_7d_pct":0}
-{"category":"Runes","id":"thane-girts-rune-of-wildness","name":"Thane Girt's Rune of Wildness","divine_value":2,"volume_divine":1.33,"change_7d_pct":-50}
-{"category":"Runes","id":"warding-rune-of-annihilation","name":"Warding Rune of Annihilation","divine_value":2,"volume_divine":0.3333,"change_7d_pct":-70.37}
-{"category":"Runes","id":"warding-rune-of-nourishment","name":"Warding Rune of Nourishment","divine_value":2,"volume_divine":1.0,"change_7d_pct":0}
-{"category":"Runes","id":"warding-rune-of-protection","name":"Warding Rune of Protection","divine_value":1.5,"volume_divine":0.5,"change_7d_pct":-25.0}
-{"category":"Runes","id":"the-greatwolfs-rune-of-claws","name":"The Greatwolf's Rune of Claws","divine_value":1.38,"volume_divine":1.83,"change_7d_pct":-75.53}
-{"category":"Runes","id":"voranas-carnage","name":"Vorana's Carnage","divine_value":1.33,"volume_divine":2.0,"change_7d_pct":-27.27}
-{"category":"Runes","id":"breath-of-aldur","name":"Breath of Aldur","divine_value":1.15,"volume_divine":2.5,"change_7d_pct":-88.46}
-{"category":"Runes","id":"ancient-rune-of-animosity","name":"Ancient Rune of Animosity","divine_value":1,"volume_divine":0.1667,"change_7d_pct":-92.59}
-{"category":"Runes","id":"ancient-rune-of-detonation","name":"Ancient Rune of Detonation","divine_value":1,"volume_divine":0.3333,"change_7d_pct":-80}
-{"category":"Runes","id":"ancient-rune-of-witchcraft","name":"Ancient Rune of Witchcraft","divine_value":1,"volume_divine":0.3333,"change_7d_pct":0}
-{"category":"Runes","id":"craiceanns-rune-of-warding","name":"Craiceann's Rune of Warding","divine_value":1,"volume_divine":2,"change_7d_pct":0}
-{"category":"Runes","id":"farruls-rune-of-the-hunt","name":"Farrul's Rune of the Hunt","divine_value":1,"volume_divine":3,"change_7d_pct":37.5}
-{"category":"Runes","id":"greater-charging-rune","name":"Greater Charging Rune","divine_value":1,"volume_divine":0.3333,"change_7d_pct":-80}
-{"category":"Runes","id":"ire-of-aldur","name":"Ire of Aldur","divine_value":1,"volume_divine":0.5,"change_7d_pct":-88.89}
+{"category":"Runes","id":"countess-seskes-rune-of-archery","name":"Countess Seske's Rune of Archery","divine_value":4.96,"volume_divine":20.67,"change_7d_pct":15.73}
+{"category":"Runes","id":"katlas-gloom","name":"Katla's Gloom","divine_value":4.71,"volume_divine":5.5,"change_7d_pct":-14.29}
+{"category":"Runes","id":"charging-rune","name":"Charging Rune","divine_value":4.69,"volume_divine":0.7817,"change_7d_pct":0}
+{"category":"Runes","id":"betrayal-of-aldur","name":"Betrayal of Aldur","divine_value":4.5,"volume_divine":1.5,"change_7d_pct":-55.0}
+{"category":"Runes","id":"saqawals-rune-of-memory","name":"Saqawal's Rune of Memory","divine_value":4.5,"volume_divine":1.5,"change_7d_pct":-43.75}
+{"category":"Runes","id":"saqawals-rune-of-the-sky","name":"Saqawal's Rune of the Sky","divine_value":4.38,"volume_divine":27.0,"change_7d_pct":-35.93}
+{"category":"Runes","id":"farruls-rune-of-the-chase","name":"Farrul's Rune of the Chase","divine_value":4.3,"volume_divine":14.33,"change_7d_pct":115.0}
+{"category":"Runes","id":"lesser-iron-rune","name":"Lesser Iron Rune","divine_value":3.64,"volume_divine":6.67,"change_7d_pct":-85.45}
+{"category":"Runes","id":"greater-charging-rune","name":"Greater Charging Rune","divine_value":3.5,"volume_divine":3.5,"change_7d_pct":-30.0}
+{"category":"Runes","id":"greater-ward-rune","name":"Greater Ward Rune","divine_value":3.5,"volume_divine":2.33,"change_7d_pct":-80}
+{"category":"Runes","id":"uhtreds-sidereus","name":"Uhtred's Sidereus","divine_value":3.5,"volume_divine":3.5,"change_7d_pct":75.0}
+{"category":"Runes","id":"rune-of-the-hunt","name":"Rune of the Hunt","divine_value":3.33,"volume_divine":1.67,"change_7d_pct":-58.33}
+{"category":"Runes","id":"iron-rune","name":"Iron Rune","divine_value":3.14,"volume_divine":3.67,"change_7d_pct":-85.03}
+{"category":"Runes","id":"fenumus-rune-of-draining","name":"Fenumus' Rune of Draining","divine_value":3,"volume_divine":2.0,"change_7d_pct":50}
+{"category":"Runes","id":"warding-rune-of-desperation","name":"Warding Rune of Desperation","divine_value":3,"volume_divine":0.5,"change_7d_pct":200}
+{"category":"Runes","id":"breath-of-aldur","name":"Breath of Aldur","divine_value":2.62,"volume_divine":3.5,"change_7d_pct":-73.75}
+{"category":"Runes","id":"rune-of-consistency","name":"Rune of Consistency","divine_value":2.5,"volume_divine":1.67,"change_7d_pct":-50.0}
+{"category":"Runes","id":"fenumus-rune-of-agony","name":"Fenumus' Rune of Agony","divine_value":2.4,"volume_divine":4.0,"change_7d_pct":-65.71}
+{"category":"Runes","id":"warding-rune-of-protection","name":"Warding Rune of Protection","divine_value":2.33,"volume_divine":1.17,"change_7d_pct":16.67}
+{"category":"Runes","id":"voranas-carnage","name":"Vorana's Carnage","divine_value":2.2,"volume_divine":1.83,"change_7d_pct":120.0}
+{"category":"Runes","id":"rune-of-the-prism","name":"Rune of the Prism","divine_value":2.17,"volume_divine":2.17,"change_7d_pct":-54.39}
+{"category":"Runes","id":"craiceanns-rune-of-recovery","name":"Craiceann's Rune of Recovery","divine_value":2,"volume_divine":1.67,"change_7d_pct":-96}
+{"category":"Runes","id":"thane-girts-rune-of-wildness","name":"Thane Girt's Rune of Wildness","divine_value":2,"volume_divine":0.6667,"change_7d_pct":-42.86}
+{"category":"Runes","id":"warding-rune-of-nourishment","name":"Warding Rune of Nourishment","divine_value":2,"volume_divine":0.3333,"change_7d_pct":-42.86}
+{"category":"Runes","id":"the-greatwolfs-rune-of-claws","name":"The Greatwolf's Rune of Claws","divine_value":1.62,"volume_divine":2.17,"change_7d_pct":-67.5}
+{"category":"Runes","id":"fenumus-rune-of-spinning","name":"Fenumus' Rune of Spinning","divine_value":1.6,"volume_divine":4.0,"change_7d_pct":-20.0}
+{"category":"Runes","id":"ire-of-aldur","name":"Ire of Aldur","divine_value":1.25,"volume_divine":0.8333,"change_7d_pct":-86.11}
+{"category":"Runes","id":"ancient-rune-of-witchcraft","name":"Ancient Rune of Witchcraft","divine_value":1.07,"volume_divine":0.3553,"change_7d_pct":0}
+{"category":"Runes","id":"ancient-rune-of-detonation","name":"Ancient Rune of Detonation","divine_value":1,"volume_divine":0.1667,"change_7d_pct":-80}
+{"category":"Runes","id":"craiceanns-rune-of-warding","name":"Craiceann's Rune of Warding","divine_value":1,"volume_divine":0.6667,"change_7d_pct":0}
+{"category":"Runes","id":"hedgewitch-assandras-rune-of-wisdom","name":"Hedgewitch Assandra's Rune of Wisdom","divine_value":1,"volume_divine":5.17,"change_7d_pct":0}
 {"category":"Runes","id":"passion-of-aldur","name":"Passion of Aldur","divine_value":1,"volume_divine":0.6667,"change_7d_pct":-75}
-{"category":"Runes","id":"rune-of-consistency","name":"Rune of Consistency","divine_value":1,"volume_divine":0.8333,"change_7d_pct":-80}
-{"category":"Runes","id":"rune-of-culmination","name":"Rune of Culmination","divine_value":1,"volume_divine":0.5,"change_7d_pct":-90}
-{"category":"Runes","id":"saqawals-rune-of-erosion","name":"Saqawal's Rune of Erosion","divine_value":1,"volume_divine":0.1667,"change_7d_pct":-84.62}
-{"category":"Runes","id":"hedgewitch-assandras-rune-of-wisdom","name":"Hedgewitch Assandra's Rune of Wisdom","divine_value":0.948,"volume_divine":39.5,"change_7d_pct":-5.2}
-{"category":"Runes","id":"ancient-rune-of-prowess","name":"Ancient Rune of Prowess","divine_value":0.5,"volume_divine":0.1667,"change_7d_pct":-60}
+{"category":"Runes","id":"rune-of-culmination","name":"Rune of Culmination","divine_value":1,"volume_divine":0.1667,"change_7d_pct":-90}
+{"category":"Runes","id":"saqawals-rune-of-erosion","name":"Saqawal's Rune of Erosion","divine_value":1,"volume_divine":0.5,"change_7d_pct":-84.62}
+{"category":"Runes","id":"vision-rune","name":"Vision Rune","divine_value":1,"volume_divine":0.1667,"change_7d_pct":94.54}
+{"category":"Runes","id":"ancient-rune-of-prowess","name":"Ancient Rune of Prowess","divine_value":0.5,"volume_divine":0.1667,"change_7d_pct":-66.67}
 {"category":"Runes","id":"farruls-rune-of-grace","name":"Farrul's Rune of Grace","divine_value":0.5,"volume_divine":0.3333,"change_7d_pct":-75.0}
-{"category":"Runes","id":"greater-body-rune","name":"Greater Body Rune","divine_value":0.5,"volume_divine":1.83,"change_7d_pct":-73.85}
-{"category":"Runes","id":"thane-lelds-rune-of-spring","name":"Thane Leld's Rune of Spring","divine_value":0.5,"volume_divine":0.3333,"change_7d_pct":-93.94}
-{"category":"Runes","id":"thane-myrks-rune-of-summer","name":"Thane Myrk's Rune of Summer","divine_value":0.375,"volume_divine":0.5,"change_7d_pct":-81.25}
-{"category":"Runes","id":"lady-hestras-rune-of-winter","name":"Lady Hestra's Rune of Winter","divine_value":0.2279,"volume_divine":0.1139,"change_7d_pct":1150}
-{"category":"Runes","id":"greater-robust-rune","name":"Greater Robust Rune","divine_value":0.2243,"volume_divine":4.0,"change_7d_pct":-32.71}
-{"category":"Runes","id":"greater-adept-rune","name":"Greater Adept Rune","divine_value":0.2143,"volume_divine":0.5,"change_7d_pct":135.7}
-{"category":"Runes","id":"vision-rune","name":"Vision Rune","divine_value":0.2053,"volume_divine":0.03422,"change_7d_pct":12.5}
-{"category":"Runes","id":"warding-rune-of-disintegration","name":"Warding Rune of Disintegration","divine_value":0.2053,"volume_divine":0.06844,"change_7d_pct":0}
-{"category":"Runes","id":"warding-rune-of-reinforcement","name":"Warding Rune of Reinforcement","divine_value":0.2053,"volume_divine":0.5475,"change_7d_pct":-77.14}
-{"category":"Runes","id":"greater-iron-rune","name":"Greater Iron Rune","divine_value":0.1621,"volume_divine":7.83,"change_7d_pct":16.05}
-{"category":"Runes","id":"greater-desert-rune","name":"Greater Desert Rune","divine_value":0.1475,"volume_divine":1.5,"change_7d_pct":121.3}
-{"category":"Runes","id":"greater-resolve-rune","name":"Greater Resolve Rune","divine_value":0.1364,"volume_divine":0.5,"change_7d_pct":-59.09}
-{"category":"Runes","id":"lesser-storm-rune","name":"Lesser Storm Rune","divine_value":0.1306,"volume_divine":0.2177,"change_7d_pct":3912}
-{"category":"Runes","id":"body-rune","name":"Body Rune","divine_value":0.1232,"volume_divine":0.1027,"change_7d_pct":20}
-{"category":"Runes","id":"greater-inspiration-rune","name":"Greater Inspiration Rune","divine_value":0.1034,"volume_divine":0.5,"change_7d_pct":-44.72}
-{"category":"Runes","id":"lesser-mind-rune","name":"Lesser Mind Rune","divine_value":0.1027,"volume_divine":0.03422,"change_7d_pct":0}
-{"category":"Runes","id":"greater-rune-of-nobility","name":"Greater Rune of Nobility","divine_value":0.09767,"volume_divine":0.01628,"change_7d_pct":0}
-{"category":"Runes","id":"greater-mind-rune","name":"Greater Mind Rune","divine_value":0.09333,"volume_divine":1.17,"change_7d_pct":-6.67}
-{"category":"Runes","id":"greater-rebirth-rune","name":"Greater Rebirth Rune","divine_value":0.09091,"volume_divine":0.3333,"change_7d_pct":-9.09}
-{"category":"Runes","id":"greater-storm-rune","name":"Greater Storm Rune","divine_value":0.006511,"volume_divine":0.05426,"change_7d_pct":233.3}
-{"category":"Runes","id":"lesser-glacial-rune","name":"Lesser Glacial Rune","divine_value":0.006511,"volume_divine":0.02713,"change_7d_pct":-96.67}
-{"category":"Runes","id":"mind-rune","name":"Mind Rune","divine_value":0.006511,"volume_divine":0.001085,"change_7d_pct":233.3}
-{"category":"Runes","id":"ancient-rune-of-the-horde","name":"Ancient Rune of the Horde","divine_value":0.004883,"volume_divine":0.001628,"change_7d_pct":-25.0}
-{"category":"Runes","id":"lesser-desert-rune","name":"Lesser Desert Rune","divine_value":0.003337,"volume_divine":0.004449,"change_7d_pct":115.8}
-{"category":"Runes","id":"lesser-body-rune","name":"Lesser Body Rune","divine_value":0.003256,"volume_divine":0.003256,"change_7d_pct":233.3}
-{"category":"Runes","id":"lesser-resolve-rune","name":"Lesser Resolve Rune","divine_value":0.001302,"volume_divine":0.000217,"change_7d_pct":-90}
-{"category":"Runes","id":"greater-vision-rune","name":"Greater Vision Rune","divine_value":0.0009707,"volume_divine":0.0178,"change_7d_pct":49.09}
-{"category":"Runes","id":"desert-rune","name":"Desert Rune","divine_value":0.0006511,"volume_divine":0.001194,"change_7d_pct":-88.24}
-{"category":"Runes","id":"glacial-rune","name":"Glacial Rune","divine_value":0.0006511,"volume_divine":0.0003256,"change_7d_pct":-90}
-{"category":"Runes","id":"storm-rune","name":"Storm Rune","divine_value":0.0006511,"volume_divine":0.0009767,"change_7d_pct":-90}
-{"category":"Runes","id":"greater-glacial-rune","name":"Greater Glacial Rune","divine_value":0.0006466,"volume_divine":0.01563,"change_7d_pct":-90.07}
-{"category":"SoulCores","id":"raven-touched-shard","name":"Raven-Touched Shard","divine_value":406.8,"volume_divine":2373,"change_7d_pct":1.3}
-{"category":"SoulCores","id":"jiquanis-thesis","name":"Jiquani's Thesis","divine_value":138.8,"volume_divine":254.5,"change_7d_pct":-5.78}
-{"category":"SoulCores","id":"guatelitzis-thesis","name":"Guatelitzi's Thesis","divine_value":85.75,"volume_divine":57.17,"change_7d_pct":145.0}
-{"category":"SoulCores","id":"atziris-soul-core-of-devotion","name":"Atziri's Soul Core of Devotion","divine_value":65.9,"volume_divine":230.7,"change_7d_pct":-62.45}
-{"category":"SoulCores","id":"quipolatls-thesis","name":"Quipolatl's Thesis","divine_value":49.5,"volume_divine":33.0,"change_7d_pct":-17.5}
-{"category":"SoulCores","id":"citaqualotls-thesis","name":"Citaqualotl's Thesis","divine_value":34.5,"volume_divine":11.5,"change_7d_pct":245.0}
-{"category":"SoulCores","id":"jiquanis-soul-core-of-quaking","name":"Jiquani's Soul Core of Quaking","divine_value":25.8,"volume_divine":21.5,"change_7d_pct":93.5}
-{"category":"SoulCores","id":"atziris-soul-core-of-alacrity","name":"Atziri's Soul Core of Alacrity","divine_value":25.79,"volume_divine":60.17,"change_7d_pct":-53.12}
-{"category":"SoulCores","id":"atziris-soul-core-of-vitality","name":"Atziri's Soul Core of Vitality","divine_value":23.56,"volume_divine":62.83,"change_7d_pct":-91.64}
-{"category":"SoulCores","id":"jiquanis-soul-core-of-squalls","name":"Jiquani's Soul Core of Squalls","divine_value":22.84,"volume_divine":72.33,"change_7d_pct":-23.86}
-{"category":"SoulCores","id":"jiquanis-soul-core-of-malediction","name":"Jiquani's Soul Core of Malediction","divine_value":22,"volume_divine":18.33,"change_7d_pct":-2.22}
-{"category":"SoulCores","id":"jiquanis-soul-core-of-severing","name":"Jiquani's Soul Core of Severing","divine_value":20,"volume_divine":3.33,"change_7d_pct":-54.55}
-{"category":"SoulCores","id":"opilotis-soul-core-of-assault","name":"Opiloti's Soul Core of Assault","divine_value":20,"volume_divine":3.33,"change_7d_pct":-69.23}
-{"category":"SoulCores","id":"jiquanis-soul-core-of-rippling","name":"Jiquani's Soul Core of Rippling","divine_value":17.75,"volume_divine":11.83,"change_7d_pct":1675}
-{"category":"SoulCores","id":"jiquanis-soul-core-of-munitions","name":"Jiquani's Soul Core of Munitions","divine_value":17,"volume_divine":14.17,"change_7d_pct":-48.48}
-{"category":"SoulCores","id":"guatelitzis-soul-core-of-endurance","name":"Guatelitzi's Soul Core of Endurance","divine_value":16,"volume_divine":2.67,"change_7d_pct":-64.04}
-{"category":"SoulCores","id":"soul-core-of-zantipi","name":"Soul Core of Zantipi","divine_value":14.64,"volume_divine":26.83,"change_7d_pct":1364}
-{"category":"SoulCores","id":"soul-core-of-quipolatl","name":"Soul Core of Quipolatl","divine_value":11.08,"volume_divine":73.83,"change_7d_pct":2.13}
-{"category":"SoulCores","id":"jiquanis-soul-core-of-radiance","name":"Jiquani's Soul Core of Radiance","divine_value":9.67,"volume_divine":9.67,"change_7d_pct":-61.33}
-{"category":"SoulCores","id":"atziris-soul-core-of-inoculation","name":"Atziri's Soul Core of Inoculation","divine_value":8.12,"volume_divine":10.83,"change_7d_pct":-83.42}
-{"category":"SoulCores","id":"jiquanis-soul-core-of-rallying","name":"Jiquani's Soul Core of Rallying","divine_value":8,"volume_divine":8,"change_7d_pct":-33.33}
-{"category":"SoulCores","id":"soul-core-of-cholotl","name":"Soul Core of Cholotl","divine_value":8,"volume_divine":2.67,"change_7d_pct":-60.66}
-{"category":"SoulCores","id":"jiquanis-soul-core-of-abundance","name":"Jiquani's Soul Core of Abundance","divine_value":7.87,"volume_divine":19.67,"change_7d_pct":57.33}
-{"category":"SoulCores","id":"jiquanis-soul-core-of-thundering","name":"Jiquani's Soul Core of Thundering","divine_value":7,"volume_divine":3.5,"change_7d_pct":-8.7}
-{"category":"SoulCores","id":"soul-core-of-azcapa","name":"Soul Core of Azcapa","divine_value":6.89,"volume_divine":95.33,"change_7d_pct":-5.88}
-{"category":"SoulCores","id":"zalatls-soul-core-of-insulation","name":"Zalatl's Soul Core of Insulation","divine_value":5.5,"volume_divine":1.83,"change_7d_pct":120}
-{"category":"SoulCores","id":"atmohuas-soul-core-of-retreat","name":"Atmohua's Soul Core of Retreat","divine_value":5.22,"volume_divine":15.67,"change_7d_pct":-16.44}
-{"category":"SoulCores","id":"jiquanis-soul-core-of-targeting","name":"Jiquani's Soul Core of Targeting","divine_value":5,"volume_divine":0.8333,"change_7d_pct":25}
-{"category":"SoulCores","id":"xipocados-soul-core-of-dominion","name":"Xipocado's Soul Core of Dominion","divine_value":4.75,"volume_divine":3.17,"change_7d_pct":-26.92}
-{"category":"SoulCores","id":"tzamotos-soul-core-of-ferocity","name":"Tzamoto's Soul Core of Ferocity","divine_value":3.89,"volume_divine":34.33,"change_7d_pct":3.65}
-{"category":"SoulCores","id":"soul-core-of-jiquani","name":"Soul Core of Jiquani","divine_value":3.7,"volume_divine":54.33,"change_7d_pct":-40.73}
-{"category":"SoulCores","id":"tacatis-soul-core-of-affliction","name":"Tacati's Soul Core of Affliction","divine_value":3.5,"volume_divine":1.17,"change_7d_pct":-90.75}
-{"category":"SoulCores","id":"topotantes-soul-core-of-dampening","name":"Topotante's Soul Core of Dampening","divine_value":3.5,"volume_divine":1.17,"change_7d_pct":-41.67}
-{"category":"SoulCores","id":"quipolatls-soul-core-of-flow","name":"Quipolatl's Soul Core of Flow","divine_value":3.45,"volume_divine":17.83,"change_7d_pct":-87.67}
-{"category":"SoulCores","id":"soul-core-of-citaqualotl","name":"Soul Core of Citaqualotl","divine_value":2.46,"volume_divine":36.5,"change_7d_pct":-57.06}
-{"category":"SoulCores","id":"estazuntis-soul-core-of-convalescence","name":"Estazunti's Soul Core of Convalescence","divine_value":2.22,"volume_divine":10.0,"change_7d_pct":-81.48}
-{"category":"SoulCores","id":"soul-core-of-ticaba","name":"Soul Core of Ticaba","divine_value":2.15,"volume_divine":4.67,"change_7d_pct":-10.26}
-{"category":"SoulCores","id":"hayoxis-soul-core-of-heatproofing","name":"Hayoxi's Soul Core of Heatproofing","divine_value":2,"volume_divine":2,"change_7d_pct":-75.76}
-{"category":"SoulCores","id":"uromotis-soul-core-of-attenuation","name":"Uromoti's Soul Core of Attenuation","divine_value":2,"volume_divine":0.6667,"change_7d_pct":-50}
-{"category":"SoulCores","id":"soul-core-of-zalatl","name":"Soul Core of Zalatl","divine_value":1.95,"volume_divine":18.5,"change_7d_pct":-45.65}
-{"category":"SoulCores","id":"soul-core-of-tzamoto","name":"Soul Core of Tzamoto","divine_value":1.6,"volume_divine":1.33,"change_7d_pct":-60.0}
-{"category":"SoulCores","id":"soul-core-of-puhuarte","name":"Soul Core of Puhuarte","divine_value":1.57,"volume_divine":3.67,"change_7d_pct":-47.62}
-{"category":"SoulCores","id":"soul-core-of-tacati","name":"Soul Core of Tacati","divine_value":1.45,"volume_divine":16.17,"change_7d_pct":-9.26}
-{"category":"SoulCores","id":"jiquanis-soul-core-of-automation","name":"Jiquani's Soul Core of Automation","divine_value":1,"volume_divine":0.1667,"change_7d_pct":-87.88}
-{"category":"SoulCores","id":"jiquanis-soul-core-of-snares","name":"Jiquani's Soul Core of Snares","divine_value":1,"volume_divine":0.1667,"change_7d_pct":-75}
-{"category":"SoulCores","id":"soul-core-of-opiloti","name":"Soul Core of Opiloti","divine_value":1,"volume_divine":2,"change_7d_pct":16.13}
-{"category":"SoulCores","id":"soul-core-of-topotante","name":"Soul Core of Topotante","divine_value":0.8462,"volume_divine":1.83,"change_7d_pct":69.23}
-{"category":"SoulCores","id":"soul-core-of-atmohua","name":"Soul Core of Atmohua","divine_value":0.8,"volume_divine":0.6667,"change_7d_pct":-73.33}
-{"category":"SoulCores","id":"xopecs-soul-core-of-power","name":"Xopec's Soul Core of Power","divine_value":0.2053,"volume_divine":0.1027,"change_7d_pct":0}
-{"category":"SoulCores","id":"citaqualotls-soul-core-of-foulness","name":"Citaqualotl's Soul Core of Foulness","divine_value":0.1302,"volume_divine":0.06511,"change_7d_pct":0.13}
-{"category":"UncutGems","id":"uncut-spirit-gem-20","name":"Uncut Spirit Gem (Level 20)","divine_value":51.11,"volume_divine":860.3,"change_7d_pct":10.27}
-{"category":"UncutGems","id":"uncut-spirit-gem-9","name":"Uncut Spirit Gem (Level 9)","divine_value":44.36,"volume_divine":81.33,"change_7d_pct":-55.64}
-{"category":"UncutGems","id":"uncut-spirit-gem-8","name":"Uncut Spirit Gem (Level 8)","divine_value":40.95,"volume_divine":136.5,"change_7d_pct":-18.1}
-{"category":"UncutGems","id":"uncut-skill-gem-20","name":"Uncut Skill Gem (Level 20)","divine_value":15.75,"volume_divine":1084,"change_7d_pct":184.6}
-{"category":"UncutGems","id":"uncut-spirit-gem-4","name":"Uncut Spirit Gem (Level 4)","divine_value":12.93,"volume_divine":60.33,"change_7d_pct":-74.14}
-{"category":"UncutGems","id":"uncut-skill-gem-7","name":"Uncut Skill Gem (Level 7)","divine_value":8.18,"volume_divine":60.0,"change_7d_pct":-49.09}
-{"category":"UncutGems","id":"uncut-spirit-gem-5","name":"Uncut Spirit Gem (Level 5)","divine_value":8,"volume_divine":20.0,"change_7d_pct":-84.91}
-{"category":"UncutGems","id":"uncut-spirit-gem-7","name":"Uncut Spirit Gem (Level 7)","divine_value":7.32,"volume_divine":23.17,"change_7d_pct":-85.79}
-{"category":"UncutGems","id":"uncut-spirit-gem-10","name":"Uncut Spirit Gem (Level 10)","divine_value":4.82,"volume_divine":8.83,"change_7d_pct":-54.11}
-{"category":"UncutGems","id":"uncut-spirit-gem-11","name":"Uncut Spirit Gem (Level 11)","divine_value":4.42,"volume_divine":8.83,"change_7d_pct":341.7}
-{"category":"UncutGems","id":"uncut-spirit-gem-6","name":"Uncut Spirit Gem (Level 6)","divine_value":3.5,"volume_divine":9.33,"change_7d_pct":-92.3}
-{"category":"UncutGems","id":"uncut-spirit-gem-16","name":"Uncut Spirit Gem (Level 16)","divine_value":2.93,"volume_divine":7.33,"change_7d_pct":193.3}
-{"category":"UncutGems","id":"uncut-skill-gem-8","name":"Uncut Skill Gem (Level 8)","divine_value":1.94,"volume_divine":5.83,"change_7d_pct":94.44}
-{"category":"UncutGems","id":"uncut-spirit-gem-15","name":"Uncut Spirit Gem (Level 15)","divine_value":1.9,"volume_divine":6.33,"change_7d_pct":90.0}
-{"category":"UncutGems","id":"uncut-spirit-gem-14","name":"Uncut Spirit Gem (Level 14)","divine_value":1.28,"volume_divine":15.83,"change_7d_pct":-57.21}
-{"category":"UncutGems","id":"uncut-skill-gem-2","name":"Uncut Skill Gem (Level 2)","divine_value":0.8824,"volume_divine":2.5,"change_7d_pct":32.35}
-{"category":"UncutGems","id":"uncut-skill-gem-3","name":"Uncut Skill Gem (Level 3)","divine_value":0.6154,"volume_divine":2.67,"change_7d_pct":-91.45}
-{"category":"UncutGems","id":"uncut-spirit-gem-12","name":"Uncut Spirit Gem (Level 12)","divine_value":0.44,"volume_divine":1.83,"change_7d_pct":-56.0}
-{"category":"UncutGems","id":"uncut-skill-gem-19","name":"Uncut Skill Gem (Level 19)","divine_value":0.191,"volume_divine":6.33,"change_7d_pct":-73.12}
-{"category":"UncutGems","id":"uncut-support-gem-5","name":"Uncut Support Gem (Level 5)","divine_value":0.1747,"volume_divine":244.3,"change_7d_pct":-83.7}
-{"category":"UncutGems","id":"uncut-skill-gem-5","name":"Uncut Skill Gem (Level 5)","divine_value":0.1643,"volume_divine":0.5475,"change_7d_pct":-84.0}
-{"category":"UncutGems","id":"uncut-skill-gem-10","name":"Uncut Skill Gem (Level 10)","divine_value":0.1471,"volume_divine":0.8333,"change_7d_pct":-85.29}
-{"category":"UncutGems","id":"uncut-skill-gem-15","name":"Uncut Skill Gem (Level 15)","divine_value":0.05882,"volume_divine":1.33,"change_7d_pct":-91.18}
-{"category":"UncutGems","id":"uncut-skill-gem-9","name":"Uncut Skill Gem (Level 9)","divine_value":0.02963,"volume_divine":0.1284,"change_7d_pct":2933}
-{"category":"UncutGems","id":"uncut-skill-gem-14","name":"Uncut Skill Gem (Level 14)","divine_value":0.02419,"volume_divine":0.5,"change_7d_pct":20.97}
-{"category":"UncutGems","id":"uncut-spirit-gem-13","name":"Uncut Spirit Gem (Level 13)","divine_value":0.01516,"volume_divine":0.08085,"change_7d_pct":831.2}
-{"category":"UncutGems","id":"uncut-support-gem-4","name":"Uncut Support Gem (Level 4)","divine_value":0.01027,"volume_divine":0.03422,"change_7d_pct":-99.5}
-{"category":"UncutGems","id":"uncut-spirit-gem-17","name":"Uncut Spirit Gem (Level 17)","divine_value":0.006287,"volume_divine":0.03039,"change_7d_pct":-51.72}
-{"category":"UncutGems","id":"uncut-spirit-gem-19","name":"Uncut Spirit Gem (Level 19)","divine_value":0.005302,"volume_divine":0.1299,"change_7d_pct":-85.46}
-{"category":"UncutGems","id":"uncut-support-gem-3","name":"Uncut Support Gem (Level 3)","divine_value":0.004234,"volume_divine":0.1475,"change_7d_pct":-88.93}
-{"category":"UncutGems","id":"uncut-skill-gem-6","name":"Uncut Skill Gem (Level 6)","divine_value":0.002841,"volume_divine":0.01042,"change_7d_pct":-90.91}
-{"category":"UncutGems","id":"uncut-spirit-gem-18","name":"Uncut Spirit Gem (Level 18)","divine_value":0.001992,"volume_divine":0.1132,"change_7d_pct":-74.93}
-{"category":"UncutGems","id":"uncut-skill-gem-1","name":"Uncut Skill Gem (Level 1)","divine_value":0.000983,"volume_divine":0.008356,"change_7d_pct":-62.25}
-{"category":"UncutGems","id":"uncut-skill-gem-11","name":"Uncut Skill Gem (Level 11)","divine_value":0.0008728,"volume_divine":0.006837,"change_7d_pct":-86.6}
-{"category":"UncutGems","id":"uncut-support-gem-1","name":"Uncut Support Gem (Level 1)","divine_value":0.0006918,"volume_divine":0.01476,"change_7d_pct":-96.21}
-{"category":"UncutGems","id":"uncut-skill-gem-4","name":"Uncut Skill Gem (Level 4)","divine_value":0.0006511,"volume_divine":0.001736,"change_7d_pct":-99.33}
-{"category":"UncutGems","id":"uncut-support-gem-2","name":"Uncut Support Gem (Level 2)","divine_value":0.0001967,"volume_divine":0.004558,"change_7d_pct":-98.76}
-{"category":"UncutGems","id":"uncut-skill-gem-13","name":"Uncut Skill Gem (Level 13)","divine_value":0.0001747,"volume_divine":0.001194,"change_7d_pct":-78.54}
-{"category":"UncutGems","id":"uncut-skill-gem-16","name":"Uncut Skill Gem (Level 16)","divine_value":0.000119,"volume_divine":0.001845,"change_7d_pct":-26.88}
-{"category":"UncutGems","id":"uncut-skill-gem-12","name":"Uncut Skill Gem (Level 12)","divine_value":4.883e-05,"volume_divine":0.0009767,"change_7d_pct":-39.71}
-{"category":"UncutGems","id":"uncut-skill-gem-17","name":"Uncut Skill Gem (Level 17)","divine_value":3.88e-05,"volume_divine":0.002496,"change_7d_pct":-64.25}
-{"category":"UncutGems","id":"uncut-skill-gem-18","name":"Uncut Skill Gem (Level 18)","divine_value":3.83e-05,"volume_divine":0.001953,"change_7d_pct":-80.39}
+{"category":"Runes","id":"greater-robust-rune","name":"Greater Robust Rune","divine_value":0.4103,"volume_divine":2.67,"change_7d_pct":23.08}
+{"category":"Runes","id":"greater-vision-rune","name":"Greater Vision Rune","divine_value":0.3959,"volume_divine":48.5,"change_7d_pct":281.8}
+{"category":"Runes","id":"greater-mind-rune","name":"Greater Mind Rune","divine_value":0.35,"volume_divine":2.33,"change_7d_pct":250.0}
+{"category":"Runes","id":"farruls-rune-of-the-hunt","name":"Farrul's Rune of the Hunt","divine_value":0.2373,"volume_divine":2.33,"change_7d_pct":-76.27}
+{"category":"Runes","id":"greater-resolve-rune","name":"Greater Resolve Rune","divine_value":0.186,"volume_divine":1.33,"change_7d_pct":-44.19}
+{"category":"Runes","id":"thane-lelds-rune-of-spring","name":"Thane Leld's Rune of Spring","divine_value":0.1779,"volume_divine":0.02964,"change_7d_pct":1300}
+{"category":"Runes","id":"greater-adept-rune","name":"Greater Adept Rune","divine_value":0.1667,"volume_divine":0.5,"change_7d_pct":83.33}
+{"category":"Runes","id":"greater-iron-rune","name":"Greater Iron Rune","divine_value":0.1512,"volume_divine":5.17,"change_7d_pct":-69.48}
+{"category":"Runes","id":"greater-desert-rune","name":"Greater Desert Rune","divine_value":0.1395,"volume_divine":1.0,"change_7d_pct":86.05}
+{"category":"Runes","id":"greater-inspiration-rune","name":"Greater Inspiration Rune","divine_value":0.1268,"volume_divine":1.5,"change_7d_pct":-23.94}
+{"category":"Runes","id":"thane-myrks-rune-of-summer","name":"Thane Myrk's Rune of Summer","divine_value":0.1016,"volume_divine":0.01694,"change_7d_pct":23.27}
+{"category":"Runes","id":"lesser-storm-rune","name":"Lesser Storm Rune","divine_value":0.05,"volume_divine":0.1667,"change_7d_pct":-93.33}
+{"category":"Runes","id":"greater-body-rune","name":"Greater Body Rune","divine_value":0.03151,"volume_divine":0.105,"change_7d_pct":155.7}
+{"category":"Runes","id":"greater-storm-rune","name":"Greater Storm Rune","divine_value":0.005082,"volume_divine":0.03811,"change_7d_pct":233.3}
+{"category":"Runes","id":"lesser-glacial-rune","name":"Lesser Glacial Rune","divine_value":0.005082,"volume_divine":0.04065,"change_7d_pct":-96.67}
+{"category":"Runes","id":"lesser-body-rune","name":"Lesser Body Rune","divine_value":0.002541,"volume_divine":0.0004235,"change_7d_pct":150}
+{"category":"Runes","id":"lesser-desert-rune","name":"Lesser Desert Rune","divine_value":0.002541,"volume_divine":0.01143,"change_7d_pct":1900}
+{"category":"Runes","id":"lesser-resolve-rune","name":"Lesser Resolve Rune","divine_value":0.001016,"volume_divine":0.0001694,"change_7d_pct":-90}
+{"category":"Runes","id":"rebirth-rune","name":"Rebirth Rune","divine_value":0.001016,"volume_divine":0.000847,"change_7d_pct":-99.2}
+{"category":"Runes","id":"greater-rebirth-rune","name":"Greater Rebirth Rune","divine_value":0.0008316,"volume_divine":0.003049,"change_7d_pct":-59.09}
+{"category":"Runes","id":"greater-glacial-rune","name":"Greater Glacial Rune","divine_value":0.0006189,"volume_divine":0.02414,"change_7d_pct":-93.48}
+{"category":"Runes","id":"adept-rune","name":"Adept Rune","divine_value":0.0005082,"volume_divine":8.47e-05,"change_7d_pct":0}
+{"category":"Runes","id":"desert-rune","name":"Desert Rune","divine_value":0.0005082,"volume_divine":0.0003388,"change_7d_pct":-88.24}
+{"category":"Runes","id":"glacial-rune","name":"Glacial Rune","divine_value":0.0005082,"volume_divine":0.0009317,"change_7d_pct":-89.66}
+{"category":"Runes","id":"mind-rune","name":"Mind Rune","divine_value":0.0005082,"volume_divine":8.47e-05,"change_7d_pct":-66.67}
+{"category":"Runes","id":"robust-rune","name":"Robust Rune","divine_value":0.0005082,"volume_divine":0.0001694,"change_7d_pct":-88.73}
+{"category":"Runes","id":"warding-rune-of-bodyguards","name":"Warding Rune of Bodyguards","divine_value":0.0005082,"volume_divine":8.47e-05,"change_7d_pct":0}
+{"category":"Runes","id":"greater-stone-rune","name":"Greater Stone Rune","divine_value":8.47e-05,"volume_divine":0.0006776,"change_7d_pct":-83.33}
+{"category":"SoulCores","id":"raven-touched-shard","name":"Raven-Touched Shard","divine_value":447.4,"volume_divine":969.3,"change_7d_pct":-8.66}
+{"category":"SoulCores","id":"jiquanis-thesis","name":"Jiquani's Thesis","divine_value":169.5,"volume_divine":56.5,"change_7d_pct":-8.38}
+{"category":"SoulCores","id":"atziris-soul-core-of-devotion","name":"Atziri's Soul Core of Devotion","divine_value":135.9,"volume_divine":158.5,"change_7d_pct":-19.89}
+{"category":"SoulCores","id":"guatelitzis-thesis","name":"Guatelitzi's Thesis","divine_value":100,"volume_divine":50.0,"change_7d_pct":185.7}
+{"category":"SoulCores","id":"atziris-soul-core-of-alacrity","name":"Atziri's Soul Core of Alacrity","divine_value":79.33,"volume_divine":158.7,"change_7d_pct":44.24}
+{"category":"SoulCores","id":"atziris-soul-core-of-vitality","name":"Atziri's Soul Core of Vitality","divine_value":58,"volume_divine":96.67,"change_7d_pct":-84.53}
+{"category":"SoulCores","id":"quipolatls-thesis","name":"Quipolatl's Thesis","divine_value":51.2,"volume_divine":42.67,"change_7d_pct":-14.67}
+{"category":"SoulCores","id":"jiquanis-soul-core-of-munitions","name":"Jiquani's Soul Core of Munitions","divine_value":36.33,"volume_divine":36.33,"change_7d_pct":10.1}
+{"category":"SoulCores","id":"jiquanis-soul-core-of-quaking","name":"Jiquani's Soul Core of Quaking","divine_value":36.14,"volume_divine":42.17,"change_7d_pct":90.23}
+{"category":"SoulCores","id":"citaqualotls-thesis","name":"Citaqualotl's Thesis","divine_value":36,"volume_divine":18.0,"change_7d_pct":260}
+{"category":"SoulCores","id":"xopecs-soul-core-of-power","name":"Xopec's Soul Core of Power","divine_value":31,"volume_divine":5.17,"change_7d_pct":-55.71}
+{"category":"SoulCores","id":"atziris-soul-core-of-inoculation","name":"Atziri's Soul Core of Inoculation","divine_value":30.55,"volume_divine":56.0,"change_7d_pct":-32.12}
+{"category":"SoulCores","id":"jiquanis-soul-core-of-squalls","name":"Jiquani's Soul Core of Squalls","divine_value":29,"volume_divine":38.67,"change_7d_pct":-3.33}
+{"category":"SoulCores","id":"opilotis-soul-core-of-assault","name":"Opiloti's Soul Core of Assault","divine_value":25,"volume_divine":4.17,"change_7d_pct":-61.54}
+{"category":"SoulCores","id":"jiquanis-soul-core-of-severing","name":"Jiquani's Soul Core of Severing","divine_value":24.57,"volume_divine":28.67,"change_7d_pct":-48.81}
+{"category":"SoulCores","id":"jiquanis-soul-core-of-malediction","name":"Jiquani's Soul Core of Malediction","divine_value":22.2,"volume_divine":18.5,"change_7d_pct":-1.33}
+{"category":"SoulCores","id":"jiquanis-soul-core-of-abundance","name":"Jiquani's Soul Core of Abundance","divine_value":21.25,"volume_divine":28.33,"change_7d_pct":63.46}
+{"category":"SoulCores","id":"jiquanis-soul-core-of-radiance","name":"Jiquani's Soul Core of Radiance","divine_value":19.17,"volume_divine":19.17,"change_7d_pct":-12.88}
+{"category":"SoulCores","id":"jiquanis-soul-core-of-rippling","name":"Jiquani's Soul Core of Rippling","divine_value":18.75,"volume_divine":25.0,"change_7d_pct":1775}
+{"category":"SoulCores","id":"soul-core-of-zantipi","name":"Soul Core of Zantipi","divine_value":15.6,"volume_divine":13.0,"change_7d_pct":14.15}
+{"category":"SoulCores","id":"jiquanis-soul-core-of-rallying","name":"Jiquani's Soul Core of Rallying","divine_value":15,"volume_divine":15,"change_7d_pct":25}
+{"category":"SoulCores","id":"guatelitzis-soul-core-of-endurance","name":"Guatelitzi's Soul Core of Endurance","divine_value":14,"volume_divine":2.33,"change_7d_pct":-67.44}
+{"category":"SoulCores","id":"soul-core-of-azcapa","name":"Soul Core of Azcapa","divine_value":9.89,"volume_divine":46.17,"change_7d_pct":32.89}
+{"category":"SoulCores","id":"jiquanis-soul-core-of-thundering","name":"Jiquani's Soul Core of Thundering","divine_value":9.6,"volume_divine":16.0,"change_7d_pct":6.67}
+{"category":"SoulCores","id":"soul-core-of-quipolatl","name":"Soul Core of Quipolatl","divine_value":9.41,"volume_divine":34.5,"change_7d_pct":-16.98}
+{"category":"SoulCores","id":"quipolatls-soul-core-of-flow","name":"Quipolatl's Soul Core of Flow","divine_value":8.5,"volume_divine":11.33,"change_7d_pct":-68.9}
+{"category":"SoulCores","id":"estazuntis-soul-core-of-convalescence","name":"Estazunti's Soul Core of Convalescence","divine_value":7.71,"volume_divine":9.0,"change_7d_pct":-29.87}
+{"category":"SoulCores","id":"atmohuas-soul-core-of-retreat","name":"Atmohua's Soul Core of Retreat","divine_value":7.33,"volume_divine":7.33,"change_7d_pct":46.67}
+{"category":"SoulCores","id":"jiquanis-soul-core-of-snares","name":"Jiquani's Soul Core of Snares","divine_value":6.77,"volume_divine":14.67,"change_7d_pct":69.23}
+{"category":"SoulCores","id":"xipocados-soul-core-of-dominion","name":"Xipocado's Soul Core of Dominion","divine_value":5,"volume_divine":2.5,"change_7d_pct":-37.5}
+{"category":"SoulCores","id":"zalatls-soul-core-of-insulation","name":"Zalatl's Soul Core of Insulation","divine_value":5,"volume_divine":0.8333,"change_7d_pct":150}
+{"category":"SoulCores","id":"jiquanis-soul-core-of-targeting","name":"Jiquani's Soul Core of Targeting","divine_value":4.56,"volume_divine":6.83,"change_7d_pct":13.89}
+{"category":"SoulCores","id":"jiquanis-soul-core-of-automation","name":"Jiquani's Soul Core of Automation","divine_value":4.2,"volume_divine":3.5,"change_7d_pct":-63.21}
+{"category":"SoulCores","id":"hayoxis-soul-core-of-heatproofing","name":"Hayoxi's Soul Core of Heatproofing","divine_value":3.33,"volume_divine":1.67,"change_7d_pct":-62.96}
+{"category":"SoulCores","id":"soul-core-of-citaqualotl","name":"Soul Core of Citaqualotl","divine_value":3.02,"volume_divine":28.67,"change_7d_pct":-48.48}
+{"category":"SoulCores","id":"tacatis-soul-core-of-affliction","name":"Tacati's Soul Core of Affliction","divine_value":3,"volume_divine":0.5,"change_7d_pct":-92.07}
+{"category":"SoulCores","id":"tzamotos-soul-core-of-ferocity","name":"Tzamoto's Soul Core of Ferocity","divine_value":2.8,"volume_divine":16.33,"change_7d_pct":-60.0}
+{"category":"SoulCores","id":"soul-core-of-jiquani","name":"Soul Core of Jiquani","divine_value":2.76,"volume_divine":25.33,"change_7d_pct":-47.93}
+{"category":"SoulCores","id":"soul-core-of-ticaba","name":"Soul Core of Ticaba","divine_value":2.6,"volume_divine":4.33,"change_7d_pct":160.0}
+{"category":"SoulCores","id":"soul-core-of-cholotl","name":"Soul Core of Cholotl","divine_value":2.4,"volume_divine":2.0,"change_7d_pct":-88.2}
+{"category":"SoulCores","id":"soul-core-of-puhuarte","name":"Soul Core of Puhuarte","divine_value":2,"volume_divine":1.0,"change_7d_pct":-33.33}
+{"category":"SoulCores","id":"uromotis-soul-core-of-attenuation","name":"Uromoti's Soul Core of Attenuation","divine_value":2,"volume_divine":2,"change_7d_pct":-50}
+{"category":"SoulCores","id":"soul-core-of-zalatl","name":"Soul Core of Zalatl","divine_value":1.94,"volume_divine":5.5,"change_7d_pct":-25.34}
+{"category":"SoulCores","id":"soul-core-of-tzamoto","name":"Soul Core of Tzamoto","divine_value":1.5,"volume_divine":0.5,"change_7d_pct":-62.5}
+{"category":"SoulCores","id":"soul-core-of-tacati","name":"Soul Core of Tacati","divine_value":1.49,"volume_divine":18.33,"change_7d_pct":10.04}
+{"category":"SoulCores","id":"soul-core-of-atmohua","name":"Soul Core of Atmohua","divine_value":1,"volume_divine":0.5,"change_7d_pct":0}
+{"category":"SoulCores","id":"soul-core-of-opiloti","name":"Soul Core of Opiloti","divine_value":1,"volume_divine":0.3333,"change_7d_pct":71.43}
+{"category":"SoulCores","id":"soul-core-of-topotante","name":"Soul Core of Topotante","divine_value":1,"volume_divine":1,"change_7d_pct":100}
+{"category":"SoulCores","id":"topotantes-soul-core-of-dampening","name":"Topotante's Soul Core of Dampening","divine_value":0.6396,"volume_divine":0.1066,"change_7d_pct":200}
+{"category":"UncutGems","id":"uncut-spirit-gem-9","name":"Uncut Spirit Gem (Level 9)","divine_value":56.71,"volume_divine":66.17,"change_7d_pct":-43.29}
+{"category":"UncutGems","id":"uncut-spirit-gem-20","name":"Uncut Spirit Gem (Level 20)","divine_value":48.82,"volume_divine":675.3,"change_7d_pct":60.94}
+{"category":"UncutGems","id":"uncut-spirit-gem-8","name":"Uncut Spirit Gem (Level 8)","divine_value":48.6,"volume_divine":40.5,"change_7d_pct":-35.34}
+{"category":"UncutGems","id":"uncut-skill-gem-1","name":"Uncut Skill Gem (Level 1)","divine_value":15.68,"volume_divine":104.5,"change_7d_pct":-21.62}
+{"category":"UncutGems","id":"uncut-skill-gem-20","name":"Uncut Skill Gem (Level 20)","divine_value":14.42,"volume_divine":891.5,"change_7d_pct":200.2}
+{"category":"UncutGems","id":"uncut-spirit-gem-4","name":"Uncut Spirit Gem (Level 4)","divine_value":13.26,"volume_divine":59.67,"change_7d_pct":-73.92}
+{"category":"UncutGems","id":"uncut-skill-gem-5","name":"Uncut Skill Gem (Level 5)","divine_value":11.1,"volume_divine":18.5,"change_7d_pct":1010}
+{"category":"UncutGems","id":"uncut-spirit-gem-5","name":"Uncut Spirit Gem (Level 5)","divine_value":10.25,"volume_divine":20.5,"change_7d_pct":-80.66}
+{"category":"UncutGems","id":"uncut-spirit-gem-14","name":"Uncut Spirit Gem (Level 14)","divine_value":5.43,"volume_divine":31.67,"change_7d_pct":80.95}
+{"category":"UncutGems","id":"uncut-spirit-gem-6","name":"Uncut Spirit Gem (Level 6)","divine_value":4.5,"volume_divine":4.5,"change_7d_pct":-90.1}
+{"category":"UncutGems","id":"uncut-spirit-gem-10","name":"Uncut Spirit Gem (Level 10)","divine_value":3.67,"volume_divine":5.5,"change_7d_pct":-65.08}
+{"category":"UncutGems","id":"uncut-spirit-gem-15","name":"Uncut Spirit Gem (Level 15)","divine_value":1.35,"volume_divine":5.17,"change_7d_pct":34.78}
+{"category":"UncutGems","id":"uncut-spirit-gem-16","name":"Uncut Spirit Gem (Level 16)","divine_value":1.07,"volume_divine":2.5,"change_7d_pct":-82.14}
+{"category":"UncutGems","id":"uncut-skill-gem-3","name":"Uncut Skill Gem (Level 3)","divine_value":1,"volume_divine":12.17,"change_7d_pct":-86.11}
+{"category":"UncutGems","id":"uncut-spirit-gem-13","name":"Uncut Spirit Gem (Level 13)","divine_value":1,"volume_divine":1.5,"change_7d_pct":0}
+{"category":"UncutGems","id":"uncut-spirit-gem-19","name":"Uncut Spirit Gem (Level 19)","divine_value":0.5574,"volume_divine":17.0,"change_7d_pct":-86.07}
+{"category":"UncutGems","id":"uncut-spirit-gem-12","name":"Uncut Spirit Gem (Level 12)","divine_value":0.4286,"volume_divine":1.5,"change_7d_pct":-57.14}
+{"category":"UncutGems","id":"uncut-support-gem-5","name":"Uncut Support Gem (Level 5)","divine_value":0.3329,"volume_divine":251.0,"change_7d_pct":-57.89}
+{"category":"UncutGems","id":"uncut-skill-gem-19","name":"Uncut Skill Gem (Level 19)","divine_value":0.3085,"volume_divine":15.17,"change_7d_pct":-26.74}
+{"category":"UncutGems","id":"uncut-spirit-gem-17","name":"Uncut Spirit Gem (Level 17)","divine_value":0.2857,"volume_divine":2.0,"change_7d_pct":-90.48}
+{"category":"UncutGems","id":"uncut-spirit-gem-18","name":"Uncut Spirit Gem (Level 18)","divine_value":0.1075,"volume_divine":3.33,"change_7d_pct":-87.14}
+{"category":"UncutGems","id":"uncut-skill-gem-13","name":"Uncut Skill Gem (Level 13)","divine_value":0.04651,"volume_divine":0.3333,"change_7d_pct":-93.49}
+{"category":"UncutGems","id":"uncut-skill-gem-14","name":"Uncut Skill Gem (Level 14)","divine_value":0.03268,"volume_divine":0.8333,"change_7d_pct":63.4}
+{"category":"UncutGems","id":"uncut-skill-gem-9","name":"Uncut Skill Gem (Level 9)","divine_value":0.01875,"volume_divine":0.09062,"change_7d_pct":2360}
+{"category":"UncutGems","id":"uncut-support-gem-4","name":"Uncut Support Gem (Level 4)","divine_value":0.01174,"volume_divine":0.07436,"change_7d_pct":2475}
+{"category":"UncutGems","id":"uncut-skill-gem-6","name":"Uncut Skill Gem (Level 6)","divine_value":0.006509,"volume_divine":0.02278,"change_7d_pct":-46.66}
+{"category":"UncutGems","id":"uncut-skill-gem-7","name":"Uncut Skill Gem (Level 7)","divine_value":0.005082,"volume_divine":0.01355,"change_7d_pct":900}
+{"category":"UncutGems","id":"uncut-skill-gem-8","name":"Uncut Skill Gem (Level 8)","divine_value":0.005082,"volume_divine":0.01101,"change_7d_pct":-83.35}
+{"category":"UncutGems","id":"uncut-spirit-gem-11","name":"Uncut Spirit Gem (Level 11)","divine_value":0.005082,"volume_divine":0.01016,"change_7d_pct":90.95}
+{"category":"UncutGems","id":"uncut-spirit-gem-7","name":"Uncut Spirit Gem (Level 7)","divine_value":0.004726,"volume_divine":0.007877,"change_7d_pct":830.0}
+{"category":"UncutGems","id":"uncut-support-gem-2","name":"Uncut Support Gem (Level 2)","divine_value":0.002042,"volume_divine":0.03879,"change_7d_pct":-87.77}
+{"category":"UncutGems","id":"uncut-support-gem-3","name":"Uncut Support Gem (Level 3)","divine_value":0.001675,"volume_divine":0.06615,"change_7d_pct":-94.46}
+{"category":"UncutGems","id":"uncut-support-gem-1","name":"Uncut Support Gem (Level 1)","divine_value":0.0008268,"volume_divine":0.01736,"change_7d_pct":-88.33}
+{"category":"UncutGems","id":"uncut-skill-gem-10","name":"Uncut Skill Gem (Level 10)","divine_value":0.0007733,"volume_divine":0.002964,"change_7d_pct":1270}
+{"category":"UncutGems","id":"uncut-skill-gem-11","name":"Uncut Skill Gem (Level 11)","divine_value":0.0005082,"volume_divine":0.003642,"change_7d_pct":-90}
+{"category":"UncutGems","id":"uncut-skill-gem-4","name":"Uncut Skill Gem (Level 4)","divine_value":0.0005082,"volume_divine":0.002964,"change_7d_pct":-99.33}
+{"category":"UncutGems","id":"uncut-skill-gem-2","name":"Uncut Skill Gem (Level 2)","divine_value":0.0003477,"volume_divine":0.002202,"change_7d_pct":-31.58}
+{"category":"UncutGems","id":"uncut-skill-gem-16","name":"Uncut Skill Gem (Level 16)","divine_value":0.0001417,"volume_divine":0.002456,"change_7d_pct":11.54}
+{"category":"UncutGems","id":"uncut-skill-gem-12","name":"Uncut Skill Gem (Level 12)","divine_value":0.0001223,"volume_divine":0.001101,"change_7d_pct":718.5}
+{"category":"UncutGems","id":"uncut-skill-gem-15","name":"Uncut Skill Gem (Level 15)","divine_value":9.773e-05,"volume_divine":0.0004235,"change_7d_pct":92.31}
+{"category":"UncutGems","id":"uncut-skill-gem-17","name":"Uncut Skill Gem (Level 17)","divine_value":2.898e-05,"volume_divine":0.00127,"change_7d_pct":-65.78}
+{"category":"UncutGems","id":"uncut-skill-gem-18","name":"Uncut Skill Gem (Level 18)","divine_value":2.423e-05,"volume_divine":0.002795,"change_7d_pct":-83.31}

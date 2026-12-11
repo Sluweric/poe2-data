@@ -1,5 +1,5 @@
 ---
-verified_patch: 0.5.5 data + 1.0.0 notes
+verified_patch: 1.0 tree export + 0.5.5 other data + 1.0.0 notes
 confidence: list of known unknowns; update whenever one is found or fixed
 sources: build review on 2026-12-10
 ---
@@ -7,10 +7,10 @@ sources: build review on 2026-12-10
 
 | Area | Gap | Workaround |
 | --- | --- | --- |
-| All data | Mined data is 0.5.5.10. No 1.0 export existed on 2026-12-10 | Patch notes override; rebuild when GGG and RePoE publish 1.0 |
-| Duelist, Shadow | Ascendancy node text, ~52 new skills, new bases, new uniques not in data. Ascendancy notable names only (poe2wiki, from reveals) | `docs/classes/README.md`; patch notes sections "New Class" |
+| All data | Passive tree is 1.0 (GGG export, fetched 2026-12-11). Everything else (RePoE: gems, mods, bases, currency; PoB: uniques) is still 0.5.5.10 | Patch notes override non-tree data; rebuild when RePoE publishes 1.0 |
+| Duelist, Shadow | ~52 new skills, new bases, new uniques not in data. Ascendancy node text is in the data since the 1.0 tree export (2026-12-11) | `docs/classes/README.md`; patch notes sections "New Class" |
 | Master-at-Arms | Press release (2026-11-12): arrives "at a later date". 1.0 patch notes (2026-12-08): listed as a new ascendancy, no details | Check the ascendancy altar at launch (row 10 below) |
-| Ascendancy nodes | 0.5 data still has nodes 1.0 removed or renamed (Gore Spike, Inner Turmoil, Bringer of Flame, Grinning Immolation, Seething Body, Ruzhan's Trap, two Spirit Walker names) and lacks the new ones | `docs/classes/README.md` table; rebuild after the 1.0 export |
+| Ascendancy nodes | Resolved 2026-12-11: the 1.0 tree export has the new and renamed nodes; removed ones are gone. Skills granted by new nodes are not in the 0.5 gem data | `docs/classes/README.md`; rebuild when RePoE has 1.0 |
 | Mod weights | Real weights are server-side. Craft of Exile estimates (data dated 2026-06-16) cover most single and hybrid mods on gear; a few tiers per base still lack a weight | `odds.py` lists unknown-weight tiers separately |
 | Passive points | 0.5 total 123 (99 levels + 24 quests); 1.0 quest total unknown after Interludes removal | Verify in game |
 | Gem rules | Resolved from the game glossary: only Lineage supports (and global persistent-skill supports) are limited to one skill | |
@@ -20,15 +20,15 @@ sources: build review on 2026-12-10
 | Unique mods | 42 uniques are name-only stubs (1.0-new, renamed, tablets, relics, 6 missing from PoB/RePoE); 126 have outdated mods per the 1.0 notes (`patch_changes`) | Read the patch-note line; rebuild after PoB updates |
 | Unique acquisition | Pre-1.0 wiki data; 38 restricted uniques have no documented source | Ask the user / check wiki after launch |
 | Currency list | Game files include PoE1 leftovers; `traded_on_ninja` flags what is actually traded | Prefer items with the flag |
-| Tree class variants | GGG export lacks class-specific node replacements; taken from PoB's tree (72 nodes) | Recheck when PoB ships the 1.0 tree |
-| Path of Building | PoB is on tree 0_5 until it ships 1.0; default config assumes a pinnacle boss | See `docs/pob.md`; trust the game over PoB |
+| Tree class variants | Since 1.0 from GGG's own export (`overridePairs`, 156 nodes). PoB's 0.5 tree also had 13 Abyssal Lich variants the 1.0 export does not list; PoB's 1_0 tree file did not exist yet on 2026-12-11 | Check an Abyssal Lich node in game |
+| Path of Building | PoB dev has the 1.0 tree (1_0) since 2026-12-11; other PoB data may still be partly 0.5. Default config assumes a pinnacle boss | See `docs/pob.md`; trust the game over PoB |
 | Minion and utility gem numbers | 32 active gems (minions, banners, Parry, Time Freeze, ...) have no per-level damage in `gem_levels.jsonl`: minion damage lives in monster data, not in the export | Path of Building (`scripts/pob.py`) |
 | Stat classification | 46% of stats are classified by Path of Building's parser; the rest (map, monster, utility stats) from stat-id words, so some are misfiled; `db.py scales` is a rough list | Confirm with `scripts/pob.py weights` |
 | Lines PoB ignores | About 14% of tree node and unique lines are not read by PoB's ModParser (`pob_unread`), so PoB DPS/defence numbers leave them out | `unique_lines.pob_reads = 0`; check those lines by hand |
 | Unmapped unique lines | About 3.5% of unique lines match no game text template (PoB wording, jewel radius variants); they have no stat ids | `scripts/db.py links` lists coverage; read the line text |
 | Passive attribute stat ids | The tree export has text only; "+5 to Strength" maps to `additional_strength` (the id item mods use). Passives may use `base_strength` in game files; both are flat Strength | None needed for planning |
 | Unique bases | 3 uniques name bases not in 0.5 data (Vampiric Longsword, Twilight Longsword, Rotwood Oar) | Rebuild after the 1.0 export |
-| Masteries | Tree export has mastery nodes without stats | Treated as non-allocatable |
+| Masteries | Tree export has mastery nodes without stats (435 in 1.0) | Treated as non-allocatable |
 | Atlas passive tree | No machine-readable Atlas tree (not in GGG's export or RePoE); 1.0 rebuilds the core tree | In-game tree; `docs/endgame/README.md` |
 | Map revives | poe2wiki disagrees with itself: Atlas page says 5 revives with 0-1 waystone mods, Waystone page says 6 with none | Check in game (row 8 below) |
 | Fate fragments | Cowardly / Deadly / Victorious Fate and Call of the Shadows: what they open is not documented in the sources used | Ask Eric or check the wiki after launch |
@@ -38,7 +38,8 @@ sources: build review on 2026-12-10
 | PoB: Hollow Form | PoB has no special model for Hollow Form: DPS is one image stream, image count and power-charge images are not counted, and attack speed changes nothing for Whirling Assault under it | Use PoB for relative comparisons of hit damage only; verify speed effects in game |
 | PoB default config | Default config leaves charges, "crit recently", full life and dazed off; for charge/crit builds DPS is about half of real | Set them with `scripts/pob.py --config` (or in the build) before ranking nodes |
 | PoB: weapon set 2 | PoB calculates with weapon set 1 active: weapon set 2 passives read 0, and buffs from skills used in weapon set 2 (e.g. Rend's damage gained as Lightning) are not applied to the main skill | Ask what each weapon set is for; never call weapon set 2 nodes useless from PoB alone (`docs/pob.md`) |
-| Synergy links | `data/synergy/links.jsonl` roles are derived from stat id words, PoB's reading and skill text; some roles are wrong, and 138 lines (0.5 data) no rule explains. Built from 0.5 ascendancy nodes | Quote the exact line before recommending; `synergy.py queue`; curate after the 1.0 export (`docs/synergy.md`) |
+| Synergy links | `data/synergy/links.jsonl` roles are derived from stat id words, PoB's reading and skill text; some roles are wrong, and some lines no rule explains (433 in the queue on 2026-12-11). Built from 1.0 ascendancy nodes since 2026-12-11; mechanic `infernal_flame` now matches nothing (its 0.5 nodes were reworked) | Quote the exact line before recommending; `synergy.py queue`; curate after the 1.0 export (`docs/synergy.md`) |
+| Armour Explosion 1.0 values | Patch notes conflict: "Support Gem Changes" says 75-365% Attack Damage at levels 1-20; GGG's addendum ("Updates for 11/12/26 (NZT)", fetched 2026-12-11) says 40-145% | Addendum is later, so docs use 40-145%; confirm in game or the 1.0 export |
 | PoB: Spirit over-reservation | PoB lets reservations exceed Spirit (test character: 150 of 100) and still applies every buff | Check `pob.py value` spirit lines and ask which buffs really run |
 
 ## Verify after the 1.0 release (check daily until each is closed)
@@ -52,12 +53,12 @@ Record the answer and the source here, then fix the doc it belongs to.
 | 2 | Armour, evasion, deflect, ES formulas unchanged in 1.0 | `scripts/pob_check.py` exit 20, then compare `CalcDefence.lua` and `Data.lua` constants with the 0.5 values in the mechanics doc | `docs/mechanics/README.md` "Formulas" |
 | 3 | Glossary values that 1.0 changed (exposure -30%, ailment durations, Critical Weakness) | Rebuild with `scripts/update.sh` once RePoE shows 1.0, then compare `data/keywords.jsonl` | `docs/mechanics/README.md` 1.0 table |
 | 4 | 1.0 unique mods (69 new without data, 126 changed) | PoB 1.0 data, then rebuild | `data/uniques/` via rebuild |
-| 5 | Class-specific tree nodes still match | PoB 1.0 tree (`class_variants`) | `docs/tree/README.md` |
+| 5 | Class-specific tree nodes still match. **Closed 2026-12-11**: GGG's 1.0 tree export carries them itself (`overridePairs`, 156 nodes); only 13 Abyssal Lich variants from PoB 0.5 are missing (Known gaps, "Tree class variants") | GGG 1.0 tree export | `docs/tree/README.md` (done) |
 | 6 | Character import of items and skills | First real API response through `scripts/pob.py import` | `docs/pob.md` |
 | 7 | Pinnacle bosses: 3 Atlas points (1.0 notes say "previously 6"; the pre-1.0 wiki already says 3) | In game, or the wiki after launch | `docs/endgame/README.md` "Atlas passive trees" |
 | 8 | Map revives with an unmodded waystone (wiki: 5 or 6) and the 1.0 core Atlas tree (75 points) | In game | `docs/endgame/README.md` |
 | 9 | Unique price types on poe.ninja for the 1.0 league (`scripts/prices.py` uniques file not empty) | First `prices.py` run after poe.ninja indexes the league | `docs/trading/README.md` |
-| 10 | Master-at-Arms playable at launch; Duelist and Shadow base attributes (0.5 export: 11/11/7 and 7/11/11); which acts give the trial quests now the Interludes are gone | In game, or the 1.0 tree export | `docs/classes/README.md` |
+| 10 | Master-at-Arms playable at launch; which acts give the trial quests now the Interludes are gone. **Partly closed 2026-12-11** by the 1.0 tree export: Duelist 11/11/7 and Shadow 7/11/11 base attributes confirmed; Master at Arms has a full tree (37 nodes) | In game | `docs/classes/README.md` |
 
 Decided (Eric, 2026-12-10): enemy defences stay generic, as Path of Building's default pinnacle boss (level 82,
 50% elemental resistance, 0% chaos). This is the neutral target for comparing builds; no per-boss data is planned.

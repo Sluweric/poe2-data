@@ -1,0 +1,801 @@
+# Data changes: GGG 1.0 passive tree export (rebuilt 2026-12-11; other data still 0.5.5.10)
+
+## data/tree/nodes.jsonl
+
+added 587, removed 147, changed 1973
+
+- added: Greatsword
+- added: Short Temper
+- added: Shade Damage
+- added: Shock Chance
+- added: Teachings of the Brotherhood
+- added: Flask Charges
+- added: Bleeding Duration
+- added: Infusion Duration
+- added: Flask Charges and Physical Damage
+- added: Grenade Mastery
+- added: Devastation
+- added: Shade Life
+- added: Mace Mastery
+- added: Glaciated
+- added: Jewel Socket
+- added: Impale Mastery
+- added: Flask Charges
+- added: Movement Speed while Stealthed
+- added: Skill Effect Duration
+- added: Impale Magnitude and Poison Damage
+- added: Faster Ignites
+- added: Impale Magnitude
+- added: Claw Mastery
+- added: Armour and Evasion
+- added: Fire Penetration
+- added: Life
+- added: Weapon Mastery: Conviction
+- added: Jewel Socket
+- added: Damage against Pinned Enemies
+- added: Plant Mastery
+- added: Shade Life
+- added: Surpassing Impale Extraction Chance
+- added: Fragment Skill Detonation Time
+- added: Mechanical Genius
+- added: Fire Penetration
+- added: Blackfire Brew
+- added: Fragment Skill Area of Effect
+- added: Life Flask Charges
+- added: Attribute
+- added: Prospero's Due
+- added: Clawed Hammer
+- added: Shade Life
+- added: Fissure Damage
+- added: Embrace the Night
+- added: Necrolyte
+- added: Grandstanding
+- added: Flask Charges
+- added: Two Handed Accuracy
+- added: Molten Offering
+- added: Might of the Ossuary
+- added: Perpetual Motion
+- added: Jewel Socket
+- added: Heat Mirage
+- added: Jewel Socket
+- added: Attribute
+- added: Aftershock Chance
+- added: Conjurer's Cocktail
+- added: Spring Forest
+- added: Block Mastery
+- added: Impale Magnitude
+- added: Rage on Hit with Buried Blades in Presence
+- added: Ambush Damage and Maximum Darkness
+- added: Bleeding Duration
+- added: Readied Stance Damage
+- added: A Thirst for More
+- added: Life Flask Recovery
+- added: Attribute
+- added: Physical Damage
+- added: Indomitable Will
+- added: Heart of the Brave
+- added: Attribute
+- added: Jewel Socket
+- added: For Justice
+- added: Hazard Area of Effect
+- added: Vaal Artefacts
+- added: Caster Mastery
+- added: Shade Damage
+- added: Surpassing Extraction Chance
+- added: Mana Flask Recovery
+- added: Faster Ignites
+- added: Jewel Socket
+- added: Flask Charges
+- added: Life Mastery
+- added: Attack Damage while Moving
+- added: Shade Life
+- added: Weapon Mastery: Consideration
+- added: Maximum Impales
+- added: Flask Charges
+- added: Torturer's Thrill
+- added: Weapon Mastery: Bombardment
+- added: Fissure Damage
+- added: Flask Charges
+- added: Stealth Mastery
+- added: Fragment Skill Area of Effect
+- added: Strike True
+- added: Grounded Chalice
+- added: Deceptive Coin
+- added: Buried Blade Limit
+- added: Sweeping Flame
+- added: Jewel Socket
+- added: Skill Effect Duration
+- added: Plant Mastery
+- added: Flask Effect Duration and Physical Damage
+- added: Fire Mastery
+- added: Ambush Damage
+- added: Trap Cooldown Recovery Rate
+- added: Maximum Darkness
+- added: Physical Mastery
+- added: Flask Mastery
+- added: Reduced Movement Penalty
+- added: Minion Offence Mastery
+- added: Attack Damage and Companion Damage as Cold
+- added: Jewel Socket
+- added: Full Counter
+- added: Fissure Duration
+- added: Attribute
+- added: Projectile Mastery
+- added: Attribute
+- added: Fire Mastery
+- added: Decay
+- added: Bleeding Mastery
+- added: Flammability Magnitude
+- added: Chance for Additional Fissures
+- added: Readied Stance Damage
+- added: Flask Charges
+- added: Jagged Ground Effect
+- added: Attribute
+- added: Blade Capacitor
+- added: Whispers from the Dark
+- added: Boosted Skill Intimidate Chance
+- added: Vial of Tainted Blood
+- added: Apostle of Decay
+- added: Jewel Socket
+- added: Shock Chance
+- added: Lightning Mastery
+- added: Flammability Magnitude
+- added: Mana Mastery
+- added: Freeze Buildup
+- added: Deadly Current
+- added: Stealth Mastery
+- added: Champion of Theopolis
+- added: Tawhoa's Overgrowth
+- added: Attack Damage while Moving
+- added: Emergency Cork
+- added: Sand Disk Area
+- added: Rage Mastery
+- added: Jewel Socket
+- added: Hinekora's Fury
+- added: Grenade Mastery
+- added: Viridi's Will
+- added: Fire Damage
+- added: Dekhara Swiftness
+- added: Attack Damage against Maimed Enemies
+- added: Attack Mastery
+- added: Jewel Socket
+- added: Mana Mastery
+- added: Mana Regeneration while Stealthed
+- added: Daze Mastery
+- added: Jewel Socket
+- added: Rongokurai's Grace
+- added: Two Handed Accuracy
+- added: Jewel Socket
+- added: Spell Damage with Martial Weapons
+- added: Giants Bellow
+- added: Totem Life
+- added: Stealth Mastery
+- added: Totem Mastery
+- added: Avalanche
+- added: Ancestral Boon
+- added: Damage if Consumed Frenzy Charge
+- added: Warband: Training
+- added: Attack Damage
+- added: Reduced Movement Penalty
+- added: Corrupted Blood Reduction
+- added: One Handed Damage
+- added: Attribute
+- added: Viridi's Boon
+- added: Life Mastery
+- added: Jewel Socket
+- added: Ambush Damage
+- added: Ambush Damage
+- added: Damage against Pinned Enemies
+- added: Totem Life
+- added: Life Mastery
+- added: Potent Port
+- added: Mana Flask Recovery and Fire Damage
+- added: Autumn Forest
+- added: Jewel Socket
+- added: Jewel Socket
+- added: Physical Life Recoup
+- added: Hazard Area of Effect
+- added: Critical Armour Break
+- added: Flask Mastery
+- added: Flask Charges
+- added: Fire Damage
+- added: From the Ashes
+- added: Jewel Socket
+- added: Strong Brew
+- added: Elemental Mastery
+- added: Corrupted Blood Reduction
+- added: Hazard Area of Effect and Trap Cooldown Recovery Rate
+- added: Skill Effect Duration
+- added: Solaris' Wrath
+- added: Parry Debuff Duration
+- added: Totem Damage
+- added: Chance for Additional Fissures
+- added: Eternal Agony
+- added: Reduced Readied Movement Penalty
+- added: Catalytic Trigger
+- added: Stealth Mastery
+- added: Fortified Flask
+- added: Damage while Buried Blade in Presence
+- added: Two Handed Damage
+- added: Daze Mastery
+- added: Fissure Duration
+- added: Rage Decay Rate
+- added: Attribute
+- added: Two Handed Damage
+- added: Trap Cooldown Recovery Rate
+- added: Formative Years
+- added: Pin Duration
+- added: Impale Magnitude
+- added: Sword Mastery
+- added: Avalanche
+- added: Hazard Area of Effect and Trap Cooldown Recovery Rate
+- added: Jewel Socket
+- added: Pin Duration
+- added: Vivisection
+- added: Pin Duration
+- added: Shade Life
+- added: Parry Debuff Duration
+- added: Totem Life
+- added: Totem Mana Cost Efficiency
+- added: Congelation
+- added: Physical Damage
+- added: Impale Mastery
+- added: Pin Buildup
+- added: Impale Magnitude
+- added: Attack Critical Damage
+- added: Ambush Immobilisation Buildup
+- added: Jewel Socket
+- added: Weapon Mastery: Ruin
+- added: Attack Area Mastery
+- added: Blademaster
+- added: Poison Duration
+- added: Bleeding Duration
+- added: Decay
+- added: Emergency Aid
+- added: Bleeding Speed
+- added: Poison Duration
+- added: Trarthan Ingenuity
+- added: Fissure Damage
+- added: Chance for Branching Fissures
+- added: Physical Damage
+- added: Jewel Socket
+- added: Shade Duration
+- added: Instilled Venom
+- added: Rage on Hit with Buried Blades in Presence
+- added: Attack Area Mastery
+- added: Stealth Mastery
+- added: Jewel Socket
+- added: Impale Magnitude
+- added: Flask Charges and Physical Damage
+- added: Physical Damage
+- added: Attack Critical Damage
+- added: Chaos Resistance Mastery
+- added: Decay
+- added: Jewel Socket
+- added: Passive Points
+- added: Jewel Socket
+- added: Traditions of Combat
+- added: Totem Placement Speed
+- added: Evasion and Energy Shield Mastery
+- added: Shade Duration
+- added: Stealth Mastery
+- added: Ruination
+- added: Reduced Readied Movement Penalty
+- added: Area with Totem
+- added: Fissure Damage
+- added: Surpassing Trap Rearm Chance
+- added: Conjurer's Catalyst
+- added: Physical Damage
+- added: Damage if Consumed Frenzy Charge
+- added: Ambush Damage
+- added: Flask Effect Duration and Physical Damage
+- added: Jewel Socket
+- added: Battle Dance
+- added: Warband: Mastery
+- added: Jewel Socket
+- added: Surpassing Extraction Chance
+- added: Pin Duration
+- added: Grenade Mastery
+- added: Jewel Socket
+- added: Jewel Socket
+- added: Skill Effect Duration
+- added: Veil Beyond Death
+- added: Maraketh Artefacts
+- added: Two Handed Damage
+- added: Boosted Skill Damage
+- added: Mana Flask Recovery and Damage from Mana
+- removed: 12098
+- removed: Physical Mastery
+- removed: Path of the Sorceress
+- removed: Glory Generation and Attack Damage
+- removed: Heartbreaking
+- removed: Controlling Magic
+- removed: Rage on Hit
+- removed: Lightning Mastery
+- removed: Shredding Contraptions
+- removed: Dance with Death
+- removed: Pinpoint Shot
+- removed: Movement Speed
+- removed: Armour and Energy Shield
+- removed: Stun Threshold
+- removed: Hazard Duration
+- removed: Invocation Critical Hits
+- removed: Unstable Bond
+- removed: Shattering Concoction
+- removed: Deflection
+- removed: Damage against Enemies on Low Life
+- removed: Spear Accuracy
+- removed: Knockback
+- removed: Critical Damage
+- removed: Chaos Mastery
+- removed: Hazard Damage
+- removed: Critical Damage
+- removed: Chaos Mastery
+- removed: 23826
+- removed: Volatility on Kill
+- removed: Stars Aligned
+- removed: 25913
+- removed: Choice of Mana
+- removed: Crossbow Mastery
+- removed: Stun Threshold
+- removed: Attack Critical Damage
+- removed: 29718
+- removed: Volatility on Kill
+- removed: Volatility on Kill
+- removed: Controlled Chaos
+- removed: Quarterstaff Critical Chance
+- removed: Critical Chance
+- removed: 31717
+- removed: Spell Critical Damage
+- removed: 32222
+- removed: Duration Mastery
+- removed: Bolstering Implants
+- removed: Slow Effect on You
+- removed: Crossbow Mastery
+- removed: Critical Mastery
+- removed: Precise Volatility
+- removed: Volatility Detonation Time
+- removed: Pin Buildup
+- removed: Neurological Implants
+- removed: Mace Damage
+- removed: Stun Threshold
+- removed: Explosive Concoction
+- removed: Reduced Attribute Requirements
+- removed: Critical Damage
+- removed: Heartstopping
+- removed: Accuracy and Attack Critical Chance
+- removed: 38949
+- removed: Slow Effect on You
+- removed: Critical Mastery
+- removed: Struck Through
+- removed: Crossbow Mastery
+- removed: Cold Mastery
+- removed: 40002
+- removed: 40226
+- removed: 40407
+- removed: Stun Threshold
+- removed: Critical Chance
+- removed: Point Blank
+- removed: Crossbow Critical Chance
+- removed: Knockback
+- removed: Instability
+- removed: Ignite Magnitude
+- removed: Volatility on Kill
+- removed: Critical Chance
+- removed: Volatility on Kill
+- removed: Spell Critical Chance
+- removed: Careful Assassin
+- removed: Volatility when Stunned
+- removed: Critical Chance
+- removed: Energy Shield Delay
+- removed: Volatility Detonation Time
+- removed: Companion Reservation
+- removed: Volatility Detonation Time
+- removed: Steady Footing
+- removed: Critical Mastery
+- removed: 48546
+- removed: Precise Invocations
+- removed: Presence Area
+- removed: Melee Stun Buildup
+- removed: Invigorating Grandeur
+- removed: Hazard Damage
+- removed: Critical Chance
+- removed: Critical Mastery
+- removed: Volatility Detonation Time
+- removed: Quarterstaff Critical Damage
+- removed: Accuracy
+- removed: Volatility when Stunned
+- removed: Unbreaking
+- removed: Life Regeneration
+- removed: Attack Critical Chance
+- removed: Critical Chance
+- removed: Spell Critical Chance
+- removed: Damage against Enemies on Low Life
+- removed: Choice of Life
+- removed: Accuracy
+- removed: Fulminating Concoction
+- removed: Critical Exploit
+- removed: Path of the Warrior
+- removed: 57256
+- removed: Clear Space
+- removed: 57973
+- removed: Acidic Concoction
+- removed: Stun Threshold
+- removed: Attack Damage
+- removed: 59474
+- removed: Far Shot
+- removed: Critical Chance
+- removed: Critical Chance
+- removed: 61500
+- removed: Flail Critical Chance
+- removed: 61889
+- removed: Stun Threshold
+- removed: Spell Critical Damage
+- removed: Volatility on Kill
+- removed: 62674
+- removed: Motoric Implants
+- removed: Accuracy and Attack Critical Chance
+- removed: Momentum
+- removed: Damage against Enemies on Low Life
+- removed: 63843
+- removed: Critical Mastery
+- removed: Physical Mastery
+- removed: Cold Damage
+- removed: Choice of Power
+- removed: Maximum Block
+- removed: 7046
+- removed: Physical Mastery
+- removed: Knockback
+- removed: Accuracy and Attack Critical Chance
+- removed: Damage against Enemies on Low Life
+- removed: Critical Chance
+- removed: Critical Mastery
+- removed: Bleeding Concoction
+- changed: Blinded Enemies Critical Chance (keystones_in_radius, name, stat_values, stats, tags)
+- changed: Repulsion (keystones_in_radius)
+- changed: Ailment Threshold and Companion Resistance (keystones_in_radius)
+- changed: Combat Alchemy (stat_values, stats)
+- changed: Block Chance (stat_values, stats)
+- changed: Attribute (keystones_in_radius)
+- changed: Mana Regeneration (keystones_in_radius)
+- changed: Unfettered (pob_unread, stat_values, stats)
+- changed: Armour and Evasion (keystones_in_radius)
+- changed: Quiver Effect (keystones_in_radius)
+- changed: Life Recoup (stat_values, stats)
+- changed: Attack Cold Damage and Freeze Buildup (keystones_in_radius)
+- changed: Accuracy (keystones_in_radius)
+- changed: Attack Damage with Ally (keystones_in_radius)
+- changed: Minion Revive Speed (keystones_in_radius, name, stat_values, stats, tags)
+- changed: Armour (keystones_in_radius)
+- changed: Attack Damage (class_variants, name, stat_values, stats, tags)
+- changed: Whoever Pays Best (stat_values, stats)
+- changed: Attribute (keystones_in_radius)
+- changed: Sudden Escalation (stat_values, stats)
+- changed: Darkness Effect (ascendancy, name, pob_unread, stats)
+- changed: Exposed to the Inferno (keystones_in_radius, stats)
+- changed: Mana Flask Recovery (keystones_in_radius, stat_values, stats)
+- changed: Necromantic Ward (stats)
+- changed: Mighty Tower (name, stat_values, stats, tags)
+- changed: Prospero's Blade (ascendancy, flavour, kind, name, stats)
+- changed: Totem Placement Speed (name, stat_values, stats, tags)
+- changed: Stun Threshold from Energy Shield (pob_unread, stat_values, stats)
+- changed: Attack Damage against Bleeding Enemies (name, stat_values, stats, tags)
+- changed: Block Chance (keystones_in_radius)
+- changed: Loyal Pack (name, pob_unread, stat_values, stats, tags)
+- changed: Ignite Magnitude and Poison Magnitude (keystones_in_radius)
+- changed: Minion Revive Speed (keystones_in_radius, name, stat_values, stats, tags)
+- changed: Bloodthirsty (stat_values, stats, tags)
+- changed: Unyielding (keystones_in_radius)
+- changed: Sword Range (name, stat_values, stats, tags)
+- changed: Armour (keystones_in_radius)
+- changed: Bestial Rage (keystones_in_radius)
+- changed: Focus Energy Shield (keystones_in_radius)
+- changed: 10889 (ascendancy)
+- changed: Pin Duration (keystones_in_radius, stats)
+- changed: Now and Again (stat_values, stats)
+- changed: Strong Chin (keystones_in_radius, stat_values, stats)
+- changed: Hazard Damage (stat_values, stats)
+- changed: Endurance Charge Duration and Armour (pob_unread, stat_values, stats)
+- changed: Volatile Catalyst (class_variants)
+- changed: Lust for Power (stat_values, stats)
+- changed: Reduced Slows on You (name, stat_values, stats, tags)
+- changed: Relinquish Your Life (stat_values, stats)
+- changed: Whirling Onslaught (keystones_in_radius)
+- changed: Attack Area (keystones_in_radius)
+- changed: Totem Placement Speed (keystones_in_radius)
+- changed: Armour and Evasion (class_variants)
+- changed: Into the Shadows (ascendancy, flavour, grants_skill, kind, name, pob_unread, stats, variant_effects)
+- changed: Life Regeneration (keystones_in_radius)
+- changed: Necrotic Touch (pob_unread, stat_values, stats, tags)
+- changed: Two Handed Area of Effect (name, stat_values, stats, tags)
+- changed: Exhaust All Power (keystones_in_radius, stat_values, stats)
+- changed: Fire Damage (keystones_in_radius)
+- changed: Damage if Consumed Frenzy Charge (keystones_in_radius, name, pob_unread, stat_values, stats, tags)
+- changed: Attack Speed and Dexterity (keystones_in_radius)
+- changed: Critical Damage against Enemies exited your Presence Recently (name, stat_values, stats)
+- changed: Flammability and Ignite Magnitude (keystones_in_radius)
+- changed: Sniper (stat_values, stats)
+- changed: Arcane Surge Effect and Life Regeneration (keystones_in_radius)
+- changed: Spreading Shocks (keystones_in_radius)
+- changed: Rage when Hit (keystones_in_radius)
+- changed: Attribute (keystones_in_radius)
+- changed: Spell Area Damage (keystones_in_radius)
+- changed: Critical vs Blinded (keystones_in_radius, stat_values, stats, tags)
+- changed: Dreamcatcher (keystones_in_radius)
+- changed: Accuracy (stat_values, stats)
+- changed: Damage vs Blinded (keystones_in_radius, name, stat_values, stats)
+- changed: Life Regeneration (class_variants)
+- changed: Mana Regeneration (class_variants)
+- changed: Block (keystones_in_radius)
+- changed: Aura Magnitude (keystones_in_radius)
+- changed: Cold Damage (keystones_in_radius)
+- changed: Cast Speed with Cold Skills (stat_values, stats)
+- changed: Life Flask Recovery (name, stat_values, stats)
+- changed: Attribute (keystones_in_radius)
+- changed: Life Flask Recovery (name, stat_values, stats)
+- changed: Perfect Crime (ascendancy, flavour, grants_skill, kind, name, pob_unread, stats, tags)
+- changed: Mace Aftershock Chance (stat_values, stats)
+- changed: Crossbow Reload Speed (keystones_in_radius, stats)
+- changed: Flask and Charm Charges Gained (keystones_in_radius)
+- changed: Hazard Damage (keystones_in_radius, stat_values, stats)
+- changed: Flash Storm (keystones_in_radius)
+- changed: Chaos Damage (stat_values, stats)
+- changed: Chaos Damage and Duration (stat_values, stats)
+- changed: Cooldown Recovery Rate (keystones_in_radius)
+- changed: Armour Break (keystones_in_radius, stat_values, stats, tags)
+- changed: 12504 (ascendancy)
+- changed: Ailment Threshold (keystones_in_radius, stat_values, stats, tags)
+- changed: Thorns and Block (keystones_in_radius)
+- changed: Energy (keystones_in_radius)
+- changed: Harness the Elements (keystones_in_radius)
+- changed: Power of the Storm (keystones_in_radius)
+- changed: Vale Shelter (keystones_in_radius, stat_values, stats)
+- changed: One Handed Damage (name, stat_values, stats, tags)
+- changed: Physical Damage (name, stat_values, stats, tags)
+- changed: Reaper's Touch (ascendancy, flavour, kind, name, pob_unread, stats)
+- changed: Evasion while Sprinting (keystones_in_radius)
+- changed: Area Damage and Companion Area of Effect (keystones_in_radius)
+- changed: Sitting Duck (keystones_in_radius, pob_unread, stat_values, stats, tags)
+- changed: Mana Regeneration (keystones_in_radius)
+- changed: Shock Chance (class_variants)
+- changed: Lightning Penetration (keystones_in_radius)
+- changed: Warm the Heart (stat_values, stats)
+- changed: Faster Ailments (keystones_in_radius)
+- changed: Strength (keystones_in_radius)
+- changed: Projectile Damage (class_variants)
+- changed: Puppet Master Chance (name)
+- changed: Life Flask Recovery (name, stat_values, stats)
+- changed: Vassal of K'Tash (grants_skill, name, pob_unread, stat_values, stats, tags)
+- changed: Radial Force (stats)
+- changed: Attribute (keystones_in_radius)
+- changed: Duration (keystones_in_radius)
+- changed: Stun and Ailment Threshold from Energy Shield (keystones_in_radius, pob_unread, stat_values, stats)
+- changed: Runic Ward (ascendancy, name, stat_values, stats)
+- changed: One Handed Accuracy (keystones_in_radius, name, stat_values, stats, tags)
+- changed: Bleeding Duration (stat_values, stats)
+- changed: Shadow Dancing (keystones_in_radius, stat_values, stats)
+- changed: Mana Recoup (keystones_in_radius)
+- changed: Resilient Soul (stat_values, stats)
+- changed: Stormwalker (keystones_in_radius)
+- changed: Unbending (keystones_in_radius)
+- changed: Life Regeneration on Low Life (stat_values, stats, tags)
+- changed: Faster Ignites and Flammability Magnitude (keystones_in_radius)
+- changed: Offering Duration (keystones_in_radius)
+- changed: Rhythm of Ice (stat_values, stats, tags)
+- changed: Freeze and Chill Resistance (keystones_in_radius, stat_values, stats)
+- changed: Silent Steps (name, pob_unread, stat_values, stats, tags)
+- changed: Lightning Quick (stat_values, stats)
+- changed: Power Charge Duration (keystones_in_radius, name, stat_values, stats, tags)
+- changed: 13794 (ascendancy)
+- changed: Growing Peril (stat_values, stats, tags)
+- changed: Precise Point (keystones_in_radius)
+- changed: Mace Aftershock Chance (keystones_in_radius, name, pob_unread, stat_values, stats, tags)
+- changed: Split the Earth (keystones_in_radius, pob_unread, stat_values, stats, tags)
+- changed: Charm Charges Used (keystones_in_radius)
+- changed: Projectile Damage (keystones_in_radius)
+- changed: Mana Regeneration while not on Low Mana (keystones_in_radius)
+- changed: Physical Damage (keystones_in_radius)
+- changed: Later Rage Loss Start (keystones_in_radius)
+- changed: Dizzying Sweep (stat_values, stats, tags)
+- changed: Attack Speed (class_variants)
+- changed: Hidden Hand (keystones_in_radius, name)
+- changed: Cold Damage (keystones_in_radius)
+- changed: Attribute (keystones_in_radius)
+- changed: Armour and Energy Shield (keystones_in_radius)
+- changed: Spell Area Damage (keystones_in_radius)
+- changed: Fuel the Fight (keystones_in_radius, name, stat_values, stats, tags)
+- changed: Elemental Damage and Freeze Buildup (keystones_in_radius)
+- changed: Lunar Boon (keystones_in_radius)
+- changed: Armour and Energy Shield (keystones_in_radius)
+- changed: Attribute (keystones_in_radius)
+- changed: Oathsworn (ascendancy, kind, name, pob_unread, stats)
+- changed: Deflection and Evasion (keystones_in_radius)
+- changed: Unwavering Stance (stat_values, stats, tags)
+- changed: Minion Revive Speed (keystones_in_radius, name, stat_values, stats, tags)
+- changed: Cooldown Recovery Rate (class_variants)
+- changed: Mana Regeneration (keystones_in_radius)
+- changed: Specialised Shots (keystones_in_radius)
+- changed: Attribute (keystones_in_radius)
+- changed: Stun and Ailment Threshold from Energy Shield (pob_unread, stat_values, stats)
+- changed: Puppet Master Chance (name)
+- changed: Mace Aftershock Chance (keystones_in_radius, name, pob_unread, stat_values, stats, tags)
+- changed: Minion Life (keystones_in_radius)
+- changed: Skill Speed (class_variants)
+- changed: Warlord Leader (keystones_in_radius)
+- changed: Bravado (keystones_in_radius, stat_values, stats)
+- changed: Poison Damage (keystones_in_radius)
+- changed: Life Regeneration (class_variants)
+- changed: Critical Damage (name, stat_values, stats)
+- changed: Life Regeneration (keystones_in_radius)
+- changed: Shapeshifting Stun Buildup (keystones_in_radius)
+- changed: Remnant Attraction (keystones_in_radius)
+- changed: Power Conduction (keystones_in_radius)
+- changed: Frenzy Charge Duration (keystones_in_radius, name, stat_values, stats, tags)
+- changed: Boundless Growth (keystones_in_radius)
+- changed: Plant Skill Damage (name, stat_values, stats, tags)
+- changed: Spell Hinder (keystones_in_radius)
+- changed: Accuracy and Attack Damage (keystones_in_radius)
+- changed: Reduced Accuracy (keystones_in_radius, name, stat_values, stats)
+- changed: Cast Speed (keystones_in_radius)
+- changed: Minion Life and Minion Revive Speed (keystones_in_radius, stat_values, stats)
+- changed: Hale Heart (keystones_in_radius)
+- changed: Companion Damage (ascendancy, name, stat_values, stats, tags)
+- changed: Stun Threshold (keystones_in_radius)
+- changed: Melee Damage (keystones_in_radius)
+- changed: Endured Suffering (stat_values, stats)
+- changed: Fire Damage if Consumed Endurance Charge (name, stat_values, stats)
+- changed: Ignite Magnitude (keystones_in_radius)
+- changed: Damage and Minion Damage (keystones_in_radius)
+- changed: Heavy Drinker (keystones_in_radius, stat_values, stats)
+- changed: Target: Cadigan's Forge (ascendancy, flavour, kind, name, pob_unread, stats, tags, variant_effects)
+- changed: Evasion (keystones_in_radius)
+- changed: Shedding Skin (stats)
+- changed: Freeze Buildup (keystones_in_radius)
+- changed: Life Recoup Speed (keystones_in_radius)
+- changed: Minion Critical Damage (name, stat_values, stats)
+- changed: Evasion while Sprinting (keystones_in_radius)
+- changed: Bhatair's Storm (keystones_in_radius)
+- changed: Ailment Duration (stats)
+- changed: Sword Damage (stat_values, stats)
+- changed: Energy Shield as Freeze Threshold (keystones_in_radius, pob_unread, stat_values, stats)
+- changed: Bleeding Duration (keystones_in_radius, name, stat_values, stats, tags)
+- changed: Evasion and Energy Shield (class_variants)
+- changed: Building Toxins (stat_values, stats)
+- changed: Physical Damage (name, stat_values, stats, tags)
+- changed: Embodiment of Lightning (keystones_in_radius)
+- changed: Stun Buildup (name, stat_values, stats, tags)
+- changed: Storm Driven (keystones_in_radius)
+- changed: Attack Speed with Totem (name, stat_values, stats)
+- changed: Stun Buildup (name, stat_values, stats, tags)
+- changed: Deep Freeze (keystones_in_radius)
+- changed: Charm Duration (keystones_in_radius)
+- changed: Banner Glory Gained (keystones_in_radius, stat_values, stats)
+- changed: Lightning Damage and Electrocute Buildup (keystones_in_radius)
+- changed: Path Seeker (multiple_choice, variant_effects)
+- changed: Mental Alacrity (keystones_in_radius)
+- changed: Attribute (keystones_in_radius)
+- changed: Lightning Penetration (keystones_in_radius)
+- changed: Defences and Companion Life (keystones_in_radius)
+- changed: Speed with Elemental Skills (keystones_in_radius)
+- changed: Movement Penalty with Raised Shield (keystones_in_radius, pob_unread, stat_values, stats)
+- changed: Crossbow Reload Speed (stats)
+- changed: Damage while Leeching (name, stat_values, stats)
+- changed: Energy Shield Recoup (keystones_in_radius, stat_values, stats)
+- changed: 16700 (ascendancy)
+- changed: Immobilisation Buildup (stats)
+- changed: Projectile Parry Range (keystones_in_radius)
+- changed: Non-Damaging Ailment Effect with Critical Hits (name, stat_values, stats, tags)
+- changed: Strength and Dexterity (keystones_in_radius)
+- changed: Grenade Cooldown Recovery Rate (keystones_in_radius)
+- changed: Cold and Lightning Damage (keystones_in_radius, stat_values, stats)
+- changed: Channelling Stun Threshold (keystones_in_radius)
+- changed: Attack Damage while Moving (keystones_in_radius)
+- changed: Attribute (keystones_in_radius)
+- changed: Silent Guardian (keystones_in_radius, stat_values, stats)
+- changed: Poison Duration (stat_values, stats)
+- changed: Spell Haste (keystones_in_radius)
+- changed: Life Regeneration (keystones_in_radius)
+- changed: Utility Ordnance (keystones_in_radius)
+- changed: Evasion and Energy Shield (class_variants)
+- changed: Projectile Speed and Physical Damage (keystones_in_radius)
+- changed: Hazard Damage (stat_values, stats)
+- changed: Moment of Truth (stat_values, stats)
+- changed: Poison Duration (name, stat_values, stats, tags)
+- changed: Brother in Arms (keystones_in_radius, name)
+- changed: Stun and Ailment Threshold from Energy Shield (pob_unread, stat_values, stats)
+- changed: Rage on Hit (keystones_in_radius)
+- changed: Decisive Retreat (stat_values, stats)
+- changed: Mana Flask Charges (keystones_in_radius)
+- changed: Gelid Fangs (name, pob_unread, stat_values, stats, tags)
+- changed: Poison and Spell Damage (name, stat_values, stats)
+- changed: Ailment Effect and Duration (keystones_in_radius)
+- changed: Armour applies to Elemental Damage and Deflection (keystones_in_radius)
+- changed: Vengeance (keystones_in_radius)
+- changed: Presence Area (keystones_in_radius)
+- changed: Herald Reservation (keystones_in_radius)
+- changed: Exposure Effect and Slow Effect (stat_values, stats)
+- changed: Freeze and Chill Resistance (keystones_in_radius, stat_values, stats)
+- changed: Volatile Grenades (keystones_in_radius)
+- changed: Ignite Magnitude on You (keystones_in_radius)
+- changed: Skill Speed (name, pob_unread, stat_values, stats, tags)
+- changed: Damage against Enemies on Low Life (stat_values, stats)
+- changed: Later Rage Loss Start (keystones_in_radius)
+- changed: Blind Effect (name, stat_values, stats)
+- changed: Recoup Speed (name)
+- changed: Grenade Damage (keystones_in_radius)
+- changed: Infernal Covenant (name, stat_values, stats, tags, variant_effects)
+- changed: Minion Critical Damage (name, stat_values, stats)
+- changed: Illuminated Crown (keystones_in_radius)
+- changed: Plant Skill Damage (keystones_in_radius)
+- changed: Mind Phylacteries (stat_values, stats)
+- changed: Bleeding Out (keystones_in_radius, stat_values, stats, tags)
+- changed: Altered Flesh (stat_values, stats, tags)
+- changed: Physical and Lightning Damage (keystones_in_radius)
+- changed: Thorns and Leech (keystones_in_radius)
+- changed: Evasion (keystones_in_radius)
+- changed: Tawhoa's Cultivation (name, stat_values, stats, tags)
+- changed: Cruel Fate (class_variants, stat_values, stats)
+- changed: Pin Buildup (keystones_in_radius)
+- changed: Fragment Skill Detonation Time (name, pob_unread, stat_values, stats, tags)
+- changed: One Handed Damage (keystones_in_radius, stat_values, stats, tags)
+- changed: Life Leech and Companion Damage (keystones_in_radius)
+- changed: Flask Recovery (stat_values, stats)
+- changed: Mana Leech (keystones_in_radius, name, stat_values, stats, tags)
+- changed: Hazard Damage (keystones_in_radius, stat_values, stats)
+- changed: Block (class_variants)
+- changed: Fire Damage if Consumed Endurance Charge (name, stat_values, stats)
+- changed: Lightning Damage (keystones_in_radius)
+- changed: Fragment Freeze Buildup (name, pob_unread, stat_values, stats, tags)
+- changed: Stun Threshold (class_variants)
+- changed: Remnant Pickup Range (keystones_in_radius)
+- changed: Damage (keystones_in_radius)
+- changed: Order of the Keepers (grants_skill, name, pob_unread, stat_values, stats, tags)
+- changed: Spell Area of Effect (keystones_in_radius)
+
+## data/skills/actives.jsonl
+
+added 0, removed 0, changed 0
+
+
+## data/skills/supports.jsonl
+
+added 0, removed 0, changed 0
+
+
+## data/items/bases.jsonl
+
+added 0, removed 0, changed 0
+
+
+## data/items/currency.jsonl
+
+added 0, removed 0, changed 0
+
+
+## data/mods/mods.jsonl
+
+added 0, removed 0, changed 0
+
+
+## data/uniques/uniques.jsonl
+
+added 0, removed 0, changed 7
+
+- changed: Ako's Answer (patch_changes)
+- changed: Fairgraves' Curse (patch_changes)
+- changed: Flesh Crucible (older_variant_lines, variants)
+- changed: From Nothing (explicits, variants)
+- changed: Megalomaniac (explicits, implicits, older_variant_lines, variants)
+- changed: Original Sin (patch_changes)
+- changed: Sunsplinter (patch_changes)
+
+## data/items/socketables.jsonl
+
+added 0, removed 0, changed 0
+
+
+## data/items/essences.jsonl
+
+added 0, removed 0, changed 0
+
+
