@@ -93,7 +93,8 @@ same JSONL fields. A result too large for the browser tool is saved to a file th
 Add an entry only with a source: the patch notes, the game text, Path of Building, or a build write-up with a
 link. Combos GGG nerfs by name were above intended: record them with status `nerfed`. Decided with Eric
 (2026-12-10): build the machinery on 0.5 data now, curate combos after the 1.0 export (many ascendancy nodes
-change in 1.0). Work through the research queue, ascendancy notables first.
+change in 1.0). MVP pace: no separate project; a few combos at a time during the daily update's open 1.0 checks
+(`docs/known-gaps.md` row 11, `docs/daily-update.md`), research queue and ascendancy notables first.
 
 ## 1.0
 
