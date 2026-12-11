@@ -32,7 +32,7 @@ what tie gems, mods, tree nodes, uniques and supports together:
 | Mods (crafting, essences, waystones) | `mods.jsonl` `stats` | game export |
 | Gems (per level) | `skills/gem_levels.jsonl` `stat_sets.<set>.stats` | game export |
 | Supports | `supports.jsonl` `effect_stats` | game export |
-| Tree nodes (also ascendancy and class variants) | `nodes.jsonl` `stat_values` | text mapped back with the game's translation files |
+| Tree nodes (also ascendancy and class variants, `variant_effects`) | `nodes.jsonl` `stat_values` | text mapped back with the game's translation files |
 | Uniques | `uniques.jsonl` `implicit_stats`, `explicit_stats` | same as tree nodes |
 
 `stat_values` entries have the form `{"line": <index into stats>, "id", "min", "max"}` (plus `"span": 2` when PoB
@@ -137,7 +137,7 @@ Coverage on 2026-12-10 (0.5.5.10 data):
 
 | Measure | Coverage | What is missing |
 | --- | --- | --- |
-| Tree node lines mapped to stat ids | 100% | (Grants Skill and passive-point lines are not stats) |
+| Tree node lines mapped to stat ids | 100% (91% on the 1.0 tree, 2026-12-11) | Grants Skill and passive-point lines are not stats; 1.0 stat texts have no template until RePoE ships 1.0 translation files |
 | Unique lines mapped to stat ids | 96.5% | Lines with no template (PoB-specific wording, jewel radius variants) |
 | Pool rows with a weight | 84% | Craft of Exile has no weight for those tiers |
 | Active gems with per-level numbers | 92% | Minions, banners, Parry and similar: their damage lives in monster data, which is not exported |

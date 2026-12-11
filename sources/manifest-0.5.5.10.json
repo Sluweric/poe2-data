@@ -1,8 +1,8 @@
 {
  "label": "0.5.5.10",
  "repoe_game_version": "0.5.5.10",
- "pob_tree_version": "0_5",
- "fetched_utc": "2026-12-10T21:05:45Z",
+ "pob_tree_version": "1_0",
+ "fetched_utc": "2026-12-11T06:42:11Z",
  "files": [
   {
    "path": "repoe/skill_gems.json",
@@ -427,8 +427,8 @@
   {
    "path": "ggg/data.json",
    "url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/main/data.json",
-   "bytes": 5140821,
-   "sha256": "b52be9c4f17e4114064255ef1b8c58292e9db0e395d95af235a8d3fef0d44642"
+   "bytes": 5332408,
+   "sha256": "765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966"
   },
   {
    "path": "pob-src/Modules/CalcTools.lua",
@@ -439,8 +439,8 @@
   {
    "path": "pob-src/Modules/CalcOffence.lua",
    "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Modules/CalcOffence.lua",
-   "bytes": 379267,
-   "sha256": "6704107aff9541a10cd3b44f4e1846ce9310d5be4318a3101fa30a7a4e876d8e"
+   "bytes": 379831,
+   "sha256": "3837db3444d83fe18e18446b035537314a25968698f03057dc0650bd8aa6d070"
   },
   {
    "path": "pob-src/Modules/CalcDefence.lua",
@@ -451,14 +451,14 @@
   {
    "path": "pob-src/Modules/CalcPerform.lua",
    "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Modules/CalcPerform.lua",
-   "bytes": 182954,
-   "sha256": "89d7b30172e1f9d30e9c77e91c6605f15dd1ff5de3f83853cfd2f7f867284280"
+   "bytes": 185268,
+   "sha256": "c3bc81361e0ccba6bcf08f41ba39f864eb414944de042164cd1bedc34e218c9f"
   },
   {
    "path": "pob-src/Modules/ModParser.lua",
    "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Modules/ModParser.lua",
-   "bytes": 673882,
-   "sha256": "980b07795d81bd03ac63be332131659be28217a0e21ba3ce95cae08a3f7460ee"
+   "bytes": 674244,
+   "sha256": "1a6bbbbd8c10c5ea86e6217c09190193c1a5e1c7fa3a9bb50b15e217c393968a"
   },
   {
    "path": "pob-src/Data/Global.lua",
@@ -474,9 +474,8 @@
   },
   {
    "path": "pob-src/tree.json",
-   "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/TreeData/0_5/tree.json",
-   "bytes": 2052797,
-   "sha256": "9839df342fa3a52fa7dd7c8bc790919f606ab85d52d9d6984249ad73e57fa7ec"
+   "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/TreeData/1_0/tree.json",
+   "error": "HTTP Error 404: Not Found"
   },
   {
    "path": "../coe/poec_data.json",
@@ -485,16 +484,22 @@
    "sha256": "0bfc2395f8b3f9421a24915e93e464d513369c0fb616f4ddad137df7d9491ff8"
   },
   {
+   "path": "pob-generated/Generated.json",
+   "url": "local Path of Building: data.uniques.generated",
+   "bytes": 62882,
+   "sha256": "2bfe55250d99d72ae361a301c6a942dfe10c56bc16306930ac52e6dc55a492e3"
+  },
+  {
    "path": "pob-generated/stat_map.jsonl",
    "url": "local Path of Building (pob/*.lua)",
-   "bytes": 324357,
-   "sha256": "f8a424fdfacfbaf9171e3ae6bd1c6aac7399766d9723abe13729bf3f12c22e9b"
+   "bytes": 324470,
+   "sha256": "49f6219fcc7cfa6f550e27f7a3019ebb0e380e762ec4dc766fe5dc6dd5908692"
   },
   {
    "path": "pob-generated/modparse.jsonl",
    "url": "local Path of Building (pob/*.lua)",
-   "bytes": 1450882,
-   "sha256": "45ac11d4470e0f1717fbe325d17f6f6f705c6bf9a8d06bd955f83945471d25a4"
+   "bytes": 1492549,
+   "sha256": "c9818198332f3113fb07ab7b2b4881cb0b638bec1ec2df07a066f468c90fbd4d"
   }
  ]
 }

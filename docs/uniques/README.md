@@ -53,3 +53,8 @@ Price check with the trade site or poe.ninja before farming a restricted unique 
 Path of Building and RePoE still have 0.5 data; poe2db and the wiki have started adding 1.0 items. Many new uniques (Duelist swords, Shadow daggers/traps and others) and many reworks: see section
 "Unique Items" in `sources/patch-notes/1.0.0.md` (about 740 lines). New uniques are not in the 0.5 data. Some
 existing uniques need a Divine Orb to receive new values.
+
+Addendum fetched 2026-12-11 (section "Updates for 11/12/26 (NZT)" at the end of the notes): Original Sin now has
+"Chaos Resistance of Enemies in your Presence is 0" (existing items unaffected); Sunsplinter now grants
++2/+1/+1 to Fire/Cold/Lightning skills at random (was +3/+2/+1). Both are in `patch_changes`; so are Ako's Answer and
+Fairgraves' Curse, which the build missed before 2026-12-11 because GGG marked their lines "(NEW)".

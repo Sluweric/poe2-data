@@ -1,12 +1,12 @@
 {
  "label": "0.5.5.10",
  "counts": {
-  "tree_nodes": 5152,
+  "tree_nodes": 5592,
   "active_gems": 399,
   "support_gems": 567,
   "equipment_bases": 1892,
   "currency_like": 1551,
   "uniques": 485,
-  "stats": 4604
+  "stats": 4472
  }
 }

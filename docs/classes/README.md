@@ -1,6 +1,6 @@
 ---
-verified_patch: 0.5.5 tree export (GGG) + 1.0.0 patch notes + pre-launch reveals (fetched 2026-12-10)
-confidence: class and ascendancy names official; 1.0 ascendancy node text for Knight, Master-at-Arms, Assassin and Infiltrator not published (names only, from reveals); verify everything marked "verify" after launch
+verified_patch: 1.0 tree export (GGG, fetched 2026-12-11) + 1.0.0 patch notes + pre-launch reveals (fetched 2026-12-10)
+confidence: class and ascendancy names official; node text for all ascendancies (incl. Knight, Master at Arms, Assassin, Infiltrator) from the 1.0 tree export; verify everything marked "verify" after launch
 sources: data/tree/classes.json, data/tree/nodes.jsonl, sources/patch-notes/1.0.0.md ("New Class", "Ascendancy Changes", "Bug Fixes — Ascendancy Classes"), GGG press release https://www.pathofexile.com/forum/view-thread/4013917 (2026-11-12), poe2wiki pages Ascendancy_class, Knight, Master-at-Arms, Assassin, Infiltrator, Ascension_trials, poe2db.tw/us/Knight
 ---
 # Classes and ascendancies
@@ -48,7 +48,8 @@ Swords (over 20 one-hand and 20 two-hand sword bases). 23 new skills: Arcane Par
 Bloodied Blade, Charged Slash, Cyclone, Earthrend, Echoing Strikes, Engage, Eviscerate, Gladiator's Prowess,
 Haemorrhage, Intimidate, Perforate, Rain of Steel, Rending Dash, Sand Scour, Sandblast, Seething Metal, Slicing
 Winds, Shock and Awe, Skewer, Worldcutter. Tree: 140 new Duelist nodes in the Duelist/Mercenary area, keystones
-Emergency Aid and Trarthan Ingenuity, and Dance with Death reworked and moved there.
+Emergency Aid and Trarthan Ingenuity. (The notes first said Dance with Death moves there; GGG's addendum,
+fetched 2026-12-11, removed that keystone instead: `sources/patch-notes/1.0.0.md` "Updates for 11/12/26 (NZT)".)
 
 ### Shadow (patch notes "New Class: The Shadow")
 
@@ -64,11 +65,11 @@ its cooldown on kill; traps laid while in Stealth detonate in order on leaving i
 replicate attacks); a new resource, Darkness, that empowers strikes from Stealth; Eclipse makes every attack a
 stealth strike for a time.
 
-## New ascendancies (names only until the 1.0 export)
+## New ascendancies
 
-No source has the exact node text yet. The lists below are notable names and granted skills from GGG's reveals as
-transcribed on poe2wiki (pages marked "information may be missing or incorrect"). Use them to plan direction, not
-numbers.
+GGG's 1.0 tree export (fetched 2026-12-11) has the exact node text: `grep '"ascendancy":"Knight"'
+data/tree/nodes.jsonl` (export names: Master at Arms, Knight, Assassin, Infiltrator). Every notable name below,
+from GGG's reveals as transcribed on poe2wiki, is in the export. Read the node text before planning numbers.
 
 **Knight (Duelist).** Official description: War Banners, a Squire companion that can be equipped and uses melee
 skills, and a mounted charge. Notables: Glorious Entrance (Liberator's Chariot), Bannerlord (choose one: Maraketh,
@@ -94,23 +95,24 @@ The Grand Heist (Maligaro's Perfection item, Izaro's Prototype totem or Cadigan'
 ### Open question: is Master-at-Arms playable at launch?
 
 Sources disagree. The press release (2026-11-12) says the Master-at-Arms "will arrive at a later date". The 1.0
-patch notes (posted 2026-12-08) list "New Ascendancy: The Master at Arms" with no details, and player comments on the
-official notes ask what it does. poe2wiki lists it with node names. Check the ascendancy altar on launch day.
+patch notes (posted 2026-12-08) list "New Ascendancy: The Master at Arms" with no details. The 1.0 tree export
+(fetched 2026-12-11) has a full Master at Arms tree (37 nodes, 28 notables incl. choice options, Manifold Master
+grants 6 weapon set points), so it is likely playable; confirm at the ascendancy altar on launch day.
 
 ## 1.0 changes to existing ascendancies (summary)
 
 Exact text: `sources/patch-notes/1.0.0.md` "Ascendancy Changes". All multi-choice nodes now show as a list, and
-existing characters must reselect their choices. Rows marked **stale data** mean `data/tree/nodes.jsonl` still has the
-0.5 node.
+existing characters must reselect their choices. Since the 1.0 export (fetched 2026-12-11) `data/tree/nodes.jsonl`
+has the 1.0 nodes, so the removed and renamed nodes below are gone from the data.
 
 | Ascendancy | 1.0 change | Size |
 | --- | --- | --- |
-| Infernalist | Pyromantic Pact reworked into a skill (extra fire based on current mana); Hellhound no longer a Companion, gains a Command; new Loyal Pack (+2 hounds), Vassal of K'Tash (Demon Magus), Infernal Covenant (choose Beidat / Ghorr / K'Tash); Beidat nodes reserve 33% life; Altered Flesh now 15% phys as fire; Bringer of Flame, Grinning Immolation, Seething Body removed. **Stale data** | Rework |
-| Blood Mage | New Dominion of Blood (Dominate curse, temporary minions); Blood Barbs now grants Exsanguinate; Sanguine Tides now Blood Reservoir and requires Vitality Siphon; Gore Spike removed. **Stale data** | Rework |
-| Acolyte of Chayula | New Order of the Keepers (Keeper of the Flame companion), Shared Teachings (Dreamer's Path), Herald of the Dreamer (Herald of Chayula); Unravelling becomes a 4-way choice (chaos counts for freeze, ignite or shock); Chayula's Gift adds 20% phys taken as chaos; Inner Turmoil removed. **Stale data** | Rework |
+| Infernalist | Pyromantic Pact reworked into a skill (extra fire based on current mana); Hellhound no longer a Companion, gains a Command; new Loyal Pack (+2 hounds), Vassal of K'Tash (Demon Magus), Infernal Covenant (choose Beidat / Ghorr / K'Tash); Beidat nodes reserve 33% life; Altered Flesh now 15% phys as fire; Bringer of Flame, Grinning Immolation, Seething Body removed. | Rework |
+| Blood Mage | New Dominion of Blood (Dominate curse, temporary minions); Blood Barbs now grants Exsanguinate; Sanguine Tides now Blood Reservoir and requires Vitality Siphon; Gore Spike removed. | Rework |
+| Acolyte of Chayula | New Order of the Keepers (Keeper of the Flame companion), Shared Teachings (Dreamer's Path), Herald of the Dreamer (Herald of Chayula); Unravelling becomes a 4-way choice (chaos counts for freeze, ignite or shock); Chayula's Gift adds 20% phys taken as chaos; Inner Turmoil removed. | Rework |
 | Gemling Legionnaire | Advanced Thaumaturgy quality bonuses rewritten for about 75 skills, mostly weaker | Large |
 | Invoker | Blizzard / Thunder nodes 15% extra damage (was 10%); Unbound Avatar 50% more elemental damage and all damage contributes to all four elemental ailments; Elemental Expression is now an attack; 25% less Evasion (was 35%) | Medium |
-| Spirit Walker | Several tamed unique beasts changed, two new (The Vermin Lord, Siro); Primal Bounty retuned; two nodes renamed (The Catha's Guidance, The Mórrigan's Balance). **Stale data** (names) | Medium |
+| Spirit Walker | Several tamed unique beasts changed, two new (The Vermin Lord, Siro); Primal Bounty retuned; two nodes renamed (The Catha's Guidance, The Mórrigan's Balance). | Medium |
 | Pathfinder | Running Assault 40%, Sustainable Practices 60%; all concoctions hit harder | Buff |
 | Warbringer | Turtle Charm 15%, Wooden Wall 30%; Ancestral Spirits gain extra effects; block smalls 8% | Medium |
 | Smith of Kitava | Heat of the Forge retuned; Living Weapon manifested weapons deal 50% more damage | Buff |
@@ -121,7 +123,7 @@ existing characters must reselect their choices. Rows marked **stale data** mean
 | Tactician | Whoever Pays Best now doubles max Glory (unlimited banners is now baseline) | Small |
 | Titan | Earthbreaker 35% surpassing aftershock | Small |
 | Witch Hunter | Sorcery Ward barrier capped at 5,000 (was 32,000) | Nerf |
-| Disciple of Varashta | Kelari's Malediction scales with cooldown recovery; Ruzhan's Trap renamed Ruzhan's Gambit. **Stale data** (name) | Small |
+| Disciple of Varashta | Kelari's Malediction scales with cooldown recovery; Ruzhan's Trap renamed Ruzhan's Gambit. | Small |
 | Lich, Deadeye | Wording only | None |
 | Amazon, Stormweaver, Chronomancer, Shaman | Not in "Ascendancy Changes"; Chronomancer has a bug fix | None listed |
 
@@ -138,10 +140,10 @@ the Trial of Chaos (7 trials, 4 trials, 10 trials, then the secret challenge); q
 (poe2wiki "Ascension trials", pre-1.0 text). With the Interludes removed, which act gives the trial quests is not in
 the notes: verify.
 
-## How to use this before the 1.0 data exists
+## How to use this
 
-1. For an existing ascendancy, read its node text in `data/tree/nodes.jsonl`
-   (`grep '"ascendancy":"Invoker"' data/tree/nodes.jsonl`), then apply the patch-note section above it.
-2. For Knight, Master-at-Arms, Assassin or Infiltrator, plan on the direction above only. Rebuild with
-   `scripts/update.sh` when GGG's tree export shows 1.0, then replace the "names only" section with the real nodes.
-3. `scripts/tree.py` and `scripts/pob.py` still work on the 0.5 tree; their ascendancy results are 0.5.
+1. Read an ascendancy's node text in `data/tree/nodes.jsonl` (`grep '"ascendancy":"Invoker"' data/tree/nodes.jsonl`);
+   it is the 1.0 text. Choice nodes list their options as `choice_option` nodes or `variant_effects`.
+2. `scripts/tree.py` and `scripts/pob.py` (Path of Building dev, tree 1_0 since 2026-12-11) use the 1.0 tree.
+3. Skills granted by new ascendancy nodes and the ~52 new Duelist/Shadow skills are not in the gem data yet
+   (RePoE is still 0.5.5.10).

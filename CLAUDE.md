@@ -1,7 +1,7 @@
 # poe2-data: agent guide
 
 Local, versioned Path of Exile 2 game data plus short guidance docs, for planning builds and crafts.
-Current data: see `VERSION` (0.5.5.10 = last pre-1.0 data). Patch 1.0.0 releases 2026-12-11; its full notes are
+Current data: see `VERSION` (0.5.5.10 = last pre-1.0 data; the passive tree in `data/tree/` is GGG's 1.0 export since 2026-12-11). Patch 1.0.0 releases 2026-12-11; its full notes are
 in `sources/patch-notes/1.0.0.md`. **Until the data is rebuilt from a 1.0 export, the patch notes override the
 data** wherever they disagree. Each doc's "1.0" section lists the known differences.
 

@@ -1,63 +1,357 @@
-{"type":"node","id":"41076","name":"Embrace the Darkness","detail":"Acolyte of Chayula","line":"Darkness Reservation lasts for 5 seconds","mechanics":[]}
+{"type":"node","id":"41076","name":"Shared Teachings","detail":"Acolyte of Chayula","line":"You and your Keeper of the Flame Melee Hits grant the other Flame Training","mechanics":[]}
 {"type":"node","id":"55796","name":"Predatory Instinct","detail":"Amazon","line":"Reveal Weaknesses against Rare and Unique enemies","mechanics":[]}
+{"type":"node","id":"30998","name":"Ambush Damage","detail":"Assassin","line":"20% increased Damage with Ambushing Skills","mechanics":[]}
+{"type":"node","id":"63282","name":"Dark Fortune","detail":"Assassin","line":"Darkness Remnants you create also grant 5 Shadowcloak","mechanics":["remnant"]}
+{"type":"node","id":"63282","name":"Dark Fortune","detail":"Assassin","line":"Regenerate 3 Darkness per second","mechanics":[]}
+{"type":"node","id":"10414","name":"Darkness Effect","detail":"Assassin","line":"Skills that consume Darkness count as consuming 8% increased amount of Darkness","mechanics":[]}
+{"type":"node","id":"22050","name":"Lethal Venom","detail":"Assassin","line":"Cannot inflict non-Necrotic Poison on targets already inflicted with non-Necrotic Poison","mechanics":["poison"]}
+{"type":"node","id":"22050","name":"Lethal Venom","detail":"Assassin","line":"Non-Necrotic Poison you inflict has 50% chance to be re-inflicted as Necrotic Poison after expiring, with an unscalable duration of 16 seconds","mechanics":["poison"]}
+{"type":"node","id":"40007","name":"Movement Speed while Stealthed","detail":"Assassin","line":"4% increased Movement Speed while in Stealth","mechanics":[]}
+{"type":"node","id":"12799","name":"Reaper's Touch","detail":"Assassin","line":"Gain 1 Reaper's Touch per Power of slain Rare or Unique Enemies","mechanics":[]}
+{"type":"node","id":"25344","name":"Reduced Enemy Detection Range","detail":"Assassin","line":"Enemies within 10 metres have 15% reduced Stealth detection range","mechanics":[]}
+{"type":"node","id":"29307","name":"Soul Collector","detail":"Assassin","line":"Gain 1 Killstreak per Power of slain enemies","mechanics":[]}
 {"type":"node","id":"10987","name":"Now and Again","detail":"Chronomancer","line":"Cascadable Spells have 20% chance to Echo","mechanics":[]}
-{"type":"node","id":"10987","name":"Now and Again","detail":"Chronomancer","line":"Repeatable Spells have 20% chance to Repeat","mechanics":[]}
+{"type":"node","id":"10987","name":"Now and Again","detail":"Chronomancer","line":"Repeatable Spells have 20% chance to Repeat an additional time","mechanics":[]}
 {"type":"node","id":"28153","name":"Phased Form","detail":"Chronomancer","line":"4 seconds after being Damaged by an Enemy Hit, take Damage equal to 30% of that Hit's Damage","mechanics":[]}
 {"type":"node","id":"27990","name":"Slow Effect","detail":"Chronomancer","line":"Debuffs you inflict have 6% increased Slow Magnitude","mechanics":[]}
+{"type":"node","id":"10694","name":"Loyal Pack","detail":"Infernalist","line":"Summon 2 additional Infernal Hounds","mechanics":[]}
+{"type":"node","id":"58418","name":"Expert Planning","detail":"Infiltrator","line":"Non-Instant Skills with Cooldowns have +1 Cooldown Use","mechanics":[]}
+{"type":"node","id":"4991","name":"Impale Effect","detail":"Infiltrator","line":"15% increased Impale Magnitude","mechanics":[]}
+{"type":"node","id":"37563","name":"Impale Effect","detail":"Infiltrator","line":"15% increased Impale Magnitude","mechanics":[]}
+{"type":"node","id":"52001","name":"Leave No Trace","detail":"Infiltrator","line":"Non-Persistent Area Fire Skills are Detonators","mechanics":[]}
+{"type":"node","id":"52001","name":"Leave No Trace","detail":"Infiltrator","line":"Skills detonated by Detonators deal 20% more Damage","mechanics":[]}
+{"type":"node","id":"1226","name":"Perfect Crime","detail":"Infiltrator","line":"20% of Damage from Hits is taken from your nearest Shade's Life before you","mechanics":[]}
+{"type":"node","id":"60377","name":"Shade Life","detail":"Infiltrator","line":"Shades have 20% increased maximum Life","mechanics":[]}
+{"type":"node","id":"27091","name":"Stolen Sight","detail":"Infiltrator","line":"You have Stolen Sight while a Blinded enemy is in your Presence","mechanics":["blind"]}
+{"type":"node","id":"15622","name":"Target: Cadigan's Forge","detail":"Infiltrator","line":"You infiltrated the forges of Kalguur, and returned with the secrets of Runeforging:","mechanics":[]}
+{"type":"node","id":"15622","name":"Target: Cadigan's Forge","detail":"Infiltrator","line":"• +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour","mechanics":[]}
+{"type":"node","id":"15622","name":"Target: Cadigan's Forge","detail":"Infiltrator","line":"• +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour","mechanics":[]}
+{"type":"node","id":"15622","name":"Target: Cadigan's Forge","detail":"Infiltrator","line":"• Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation","mechanics":[]}
+{"type":"node","id":"29322","name":"Target: Maligaro's Workshop","detail":"Infiltrator","line":"You discovered Maligaro's Workshop and stole the Black Venom, granting:","mechanics":[]}
+{"type":"node","id":"29322","name":"Target: Maligaro's Workshop","detail":"Infiltrator","line":"• Chaos area damage dealt when Extracting Impales inflicts Neurotoxin","mechanics":[]}
+{"type":"node","id":"29322","name":"Target: Maligaro's Workshop","detail":"Infiltrator","line":"• Impales inflicted are Spectral","mechanics":[]}
+{"type":"node","id":"39210","name":"Honourbound","detail":"Knight","line":"Gain 4 Valour every 2 seconds while a Rare or Unique monster is in your Presence","mechanics":[]}
+{"type":"node","id":"39210","name":"Honourbound","detail":"Knight","line":"Gain 4 Valour per 10 Glory consumed","mechanics":["glory"]}
+{"type":"node","id":"14460","name":"Oathsworn","detail":"Knight","line":"When you become Honourbound, gain a random non-damaging Shrine buff for 20 seconds","mechanics":[]}
+{"type":"node","id":"60095","name":"Righteous Bastion","detail":"Knight","line":"Gain Guard for 4 seconds equal to 25% of Damage Blocked","mechanics":["block"]}
 {"type":"node","id":"17788","name":"Crystalline Phylactery","detail":"Lich","line":"100% increased Effect of bonuses gained from Socketed Jewel","mechanics":[]}
 {"type":"node","id":"17788","name":"Crystalline Phylactery","detail":"Lich","line":"Can Socket a non-Unique Basic Jewel into the Phylactery","mechanics":[]}
+{"type":"node","id":"2516","name":"Price of Power","detail":"Lich","line":"Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage","mechanics":["power_charge"]}
 {"type":"node","id":"39595","name":"Way of the Stonefist","detail":"Martial Artist","line":"Ignore Attribute Requirements to equip Gloves","mechanics":[]}
+{"type":"node","id":"26959","name":"Avalanche","detail":"Master at Arms","line":"Tempests destroyed by Projectiles Trigger Icy Slam under enemies within their radius","mechanics":[]}
+{"type":"node","id":"2349","name":"Deadly Current","detail":"Master at Arms","line":"Brinerot Arc Chains an additional time","mechanics":[]}
+{"type":"node","id":"2349","name":"Deadly Current","detail":"Master at Arms","line":"Conduit of the Stormy Seas creates two Conduits","mechanics":[]}
+{"type":"node","id":"52449","name":"Forged in Pain","detail":"Master at Arms","line":"Molten Eruptions grant Redblade-Forged on Hit","mechanics":[]}
+{"type":"node","id":"30726","name":"Formative Years","detail":"Master at Arms","line":"Select a clever trick learned in your youth","mechanics":[]}
+{"type":"node","id":"15479","name":"Heat Mirage","detail":"Master at Arms","line":"Consuming Redblade-Forged causes a Forged Mirage to Echo the Strike","mechanics":[]}
+{"type":"node","id":"49874","name":"Karui Artefacts","detail":"Master at Arms","line":"Attacks gain added Physical damage equal to 15% of their Life Cost","mechanics":[]}
+{"type":"node","id":"5252","name":"Lightning Strikes","detail":"Master at Arms","line":"Conduit of the Stormy Seas also Triggers Brinerot Arc when you use a Strike within the its radius","mechanics":[]}
+{"type":"node","id":"50042","name":"Manifold Master","detail":"Master at Arms","line":"Martial Weapons have 20% reduced Attribute Requirements","mechanics":[]}
+{"type":"node","id":"37","name":"Maraketh Artefacts","detail":"Master at Arms","line":"Hits from your Sand Disks inflict 1 Wind Blade","mechanics":[]}
+{"type":"node","id":"15234","name":"Molten Offering","detail":"Master at Arms","line":"Gain added Fire Attack damage equal to 30% of thrown weapon's Fire damage","mechanics":[]}
+{"type":"node","id":"38214","name":"Mountain's Favour","detail":"Master at Arms","line":"Gain added Cold Attack damage equal to 30% of thrown weapon's Cold damage","mechanics":[]}
+{"type":"node","id":"54987","name":"One with Winter","detail":"Master at Arms","line":"Freeze you inflict can be Consumed +1 times before being removed","mechanics":["freeze"]}
+{"type":"node","id":"9029","name":"The Storm Lord","detail":"Master at Arms","line":"Targets you Electrocute are Shocked","mechanics":["electrocute","shock"]}
+{"type":"node","id":"34566","name":"Traditions of Combat","detail":"Master at Arms","line":"Choose a culture from which to learn and unlock passive benefits","mechanics":[]}
+{"type":"node","id":"62321","name":"Tsoatha's Blessing","detail":"Master at Arms","line":"Gain added Lightning Attack damage equal to 30% of thrown weapon's Lightning damage","mechanics":[]}
+{"type":"node","id":"1718","name":"Vaal Artefacts","detail":"Master at Arms","line":"Martial Weapons have 30% reduced Attribute Requirements","mechanics":[]}
+{"type":"node","id":"56149","name":"Warband: Fighting","detail":"Master at Arms","line":"Select a Warband to reveal new Passive Skills","mechanics":[]}
+{"type":"node","id":"65349","name":"Warband: Introduction","detail":"Master at Arms","line":"Select a Warband to reveal new Passive Skills","mechanics":[]}
+{"type":"node","id":"36093","name":"Warband: Mastery","detail":"Master at Arms","line":"Select a Warband to reveal new Passive Skills","mechanics":[]}
+{"type":"node","id":"2714","name":"Warband: Training","detail":"Master at Arms","line":"Select a Warband to reveal new Passive Skills","mechanics":[]}
+{"type":"node","id":"18378","name":"Weapon Mastery: Bombardment","detail":"Master at Arms","line":"Projectiles have 50% additional chance to Chain","mechanics":[]}
+{"type":"node","id":"18378","name":"Weapon Mastery: Bombardment","detail":"Master at Arms","line":"Repeatable Attacks have 20% chance to Repeat an additional time","mechanics":[]}
+{"type":"node","id":"18262","name":"Weapon Mastery: Consideration","detail":"Master at Arms","line":"Fissures Branch an additional time","mechanics":[]}
+{"type":"node","id":"13437","name":"Weapon Mastery: Conviction","detail":"Master at Arms","line":"20% of Blood Loss on enemies Leeched as Life on Killing Blow","mechanics":[]}
+{"type":"node","id":"13437","name":"Weapon Mastery: Conviction","detail":"Master at Arms","line":"Final Strikes can be performed twice in succession","mechanics":[]}
+{"type":"node","id":"46444","name":"Weapon Mastery: Determination","detail":"Master at Arms","line":"Intimidate enemies in your Presence on kill","mechanics":["intimidate"]}
+{"type":"node","id":"46444","name":"Weapon Mastery: Determination","detail":"Master at Arms","line":"Parried Debuff lasts for an additional +1 second","mechanics":["parry"]}
+{"type":"node","id":"46444","name":"Weapon Mastery: Determination","detail":"Master at Arms","line":"Your Strikes are Vampirically Boosted once every 6 seconds","mechanics":[]}
+{"type":"node","id":"8478","name":"Weapon Mastery: Malice","detail":"Master at Arms","line":"Ambushing Hits inflict Corrupted Blood equal to 30% of Damage","mechanics":[]}
+{"type":"node","id":"8478","name":"Weapon Mastery: Malice","detail":"Master at Arms","line":"Hits with Empowered Attacks Impale","mechanics":["empowered"]}
+{"type":"node","id":"32805","name":"Weapon Mastery: Ruin","detail":"Master at Arms","line":"Generate 1 Glory when you kill an enemy","mechanics":["glory"]}
+{"type":"node","id":"32805","name":"Weapon Mastery: Ruin","detail":"Master at Arms","line":"Strikes deal Splash Damage","mechanics":[]}
 {"type":"node","id":"5571","name":"The Unseen Path","detail":"Oracle","line":"Walk the Paths Not Taken","mechanics":[]}
+{"type":"node","id":"52374","name":"Unnamed Heartwood","detail":"Oracle","line":"50% increased Cost Efficiency of Skills used by Totems","mechanics":["totem"]}
 {"type":"node","id":"52374","name":"Unnamed Heartwood","detail":"Oracle","line":"Totems die 6 seconds after their Life is reduced to 0","mechanics":["totem"]}
 {"type":"node","id":"61983","name":"Avatar of Evolution","detail":"Shaman","line":"Adaptations have a duration of 5 seconds","mechanics":[]}
 {"type":"node","id":"61983","name":"Avatar of Evolution","detail":"Shaman","line":"Double Adaptation Effect","mechanics":[]}
 {"type":"node","id":"58646","name":"Reactive Growth","detail":"Shaman","line":"Adapt to the highest Elemental Damage Type of each Hit you take","mechanics":[]}
 {"type":"node","id":"28254","name":"Sacred Unity","detail":"Spirit Walker","line":"Vivid Stags leap towards enemies","mechanics":[]}
+{"type":"node","id":"27773","name":"The Catha's Guidance","detail":"Spirit Walker","line":"Gain a Vivid Wisp when Vivid Stampede ends","mechanics":[]}
+{"type":"node","id":"27773","name":"The Catha's Guidance","detail":"Spirit Walker","line":"Stags deal 20% more damage per leap","mechanics":[]}
 {"type":"node","id":"4367","name":"The Mhacha's Gift","detail":"Spirit Walker","line":"Gain Owl Feathers 50% faster","mechanics":[]}
-{"type":"node","id":"27773","name":"The Mórrigan's Guidance","detail":"Spirit Walker","line":"Gain a Vivid Wisp when Vivid Stampede ends","mechanics":[]}
-{"type":"node","id":"27773","name":"The Mórrigan's Guidance","detail":"Spirit Walker","line":"Stags deal 20% more damage per leap","mechanics":[]}
 {"type":"node","id":"39887","name":"The Natural Order","detail":"Spirit Walker","line":"Unique Tamed Beasts are Possessed by random Azmeri Spirits, changing every 20 seconds","mechanics":[]}
 {"type":"node","id":"39887","name":"The Natural Order","detail":"Spirit Walker","line":"Unique Tamed Beasts have 30% increased movement speed","mechanics":[]}
+{"type":"node","id":"10371","name":"Whoever Pays Best","detail":"Tactician","line":"Skills can store up to double their maximum Glory","mechanics":["glory"]}
 {"type":"node","id":"60634","name":"Colossal Capacity","detail":"Titan","line":"Carry a Chest which adds 20 Inventory Slots","mechanics":[]}
 {"type":"node","id":"59372","name":"Crushing Impacts","detail":"Titan","line":"Your Hits are Crushing Blows","mechanics":[]}
+{"type":"node","id":"42275","name":"Earthbreaker","detail":"Titan","line":"35% Surpassing chance for Slam Skills you use yourself to cause an Aftershock","mechanics":["aftershock","shock"]}
+{"type":"node","id":"47097","name":"Warcaller's Bellow","detail":"Warbringer","line":"Warcries do not expend their Cooldown when used","mechanics":["warcry"]}
 {"type":"node","id":"17646","name":"Judge, Jury, and Executioner","detail":"Witchhunter","line":"Decimating Strike","mechanics":[]}
 {"type":"node","id":"3704","name":"Witchbane","detail":"Witchhunter","line":"Break enemy Concentration on Hit equal to 100% of Damage Dealt","mechanics":[]}
 {"type":"node","id":"3704","name":"Witchbane","detail":"Witchhunter","line":"Enemies regain 10% of Concentration every second if they haven't lost Concentration in the past 5 seconds","mechanics":[]}
 {"type":"node","id":"33979","name":"Conduit","detail":"keystone","line":"If you would gain a Charge, Allies in your Presence gain that Charge instead","mechanics":["charge"]}
+{"type":"node","id":"33255","name":"Emergency Aid","detail":"keystone","line":"Your Companions use your Life Flasks when reaching Low Life","mechanics":["companion","flask","low_life"]}
+{"type":"node","id":"16498","name":"Indomitable Will","detail":"keystone","line":"Modifiers which add a percentage of maximum Energy Shield to your Stun or Ailment Threshold add a percentage of maximum Mana to your Stun or Ailment Threshold instead","mechanics":[]}
+{"type":"node","id":"47569","name":"A Debt to Darkness","detail":"notable","line":"20% increased Shade duration","mechanics":[]}
+{"type":"node","id":"16330","name":"A Thirst for More","detail":"notable","line":"Recover 3% of maximum Life on Kill if you have used a Life Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"7338","name":"Abasement","detail":"notable","line":"Add 30% of maximum Energy Shield to your Stun Threshold","mechanics":[]}
 {"type":"node","id":"12822","name":"Adaptable Assault","detail":"notable","line":"Projectiles have 25% chance to Fork if you've dealt a Melee Hit in the past eight seconds","mechanics":[]}
+{"type":"node","id":"48974","name":"Altered Brain Chemistry","detail":"notable","line":"10% increased Mana Recovery Rate if you've used a Mana Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"26339","name":"Ancestral Artifice","detail":"notable","line":"+1 to maximum number of Summoned Totems which use Melee Attacks","mechanics":["totem"]}
+{"type":"node","id":"27049","name":"Ancestral Boon","detail":"notable","line":"30% increased Mana Cost Efficiency of Skills used by Totems","mechanics":["totem"]}
 {"type":"node","id":"62431","name":"Anticipation","detail":"notable","line":"Sealed Skills have 25% increased Seal gain frequency","mechanics":[]}
+{"type":"node","id":"2226","name":"Apostle of Decay","detail":"notable","line":"41% increased Decay inflicted","mechanics":[]}
+{"type":"node","id":"46972","name":"Arcane Mixtures","detail":"notable","line":"10% increased Cast Speed if you've used a Mana Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"46124","name":"Arcane Remnants","detail":"notable","line":"Regenerate 2% of maximum Mana per second if you have collected a Remnant Recently","mechanics":["remnant"]}
+{"type":"node","id":"58817","name":"Artillery Strike","detail":"notable","line":"+1 to Ballista Totem Limit","mechanics":["totem"]}
+{"type":"node","id":"48549","name":"Aspect of the Sisters","detail":"notable","line":"Exposure you inflict does not expire on Enemies affected by an Elemental Ailment","mechanics":["exposure"]}
+{"type":"node","id":"28272","name":"Autumn Forest","detail":"notable","line":"20% increased Skill Effect Duration for Plant Skills","mechanics":[]}
+{"type":"node","id":"31356","name":"Avalanche","detail":"notable","line":"Fragment Skills fire 1 additional Projectiles","mechanics":[]}
+{"type":"node","id":"31356","name":"Avalanche","detail":"notable","line":"Fragment Skills have 30% reduced Detonation Time","mechanics":[]}
+{"type":"node","id":"37846","name":"Bastion of Light","detail":"notable","line":"Blind enemies 3 metres in front of you every 0.25 seconds while Blocking","mechanics":["blind"]}
+{"type":"node","id":"37846","name":"Bastion of Light","detail":"notable","line":"Raise Shield inflicts Parried on Hit","mechanics":["parry"]}
+{"type":"node","id":"3608","name":"Battle Dance","detail":"notable","line":"5% increased Movement Speed Penalty from using Skills while moving","mechanics":[]}
+{"type":"node","id":"5642","name":"Behemoth","detail":"notable","line":"10% Surpassing chance for Slam Skills you use yourself to cause an Aftershock","mechanics":["aftershock","shock"]}
+{"type":"node","id":"143","name":"Blackfire Brew","detail":"notable","line":"Remove Ignite on you when you use a Mana Flask","mechanics":["flask","ignite"]}
+{"type":"node","id":"21816","name":"Blade Capacitor","detail":"notable","line":"35% increased Lightning Damage while at least 5 Buried Blades are in your Presence","mechanics":[]}
+{"type":"node","id":"49770","name":"Blade Transistor","detail":"notable","line":"2% increased Magnitude of Shock you inflict per Buried Blade in your Presence","mechanics":["shock"]}
+{"type":"node","id":"53237","name":"Bladekeeper","detail":"notable","line":"2% increased Rage effect per Buried Blade in your Presence","mechanics":["rage"]}
+{"type":"node","id":"32979","name":"Blademaster","detail":"notable","line":"+3 to Buried Blade Limit","mechanics":[]}
+{"type":"node","id":"48925","name":"Blessing of the Moon","detail":"notable","line":"8% increased Skill Effect Duration per Enemy you've Frozen in the past 8 seconds, up to 40%","mechanics":["freeze"]}
+{"type":"node","id":"57538","name":"Blighted Barbs","detail":"notable","line":"2% increased Magnitude of Curses you inflict on targets per Impale on them up to 20%","mechanics":["curse"]}
+{"type":"node","id":"4423","name":"Blighted Blade","detail":"notable","line":"50% chance to Wither on Hit for 4 seconds with Ambushing Dagger Skills","mechanics":["wither"]}
+{"type":"node","id":"52684","name":"Blistering Sandstorm","detail":"notable","line":"5% increased Physical Damage per Blinded Enemy in your Presence","mechanics":["blind"]}
+{"type":"node","id":"33229","name":"Bone Armour","detail":"notable","line":"Lose 1 Defiler when you take Physical Damage from a Hit","mechanics":[]}
+{"type":"node","id":"33229","name":"Bone Armour","detail":"notable","line":"Take -150 Physical Damage from Hits while you have Defiler","mechanics":[]}
+{"type":"node","id":"26563","name":"Bone Spike","detail":"notable","line":"Bone Spells remove 1 Defiler if able to gain 30% increased Critical Hit Chance","mechanics":[]}
 {"type":"node","id":"15114","name":"Boundless Growth","detail":"notable","line":"Plants have a 20% chance to immediately Overgrow","mechanics":[]}
 {"type":"node","id":"63541","name":"Brush Off","detail":"notable","line":"Prevent +15% of Damage from Deflected Critical Hits","mechanics":[]}
+{"type":"node","id":"54603","name":"Cataclysm","detail":"notable","line":"Your Molten Fissures Aftershock every 4 seconds","mechanics":["aftershock","shock"]}
+{"type":"node","id":"29726","name":"Catalytic Trigger","detail":"notable","line":"10% chance per Ailment on Enemies you kill to gain a Cooldown use of your Traps","mechanics":[]}
+{"type":"node","id":"43370","name":"Champion of Sarn","detail":"notable","line":"Gain Champion of Sarn for 8 seconds when you enter a Sand Stance","mechanics":[]}
+{"type":"node","id":"23537","name":"Champion of Theopolis","detail":"notable","line":"Gain Champion of Theopolis for 8 seconds when you enter a Blood Stance","mechanics":[]}
 {"type":"node","id":"39990","name":"Chronomancy","detail":"notable","line":"Debuffs you inflict have 10% increased Slow Magnitude","mechanics":[]}
-{"type":"node","id":"57805","name":"Clear Space","detail":"notable","line":"20% chance to Knock Enemies Back with Hits at Close Range","mechanics":[]}
+{"type":"node","id":"1466","name":"Clawed Hammer","detail":"notable","line":"10% Surpassing chance for Slam Skills you use yourself to cause an Aftershock","mechanics":["aftershock","shock"]}
+{"type":"node","id":"1466","name":"Clawed Hammer","detail":"notable","line":"15% Surpassing Chance to create an additional Fissure","mechanics":[]}
+{"type":"node","id":"63659","name":"Clever Construction","detail":"notable","line":"+1 to Trap Limit","mechanics":[]}
+{"type":"node","id":"4627","name":"Climate Change","detail":"notable","line":"Gain 25% of Cold Damage as Extra Fire Damage against Frozen targets","mechanics":["freeze"]}
 {"type":"node","id":"38479","name":"Close Confines","detail":"notable","line":"50% chance for Projectiles to Pierce Enemies within 3m distance of you","mechanics":[]}
+{"type":"node","id":"9290","name":"Coagulation","detail":"notable","line":"20% more Area of Effect of Ground Surfaces you create","mechanics":[]}
+{"type":"node","id":"9290","name":"Coagulation","detail":"notable","line":"Increases and reductions to Magnitude of Bleeding also apply to Blood Ground damage over time","mechanics":["bleed"]}
+{"type":"node","id":"24753","name":"Combat Prowess","detail":"notable","line":"12% increased Skill Speed if you've consumed a Frenzy Charge in the past 8 seconds","mechanics":["frenzy_charge"]}
+{"type":"node","id":"49819","name":"Commandments of Silence","detail":"notable","line":"1% Increased Blind Effect per Darkness spent in the last 8 seconds up to 30%","mechanics":["blind"]}
+{"type":"node","id":"49819","name":"Commandments of Silence","detail":"notable","line":"1% Increased Chaos Damage per Darkness spent in the last 8 seconds up to 30%","mechanics":[]}
+{"type":"node","id":"32094","name":"Congelation","detail":"notable","line":"Fragment Skills deal 50% increased Damage","mechanics":[]}
+{"type":"node","id":"32094","name":"Congelation","detail":"notable","line":"Fragment Skills have 30% increased Detonation Time","mechanics":[]}
+{"type":"node","id":"35356","name":"Conjurer's Catalyst","detail":"notable","line":"30% increased Spell Damage while wielding a Martial Weapon","mechanics":[]}
+{"type":"node","id":"15740","name":"Conjurer's Cocktail","detail":"notable","line":"30% chance to gain a random Elemental Infusion when you use a Mana Flask","mechanics":["flask","infusion"]}
 {"type":"node","id":"54640","name":"Constricting","detail":"notable","line":"Debuffs you inflict have 5% increased Slow Magnitude","mechanics":[]}
 {"type":"node","id":"49769","name":"Corruption Endures","detail":"notable","line":"7% chance to Avoid Death from Hits","mechanics":[]}
+{"type":"node","id":"27761","name":"Counterstancing","detail":"notable","line":"Successfully Parrying a Melee Hit grants 40% increased damage to your next Projectile Attack","mechanics":["parry"]}
+{"type":"node","id":"50687","name":"Coursing Energy","detail":"notable","line":"Lightning Damage from Hits against enemies on Shocked Ground Contributes to Electrocution Buildup","mechanics":["electrocute","shock","shocked_ground"]}
+{"type":"node","id":"7668","name":"Crushing Fear","detail":"notable","line":"10% increased effect of Intimidate","mechanics":["intimidate"]}
+{"type":"node","id":"4810","name":"Crypt Keeper","detail":"notable","line":"Every 3 seconds, Consume a Corpse in your Presence to gain 1 Defiler","mechanics":["corpse"]}
+{"type":"node","id":"38895","name":"Crystal Elixir","detail":"notable","line":"50% increased Elemental Damage with Attack Skills if you've used a Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"9642","name":"Dampening Shield","detail":"notable","line":"Add 12% of maximum Energy Shield to your Ailment Threshold","mechanics":[]}
+{"type":"node","id":"9642","name":"Dampening Shield","detail":"notable","line":"Add 12% of maximum Energy Shield to your Stun Threshold","mechanics":[]}
+{"type":"node","id":"64326","name":"Danger Close","detail":"notable","line":"Skills consuming Heat Gain 15% of Damage as Extra Fire damage","mechanics":[]}
+{"type":"node","id":"49618","name":"Deadly Flourish","detail":"notable","line":"Skills used while Readied have 50% increased Critical Damage Bonus","mechanics":[]}
+{"type":"node","id":"5777","name":"Deadly Swarm","detail":"notable","line":"Minions gain 20% increased Movement Speed if they have dealt a Critical Hit Recently","mechanics":["minion"]}
+{"type":"node","id":"19206","name":"Deceptive Coin","detail":"notable","line":"+1 to Shade Limit","mechanics":[]}
+{"type":"node","id":"19206","name":"Deceptive Coin","detail":"notable","line":"25% chance for Damage of Enemies Hitting you to be Unlucky","mechanics":[]}
+{"type":"node","id":"4914","name":"Deep Chalice","detail":"notable","line":"Remove Chill on you when you use a Mana Flask","mechanics":["chill","flask"]}
+{"type":"node","id":"24387","name":"Dekhara Swiftness","detail":"notable","line":"20% increased Sand Disk Travel Distance","mechanics":[]}
+{"type":"node","id":"24387","name":"Dekhara Swiftness","detail":"notable","line":"Sand Disks have 20% reduced Area of Effect","mechanics":[]}
+{"type":"node","id":"40926","name":"Despoliation","detail":"notable","line":"Fissures created by Empowered Attacks create Jagged Ground with a radius of 2 metres at the end of the Fissures","mechanics":["empowered"]}
 {"type":"node","id":"14343","name":"Deterioration","detail":"notable","line":"Damaging Ailments Cannot Be inflicted on you while you already have one","mechanics":[]}
+{"type":"node","id":"1155","name":"Devastation","detail":"notable","line":"30% Surpassing Chance to create an additional Fissure","mechanics":[]}
+{"type":"node","id":"5207","name":"Dissimulation","detail":"notable","line":"+1 to Shade Limit","mechanics":[]}
+{"type":"node","id":"5207","name":"Dissimulation","detail":"notable","line":"Shades have 25% increased maximum Life","mechanics":[]}
+{"type":"node","id":"32721","name":"Distracted Target","detail":"notable","line":"20% increased Damage with Ambushing Skills","mechanics":[]}
+{"type":"node","id":"26214","name":"Dominion","detail":"notable","line":"66% less effect of Archon Buffs on you","mechanics":["archon"]}
+{"type":"node","id":"18972","name":"Echoes of Ferocity","detail":"notable","line":"15% Surpassing chance for Shapeshift Slam Skills you use yourself to cause an Aftershock","mechanics":["aftershock","shapeshift","shock"]}
 {"type":"node","id":"7302","name":"Echoing Pulse","detail":"notable","line":"Echoed Spells have 25% increased Area of Effect","mechanics":[]}
-{"type":"node","id":"59438","name":"Flow of Life","detail":"notable","line":"20% increased speed of Recoup Effects","mechanics":[]}
+{"type":"node","id":"30408","name":"Efficient Contraptions","detail":"notable","line":"Hazards have 15% Surpassing Chance to Rearm","mechanics":[]}
+{"type":"node","id":"3894","name":"Eldritch Will","detail":"notable","line":"Add 15% of maximum Energy Shield to your Ailment Threshold","mechanics":[]}
+{"type":"node","id":"3894","name":"Eldritch Will","detail":"notable","line":"Add 15% of maximum Energy Shield to your Stun Threshold","mechanics":[]}
+{"type":"node","id":"43090","name":"Electrotherapy","detail":"notable","line":"20% increased Electrocution Duration","mechanics":["electrocute"]}
+{"type":"node","id":"23685","name":"Emergency Cork","detail":"notable","line":"40% of Life Flask Recovery applied Instantly when on Low Life","mechanics":["flask","low_life"]}
+{"type":"node","id":"23685","name":"Emergency Cork","detail":"notable","line":"Remove Bleeding on you when you use a Life Flask","mechanics":["bleed","flask"]}
+{"type":"node","id":"23685","name":"Emergency Cork","detail":"notable","line":"Remove Corrupted Blood from you when you use a Life Flask","mechanics":["flask"]}
+{"type":"node","id":"62210","name":"Endless Dance","detail":"notable","line":"+1 maximum stacks of Puppet Master","mechanics":[]}
+{"type":"node","id":"2814","name":"Engineered Blaze","detail":"notable","line":"4% increased Area of Effect for Attacks per Enemy you've Ignited in the past 8 seconds, up to 40%","mechanics":["ignite"]}
+{"type":"node","id":"53287","name":"Engineering Enigma","detail":"notable","line":"Skills which Throw Traps have +1 Cooldown Use","mechanics":[]}
+{"type":"node","id":"42032","name":"Escalating Mayhem","detail":"notable","line":"10% increased Damage for each Hazard triggered in the last 8 seconds, up to 50%","mechanics":[]}
+{"type":"node","id":"2967","name":"Eternal Agony","detail":"notable","line":"Curses on Enemies Pinned by you do not expire","mechanics":["curse","pin"]}
+{"type":"node","id":"2967","name":"Eternal Agony","detail":"notable","line":"Enemies Pinned by you deal 25% reduced Damage","mechanics":["pin"]}
+{"type":"node","id":"52977","name":"Excruciation","detail":"notable","line":"Impales inflicted on targets Pinned by you have 50% increased Magnitude","mechanics":["pin"]}
+{"type":"node","id":"44914","name":"Eye for Trouble","detail":"notable","line":"30% increased Damage against High Alert Enemies","mechanics":[]}
+{"type":"node","id":"44914","name":"Eye for Trouble","detail":"notable","line":"30% increased Flask Charges gained on kill from High Alert Enemies","mechanics":["flask"]}
+{"type":"node","id":"31172","name":"Falcon Technique","detail":"notable","line":"1% increased Attack Speed per 20 Dexterity, up to a maximum of 12%","mechanics":[]}
+{"type":"node","id":"41601","name":"Festering Wounds","detail":"notable","line":"1% increased Magnitude of Poison you inflict per Impale on target","mechanics":["poison"]}
+{"type":"node","id":"61601","name":"Finish the Job","detail":"notable","line":"25% increased Critical Damage Bonus against High Alert Enemies","mechanics":[]}
+{"type":"node","id":"29527","name":"First Approach","detail":"notable","line":"Opening Blows deal 60% increased Damage","mechanics":[]}
+{"type":"node","id":"43584","name":"Flare","detail":"notable","line":"Gain 15% of Damage as Extra Fire Damage if you've consumed an Endurance Charge in the past 8 seconds","mechanics":["endurance_charge"]}
 {"type":"node","id":"32128","name":"Flow of Time","detail":"notable","line":"20% increased speed of Recoup Effects","mechanics":[]}
 {"type":"node","id":"33852","name":"Flurry","detail":"notable","line":"5% reduced Movement Speed Penalty from using Cold Skills while moving","mechanics":[]}
-{"type":"node","id":"45751","name":"Frightening Shield","detail":"notable","line":"Apply Debilitate to Enemies 30 Metres in front of you while your Shield is raised","mechanics":[]}
+{"type":"node","id":"44424","name":"For Battle","detail":"notable","line":"Gain Onslaught for 8 seconds on Killing Blow with Boosted Skills","mechanics":["onslaught"]}
+{"type":"node","id":"47490","name":"For Honour","detail":"notable","line":"Skills gain 1 Glory when you use a Boosted Skill","mechanics":["glory"]}
+{"type":"node","id":"16981","name":"For Justice","detail":"notable","line":"30% increased effect of Intimidate inflicted by Boosted Skills","mechanics":["intimidate"]}
+{"type":"node","id":"16981","name":"For Justice","detail":"notable","line":"Boosted Skills have a 50% chance to Intimidate on hit","mechanics":["intimidate"]}
+{"type":"node","id":"5780","name":"Forager","detail":"notable","line":"50% increased Accuracy Rating if you've used a Life Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"40270","name":"Frenetic","detail":"notable","line":"35% increased Damage if you've consumed a Frenzy Charge in the past 8 seconds","mechanics":["frenzy_charge"]}
+{"type":"node","id":"17725","name":"Gelid Fangs","detail":"notable","line":"Fragment Skills have 35% increased Freeze Buildup","mechanics":["freeze"]}
+{"type":"node","id":"26278","name":"Giants Bellow","detail":"notable","line":"10% Surpassing chance for Slam Skills you use yourself to cause an Aftershock","mechanics":["aftershock","shock"]}
+{"type":"node","id":"11645","name":"Glaciated","detail":"notable","line":"Fragment Skills have 10% increased Area of Effect per second of Detonation Time","mechanics":[]}
+{"type":"node","id":"14865","name":"Grandstanding","detail":"notable","line":"20% increased effect of Intimidate","mechanics":["intimidate"]}
+{"type":"node","id":"56959","name":"Groundbreaking","detail":"notable","line":"15% Surpassing chance for Slam Skills you use yourself to cause an Aftershock","mechanics":["aftershock","shock"]}
+{"type":"node","id":"19195","name":"Grounded Chalice","detail":"notable","line":"Remove Shock on you when you use a Mana Flask","mechanics":["flask","shock"]}
+{"type":"node","id":"13844","name":"Growing Peril","detail":"notable","line":"1% increased Chaos Damage over Time per 1% Capped Chaos Resistance","mechanics":[]}
+{"type":"node","id":"52803","name":"Hale Traveller","detail":"notable","line":"20% increased Evasion Rating if you've used a Life Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"34531","name":"Hallowed","detail":"notable","line":"Add 20% of maximum Energy Shield to your Ailment Threshold","mechanics":[]}
+{"type":"node","id":"34531","name":"Hallowed","detail":"notable","line":"Add 20% of maximum Energy Shield to your Stun Threshold","mechanics":[]}
+{"type":"node","id":"16820","name":"Heart of the Brave","detail":"notable","line":"15% increased speed of Recoup Effects","mechanics":[]}
+{"type":"node","id":"27290","name":"Heavy Blade","detail":"notable","line":"Sword Skills have 3% increased Area of Effect per Enemy killed Recently, up to a maximum of 30%","mechanics":[]}
+{"type":"node","id":"15617","name":"Heavy Drinker","detail":"notable","line":"Life Flasks applied to you grant Guard for 4 seconds equal to 8% of the Life Recovery they apply","mechanics":["flask"]}
+{"type":"node","id":"14258","name":"Hidden Hand","detail":"notable","line":"35% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill","mechanics":[]}
 {"type":"node","id":"54805","name":"Hindered Capabilities","detail":"notable","line":"Debuffs you inflict have 10% increased Slow Magnitude","mechanics":[]}
 {"type":"node","id":"60273","name":"Hindering Obstacles","detail":"notable","line":"Debuffs inflicted by Hazards have 30% increased Slow Magnitude","mechanics":[]}
-{"type":"node","id":"48617","name":"Hunter","detail":"notable","line":"50% increased Duration of Ailments on Beasts","mechanics":[]}
+{"type":"node","id":"23935","name":"Hinekora's Fury","detail":"notable","line":"Enemies killed by your Melee Totems have a 10% chance to Explode, dealing 25% of their maximum Life as Fire Damage","mechanics":["totem"]}
+{"type":"node","id":"5660","name":"Hinekora's Protection","detail":"notable","line":"Your Totems cannot die if they have been Summoned Recently","mechanics":["totem"]}
+{"type":"node","id":"28329","name":"Hoarfrost","detail":"notable","line":"Fragment Skills fire 3 additional Projectiles if no Fragments have been triggered Recently","mechanics":[]}
+{"type":"node","id":"28329","name":"Hoarfrost","detail":"notable","line":"Fragment Skills have 25% increased Freeze Buildup","mechanics":["freeze"]}
+{"type":"node","id":"48617","name":"Hunter","detail":"notable","line":"50% increased duration of Ailments on Beasts","mechanics":[]}
+{"type":"node","id":"4031","name":"Icebreaker","detail":"notable","line":"Add 50% of maximum Energy Shield to your Freeze Threshold","mechanics":["freeze"]}
+{"type":"node","id":"51105","name":"Ikiaho's Teachings","detail":"notable","line":"10% increased Mana Cost Efficiency of Skills used by Totems","mechanics":["totem"]}
+{"type":"node","id":"50912","name":"Imbibed Power","detail":"notable","line":"25% increased Damage if you've used a Life Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"50912","name":"Imbibed Power","detail":"notable","line":"6% increased Attack Speed if you've used a Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"64443","name":"Impact Force","detail":"notable","line":"5% Surpassing chance for Slam Skills you use yourself to cause an Aftershock","mechanics":["aftershock","shock"]}
+{"type":"node","id":"57379","name":"In Your Face","detail":"notable","line":"40% increased Melee Damage with Hits on targets within 2 metres","mechanics":[]}
+{"type":"node","id":"36085","name":"Infused Edge","detail":"notable","line":"Recover 2% of maximum Mana on kill against enemies affected by Necrotic Poison","mechanics":["poison"]}
+{"type":"node","id":"23227","name":"Initiative","detail":"notable","line":"Skills used while Readied Gain 5% of Damage as Extra Physical Damage","mechanics":[]}
+{"type":"node","id":"23227","name":"Initiative","detail":"notable","line":"Skills used while Readied have 10% increased Area of Effect","mechanics":[]}
+{"type":"node","id":"4661","name":"Inspiring Leader","detail":"notable","line":"Banners also grant +25% to all Elemental Resistances for affected targets","mechanics":["banner"]}
+{"type":"node","id":"33755","name":"Instilled Venom","detail":"notable","line":"10% chance to Wither on Hit for 4 seconds per Necrotic Poison on targets","mechanics":["poison","wither"]}
+{"type":"node","id":"60955","name":"Kaom's Roar","detail":"notable","line":"Your Warcries cause your Molten Fissures to Aftershock","mechanics":["aftershock","shock","warcry"]}
+{"type":"node","id":"5580","name":"Kitava's Voracity","detail":"notable","line":"Enemies Cannot Leech Life From you while you have a Totem","mechanics":["totem"]}
+{"type":"node","id":"5580","name":"Kitava's Voracity","detail":"notable","line":"Your Totems apply Ravenous on Hit for 8 seconds","mechanics":["totem"]}
+{"type":"node","id":"63365","name":"Lasting Anguish","detail":"notable","line":"20% reduced Life Regeneration Rate of targets per Impale you have Extracted from them in the past 8 seconds","mechanics":[]}
+{"type":"node","id":"63365","name":"Lasting Anguish","detail":"notable","line":"25% Surpassing chance to extract an additional Impale","mechanics":[]}
 {"type":"node","id":"4091","name":"Left Ventricle","detail":"notable","line":"20% increased speed of Recoup Effects","mechanics":[]}
+{"type":"node","id":"53835","name":"Lunaris' Despair","detail":"notable","line":"Skills that have consumed a Frenzy Charge Gain 15% of Damage as Extra Cold Damage","mechanics":["frenzy_charge"]}
+{"type":"node","id":"55483","name":"Master of the Arena","detail":"notable","line":"When you have both Champion of Sarn and Champion of Theopolis become a Master of the Arena for 20 seconds instead","mechanics":[]}
+{"type":"node","id":"25620","name":"Meat Recycling","detail":"notable","line":"15% chance to not destroy Corpses when Consuming them","mechanics":["corpse"]}
+{"type":"node","id":"1403","name":"Mechanical Genius","detail":"notable","line":"10% increased Life Regeneration rate per Hazard Triggered in the past 8 seconds, up to 30%","mechanics":[]}
+{"type":"node","id":"1403","name":"Mechanical Genius","detail":"notable","line":"10% increased Mana Regeneration rate per Hazard Triggered in the past 8 seconds, up to 30%","mechanics":[]}
+{"type":"node","id":"15287","name":"Might of the Ossuary","detail":"notable","line":"Hits ignore Physical Damage Reduction of Pinned Enemy Monsters","mechanics":["pin"]}
 {"type":"node","id":"35046","name":"Mystic Avalanche","detail":"notable","line":"Final Echo of Cascadable Spells also Cascades to either side of the targeted Area along a random axis","mechanics":[]}
+{"type":"node","id":"14799","name":"Necrolyte","detail":"notable","line":"Enemies you Kill inflict 20% of their Decay on another enemy within 3 metres","mechanics":[]}
+{"type":"node","id":"55982","name":"Necrosectomy","detail":"notable","line":"15% increased Impale Magnitude per Necrotic Poison on target, up to a maximum of 45%","mechanics":["poison"]}
+{"type":"node","id":"11376","name":"Necrotic Touch","detail":"notable","line":"Enemies your Undead Minions Critically Hit have 75% reduced Life Regeneration Rate for 4 seconds","mechanics":["minion"]}
+{"type":"node","id":"24438","name":"Ngamahu's Scorching","detail":"notable","line":"50% reduced duration of Ignites inflicted on you while you have a Totem","mechanics":["ignite","totem"]}
+{"type":"node","id":"20677","name":"Oath of the Brotherhood","detail":"notable","line":"Collect all Remnants in your Presence when Stealth breaks","mechanics":["remnant"]}
+{"type":"node","id":"65256","name":"Pefected Priming","detail":"notable","line":"Hazards gain 25% Critical Damage Bonus per second while armed, up to 100%","mechanics":[]}
 {"type":"node","id":"17330","name":"Perforation","detail":"notable","line":"40% increased Jagged Ground Duration","mechanics":[]}
+{"type":"node","id":"15435","name":"Perpetual Motion","detail":"notable","line":"25% increased Mana Cost Efficiency of Channelling Skills","mechanics":[]}
+{"type":"node","id":"4447","name":"Pin their Motivation","detail":"notable","line":"Enemies Pinned by you cannot deal Critical Hits","mechanics":["pin"]}
 {"type":"node","id":"38111","name":"Pliable Flesh","detail":"notable","line":"25% increased speed of Recoup Effects","mechanics":[]}
-{"type":"node","id":"62210","name":"Puppet Master chance","detail":"notable","line":"+1 maximum stacks of Puppet Master","mechanics":[]}
-{"type":"node","id":"14258","name":"Puppet Master chance","detail":"notable","line":"35% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill","mechanics":[]}
+{"type":"node","id":"28195","name":"Potent Port","detail":"notable","line":"30% increased Spell Damage if you've used a Mana Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"21380","name":"Preemptive Strike","detail":"notable","line":"Opening Blows have 45% increased Critical Damage Bonus","mechanics":[]}
+{"type":"node","id":"14559","name":"Prospero's Due","detail":"notable","line":"20% chance to gain a Power Charge when your Shades die","mechanics":["power_charge"]}
+{"type":"node","id":"14559","name":"Prospero's Due","detail":"notable","line":"When you create a Shade consume all your Power Charges to create an additional Shade per Power Charge consumed","mechanics":["power_charge"]}
 {"type":"node","id":"14265","name":"Pyromancer","detail":"notable","line":"5% reduced Movement Speed Penalty from using Fire Skills while moving","mechanics":[]}
+{"type":"node","id":"33542","name":"Quick Fingers","detail":"notable","line":"Bow Attacks have +24% Surpassing chance to fire an additional Projectile","mechanics":[]}
+{"type":"node","id":"42354","name":"Quick Sand","detail":"notable","line":"15% increased Sand Disk Travel Distance","mechanics":[]}
+{"type":"node","id":"62609","name":"Ramako's Solstice","detail":"notable","line":"Your Totems grant Onslaught to allies in their Presence if they have been Summoned for 4 seconds","mechanics":["onslaught","totem"]}
+{"type":"node","id":"8827","name":"Readied Recovery","detail":"notable","line":"Skills used while Readied have 30% increased amount Leeched","mechanics":[]}
+{"type":"node","id":"52308","name":"Ready to Strike","detail":"notable","line":"25% reduced Movement Speed Penalty while Readied","mechanics":[]}
+{"type":"node","id":"56388","name":"Reinforced Rallying","detail":"notable","line":"Remove all Damaging Ailments on you when you place a Banner","mechanics":["banner"]}
 {"type":"node","id":"21251","name":"Replenishing Horde","detail":"notable","line":"25% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill","mechanics":[]}
+{"type":"node","id":"9009","name":"Return to Nature","detail":"notable","line":"20% increased Skill Effect Duration for Plant Skills","mechanics":[]}
+{"type":"node","id":"37619","name":"Rhythm of Fire","detail":"notable","line":"5% Surpassing chance for Slam Skills to cause an Aftershock","mechanics":["aftershock","shock"]}
+{"type":"node","id":"13693","name":"Rhythm of Ice","detail":"notable","line":"5% Surpassing chance per monster Power for Freeze you inflict to be Consumable +1 time before being removed","mechanics":["freeze"]}
+{"type":"node","id":"59263","name":"Ripping Blade","detail":"notable","line":"2% increased Attack Speed with Swords per Enemy killed Recently, up to a maximum of 20%","mechanics":[]}
+{"type":"node","id":"665","name":"Rivers of Blood","detail":"notable","line":"Enemies you kill on Blood Ground have a 10% chance to explode, dealing a tenth of their maximum Life as Physical Damage","mechanics":[]}
+{"type":"node","id":"25823","name":"Rongokurai's Grace","detail":"notable","line":"50% more Armour from Equipped Boots while you have a Totem","mechanics":["totem"]}
+{"type":"node","id":"35220","name":"Ruination","detail":"notable","line":"30% Surpassing Chance for Fissures to Branch an additional time","mechanics":[]}
 {"type":"node","id":"53566","name":"Run and Gun","detail":"notable","line":"Projectile Attacks have a 12% chance to fire two additional Projectiles while moving","mechanics":[]}
+{"type":"node","id":"25619","name":"Sand in the Eyes","detail":"notable","line":"Blind you inflict with Hits against Enemies is also applied to You","mechanics":["blind"]}
+{"type":"node","id":"61197","name":"Sanguine Rite","detail":"notable","line":"Gain 1 Satiated each second while standing on Blood Ground","mechanics":[]}
+{"type":"node","id":"55958","name":"Sanguinic Corruption","detail":"notable","line":"Your Blood Ground applies Blood Fever on enemies, causing them to gain 2% of their maximum Life as Corrupted Blood per second","mechanics":[]}
+{"type":"node","id":"44917","name":"Self Mortification","detail":"notable","line":"Add 20% of maximum Energy Shield to your Stun Threshold","mechanics":[]}
+{"type":"node","id":"62001","name":"Sharpened Storm","detail":"notable","line":"Dagger Skills have 20% chance to double number of Projectiles fired","mechanics":[]}
+{"type":"node","id":"30395","name":"Shattering Claws","detail":"notable","line":"Fragments have a 20% chance to Detonate a second time","mechanics":[]}
+{"type":"node","id":"5335","name":"Shimmering Mirage","detail":"notable","line":"Add 30% of maximum Energy Shield to your Ailment Threshold","mechanics":[]}
+{"type":"node","id":"5284","name":"Shredding Force","detail":"notable","line":"10% increased Critical Damage Bonus for each Enemy you've Pinned in the past 8 seconds","mechanics":["pin"]}
+{"type":"node","id":"37742","name":"Shuriken","detail":"notable","line":"25% Surpassing chance to extract an additional Impale","mechanics":[]}
+{"type":"node","id":"37742","name":"Shuriken","detail":"notable","line":"You can apply +2 Maximum Impales on targets","mechanics":[]}
+{"type":"node","id":"13724","name":"Silent Steps","detail":"notable","line":"40% increased Critical Damage Bonus with Ambushing Skills","mechanics":[]}
+{"type":"node","id":"13724","name":"Silent Steps","detail":"notable","line":"8% increased Movement Speed while in Stealth","mechanics":[]}
+{"type":"node","id":"33216","name":"Slicing Stance","detail":"notable","line":"Skills used while Readied have 40% increased Bleeding Magnitude","mechanics":["bleed"]}
+{"type":"node","id":"23362","name":"Slippery Ice","detail":"notable","line":"You are Unaffected by Chill while Dodge Rolling","mechanics":["chill","dodge_roll"]}
+{"type":"node","id":"29530","name":"Solaris' Wrath","detail":"notable","line":"Skills that have consumed a Frenzy Charge Gain 15% of Damage as Extra Fire Damage","mechanics":["frenzy_charge"]}
+{"type":"node","id":"55114","name":"Specialty Sapper","detail":"notable","line":"Electrocute you inflict with Hazards can be Consumed an additional time","mechanics":["electrocute"]}
+{"type":"node","id":"55114","name":"Specialty Sapper","detail":"notable","line":"Freeze you inflict with Hazards can be Consumed an additional time","mechanics":["freeze"]}
+{"type":"node","id":"55114","name":"Specialty Sapper","detail":"notable","line":"Hazards have 10% Surpassing Chance to Rearm","mechanics":[]}
+{"type":"node","id":"49984","name":"Spellblade","detail":"notable","line":"40% increased Spell Damage while wielding a Martial Weapon","mechanics":[]}
+{"type":"node","id":"46565","name":"Spirit of Daresso","detail":"notable","line":"Sword Skills used from Ready Stance have 20% chance to be Echoed","mechanics":[]}
 {"type":"node","id":"42302","name":"Split Shot","detail":"notable","line":"Projectiles have 75% chance for an additional Projectile when Forking","mechanics":[]}
-{"type":"node","id":"13980","name":"Split the Earth","detail":"notable","line":"Strike Skills you use yourself with Maces have 10% chance to deal Splash Damage","mechanics":[]}
-{"type":"node","id":"20251","name":"Splitting Ground","detail":"notable","line":"Skills which create Fissures have a 20% chance to create an additional Fissure","mechanics":[]}
+{"type":"node","id":"13980","name":"Split the Earth","detail":"notable","line":"20% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock","mechanics":["aftershock","shock"]}
+{"type":"node","id":"20251","name":"Splitting Ground","detail":"notable","line":"20% Surpassing Chance to create an additional Fissure","mechanics":[]}
+{"type":"node","id":"1594","name":"Spring Forest","detail":"notable","line":"Overgrow allied Plants in your Presence when you use a Flask","mechanics":["flask"]}
+{"type":"node","id":"50362","name":"Spring Well","detail":"notable","line":"10% of Life Recovery from Flasks also applies to Mana","mechanics":["flask"]}
 {"type":"node","id":"26479","name":"Steadfast Resolve","detail":"notable","line":"You cannot be Light Stunned if you've been Stunned Recently","mechanics":[]}
+{"type":"node","id":"7163","name":"Stimulants","detail":"notable","line":"10% increased Attack Speed if you've used a Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"63086","name":"Strike Fast","detail":"notable","line":"5% increased Magnitude of Bleeding for each time you have Hit an Enemy Recently, up to 50%","mechanics":["bleed"]}
+{"type":"node","id":"19183","name":"Strike True","detail":"notable","line":"25% increased Magnitude of Bleeding you inflict if you have consumed Bleeding Recently","mechanics":["bleed"]}
+{"type":"node","id":"29274","name":"Strong Brew","detail":"notable","line":"20% increased Damage if you've used a Life Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"44322","name":"Substitution","detail":"notable","line":"Shades have 25% increased maximum Life","mechanics":[]}
+{"type":"node","id":"44322","name":"Substitution","detail":"notable","line":"You Recoup 10% of damage taken by your Shades as Life","mechanics":[]}
+{"type":"node","id":"30392","name":"Succour","detail":"notable","line":"40% increased Life Regeneration rate if you've used a Life Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"2511","name":"Sundering","detail":"notable","line":"Critical Hits Break 25% increased Armour","mechanics":[]}
+{"type":"node","id":"53367","name":"Symbol of Defiance","detail":"notable","line":"Recover 8% of maximum Life when you place a Banner","mechanics":["banner"]}
+{"type":"node","id":"53367","name":"Symbol of Defiance","detail":"notable","line":"Recover 8% of maximum Mana when you place a Banner","mechanics":["banner"]}
+{"type":"node","id":"43396","name":"Tasalio's Torrent","detail":"notable","line":"50% reduced duration of Chill inflicted on you while you have a Totem","mechanics":["chill","totem"]}
+{"type":"node","id":"18419","name":"Tawhoa's Cultivation","detail":"notable","line":"+1% to Maximum Elemental Resistances while you have a Totem","mechanics":["totem"]}
+{"type":"node","id":"10451","name":"Teachings of the Brotherhood","detail":"notable","line":"-1 second to Energy Shield Recharge Delay when you enter Stealth","mechanics":[]}
+{"type":"node","id":"10451","name":"Teachings of the Brotherhood","detail":"notable","line":"40% increased Mana Regeneration rate while in Stealth","mechanics":[]}
+{"type":"node","id":"56156","name":"Tempered Chalice","detail":"notable","line":"Remove Ignite on you when you use a Mana Flask","mechanics":["flask","ignite"]}
+{"type":"node","id":"60267","name":"The Cup Runneth Over","detail":"notable","line":"Mana Flask Effects are not removed when Unreserved Mana is Filled if used while on Low Mana","mechanics":["flask","low_mana"]}
+{"type":"node","id":"60267","name":"The Cup Runneth Over","detail":"notable","line":"Mana Flasks gain 0.5 charges per Second while they have less than 10 charges","mechanics":["charge","flask"]}
+{"type":"node","id":"34543","name":"The Frenzied Bear","detail":"notable","line":"25% increased Damage if you've consumed a Frenzy Charge in the past 8 seconds","mechanics":["frenzy_charge"]}
+{"type":"node","id":"34543","name":"The Frenzied Bear","detail":"notable","line":"5% increased Skill Speed if you've consumed a Frenzy Charge in the past 8 seconds","mechanics":["frenzy_charge"]}
 {"type":"node","id":"11774","name":"The Spring Hare","detail":"notable","line":"20% chance for Damage of Enemies Hitting you to be Unlucky","mechanics":[]}
+{"type":"node","id":"60034","name":"Thrill of the Hunt","detail":"notable","line":"Gain 3 Rage when you kill a Bleeding Enemy","mechanics":["bleed","rage"]}
+{"type":"node","id":"60034","name":"Thrill of the Hunt","detail":"notable","line":"Recover 3% of maximum Life on Killing a Bleeding Enemy","mechanics":["bleed"]}
+{"type":"node","id":"53600","name":"Throne of Blades","detail":"notable","line":"35% increased Damage while at least 5 Buried Blades are in your Presence","mechanics":[]}
 {"type":"node","id":"24240","name":"Time Manipulation","detail":"notable","line":"Debuffs you inflict have 10% increased Slow Magnitude","mechanics":[]}
+{"type":"node","id":"18357","name":"Torturer's Thrill","detail":"notable","line":"4% increased Impale Magnitude per Impale you have extracted in the past 8 seconds, up to 40%","mechanics":[]}
+{"type":"node","id":"53823","name":"Towering Shield","detail":"notable","line":"25% increased Chance to Block if you've Blocked a Hit with a Blocking Skill Recently","mechanics":["block"]}
 {"type":"node","id":"750","name":"Tribal Fury","detail":"notable","line":"Strikes deal Splash Damage","mechanics":[]}
+{"type":"node","id":"53131","name":"Tukohama's Brew","detail":"notable","line":"50% of Skill Mana costs Converted to Life Costs if you've used a Life Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"52348","name":"Tukohama's Fury","detail":"notable","line":"Gain 3 Rage when you summon a Totem","mechanics":["rage","totem"]}
+{"type":"node","id":"10169","name":"Unfettered","detail":"notable","line":"Unaffected by Bleeding","mechanics":["bleed"]}
+{"type":"node","id":"19249","name":"Valako's Tempest","detail":"notable","line":"50% reduced duration of Shock inflicted on you while you have a Totem","mechanics":["shock","totem"]}
+{"type":"node","id":"49467","name":"Vampiric Embrace","detail":"notable","line":"You have Onslaught while at maximum Satiated","mechanics":["onslaught"]}
+{"type":"node","id":"52880","name":"Vampiric Transfusion","detail":"notable","line":"Remove Corrupted Blood equal to 2% of your maximum Life per second","mechanics":[]}
+{"type":"node","id":"40904","name":"Vastiri Storm","detail":"notable","line":"30% reduced Sand Disk Travel Distance","mechanics":[]}
+{"type":"node","id":"40904","name":"Vastiri Storm","detail":"notable","line":"Sand Disks have 20% increased Area of Effect","mechanics":[]}
+{"type":"node","id":"36776","name":"Veil Beyond Death","detail":"notable","line":"Your Shades are Spectral","mechanics":[]}
+{"type":"node","id":"6475","name":"Vial of Blood","detail":"notable","line":"30% increased amount of Life Leeched if you've used a Life Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"22247","name":"Vial of Tainted Blood","detail":"notable","line":"Your next Strike Skill is Vampirically Boosted after using a Life Flask","mechanics":["flask"]}
+{"type":"node","id":"65193","name":"Viciousness","detail":"notable","line":"3% increased Attack Speed per Enemy within 2 metres","mechanics":[]}
+{"type":"node","id":"63739","name":"Vigorous Remnants","detail":"notable","line":"Regenerate 2% of maximum Life per second if you have collected a Remnant Recently","mechanics":["remnant"]}
+{"type":"node","id":"27512","name":"Viridi's Boon","detail":"notable","line":"Gain Onslaught when you use a Flask","mechanics":["flask","onslaught"]}
+{"type":"node","id":"27512","name":"Viridi's Boon","detail":"notable","line":"Remove Poison on you when you use a Life Flask","mechanics":["flask","poison"]}
+{"type":"node","id":"24344","name":"Viridi's Will","detail":"notable","line":"Skills that have consumed a Frenzy Charge Gain 15% of Damage as Extra Lightning Damage","mechanics":["frenzy_charge"]}
+{"type":"node","id":"31755","name":"Vivisection","detail":"notable","line":"You can apply +5 Maximum Impales on targets","mechanics":[]}
+{"type":"node","id":"47418","name":"Warding Potions","detail":"notable","line":"Remove a Curse on you when you use a Mana Flask","mechanics":["curse","flask"]}
+{"type":"node","id":"26363","name":"Weary Traveller","detail":"notable","line":"20% increased Deflection Rating if you've used a Life Flask in the past 8 seconds","mechanics":["flask"]}
+{"type":"node","id":"58198","name":"Well of Power","detail":"notable","line":"20% increased Critical Damage Bonus if you've consumed a Power Charge in the past 8 seconds","mechanics":["power_charge"]}
+{"type":"node","id":"2021","name":"Wellspring","detail":"notable","line":"30% of Mana Recovery from Flasks also applies to Life","mechanics":["flask"]}
+{"type":"node","id":"21877","name":"Whispers from the Dark","detail":"notable","line":"Enemies within 2 metres of your Shades are Haunted","mechanics":[]}
 {"type":"unique","id":"Immaculate Adherence#202","name":"Immaculate Adherence","detail":"amulet","line":"(0-100)% increased maximum Divinity","mechanics":[]}
 {"type":"unique","id":"Immaculate Adherence#202","name":"Immaculate Adherence","detail":"amulet","line":"20% reduced maximum Divinity per Corrupted Item Equipped","mechanics":[]}
 {"type":"unique","id":"Yoke of Suffering#480","name":"Yoke of Suffering","detail":"amulet","line":"your Ailments on them","mechanics":[]}
@@ -111,6 +405,7 @@
 {"type":"unique","id":"Heart of the Well#186","name":"Heart of the Well","detail":"jewel","line":"Has Alt Variant Two: true","mechanics":[]}
 {"type":"unique","id":"Heroic Tragedy#189","name":"Heroic Tragedy","detail":"jewel","line":"Historic","mechanics":[]}
 {"type":"unique","id":"Heroic Tragedy#189","name":"Heroic Tragedy","detail":"jewel","line":"Passives in radius are Conquered by the Kalguur","mechanics":[]}
+{"type":"unique","id":"Megalomaniac#242","name":"Megalomaniac","detail":"jewel","line":"Has Alt Variant Two: true","mechanics":[]}
 {"type":"unique","id":"The Adorned#363","name":"The Adorned","detail":"jewel","line":"(0-150)% increased Effect of Jewel Socket Passive Skills","mechanics":[]}
 {"type":"unique","id":"The Adorned#363","name":"The Adorned","detail":"jewel","line":"containing Corrupted Magic Jewels","mechanics":[]}
 {"type":"unique","id":"Undying Hate#444","name":"Undying Hate","detail":"jewel","line":"Historic","mechanics":[]}
