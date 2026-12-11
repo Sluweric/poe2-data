@@ -45,7 +45,8 @@ it by hand; Claude never solves these checks. Never click a sign-in or permissio
 "Sign into Path of Exile" prompt): searches work without login, so leave the tab and tell Eric.
 
 Standard: since the evening of 2026-12-10 poe.ninja indexes Standard and Hardcore exchange items (the Early
-Access leagues left its list), so `prices.py` writes `ninja-standard.jsonl`. Its uniques pages for Standard were
+Access leagues left its list). `ninja-standard.jsonl` is the last snapshot (2026-12-11) and is no longer refreshed:
+Eric does not play Standard, so `prices.py` skips permanent leagues unless named. Its uniques pages for Standard were
 still empty, so unique and rare prices on Standard come from the trade site. The two sources disagree on the
 divine rate: poe.ninja said 1,197 exalted per divine (low exalted volume, 176 divine in 7 days), trade-site
 listings said about 100 to 300 exalted (`tradeRate` below), both 2026-12-10. Check `tradeRate` before a
