@@ -21,7 +21,7 @@ sources: build review on 2026-12-10
 | Unique acquisition | Pre-1.0 wiki data; 38 restricted uniques have no documented source | Ask the user / check wiki after launch |
 | Currency list | Game files include PoE1 leftovers; `traded_on_ninja` flags what is actually traded | Prefer items with the flag |
 | Tree class variants | Since 1.0 from GGG's own export (`overridePairs`, 156 nodes). PoB's 0.5 tree also had 13 Abyssal Lich variants the 1.0 export does not list; PoB's 1_0 tree file did not exist yet on 2026-12-11 | Check an Abyssal Lich node in game |
-| Path of Building | PoB dev has the 1.0 tree (1_0) since 2026-12-11; other PoB data may still be partly 0.5. Default config assumes a pinnacle boss | See `docs/pob.md`; trust the game over PoB |
+| Path of Building | PoB has the 1.0 tree (1_0) since 2026-12-11; release 0.25.0 (2026-12-11, "1.0 Updates") still has 0.5 game data (no 1.0 uniques or supports, quest rewards with Interludes). Default config assumes a pinnacle boss | See `docs/pob.md`; trust the game over PoB |
 | Minion and utility gem numbers | 32 active gems (minions, banners, Parry, Time Freeze, ...) have no per-level damage in `gem_levels.jsonl`: minion damage lives in monster data, not in the export | Path of Building (`scripts/pob.py`) |
 | Stat classification | 46% of stats are classified by Path of Building's parser; the rest (map, monster, utility stats) from stat-id words, so some are misfiled; `db.py scales` is a rough list | Confirm with `scripts/pob.py weights` |
 | Lines PoB ignores | About 14% of tree node and unique lines are not read by PoB's ModParser (`pob_unread`), so PoB DPS/defence numbers leave them out | `unique_lines.pob_reads = 0`; check those lines by hand |
@@ -49,10 +49,10 @@ Record the answer and the source here, then fix the doc it belongs to.
 
 | # | Check | How | Fix in |
 | --- | --- | --- | --- |
-| 1 | Total passive points in 1.0 (quest rewards after the Interludes were removed) | PoB 1.0 `Data/QuestRewards.lua`, or poe2wiki "Passive skill" page after launch | `docs/mechanics/README.md` "Passive points", `docs/tree/README.md` |
-| 2 | Armour, evasion, deflect, ES formulas unchanged in 1.0 | `scripts/pob_check.py` exit 20, then compare `CalcDefence.lua` and `Data.lua` constants with the 0.5 values in the mechanics doc | `docs/mechanics/README.md` "Formulas" |
+| 1 | Total passive points in 1.0 (quest rewards after the Interludes were removed) | PoB 1.0 `Data/QuestRewards.lua`, or poe2wiki "Passive skill" page after launch. 2026-12-11: PoB 0.25.0 still has the 0.5 list (Interludes, 12 rewards of 2), so not usable yet | `docs/mechanics/README.md` "Passive points", `docs/tree/README.md` |
+| 2 | Armour, evasion, deflect, ES formulas unchanged in 1.0 | `scripts/pob_check.py` exit 20, then compare `CalcDefence.lua` and `Data.lua` constants with the 0.5 values in the mechanics doc. 2026-12-11: PoB 0.24.0 to 0.25.0 changed no armour, evasion, deflect or ES formula code or constants (only leech and ES recharge plumbing), but PoB's game constants are still 0.5 data; keep open until PoB loads 1.0 data or the game confirms | `docs/mechanics/README.md` "Formulas" |
 | 3 | Glossary values that 1.0 changed (exposure -30%, ailment durations, Critical Weakness) | Rebuild with `scripts/update.sh` once RePoE shows 1.0, then compare `data/keywords.jsonl` | `docs/mechanics/README.md` 1.0 table |
-| 4 | 1.0 unique mods (69 new without data, 126 changed) | PoB 1.0 data, then rebuild | `data/uniques/` via rebuild |
+| 4 | 1.0 unique mods (69 new without data, 126 changed) | PoB 1.0 data, then rebuild. 2026-12-11: PoB 0.25.0 has no 1.0 uniques yet (Ako's Answer missing) | `data/uniques/` via rebuild |
 | 5 | Class-specific tree nodes still match. **Closed 2026-12-11**: GGG's 1.0 tree export carries them itself (`overridePairs`, 156 nodes); only 13 Abyssal Lich variants from PoB 0.5 are missing (Known gaps, "Tree class variants") | GGG 1.0 tree export | `docs/tree/README.md` (done) |
 | 6 | Character import of items and skills | First real API response through `scripts/pob.py import` | `docs/pob.md` |
 | 7 | Pinnacle bosses: 3 Atlas points (1.0 notes say "previously 6"; the pre-1.0 wiki already says 3) | In game, or the wiki after launch | `docs/endgame/README.md` "Atlas passive trees" |

@@ -1,5 +1,5 @@
 ---
-verified_patch: PoB-PoE2 0.24.0 (dev 93a87a3, 2026-12-11), tree 1_0
+verified_patch: PoB-PoE2 0.25.0 (release 9a094f8, 2026-12-11), tree 1_0
 confidence: tools tested on Frostbolt, Lightning Arrow (with bow), Raise Zombie, a saved test build and a real level 94 character (value, swap, respec, --main, --config, weapon sets)
 sources: github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2 (dev), pob/*.lua, scripts/pob.py
 ---
@@ -137,9 +137,10 @@ login (PoB on his PC has it); a cloud session cannot fetch it on its own.
 - **Node scan adds one node at a time** (or one path in build mode). Synergies between two new nodes are not shown;
   test a set with `stats +id +id`.
 - **Attribute nodes** ("+5 to any Attribute") default to Strength in a new PoB build.
-- **Tree version follows PoB.** PoB dev has the 1.0 tree since 2026-12-11 (commit 93a87a3, `tree_version` 1_0 in
-  the output; `bash pob/setup.sh` fetches it), but PoB's gem, item and unique data may still be 0.5 in parts: for
-  1.0 skill and item changes, check `sources/patch-notes/1.0.0.md`.
+- **Tree version follows PoB.** PoB has the 1.0 tree since 2026-12-11 (dev 93a87a3; release 0.25.0 "1.0 Updates",
+  commit 9a094f8; `tree_version` 1_0 in the output; `bash pob/setup.sh` fetches it). PoB 0.25.0 still carries 0.5
+  game data: no new 1.0 uniques or supports (for example Ako's Answer, Sin's Lament), quest rewards still list the
+  Interludes. For 1.0 skill and item changes, check `sources/patch-notes/1.0.0.md`.
 - **Zero is not useless.** A node or item that reads 0 can be: an attribute needed for a requirement, attack
   speed under a meta skill (Hollow Form, see `docs/known-gaps.md`), a weapon set 2 passive, mana sustain, curse
   or ailment protection, or a condition switched off in Configuration. Check those before suggesting a refund.
