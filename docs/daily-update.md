@@ -42,9 +42,10 @@ in step with patches and hotfixes, refreshes prices, and tracks the current best
 
 ## 3. Prices
 
-Run `python3 -I scripts/prices.py` with no argument: it picks the current league from poe.ninja and also writes
-`data/market/ninja-<league>-uniques.jsonl`. (Older copies of the script need the league name: "Conquerors of
-Wraeclast", or "Standard" until poe.ninja indexes it.) If poe.ninja refuses, note it in the run log and move on.
+Run `python3 -I scripts/prices.py` with no argument: it picks the current challenge league from poe.ninja and also
+writes `data/market/ninja-<league>-uniques.jsonl`. Never refresh Standard or Hardcore prices (Eric, 2026-12-11: he
+does not play them); the script skips them and writes nothing until the challenge league is indexed. If poe.ninja
+refuses, note it in the run log and move on.
 
 ## 3b. Path of Building and Eric's builds
 

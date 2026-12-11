@@ -2,8 +2,9 @@
 """Snapshot poe.ninja PoE2 prices for one league into data/market/.
 
 Usage: python3 -I scripts/prices.py [auto | "<League Name>"]
-  auto (the default) asks poe.ninja which leagues it indexes and takes the first one, which is the
-  current challenge league while one runs (Standard between leagues).
+  auto (the default) asks poe.ninja which leagues it indexes and takes the first challenge league.
+  Permanent leagues (Standard, Hardcore) are skipped: Eric does not play them (2026-12-11). With no
+  challenge league indexed, auto writes nothing. Name a league to snapshot it anyway.
 
 Writes two snapshots:
   ninja-<league>.jsonl          exchange items (currency, fragments, runes, essences, omens, ...)
@@ -37,12 +38,16 @@ def get(path, **params):
         return json.loads(r.read())
 
 
+PERMANENT = {"Standard", "Hardcore"}  # skipped by auto (Eric, 2026-12-11)
+
+
 def pick_league(arg):
     if arg and arg != "auto":
         return arg
     leagues = get("leagues")
     print("poe.ninja leagues:", ", ".join(l["name"] for l in leagues))
-    return leagues[0]["name"]
+    current = [l["name"] for l in leagues if l["name"] not in PERMANENT]
+    return current[0] if current else None
 
 
 def exchange(league):
@@ -95,6 +100,9 @@ def save(name, league, rows, rates, source):
 
 def main():
     league = pick_league(sys.argv[1] if len(sys.argv) > 1 else "auto")
+    if not league:
+        print("no challenge league on poe.ninja yet; Standard and Hardcore are skipped, nothing written")
+        return
     slug = league.lower().replace(" ", "-")
     rows, rates = exchange(league)
     if rows:

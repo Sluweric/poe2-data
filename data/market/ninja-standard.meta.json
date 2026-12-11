@@ -1,10 +1,10 @@
 {
  "league": "Standard",
- "fetched_utc": "2026-12-11T06:41:03Z",
+ "fetched_utc": "2026-12-11T12:41:20Z",
  "rates_per_divine": {
-  "exalted": 1968,
-  "chaos": 4.69
+  "exalted": 1787,
+  "chaos": 4.72
  },
  "source": "https://poe.ninja/poe2/economy",
- "rows": 550
+ "rows": 546
 }

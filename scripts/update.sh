@@ -3,7 +3,7 @@
 # Usage: scripts/update.sh "<League Name for prices>"   (run from the repo root)
 set -euo pipefail
 cd "$(dirname "$0")/.."
-LEAGUE="${1:-Standard}"
+LEAGUE="${1:-auto}"  # auto: current challenge league, never Standard (scripts/prices.py)
 python3 -I scripts/fetch.py | tail -3
 LABEL=$(python3 -I -c "import json,glob,os;f=max(glob.glob('sources/manifest-*.json'),key=os.path.getmtime);print(json.load(open(f))['label'])")
 echo "$LABEL" > VERSION
