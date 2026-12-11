@@ -68,3 +68,8 @@ Meta gems (Cast on X, etc.) socket other skills; check the meta gem's own rules 
 - Many numeric changes to skills and supports: see "Skill Changes" and "Support Gem Changes" in
   `sources/patch-notes/1.0.0.md` (search the gem name). Duelist (~25) and Shadow (~30) skills are new and
   not in 0.5 data.
+- GGG addendum (section "Updates for 11/12/26 (NZT)" at the end of `sources/patch-notes/1.0.0.md`, fetched
+  2026-12-11): Rupture support renamed
+  **Compound Fracture**; new mana costs for 15 crossbow ammo skills (e.g. High Velocity Rounds 7 at level 1,
+  53 at 20); Armour Explosion now 40-145% Attack Damage at levels 1-20. The main "Support Gem Changes" list
+  still says 75-365%; the addendum is later, so it wins (unverified until the 1.0 export).

@@ -1,5 +1,5 @@
 ---
-verified_patch: 0.5.5 tree export (GGG) + 1.0.0 patch notes
+verified_patch: 1.0 tree export (GGG, fetched 2026-12-11) + 1.0.0 patch notes
 confidence: structure from official export; point totals marked where unverified
 sources: data/tree/*, scripts/tree.py, sources/patch-notes/1.0.0.md "Passive Skill Tree Changes"
 ---
@@ -19,13 +19,13 @@ sources: data/tree/*, scripts/tree.py, sources/patch-notes/1.0.0.md "Passive Ski
 | 44683 | Shadow, Monk | 7 / 11 / 11 |
 | 61525 | Templar*, Druid | 11 / 7 / 11 |
 
-\* Marauder and Templar are not playable yet. Duelist (Knight, Master at Arms) and Shadow (Assassin,
-Infiltrator) arrive in 1.0; their ascendancies are not in the 0.5 export. Classes, ascendancies and their 1.0
-changes: `docs/classes/README.md`.
+\* Marauder and Templar are not playable yet (their ascendancy trees are in the export as unnamed placeholders,
+`Marauder1`..`Templar3`, with no notables). Duelist (Master at Arms, Knight) and Shadow (Assassin, Infiltrator)
+are in the 1.0 export with full node text. Classes, ascendancies and their 1.0 changes: `docs/classes/README.md`.
 
-- Node kinds (`kind` field): `small` (2,813 in 0.5), `notable` (968), `keystone` (33), `attribute` (293),
-  `jewel_socket`, `mastery` (art/group markers, not allocatable on the main path), `class_start`,
-  `ascendancy_start`. Anoint-only notables (`anoint_only: true`, 22) exist only through anointing with Liquid
+- Node kinds (`kind` field), main tree in the 1.0 export: `small` (3,064), `notable` (1,066), `keystone` (38),
+  `attribute` (305), `jewel_socket` (66), `mastery` (435, art/group markers, not allocatable on the main path),
+  `class_start`, `ascendancy_start`. Anoint-only notables (`anoint_only: true`, 23) exist only through anointing with Liquid
   Emotions (`anoint_recipe`).
 - **Attribute nodes**: "+5 to any Attribute"; you pick Str, Dex or Int when allocating. They form the "highways".
 - **Multiple-choice nodes** (`multiple_choice`): allocating the parent lets you pick one `choice_option` node.
@@ -33,11 +33,14 @@ changes: `docs/classes/README.md`.
 - **Ascendancy**: separate small trees (`ascendancy` field, ~17-24 nodes each). Points come from ascension
   trials (8 in 0.5: 4 ascensions x 2; verify for 1.0). Some ascendancy nodes grant extra passive points or let you
   start from another class's start (e.g. "Path of the Warrior").
-- **Class-specific node variants** (`class_variants`, 72 nodes): some nodes are replaced for one class or
-  ascendancy. Witch (23), Druid (18), Huntress (18) and Abyssal Lich (13) see a different notable or small node in
-  the same spot, e.g. 3823 is "Elemental Force" for everyone but "Power of the Dead" (minion damage) for Witch.
-  The GGG export lacks these; they come from Path of Building's tree. `tree.py near/path/skill` apply them when you
-  name the class.
+- **Class-specific node variants** (`class_variants`, 156 nodes in 1.0): some nodes are replaced for one class.
+  Shadow and Monk (35 each), Warrior (32), Duelist and Mercenary (30 each), Witch (23), Druid (18) and Huntress
+  (18) see a different notable or small node in the same spot, e.g. 3823 is "Elemental Force" for everyone but
+  "Power of the Dead" (minion damage) for Witch. Since 1.0 they come from GGG's own export (`overridePairs`);
+  0.5 needed Path of Building's tree, which also had 13 Abyssal Lich variants the 1.0 export does not list
+  (verify in game). `tree.py near/path/skill` apply them when you name the class.
+- **Variant notables** (`variant_effects`, 15 ascendancy nodes, e.g. Gemling Legionnaire "Implanted Gems"): the
+  node has no stats of its own; you pick one of the listed stat sets.
 - **Weapon set points**: some points can be assigned per weapon set; the Witchhunter's Weapon Master turns 100
   points into weapon set points.
 
@@ -64,11 +67,13 @@ skill has the `Spell` type; the game applies the stat when the skill's types and
    browse, not to decide.
 
 Path rules used by the script: start node is free; ascendancy, mastery, anoint-only, choice-option and other
-classes' start nodes are not walkable. Jewel sockets on the 0.5 highways are walkable nodes.
+classes' start nodes are not walkable. Jewel sockets are walkable nodes (in 1.0 they sit behind notables).
 
-## 1.0 changes that invalidate 0.5 tree data
+## 1.0 tree changes (in the data since the 1.0 export, fetched 2026-12-11)
 
-Until the 1.0 export is fetched (GGG said shortly before release), treat paths and node lists as approximate:
+`data/tree/` is built from GGG's 1.0 export, so `tree.py` paths and node lists include these changes. Path of
+Building dev also has the 1.0 tree since 2026-12-11 (`docs/pob.md`), so `pob.py` node rankings use 1.0 nodes.
+The patch notes summary:
 
 - Free respec for everyone. 300+ new nodes: Duelist/Mercenary 140, Shadow/Monk 166, Huntress/Ranger 31 + 35
   flask nodes, Warrior fissure 22, totems 37, Witch/Sorceress physical spell/pin 23, mana flask 23, decay 12,
@@ -76,7 +81,10 @@ Until the 1.0 export is fetched (GGG said shortly before release), treat paths a
 - **Jewel sockets moved off the attribute highways**: 63 sockets behind notables. Use `/reclaimjewels` in game.
 - New keystones: Emergency Aid, Trarthan Ingenuity (Duelist/Mercenary), Arcane Archery (Ranger/Huntress),
   Withering Disintegration and Indomitable Will (Witch/Sorceress), Embrace the Night (Shadow/Monk).
-  Reworked: Pain Attunement, Unwavering Stance, Dance with Death (moved to Duelist area).
+  Reworked: Pain Attunement, Unwavering Stance. **Dance with Death is removed**: GGG's addendum
+  (section "Updates for 11/12/26 (NZT)" at the end of `sources/patch-notes/1.0.0.md`) struck the earlier
+  "reworked and moved to the Duelist area" line, and the 1.0 export has no such node. Items with that keystone
+  stat get Withering Disintegration instead.
 - Removed almost all increased Critical Hit Chance, all max charge nodes except the old +2 notables (now +1),
   and most sources of bleed, poison, incision, armour break, blind, daze and impale.
 - Flask nodes: during-effect bonuses became fixed-duration; recovery and charge gain values roughly x2-2.5.

@@ -77,9 +77,23 @@ def pob_unread(lines):
     return [i for i, l in enumerate(lines) if l in _POB and (not _POB[l]["mods"] or _POB[l].get("extra"))]
 
 
+def ggg_class_variants(g):
+    """Class-specific node replacements from GGG's own export (1.0+: classes[].overridePairs -> skillOverrides)."""
+    out = {}
+    so = g.get("skillOverrides") or {}
+    for c in g["classes"]:
+        for base, repl in (c.get("overridePairs") or {}).items():
+            o = so.get(str(repl))
+            if o and "stats" in o:
+                out.setdefault(str(base), {})[c["name"]] = {"name": clean(o.get("name", "")),
+                                                            "stats": [clean(x) for x in o["stats"]]}
+    return out
+
+
 def build_tree():
     g = load("ggg/data.json")
-    variants = pob_class_variants()
+    # GGG's export carries class variants since 1.0; older exports need PoB's tree.json
+    variants = ggg_class_variants(g) or pob_class_variants()
     classes = g["classes"]
     nodes = g["nodes"]
     asc_names = {}
@@ -132,6 +146,11 @@ def build_tree():
                 if k_src == "flavourText": v = " ".join(v)
                 if k_src == "keystonesInRadius": v = [str(x) for x in v]
                 rec[k_dst] = v
+        if n.get("variantEffects"):
+            # multiple-choice variant notable (e.g. Implanted Gems): one of these stat sets applies
+            rec["variant_effects"] = [{"stats": [clean(x) for x in v.get("stats", [])]} for v in n["variantEffects"]]
+            for v in rec["variant_effects"]:
+                v["stat_values"] = stat_values(v["stats"])
         if n.get("grantedSkill"):
             gs = n["grantedSkill"]
             rec["grants_skill"] = clean(gs.get("typeLine") or gs.get("baseType") or gs.get("name") or "")
@@ -156,7 +175,7 @@ def build_tree():
             "ascendancies": [
                 {"id": a["id"], "name": a["name"],
                  "start_node": next((r["id"] for r in out if r["kind"] == "ascendancy_start"
-                                     and r.get("ascendancy") == a["name"]), None)}
+                                     and r.get("ascendancy") == a["name"]), None) if a["name"] else None}
                 for a in (c.get("ascendancies") or []) if a],
         })
     write_json(DATA / "tree" / "classes.json", cls)
@@ -665,7 +684,7 @@ def build_uniques():
     for pn in sorted((ROOT / "sources" / "patch-notes").glob("*.md")):
         lines = pn.read_text(encoding="utf-8").splitlines()
         for i, line in enumerate(lines, 1):
-            m = re.match(r"- (New|Reworked|Rebalanced) Unique item: (.+?)(?:\.\s*\(previously (.+?)\))?\.?\s*$", line)
+            m = re.match(r"- (?:\(NEW\) )?(New|Reworked|Rebalanced) Unique item: (.+?)(?:\.\s*\(previously (.+?)\))?\.?\s*$", line)
             if m:
                 c = {"change": m.group(1).lower(), "line": i}
                 if m.group(3):
@@ -676,7 +695,7 @@ def build_uniques():
     for pn in sorted((ROOT / "sources" / "patch-notes").glob("*.md")):
         last = None
         for line in pn.read_text(encoding="utf-8").splitlines():
-            m = re.match(r"- (?:New|Reworked|Rebalanced) Unique item: (.+?)\.?\s*$", line)
+            m = re.match(r"- (?:\(NEW\) )?(?:New|Reworked|Rebalanced) Unique item: (.+?)\.?\s*$", line)
             if m:
                 last = m.group(1); continue
             m = re.match(r"- (?:(.+?): )?Has been renamed to (.+?)[,.]", line)
