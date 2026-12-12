@@ -26,5 +26,9 @@ Before step 1:
 3. For Eric's own character, get a PoB code (`docs/my-characters.md`) and run
    `python3 -I scripts/my_builds.py check <name>` before suggesting changes.
 
+Levelling or league-start trees: follow "Campaign trees" in step 4 (build forwards with
+`scripts/levelling_tree.py`, score speed as well as damage, benchmark against the best public tree at equal points)
+instead of cutting stages out of the endgame tree.
+
 Answer with one line per step (decision and source), then the open questions and a "Not verified" list. Keep the
 full reasoning out of the reply unless Eric asks for it.

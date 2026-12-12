@@ -26,6 +26,8 @@ Use this when data is missing, looks wrong, or a patch lands. "Trust" says what 
 | poe2wiki | Mechanics pages, unique acquisition, item and mod tables, skill "functions and interactions" notes (`sources/wiki/interactions.jsonl`, refresh steps in `docs/synergy.md`) | `https://www.poe2wiki.net/w/api.php` (MediaWiki API: `action=parse`, and `action=cargoquery` for tables such as `items`) | Cloudflare blocks cloud sessions: open any wiki page in the built-in browser, then call `fetch('/w/api.php?...')` from that page. Cargo limit 500 rows per call (use `offset`). License CC BY-NC-SA 3.0 |
 | poe2db.tw | Item lists, mod tables, unique pages, patch-note mirror | `https://poe2db.tw/us/<Page>` (e.g. `Unique_item`, `Version_1.0.0`) | Reachable directly. Often shows new-patch items first. Page markup changes; parse loosely |
 
+| Build guides (Mobalytics) | Guide trees per stage, gems, gear: benchmarks for our own trees | Browser only (proxy blocks mobalytics.gg; WebFetch sees no tree). In the page: `window.__PRELOADED_STATE__`, the object with `buildVariants.values`; each variant's `passiveTree.mainTree/set1Tree/set2Tree/ascendancyTree.selectedSlugs` are `node-<GGG id>`, `attributeNodes` the attribute picks. Variant titles: `childrenVariants` of the "Build Variants" widget. `fetch()` of the guide URL from inside the page returns all variants | Empty variants mean the author left that stage blank. Guides change daily: note the date read |
+
 Useful Cargo query (unique list with drop flags):
 `/w/api.php?action=cargoquery&format=json&tables=items&fields=items.name,items.class,items.base_item,items.drop_enabled,items.is_drop_restricted,items.drop_text&where=items.rarity_id="unique"&limit=500&offset=0`
 

@@ -20,8 +20,9 @@
   python3 -I scripts/pob.py swap <pob code | file.xml> <items.txt>
         DPS/EHP/resistances/attributes with each candidate item in its slot (format: pob/build_value.lua).
   python3 -I scripts/pob.py respec <pob code | file.xml> [--refund id,id] [--points N] [--ehp-weight W]
-                                   [--mode main|ws1|ws2] [--out new.xml]
-        Refund nodes, spend N points greedily (score = %DPS + W x %EHP per point), save the new build, reload it to
+                                   [--ms-weight M] [--move-use-weight U] [--mode main|ws1|ws2] [--out new.xml]
+        Refund nodes, spend N points greedily (score = %DPS + W x %EHP + M x %move speed + U x %move speed while
+        using the main skill, per point), save the new build, reload it to
         verify, and print its PoB code. Without --points: the points refunded.
   python3 -I scripts/pob.py weights <pob code | file.xml> [--try "line|line"]
         What the main skill's damage is built from (increased/more/base totals and their sources) and the damage
@@ -218,12 +219,16 @@ def respec_cmd(argv):
     ap = argparse.ArgumentParser(); ap.add_argument("build"); ap.add_argument("--refund", default="")
     ap.add_argument("--points", type=int); ap.add_argument("--ehp-weight", type=float, default=0.0)
     ap.add_argument("--mode", choices=["main", "ws1", "ws2"], default="main"); ap.add_argument("--out", default="")
+    ap.add_argument("--ms-weight", type=float, default=0.0, help="worth of 1%% movement speed in %% DPS")
+    ap.add_argument("--move-use-weight", type=float, default=0.0,
+                    help="worth of 1%% movement speed while using the main skill in %% DPS")
     a = ap.parse_args(argv)
     refund = [x for x in a.refund.split(",") if x.strip()]
     points = a.points if a.points is not None else len(refund)
     out = Path(a.out).resolve() if a.out else Path(tempfile.NamedTemporaryFile(suffix=".xml", delete=False).name)
     mode = {"main": "0", "ws1": "1", "ws2": "2"}[a.mode]
-    d = run("respec.lua", str(build_xml(a.build, OPTS)), ",".join(refund), str(points), str(a.ehp_weight), mode, str(out))[0]
+    d = run("respec.lua", str(build_xml(a.build, OPTS)), ",".join(refund), str(points), str(a.ehp_weight), mode, str(out),
+          str(a.ms_weight), str(a.move_use_weight))[0]
     b = d["before"]
     if d["not_allocated"]:
         print("not allocated, ignored:", d["not_allocated"])
@@ -240,6 +245,8 @@ def respec_cmd(argv):
     vd = v.get("FullDPS") or v.get("CombinedDPS") or v.get("TotalDPS") or 0
     print(f"result (reloaded): DPS {vd:,.0f} ({pct(vd, b['dps']):+.1f}%)  EHP {v.get('TotalEHP', 0):,.0f} "
           f"({pct(v.get('TotalEHP', 0), b['ehp']):+.1f}%)  points {d['points']}")
+    if a.ms_weight or a.move_use_weight:
+        print(f"movement speed x{d['after'].get('ms', 1):.3f}, while using the main skill x{d['after'].get('move_use', 1):.3f}")
     print(f"saved {out}\nPoB code:\n{to_code(out.read_text(encoding='utf-8'))}")
 
 

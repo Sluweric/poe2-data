@@ -1,7 +1,10 @@
 -- Respec planner: refund some passives, then spend points greedily on the best paths by PoB's own math.
 -- Run through scripts/pob.py respec.
---   respec.lua <build.xml> <refund ids, comma separated or ""> <points> <ehp weight> <mode> <out.xml>
--- score per point = (% DPS change + weight * % EHP change) / path cost. mode: 0 main tree, 1 or 2 weapon set.
+--   respec.lua <build.xml> <refund ids, comma separated or ""> <points> <ehp weight> <mode> <out.xml> [ms weight] [move-use weight]
+-- score per point = (% DPS change + weight * % EHP change + ms weight * % movement speed change
+--   + move-use weight * % movement speed while using the main skill) / path cost. mode: 0 main tree, 1 or 2 weapon set.
+-- PoB's DPS ignores movement speed and the penalty for moving while using a skill, so speed nodes score 0 unless
+-- the two speed weights are set (for levelling trees: docs/build-planning.md "Campaign trees").
 -- Paths follow PoB's rules: main-tree nodes cannot path through weapon set nodes, weapon set nodes cannot path
 -- through the other set, keystones and jewel sockets are never weapon set nodes. Paths that would re-mode an
 -- allocated node are skipped. The result is written as a PoB build (XML) so it can be loaded and checked.
@@ -40,13 +43,16 @@ for id in pairs(before) do
 	end
 end
 local budget = tonumber(args[3] or "0"); local w = tonumber(args[4] or "0"); local mode = tonumber(args[5] or "0")
+local wms = tonumber(args[7] or "0") or 0; local wmu = tonumber(args[8] or "0") or 0
+local function ms(o) return o.EffectiveMovementSpeedMod or 1 end
+local function mu(o) return o.MovementSpeedWhileUsingSkill or o.EffectiveMovementSpeedMod or 1 end
 spec.allocMode = mode
 local calcFunc, base = calc()
 local afterRefund = { dps = base.CombinedDPS, ehp = base.TotalEHP }
 local picks = {}
 while budget > 0 do
 	calcFunc, base = calc()
-	local bd, be = base.CombinedDPS, base.TotalEHP
+	local bd, be, bm, bu = base.CombinedDPS, base.TotalEHP, ms(base), mu(base)
 	local best, bestScore, bestPath
 	for _, node in pairs(spec.nodes) do
 		if node.modKey ~= "" and not node.alloc and node.type ~= "ClassStart" and node.type ~= "AscendClassStart"
@@ -59,7 +65,8 @@ while budget > 0 do
 			if ok then
 				local good, out = pcall(calcFunc, { addNodes = add })
 				if good and out and bd > 0 and be > 0 then
-					local s = (100 * (out.CombinedDPS - bd) / bd + w * 100 * (out.TotalEHP - be) / be) / #path
+					local s = (100 * (out.CombinedDPS - bd) / bd + w * 100 * (out.TotalEHP - be) / be
+						+ wms * 100 * (ms(out) - bm) / bm + wmu * 100 * (mu(out) - bu) / bu) / #path
 					if not bestScore or s > bestScore then best, bestScore, bestPath = node, s, path end
 				end
 			end
@@ -80,5 +87,5 @@ if args[6] and args[6] ~= "" then
 end
 io.write("@@", dkjson.encode({ refunds = refunds, not_allocated = skipped, orphans = orphans, picks = picks,
 	before = { dps = start.CombinedDPS, ehp = start.TotalEHP }, after_refund = afterRefund,
-	after = { dps = base.CombinedDPS, ehp = base.TotalEHP, life = base.Life, es = base.EnergyShield },
+	after = { dps = base.CombinedDPS, ehp = base.TotalEHP, life = base.Life, es = base.EnergyShield, ms = ms(base), move_use = mu(base) },
 	points = { main = used - w1 - w2, weapon_set_1 = w1, weapon_set_2 = w2, spent = used - math.min(w1, w2) } }), "\n")
