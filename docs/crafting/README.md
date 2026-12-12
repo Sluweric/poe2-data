@@ -46,8 +46,8 @@ Rules that decide every roll:
 
 ## 1.0 changes that matter for crafting
 
-From `sources/patch-notes/1.0.0.md`, section "Item Changes". The mined data is still 0.5.5 until the 1.0 export
-lands, so these override the data:
+From `sources/patch-notes/1.0.0.md`, section "Item Changes". The mod, base and currency data is 1.0 since
+2026-12-12 (spot-checked: body armour life T1 +225-250, spell levels as prefixes, Iron Rune 25/40/50/60%):
 
 - Spell-level mods on staves, wands and foci are now **prefixes** (were suffixes) and lower: staff +4 all
   spells / +5 specific type, wand +3 / +4, focus +1. Caster % damage prefixes became "more damage" mods.
@@ -69,7 +69,15 @@ lands, so these override the data:
 - Item quality hard cap is 50% (was 40%). Shields split into Tower Shields, Crest Shields and Targes.
 - 18 new weapon suffixes, 16 new jewel mods, 14 new Time-Lost jewel mods, new belt flask-charge prefixes.
 - League mechanic (Conquerors of Wraeclast): a new material reforges gear, replacing unwanted mods with random
-  **fractured** mods that stay locked through later crafts. Name and exact rules not in the notes yet.
+  **fractured** mods that stay locked through later crafts. The 1.0 data names the materials (ids
+  `ConquerorsReforge*` in `data/items/currency.jsonl`): a Forgemark replaces "a modifier of your choice" (weapon
+  or quiver: Crimson / Sanguine / Sovereign Iron; armour or belt: Scarlet / Incurable / Undying Hide; amulet or
+  ring: Vermilion / Auric / Eternal Gold, for Forgemark / Greater / Perfect; jewel: Raw Bloodstone); Crimson
+  Copper / Leather / Silver apply an Upgrading Forgemark (raise that mod's tier at the bench); Bloodvials of
+  Eldra (armour), Komaki (weapon), Rithva (amulet or ring) and Sevira (amulet or belt) apply a Bloodmark in place
+  of a suffix. Which mods a mark rolls is not in the data (`docs/known-gaps.md`).
+- Shield classes in the data since 1.0: `TowerShield` (Str), `CrestShield` (Str/Int), `Targe` (Str/Dex,
+  grants Parry); mod pools `Tower_Shields.json`, `Crest_Shields.json`, `Targes.json`.
 - The Reforging Bench is renamed Forgemaster's Bench. The Hooded One can turn skill and support gems back
   into uncut gems of the same type and level for gold.
 - Several Ritual omens for waystones (Chaotic Rarity/Quantity/Monsters/Effectiveness) are no longer obtainable.

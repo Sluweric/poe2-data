@@ -1,5 +1,5 @@
 ---
-verified_patch: 0.5.5 data + 1.0.0 patch notes
+verified_patch: 1.0.0.2.4 data + 1.0.0 patch notes
 confidence: data and compatibility logic from game files and Path of Building; gem rules marked where unverified
 sources: data/skills/*, indexes/support-compat.json, raw pob-src/Modules/CalcTools.lua
 ---
@@ -66,10 +66,12 @@ Meta gems (Cast on X, etc.) socket other skills; check the meta gem's own rules 
   (target above a life threshold), Necrotic Poison (does not count toward the poison limit).
 - Hazards only trigger and tick while armed. Freeze and Pin can be consumed several times by rarity.
 - Many numeric changes to skills and supports: see "Skill Changes" and "Support Gem Changes" in
-  `sources/patch-notes/1.0.0.md` (search the gem name). Duelist (~25) and Shadow (~30) skills are new and
-  not in 0.5 data.
+  `sources/patch-notes/1.0.0.md` (search the gem name). The gem data is 1.0 since 2026-12-12, including the new
+  Duelist and Shadow skills (`pob_listed: false` marks gems Path of Building does not list yet).
 - GGG addendum (section "Updates for 11/12/26 (NZT)" at the end of `sources/patch-notes/1.0.0.md`, fetched
   2026-12-11): Rupture support renamed
   **Compound Fracture**; new mana costs for 15 crossbow ammo skills (e.g. High Velocity Rounds 7 at level 1,
   53 at 20); Armour Explosion now 40-145% Attack Damage at levels 1-20. The main "Support Gem Changes" list
-  still says 75-365%; the addendum is later, so it wins (unverified until the 1.0 export).
+  still says 75-365%; the addendum is later, so it wins. The 1.0 data confirms the rename and the ammo costs
+  (High Velocity Rounds 7 / 53 mana); the Armour Explosion numbers live in its triggered skill (not checked).
+- Conflict, logged in `docs/known-gaps.md`: Galvanic Rounds notes say 30-190% at levels 1-20, the 1.0 data says 30-109%.

@@ -1,5 +1,5 @@
 ---
-verified_patch: 0.5.5 data + 1.0.0 notes (values in tables are 1.0)
+verified_patch: 1.0.0.2.4 data (glossary) + 1.0.0 notes (values in tables are 1.0)
 confidence: high for formulas (game glossary + PoB code, 0.5); 1.0 changes from the notes; open items listed
 sources: PoB-PoE2 dev 8909711 (CalcOffence, CalcDefence, Data.lua, QuestRewards.lua), data/keywords.jsonl, sources/patch-notes/1.0.0.md
 ---
@@ -73,8 +73,8 @@ points equal to the quest points, and 8 ascendancy points [PoB `Data/QuestReward
 - **Enemy defences (decided)**: use PoB's generic pinnacle boss (level 82, 50% elemental, 0% chaos resistance;
   standard boss 30%) as the neutral target. Real bosses vary; no per-boss data is planned.
 - **Stun and ailment thresholds** for players: the glossary describes buildup but not exact formulas; use PoB.
-- **Glossary is 0.5 text**: some 1.0 values differ (Exposure is -30% in 1.0, Critical Weakness reworked). The 1.0
-  table below wins.
+- **Glossary is 1.0 text** since the 2026-12-12 rebuild; it matches the 1.0 table below (checked: Exposure,
+  Ignite, Poison, Bleeding, Armour Break, Critical Weakness, Arcane Surge).
 
 ## Ailments and debuffs (1.0 values)
 

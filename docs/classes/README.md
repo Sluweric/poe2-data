@@ -5,8 +5,8 @@ sources: data/tree/classes.json, data/tree/nodes.jsonl, sources/patch-notes/1.0.
 ---
 # Classes and ascendancies
 
-What exists at 1.0, what the repo's data already holds, and what changed. Until the data is rebuilt from a 1.0
-export, the patch notes win over `data/tree/` wherever they disagree (see `CLAUDE.md`).
+What exists at 1.0, what the repo's data already holds, and what changed. Tree and gem data are 1.0 since
+2026-12-12; uniques are still 0.5, so the patch notes win there (see `CLAUDE.md`).
 
 ## Coverage at a glance
 
@@ -16,7 +16,7 @@ export, the patch notes win over `data/tree/` wherever they disagree (see `CLAUD
 | 23 existing ascendancies, full node text | Yes (`data/tree/nodes.jsonl`, `ascendancy` field) | Many changed; some nodes removed or added (table below) | Patch notes "Ascendancy Changes" |
 | Abyssal Lich node variants | Yes (`class_variants` on Lich nodes, 13) | Umbral Souls bonuses changed | Patch notes "Abyssal Lich" |
 | Duelist and Shadow ascendancies | Only empty placeholder trees (`Duelist1-3`, `Shadow1-3`, 17 blank nodes each) | Knight, Assassin, Infiltrator at launch; Master-at-Arms unclear (below) | This doc; exact node text only after the 1.0 export |
-| Duelist and Shadow skills (~55) | No (`data/skills/actives.jsonl` has none of them) | Names in patch notes "New Class" | `docs/skills/README.md` |
+| Duelist and Shadow skills (~55) | Yes since 2026-12-12 (`data/skills/actives.jsonl`, `pob_listed: false` until PoB's gem list has them) | Names in patch notes "New Class" | `docs/skills/README.md` |
 | Ascension trials and points | Glossary only | No change mentioned in the 1.0 notes | "Ascension" below |
 
 ## Classes
@@ -33,14 +33,14 @@ Each start position is shared by two classes; they differ only in ascendancies a
 | 54447 | Sorceress | 7 / 7 / 15 | Stormweaver, Chronomancer, Disciple of Varashta |
 | 54447 | Witch | 7 / 7 / 15 | Infernalist, Blood Mage, Lich (alternate: Abyssal Lich) |
 | 50986 | Mercenary | 11 / 11 / 7 | Tactician, Witchhunter, Gemling Legionnaire |
-| 50986 | **Duelist (new)** | 11 / 11 / 7 (verify) | **Knight**, **Master-at-Arms** (launch timing unclear) |
+| 50986 | **Duelist (new)** | 11 / 11 / 7 | **Knight**, **Master-at-Arms** (launch timing unclear) |
 | 44683 | Monk | 7 / 11 / 11 | Martial Artist, Invoker, Acolyte of Chayula |
-| 44683 | **Shadow (new)** | 7 / 11 / 11 (verify) | **Assassin**, **Infiltrator** |
+| 44683 | **Shadow (new)** | 7 / 11 / 11 | **Assassin**, **Infiltrator** |
 | 61525 | Druid | 11 / 7 / 11 | Oracle, Shaman (third slot unnamed in data) |
 | 61525 | Templar | 11 / 7 / 11 | not playable |
 
-Duelist and Shadow base attributes come from the 0.5 export, where both classes were already listed but not
-playable. Treat them as likely, not confirmed.
+Duelist and Shadow base attributes are confirmed by the 1.0 game data (RePoE 1.0.0.2.4 `characters.json`,
+2026-12-12).
 
 ### Duelist (patch notes "New Class: The Duelist")
 
@@ -145,5 +145,5 @@ the notes: verify.
 1. Read an ascendancy's node text in `data/tree/nodes.jsonl` (`grep '"ascendancy":"Invoker"' data/tree/nodes.jsonl`);
    it is the 1.0 text. Choice nodes list their options as `choice_option` nodes or `variant_effects`.
 2. `scripts/tree.py` and `scripts/pob.py` (Path of Building dev, tree 1_0 since 2026-12-11) use the 1.0 tree.
-3. Skills granted by new ascendancy nodes and the ~52 new Duelist/Shadow skills are not in the gem data yet
-   (RePoE is still 0.5.5.10).
+3. The new Duelist/Shadow skills are in the gem data since the 1.0 rebuild (2026-12-12). Skills granted only by
+   ascendancy nodes or uniques are not gems, so they are not in `actives.jsonl`; read the node or patch-note text.

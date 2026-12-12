@@ -20,6 +20,10 @@ REPOE_TRANSLATIONS = """stat_descriptions passive_skill_stat_descriptions gem_st
 skill_stat_descriptions meta_gem_stat_descriptions""".split()
 POB_FILES = """Gems CurrencyNames Essence ModRunes ModItem ModItemExclusive ModCorrupted ModJewel
 ModFlask ModCharm SkillStatMap TradeSiteStats Misc Costs""".split()
+# RePoE's 1.0.0.2.4 export (2026-12-12) has every stat translation with an empty "English" list. Until it is
+# fixed, English templates come from the last export that had them (0.5.5.10), matched by stat ids.
+TRANSLATION_FALLBACK = ("https://raw.githubusercontent.com/repoe-fork/poe2/"
+                        "c7cad94d644b4564ba3102436f250de3f63874bc/data/stat_translations/")
 POB_UNIQUES = """amulet axe belt body boots bow claw crossbow dagger fishing flail flask focus gloves helmet
 incursionlimb jewel mace quiver ring sceptre shield soulcore spear staff sword talisman tincture traptool wand""".split()
 POB_UNIQUES_SPECIAL = "Generated New WatchersEye race".split()
@@ -38,6 +42,39 @@ def get(url, retries=3):
             if i == retries - 1:
                 raise
             time.sleep(3 * (i + 1))
+
+
+def translation_fallback(out, manifest):
+    """Fill empty English templates from TRANSLATION_FALLBACK (same stat ids); record it in the manifest."""
+    for f in REPOE_TRANSLATIONS:
+        p = out / "repoe" / "stat_translations" / f"{f}.json"
+        if not p.exists():
+            continue
+        cur = json.loads(p.read_text(encoding="utf-8"))
+        if any(t.get("English") for t in cur):
+            continue
+        url = TRANSLATION_FALLBACK + f + ".json"
+        try:
+            old = json.loads(get(url))
+        except Exception as e:  # noqa: BLE001
+            print(f"FAIL fallback {f}: {e}")
+            continue
+        eng = {tuple(t["ids"]): t["English"] for t in old if t.get("English")}
+        filled = 0
+        for t in cur:
+            e = eng.pop(tuple(t["ids"]), None)
+            if e:
+                t["English"] = e
+                filled += 1
+        # stats the old export translated but the new one no longer lists: kept so older text still matches
+        appended = [{"ids": list(k), "English": v} for k, v in sorted(eng.items())]
+        cur += appended
+        p.write_text(json.dumps(cur, ensure_ascii=False), encoding="utf-8")
+        missing = sum(1 for t in cur if not t.get("English"))
+        manifest.setdefault("translation_fallback", []).append(
+            {"file": f, "english_from": url, "filled": filled, "appended": len(appended), "still_missing": missing})
+        print(f"WARN {f}: no English in this export; {filled} filled and {len(appended)} added from 0.5.5.10, "
+              f"{missing} stats still without English")
 
 
 def repoe_version():
@@ -77,6 +114,7 @@ def main():
         manifest["files"].append({"path": rel, "url": url, "bytes": len(data),
                                   "sha256": hashlib.sha256(data).hexdigest()})
         print(f"ok   {rel} {len(data)}")
+    translation_fallback(out, manifest)
     # Craft of Exile (weights estimate): resolve the versioned data URL from its page
     try:
         page = get("https://www.craftofexile.com/?game=poe2").decode("utf-8", "replace")

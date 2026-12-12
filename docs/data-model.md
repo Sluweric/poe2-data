@@ -1,5 +1,5 @@
 ---
-verified_patch: 0.5.5.10 data
+verified_patch: 1.0.0.2.4 data
 confidence: layout and links exact (checked by scripts/check.py); stats.kind/scopes from Path of Building's parser where it reads the stat, else derived from stat id words (rough)
 sources: scripts/build.py, scripts/stattext.py, scripts/db.py, scripts/pob_modparse.py (Path of Building ModParser and stat maps)
 ---
@@ -133,17 +133,17 @@ SELECT u.name, u.base, p.divine_value FROM uniques u
 - **Coverage per table.** For example, the share of node and unique lines mapped to stat ids, of pool rows with a
   weight, and of active gems with per-level numbers.
 
-Coverage on 2026-12-10 (0.5.5.10 data):
+Coverage on 2026-12-12 (1.0.0.2.4 data; 0.5.5.10 values from 2026-12-10 in brackets):
 
 | Measure | Coverage | What is missing |
 | --- | --- | --- |
-| Tree node lines mapped to stat ids | 100% (91% on the 1.0 tree, 2026-12-11) | Grants Skill and passive-point lines are not stats; 1.0 stat texts have no template until RePoE ships 1.0 translation files |
-| Unique lines mapped to stat ids | 96.5% | Lines with no template (PoB-specific wording, jewel radius variants) |
-| Pool rows with a weight | 84% | Craft of Exile has no weight for those tiers |
-| Active gems with per-level numbers | 92% | Minions, banners, Parry and similar: their damage lives in monster data, which is not exported |
+| Tree node lines mapped to stat ids | 91.1% (100%) | Grants Skill and passive-point lines are not stats; ~900 stats new in 1.0 have no English template (RePoE's 1.0 export has none; 0.5.5.10 templates fill the rest, `docs/known-gaps.md`) |
+| Unique lines mapped to stat ids | 96.4% (96.5%) | Lines with no template (PoB-specific wording, jewel radius variants) |
+| Pool rows with a weight | 79% (84%) | Craft of Exile has no weight for those tiers (its data is pre-1.0) |
+| Active gems with per-level numbers | 92.5% of 456 (92% of 399) | Minions, banners, Parry and similar: their damage lives in monster data, which is not exported |
 | Gem levels with a level requirement | 100% | |
-| Stats classified by Path of Building | 46% | The rest are classified from stat id words: map, monster and utility stats PoB does not model |
-| Tree node lines PoB's math reads | 86.5% | Mechanics PoB does not model (`pob_unread`) |
+| Stats classified by Path of Building | 42% (46%) | The rest are classified from stat id words: map, monster and utility stats PoB does not model |
+| Tree node lines PoB's math reads | 82.3% (86.5%) | Mechanics PoB does not model (`pob_unread`) |
 | Unique lines PoB's math reads | 86% | Same |
 | Uniques with current mods known | 91% | 42 name-only stubs (1.0-new, renamed, tablets, relics) |
 | Restricted-drop uniques with a documented source | 86% | 17 point to the wiki page only |

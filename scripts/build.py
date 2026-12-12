@@ -224,9 +224,12 @@ def build_skills():
     req_table = gem_level_requirements()
     for gid, g in gems.items():
         name = g["base_item"]["display_name"]
-        if gid not in pob:  # PoB lists only gems a player can obtain; the rest are unused/placeholder
+        # PoB lists only gems a player can obtain; the rest are unused/placeholder. PoB's gem list can lag a patch
+        # (1.0: Duelist/Shadow skills missing), so a gem the game lets you cut from an uncut gem (crafting_level)
+        # is kept too, flagged pob_listed: false.
+        if gid not in pob and (not g.get("crafting_level") or name.startswith("[") or name == "Coming Soon"):
             dropped.append(name); continue
-        pg = pob[gid]
+        pg = pob.get(gid, {})
         granted = g.get("grants_skills") or []
         sk = skills.get(granted[0], {}) if granted else {}
         rec = {
@@ -237,6 +240,8 @@ def build_skills():
             "granted_skills": granted,
             "family": pg.get("gemFamily"), "tier": pg.get("Tier"), "max_level": pg.get("naturalMaxLevel"),
         }
+        if not pg:
+            rec["pob_listed"] = False
         if g["gem_type"] == "support":
             sg = sk.get("support_gem") or {}
             rec.update({
@@ -399,7 +404,7 @@ def gem_level_rows(rec, sks, req_table):
             static = (ss.get("static") or {}).get("stats") or []
             vals = {}
             for i, v in enumerate(pl.get("stats") or []):
-                if v and v.get("value") is not None and i < len(static):
+                if v and v.get("value") is not None and i < len(static) and "id" in static[i]:
                     vals[static[i]["id"]] = v["value"]
             entry = {}
             if vals: entry["stats"] = vals
@@ -431,7 +436,8 @@ def level_summary(sk):
 
 
 # ---------------------------------------------------------------- items, mods, currency
-EQUIP = {"Map", "Body Armour", "Helmet", "Gloves", "Boots", "Shield", "Buckler", "Focus", "One Hand Mace", "Two Hand Mace",
+# 1.0 split "Shield" into TowerShield, CrestShield and Targe (all still Shields in game); "Shield" kept for older data
+EQUIP = {"Map", "Body Armour", "Helmet", "Gloves", "Boots", "Shield", "TowerShield", "CrestShield", "Targe", "Buckler", "Focus", "One Hand Mace", "Two Hand Mace",
          "Warstaff", "Spear", "Bow", "Crossbow", "Talisman", "Ring", "Amulet", "Belt", "One Hand Sword",
          "Two Hand Sword", "Dagger", "One Hand Axe", "Two Hand Axe", "Flail", "Staff", "Wand", "Sceptre", "Claw",
          "TrapTool", "Quiver", "Jewel", "LifeFlask", "ManaFlask", "UtilityFlask", "Charm"}
@@ -511,7 +517,7 @@ def build_items(mods):
 POOL_CLASSES = {"Amulets", "Belts", "Body Armours", "Boots", "Bows", "Bucklers", "Charms", "Claws", "Crossbows",
                 "Daggers", "Flails", "Foci", "Gloves", "Helmets", "Jewels", "Life Flasks", "Mana Flasks",
                 "One Hand Axes", "One Hand Maces", "One Hand Swords", "Quarterstaves", "Quivers", "Relics",
-                "Rings", "Sceptres", "Shields", "Spears", "Staves", "Tablet", "Talismans", "Traps",
+                "Rings", "Sceptres", "Shields", "Tower Shields", "Crest Shields", "Targes", "Spears", "Staves", "Tablet", "Talismans", "Traps",
                 "Two Hand Axes", "Two Hand Maces", "Two Hand Swords", "Wands", "Waystones"}
 
 
@@ -547,6 +553,8 @@ def build_mods():
     # pools per item class, keyed by tag set
     mbb = load("repoe/mods_by_base.json")
     bases = load("repoe/base_items.json")
+    pool_dir = DATA / "mods" / "pools"
+    written = set()
     for cls, groups in mbb.items():
         if not groups or cls not in POOL_CLASSES:
             continue
@@ -559,7 +567,12 @@ def build_mods():
                             "mods": {aff: {grp: dict(sorted(t.items(), key=lambda kv: kv[1])) for grp, t in sorted(v.items())}
                                      for aff, v in e["mods"].items() if aff in ("prefix", "suffix", "corrupted")}}
         if pool:
-            write_json(DATA / "mods" / "pools" / (re.sub(r"[^A-Za-z0-9]+", "_", cls).strip("_") + ".json"), pool)
+            f = pool_dir / (re.sub(r"[^A-Za-z0-9]+", "_", cls).strip("_") + ".json")
+            write_json(f, pool)
+            written.add(f.name)
+    for f in pool_dir.glob("*.json"):  # item classes the game no longer has (e.g. Shields, split in 1.0)
+        if f.name not in written:
+            f.unlink()
     return {m: {"text": t} for m, t in texts.items()}
 
 

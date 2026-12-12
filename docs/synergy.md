@@ -98,6 +98,6 @@ change in 1.0). MVP pace: no separate project; a few combos at a time during the
 
 ## 1.0
 
-The links are built from 0.5.5.10 data. Duelist, Shadow and reworked ascendancy nodes are missing or outdated
-until the 1.0 export (`docs/classes/README.md`); `skill` and `mechanic` print the 1.0 patch-note lines for that
-reason. After a rebuild, run `synergy.py build`, re-read the research queue and re-check every curated entry.
+The links are built from 1.0.0.2.4 data since 2026-12-12 (tree, gems, mods; uniques still 0.5). `skill` and
+`mechanic` still print the 1.0 patch-note lines, which matter for uniques. The research queue went from 433 to 370
+lines and links from 5830 to 6091 after the 1.0 rebuild; curated entries still need a re-check against the 1.0 node and gem text.

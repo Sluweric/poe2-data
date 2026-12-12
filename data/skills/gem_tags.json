@@ -6,6 +6,7 @@
  "spell": "Spell",
  "projectile": "Projectile",
  "bow": "Bow",
+ "sword": "Sword",
  "melee": "Melee",
  "minion": "Minion",
  "strength": "strength",
@@ -20,7 +21,6 @@
  "chaining": "Chaining",
  "totem": "Totem",
  "trap": "Trap",
- "mine": "Mine",
  "cast": "Cast",
  "vaal": "Vaal",
  "grants_active_skill": "grants_active_skill",
@@ -65,5 +65,10 @@
  "invocation": "Invocation",
  "plant": "Plant",
  "wind": "Wind",
- "storm": "Storm"
+ "storm": "Storm",
+ "undead": "Undead",
+ "bone": "Bone",
+ "fragment": "Fragment",
+ "pack": "Pack",
+ "active_blocking": "Blocking"
 }

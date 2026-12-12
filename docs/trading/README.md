@@ -1,5 +1,5 @@
 ---
-verified_patch: 0.5.5 (market snapshot from the last 0.5 league); unique prices and trade-site steps added 2026-12-10
+verified_patch: 1.0 (Conquerors of Wraeclast snapshot from 2026-12-12); unique prices and trade-site steps added 2026-12-10
 confidence: point-in-time prices; refresh before any decision. Trade-site API steps tested 2026-12-10 on Standard (Claude in Chrome, built-in browser)
 sources: https://poe.ninja/poe2/economy, https://poe.ninja/docs/api, scripts/prices.py
 ---
@@ -17,7 +17,9 @@ sources: https://poe.ninja/poe2/economy, https://poe.ninja/docs/api, scripts/pri
 Each has a `.meta.json` with the time and the chaos/exalted per divine rates. With no argument (or `auto`) the
 script asks poe.ninja which leagues it indexes and takes the first, which is the current challenge league while
 one runs and Standard between leagues. A league with no data yet keeps the previous snapshot. Early-league
-prices move fast: the daily routine refreshes them.
+prices move fast: the daily routine refreshes them. The 1.0 league, Conquerors of Wraeclast, is indexed since
+2026-12-12 (`ninja-conquerors-of-wraeclast*.jsonl`: 284 exchange rows, 190 unique rows on the first run).
+`ninja-runes-of-aldur*.jsonl` is the last 0.5 league's end snapshot, kept for comparison.
 
 poe.ninja only allows its economy endpoints for third-party use; the builds and character data on the site are
 internal (https://poe.ninja/docs/api). The script stays on the documented endpoints and makes about 20 requests

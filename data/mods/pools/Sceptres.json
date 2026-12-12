@@ -53,12 +53,6 @@
      "NearbyAlliesLifeRegeneration9": 68,
      "NearbyAlliesLifeRegeneration10": 75
     },
-    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
-     "GlobalMinionSpellSkillGemLevelWeapon1": 2,
-     "GlobalMinionSpellSkillGemLevelWeapon2": 25,
-     "GlobalMinionSpellSkillGemLevelWeapon3": 55,
-     "GlobalMinionSpellSkillGemLevelWeapon4": 78
-    },
     "Intelligence": {
      "Intelligence1": 1,
      "Intelligence2": 11,
@@ -168,6 +162,12 @@
      "NearbyAlliesAllDamage6": 60,
      "NearbyAlliesAllDamage7": 70,
      "NearbyAlliesAllDamage8": 82
+    },
+    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix1": 2,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix2": 25,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix3": 55,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix4": 78
     },
     "IncreasedMana": {
      "IncreasedMana1": 1,
@@ -227,14 +227,13 @@
  "sceptre,onehand,default": {
   "bases": [
    "Aromatic Sceptre",
-   "Clasped Sceptre",
+   "Chronal Sceptre",
    "Devotional Sceptre",
    "Devouring Sceptre",
    "Hallowed Sceptre",
    "Lupine Sceptre",
    "Ochre Sceptre",
    "Omen Sceptre",
-   "Pious Sceptre",
    "Shrine Sceptre",
    "Stoic Sceptre"
   ],
@@ -287,12 +286,6 @@
      "NearbyAlliesLifeRegeneration8": 58,
      "NearbyAlliesLifeRegeneration9": 68,
      "NearbyAlliesLifeRegeneration10": 75
-    },
-    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
-     "GlobalMinionSpellSkillGemLevelWeapon1": 2,
-     "GlobalMinionSpellSkillGemLevelWeapon2": 25,
-     "GlobalMinionSpellSkillGemLevelWeapon3": 55,
-     "GlobalMinionSpellSkillGemLevelWeapon4": 78
     },
     "Intelligence": {
      "Intelligence1": 1,
@@ -403,6 +396,12 @@
      "NearbyAlliesAllDamage6": 60,
      "NearbyAlliesAllDamage7": 70,
      "NearbyAlliesAllDamage8": 82
+    },
+    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix1": 2,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix2": 25,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix3": 55,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix4": 78
     },
     "IncreasedMana": {
      "IncreasedMana1": 1,
@@ -513,12 +512,6 @@
      "NearbyAlliesLifeRegeneration9": 68,
      "NearbyAlliesLifeRegeneration10": 75
     },
-    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
-     "GlobalMinionSpellSkillGemLevelWeapon1": 2,
-     "GlobalMinionSpellSkillGemLevelWeapon2": 25,
-     "GlobalMinionSpellSkillGemLevelWeapon3": 55,
-     "GlobalMinionSpellSkillGemLevelWeapon4": 78
-    },
     "Intelligence": {
      "Intelligence1": 1,
      "Intelligence2": 11,
@@ -628,6 +621,12 @@
      "NearbyAlliesAllDamage6": 60,
      "NearbyAlliesAllDamage7": 70,
      "NearbyAlliesAllDamage8": 82
+    },
+    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix1": 2,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix2": 25,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix3": 55,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix4": 78
     },
     "IncreasedMana": {
      "IncreasedMana1": 1,
@@ -686,6 +685,7 @@
  },
  "cold_implicit_skill,sceptre,onehand,default": {
   "bases": [
+   "Clasped Sceptre",
    "Shrine Sceptre"
   ],
   "mods": {
@@ -737,12 +737,6 @@
      "NearbyAlliesLifeRegeneration8": 58,
      "NearbyAlliesLifeRegeneration9": 68,
      "NearbyAlliesLifeRegeneration10": 75
-    },
-    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
-     "GlobalMinionSpellSkillGemLevelWeapon1": 2,
-     "GlobalMinionSpellSkillGemLevelWeapon2": 25,
-     "GlobalMinionSpellSkillGemLevelWeapon3": 55,
-     "GlobalMinionSpellSkillGemLevelWeapon4": 78
     },
     "Intelligence": {
      "Intelligence1": 1,
@@ -853,6 +847,12 @@
      "NearbyAlliesAllDamage6": 60,
      "NearbyAlliesAllDamage7": 70,
      "NearbyAlliesAllDamage8": 82
+    },
+    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix1": 2,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix2": 25,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix3": 55,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix4": 78
     },
     "IncreasedMana": {
      "IncreasedMana1": 1,
@@ -964,12 +964,6 @@
      "NearbyAlliesLifeRegeneration9": 68,
      "NearbyAlliesLifeRegeneration10": 75
     },
-    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
-     "GlobalMinionSpellSkillGemLevelWeapon1": 2,
-     "GlobalMinionSpellSkillGemLevelWeapon2": 25,
-     "GlobalMinionSpellSkillGemLevelWeapon3": 55,
-     "GlobalMinionSpellSkillGemLevelWeapon4": 78
-    },
     "Intelligence": {
      "Intelligence1": 1,
      "Intelligence2": 11,
@@ -1079,6 +1073,12 @@
      "NearbyAlliesAllDamage6": 60,
      "NearbyAlliesAllDamage7": 70,
      "NearbyAlliesAllDamage8": 82
+    },
+    "GlobalIncreaseMinionSpellSkillGemLevelWeapon": {
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix1": 2,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix2": 25,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix3": 55,
+     "GlobalMinionSpellSkillGemLevelWeaponPrefix4": 78
     },
     "IncreasedMana": {
      "IncreasedMana1": 1,

@@ -1,6 +1,6 @@
 ---
-verified_patch: 0.5.5 tooling
-confidence: tested on 0.5.5.10
+verified_patch: 1.0.0.2.4 tooling
+confidence: tested on 0.5.5.10 and 1.0.0.2.4 (2026-12-12)
 sources: scripts/
 ---
 # Updating after a patch
@@ -34,3 +34,17 @@ sources: scripts/
 | poe.ninja | live, once a league is indexed |
 
 If RePoE lags, the GGG tree export can be used alone: `scripts/build.py` reads it from `raw/<patch>/ggg/`.
+
+## Lessons from the 1.0 rebuild (2026-12-12)
+
+- **RePoE stat translations can arrive empty.** 1.0.0.2.4 shipped every `English` list empty, which dropped
+  tree and unique stat-id coverage to 0%. `scripts/fetch.py` (`translation_fallback`) now fills empty templates
+  from the last good export (a fixed RePoE commit) and records it under `translation_fallback` in the manifest.
+  Watch the `COVER` lines: a drop to near 0% means a source format broke, not the game.
+- **New item classes.** 1.0 split Shield into TowerShield, CrestShield and Targe; `build.py` (`EQUIP`,
+  `POOL_CLASSES`) and `odds.py` (`CLASS_FILE`, Craft of Exile names) list item classes by name. Compare the
+  base counts per `item_class` in the changelog; `build.py` now deletes pool files of classes that are gone.
+- **PoB lags the game.** `build.py` used PoB's gem list as the filter for real gems, which dropped every 1.0
+  gem PoB does not know yet; gems the game lets you cut from uncut gems are now kept with `pob_listed: false`.
+- PoB's `TreeData/1_0/` has `tree.lua` but no `tree.json`, so fetch logs `FAIL pob-src/tree.json`. Harmless:
+  since 1.0 the class variants come from GGG's export.

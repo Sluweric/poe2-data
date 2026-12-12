@@ -52,13 +52,13 @@
      "ReducedLocalAttributeRequirements4": 52,
      "ReducedLocalAttributeRequirements5": 60
     },
-    "LocalBaseCriticalStrikeChance": {
-     "LocalCriticalStrikeChance1": 1,
-     "LocalCriticalStrikeChance2": 20,
-     "LocalCriticalStrikeChance3": 30,
-     "LocalCriticalStrikeChance4": 44,
-     "LocalCriticalStrikeChance5": 59,
-     "LocalCriticalStrikeChance6": 73
+    "LocalCriticalStrikeChance": {
+     "LocalIncreasedCriticalStrikeChance1": 1,
+     "LocalIncreasedCriticalStrikeChance2": 20,
+     "LocalIncreasedCriticalStrikeChance3": 30,
+     "LocalIncreasedCriticalStrikeChance4": 44,
+     "LocalIncreasedCriticalStrikeChance5": 59,
+     "LocalIncreasedCriticalStrikeChance6": 73
     },
     "LocalCriticalStrikeMultiplier": {
      "LocalCriticalMultiplier1": 8,
@@ -90,14 +90,6 @@
      "StunDamageIncrease4": 44,
      "StunDamageIncrease5": 58,
      "StunDamageIncrease6": 74
-    },
-    "LocalStunDuration": {
-     "StunDuration1": 5,
-     "StunDuration2": 18,
-     "StunDuration3": 30,
-     "StunDuration4": 44,
-     "StunDuration5": 58,
-     "StunDuration6": 71
     },
     "ManaGainedFromEnemyDeath": {
      "ManaGainedFromEnemyDeath1": 1,
@@ -288,13 +280,13 @@
      "ReducedLocalAttributeRequirements4": 52,
      "ReducedLocalAttributeRequirements5": 60
     },
-    "LocalBaseCriticalStrikeChance": {
-     "LocalCriticalStrikeChance1": 1,
-     "LocalCriticalStrikeChance2": 20,
-     "LocalCriticalStrikeChance3": 30,
-     "LocalCriticalStrikeChance4": 44,
-     "LocalCriticalStrikeChance5": 59,
-     "LocalCriticalStrikeChance6": 73
+    "LocalCriticalStrikeChance": {
+     "LocalIncreasedCriticalStrikeChance1": 1,
+     "LocalIncreasedCriticalStrikeChance2": 20,
+     "LocalIncreasedCriticalStrikeChance3": 30,
+     "LocalIncreasedCriticalStrikeChance4": 44,
+     "LocalIncreasedCriticalStrikeChance5": 59,
+     "LocalIncreasedCriticalStrikeChance6": 73
     },
     "LocalCriticalStrikeMultiplier": {
      "LocalCriticalMultiplier1": 8,
@@ -326,14 +318,6 @@
      "StunDamageIncrease4": 44,
      "StunDamageIncrease5": 58,
      "StunDamageIncrease6": 74
-    },
-    "LocalStunDuration": {
-     "StunDuration1": 5,
-     "StunDuration2": 18,
-     "StunDuration3": 30,
-     "StunDuration4": 44,
-     "StunDuration5": 58,
-     "StunDuration6": 71
     },
     "ManaGainedFromEnemyDeath": {
      "ManaGainedFromEnemyDeath1": 1,
@@ -523,13 +507,13 @@
      "ReducedLocalAttributeRequirements4": 52,
      "ReducedLocalAttributeRequirements5": 60
     },
-    "LocalBaseCriticalStrikeChance": {
-     "LocalCriticalStrikeChance1": 1,
-     "LocalCriticalStrikeChance2": 20,
-     "LocalCriticalStrikeChance3": 30,
-     "LocalCriticalStrikeChance4": 44,
-     "LocalCriticalStrikeChance5": 59,
-     "LocalCriticalStrikeChance6": 73
+    "LocalCriticalStrikeChance": {
+     "LocalIncreasedCriticalStrikeChance1": 1,
+     "LocalIncreasedCriticalStrikeChance2": 20,
+     "LocalIncreasedCriticalStrikeChance3": 30,
+     "LocalIncreasedCriticalStrikeChance4": 44,
+     "LocalIncreasedCriticalStrikeChance5": 59,
+     "LocalIncreasedCriticalStrikeChance6": 73
     },
     "LocalCriticalStrikeMultiplier": {
      "LocalCriticalMultiplier1": 8,
@@ -561,14 +545,6 @@
      "StunDamageIncrease4": 44,
      "StunDamageIncrease5": 58,
      "StunDamageIncrease6": 74
-    },
-    "LocalStunDuration": {
-     "StunDuration1": 5,
-     "StunDuration2": 18,
-     "StunDuration3": 30,
-     "StunDuration4": 44,
-     "StunDuration5": 58,
-     "StunDuration6": 71
     },
     "ManaGainedFromEnemyDeath": {
      "ManaGainedFromEnemyDeath1": 1,
@@ -761,13 +737,13 @@
      "ReducedLocalAttributeRequirements4": 52,
      "ReducedLocalAttributeRequirements5": 60
     },
-    "LocalBaseCriticalStrikeChance": {
-     "LocalCriticalStrikeChance1": 1,
-     "LocalCriticalStrikeChance2": 20,
-     "LocalCriticalStrikeChance3": 30,
-     "LocalCriticalStrikeChance4": 44,
-     "LocalCriticalStrikeChance5": 59,
-     "LocalCriticalStrikeChance6": 73
+    "LocalCriticalStrikeChance": {
+     "LocalIncreasedCriticalStrikeChance1": 1,
+     "LocalIncreasedCriticalStrikeChance2": 20,
+     "LocalIncreasedCriticalStrikeChance3": 30,
+     "LocalIncreasedCriticalStrikeChance4": 44,
+     "LocalIncreasedCriticalStrikeChance5": 59,
+     "LocalIncreasedCriticalStrikeChance6": 73
     },
     "LocalCriticalStrikeMultiplier": {
      "LocalCriticalMultiplier1": 8,
@@ -799,14 +775,6 @@
      "StunDamageIncrease4": 44,
      "StunDamageIncrease5": 58,
      "StunDamageIncrease6": 74
-    },
-    "LocalStunDuration": {
-     "StunDuration1": 5,
-     "StunDuration2": 18,
-     "StunDuration3": 30,
-     "StunDuration4": 44,
-     "StunDuration5": 58,
-     "StunDuration6": 71
     },
     "ManaGainedFromEnemyDeath": {
      "ManaGainedFromEnemyDeath1": 1,

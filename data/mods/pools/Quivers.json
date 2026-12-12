@@ -87,8 +87,7 @@
      "AddedColdDamage5": 46,
      "AddedColdDamage6": 54,
      "AddedColdDamage7": 60,
-     "AddedColdDamage8": 65,
-     "AddedColdDamage9": 75
+     "AddedColdDamage8": 65
     },
     "DamageWithBowSkills": {
      "DamageWithBows1": 1,
@@ -106,8 +105,7 @@
      "AddedFireDamage5": 46,
      "AddedFireDamage6": 54,
      "AddedFireDamage7": 60,
-     "AddedFireDamage8": 65,
-     "AddedFireDamage9": 75
+     "AddedFireDamage8": 65
     },
     "IncreasedAccuracy": {
      "IncreasedAccuracy1": 1,
@@ -128,8 +126,7 @@
      "AddedLightningDamage5": 46,
      "AddedLightningDamage6": 54,
      "AddedLightningDamage7": 60,
-     "AddedLightningDamage8": 65,
-     "AddedLightningDamage9": 75
+     "AddedLightningDamage8": 65
     },
     "PhysicalDamage": {
      "AddedPhysicalDamage1": 1,

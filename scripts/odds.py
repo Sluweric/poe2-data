@@ -24,7 +24,8 @@ ATTR = {"str_armour": "STR", "dex_armour": "DEX", "int_armour": "INT", "str_dex_
         "str_int_armour": "STR/INT", "dex_int_armour": "DEX/INT", "str_shield": "STR", "dex_shield": "DEX",
         "str_dex_shield": "STR/DEX", "str_int_shield": "STR/INT"}
 CLASS_FILE = {"Body Armour": "Body_Armours", "Helmet": "Helmets", "Gloves": "Gloves", "Boots": "Boots",
-              "Shield": "Shields", "Buckler": "Bucklers", "Focus": "Foci", "Ring": "Rings", "Amulet": "Amulets",
+              "Shield": "Shields", "TowerShield": "Tower_Shields", "CrestShield": "Crest_Shields",
+              "Targe": "Targes", "Buckler": "Bucklers", "Focus": "Foci", "Ring": "Rings", "Amulet": "Amulets",
               "Belt": "Belts", "Quiver": "Quivers", "Bow": "Bows", "Crossbow": "Crossbows", "Spear": "Spears",
               "Sceptre": "Sceptres", "Talisman": "Talismans", "Flail": "Flails", "Dagger": "Daggers",
               "Claw": "Claws", "Wand": "Wands", "Staff": "Staves", "Warstaff": "Quarterstaves",
@@ -36,6 +37,8 @@ CLASS_FILE = {"Body Armour": "Body_Armours", "Helmet": "Helmets", "Gloves": "Glo
 
 def coe_base(b):
     cls = b["item_class"]
+    if cls in ("TowerShield", "CrestShield", "Targe"):  # 1.0 shield classes; Craft of Exile still says "Shield (STR)" etc.
+        cls = "Shield"
     if cls in ("Body Armour", "Helmet", "Gloves", "Boots", "Shield"):
         for t in b["tags"]:
             if t in ATTR:
