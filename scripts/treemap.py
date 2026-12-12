@@ -6,6 +6,8 @@ main tree, blue and purple for weapon set 1 and 2 passives).
                                 [--to <new PoB code | build.xml>] [--title "..."] [--full] [--png out.png] > tree.svg
 
 With --to, the refunds and new nodes are the difference between the two builds (e.g. pob.py respec's output).
+--order id,id,... numbers the new nodes in that order (a levelling order) instead of top to bottom. Attribute
+nodes show the attribute picked in the build (AttributeOverride), e.g. "Attribute: Dexterity".
 
 The view is cropped to the allocated nodes plus the changes (--full shows the whole main tree). Notables and
 keystones that change are labelled with their names; small nodes that change are labelled when there is room.
@@ -30,7 +32,18 @@ COL = {"bg": "#14161a", "edge": "#2a2e35", "node": "#3a3f48", "alloc": "#c9a64a"
 RADIUS = {"keystone": 95, "notable": 70, "jewel": 60, "small": 38, "attribute": 34, "start": 90}
 
 
+def active_spec(xml_text):
+    """The active tree (Tree activeSpec) of a build with several trees, else the first one."""
+    specs = re.findall(r"<Spec [^>]*>.*?</Spec>|<Spec [^>]*/>", xml_text, re.S)
+    if not specs:
+        return xml_text
+    m = re.search(r'<Tree [^>]*activeSpec="(\d+)"', xml_text)
+    k = int(m.group(1)) if m else 1
+    return specs[k - 1] if 1 <= k <= len(specs) else specs[0]
+
+
 def weapon_sets(xml_text):
+    xml_text = active_spec(xml_text)
     out = {}
     for k in (1, 2):
         m = re.search(rf'<WeaponSet{k} nodes="([^"]*)"', xml_text)
@@ -40,8 +53,21 @@ def weapon_sets(xml_text):
 
 
 def allocated(xml_text):
+    xml_text = active_spec(xml_text)
     m = re.search(r'<Spec [^>]*nodes="([^"]*)"', xml_text)
     return set(m.group(1).split(",")) if m and m.group(1) else set()
+
+
+def attribute_picks(xml_text):
+    xml_text = active_spec(xml_text)
+    out = {}
+    m = re.search(r'<AttributeOverride ([^>]*)/>', xml_text)
+    if m:
+        for key, name in (("dexNodes", "Dexterity"), ("intNodes", "Intelligence"), ("strNodes", "Strength")):
+            v = re.search(key + r'="([^"]*)"', m.group(1))
+            for i in (v.group(1).split(",") if v and v.group(1) else []):
+                out[i] = name
+    return out
 
 
 def main():
@@ -53,14 +79,18 @@ def main():
     ap.add_argument("--full", action="store_true")
     ap.add_argument("--png", default="")
     ap.add_argument("--to", default="")
+    ap.add_argument("--order", default="", help="levelling order of the new nodes (ids, comma separated)")
     a = ap.parse_args()
     xml = to_xml(a.build).read_text(encoding="utf-8")
     alloc = allocated(xml)
     wsets = weapon_sets(xml)
     refund = {x for x in a.refund.split(",") if x}
     add = {x for x in a.add.split(",") if x}
+    picks = attribute_picks(xml)
     if a.to:
-        new = allocated(to_xml(a.to).read_text(encoding="utf-8"))
+        new_xml = to_xml(a.to).read_text(encoding="utf-8")
+        new = allocated(new_xml)
+        picks.update(attribute_picks(new_xml))
         refund |= alloc - new
         add |= new - alloc
     main_tree = {i: n for i, n in NODES.items() if n.get("xy") and not n.get("ascendancy")}
@@ -85,7 +115,11 @@ def main():
     w, h = x1 - x0, y1 - y0
     font = max(w, h) / 95
 
-    side = font * 24  # room for the numbered list of changes
+    # room for the numbered list of changes, in as many columns as it needs
+    n_changes = len([i for i in refund | add if i in main_tree]) + 4
+    per_col = max(int((h - font * 2) / (font * 2.2)), 1)
+    cols = max(1, -(-n_changes // per_col))
+    side = font * 24 * cols
     W = w + side
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x0} {y0 - font * 4} {W} {h + font * 4}" '
            f'width="1800" height="{int(1800 * (h + font * 4) / W)}" font-family="Segoe UI, Arial, sans-serif">',
@@ -140,7 +174,8 @@ def main():
                    f'text-anchor="middle" paint-order="stroke" stroke="{COL["bg"]}" stroke-width="{size / 4:.0f}">{escape(name)}</text>')
 
     # changed nodes: a number in the circle, the names in the side list (labels on the map would overlap)
-    changed.sort(key=lambda c: (c[0] != "refund", c[1][1], c[1][0]))
+    rank = {i: k for k, i in enumerate(x for x in a.order.split(",") if x)}
+    changed.sort(key=lambda c: (c[0] != "refund", rank.get(c[2], len(rank)), c[1][1], c[1][0]))
     for k, (s, p, i, n, kind, r) in enumerate(changed, 1):
         out.append(f'<text x="{p[0]}" y="{p[1] + font * 0.32:.0f}" font-size="{font * 0.85:.0f}" fill="#101214" '
                    f'font-weight="700" text-anchor="middle">{k}</text>')
@@ -152,7 +187,11 @@ def main():
         out.append(f'<text x="{px}" y="{py}" font-size="{font * 1.1:.0f}" fill="{COL[st]}" font-weight="600">{head} ({len(rows)})</text>')
         py += font * 1.6
         for k, (s, p, i, n, kind, r) in rows:
+            if py > y1 - font:  # next column
+                px, py = px + font * 24, y0 + font
             nm = n["name"] + (" (notable)" if kind == "notable" else " (keystone)" if kind == "keystone" else "")
+            if kind == "attribute" and i in picks:
+                nm = f"Attribute: {picks[i]}"
             out.append(f'<circle cx="{px + font * 0.6}" cy="{py - font * 0.35}" r="{font * 0.6:.0f}" fill="{COL[st]}"/>')
             out.append(f'<text x="{px + font * 0.6}" y="{py - font * 0.05:.0f}" font-size="{font * 0.7:.0f}" fill="#101214" '
                        f'font-weight="700" text-anchor="middle">{k}</text>')
@@ -173,7 +212,7 @@ def main():
     for v in state.values():
         counts[v] += 1
     items = [("Refund", "refund"), ("Take", "add"), ("Main tree", "alloc"), ("Weapon set 1", "ws1"), ("Weapon set 2", "ws2")]
-    lx = x0 + w * 0.36
+    lx = max(x0 + w * 0.36, x0 + font * (2 + 0.8 * len(title)))
     for k, (lab, st) in enumerate([it for it in items if counts[it[1]] or it[1] == "alloc"]):
         cx = lx + k * font * 10.5
         out.append(f'<circle cx="{cx}" cy="{ty - font * 0.45}" r="{font * 0.5:.0f}" fill="{COL[st]}"/>')

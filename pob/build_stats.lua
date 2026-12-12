@@ -9,7 +9,8 @@ loadBuildFromXML(xml, "import")
 local keys = { "FullDPS", "CombinedDPS", "TotalDPS", "TotalDot", "IgniteDPS", "PoisonDPS", "BleedDPS", "AverageHit",
 	"Speed", "CritChance", "CritMultiplier", "HitChance", "Life", "EnergyShield", "Mana", "Spirit", "Armour",
 	"Evasion", "FireResist", "ColdResist", "LightningResist", "ChaosResist", "BlockChance", "TotalEHP",
-	"Str", "Dex", "Int", "LifeRegenRecovery", "ManaRegenRecovery", "EffectiveMovementSpeedMod" }
+	"Str", "Dex", "Int", "LifeRegenRecovery", "ManaRegenRecovery", "EffectiveMovementSpeedMod",
+	"MovementSpeedWhileUsingSkill", "ReqStr", "ReqDex", "ReqInt" }
 local function collect(out)
 	local r = {}
 	for _, k in ipairs(keys) do if out[k] ~= nil then r[k] = out[k] end end

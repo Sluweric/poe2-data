@@ -56,6 +56,7 @@ python3 -I scripts/pob.py --main "<Skill>" --config usePowerCharges=true stats "
 python3 -I scripts/pob.py value|swap|respec "<code>" ...    # worth of each passive and item / test items / refund and re-pick
 python3 -I scripts/pob.py weights|supports|uniques "<code>"  # what scales the main skill / best supports / drop-in uniques
 python3 -I scripts/treemap.py "<code>" --to "<new code>" --png map.png  # draw what to refund and take
+python3 -I scripts/levelling_tree.py "<template>" --stages "12:4:15,25:7:32,..."  # campaign trees forwards (damage + speed per point)
 python3 -I scripts/odds.py "<base>" <ilvl> [--prefix|--suffix] [--min-level N] [--exclude G1,G2]
 python3 -I scripts/prices.py [auto|"<League>"]             # poe.ninja snapshot: exchange items and uniques
 python3 -I scripts/my_builds.py check|next <name>          # Eric's saved builds: recalculate, best next nodes

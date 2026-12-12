@@ -60,6 +60,37 @@ hits and uses per second), measure each layer, and invest in the smallest. Every
 - Changing an existing tree: `scripts/pob.py respec <build> --refund <ids> --mode main|ws1|ws2` picks the
   replacements and checks orphans; `scripts/treemap.py <old> --to <new> --png map.png` draws what to refund
   (red) and take (green), numbered in respec order. Give Eric the PNG and the new PoB code.
+- Benchmark before sending any tree: put the best public tree for the same skill (Mobalytics, Maxroll, poe.ninja;
+  `docs/references.md` says how to read Mobalytics trees) into the same test build at the same point count and
+  compare DPS, EHP, movement speed and attack speed. If it wins anywhere, find out why before sending ours.
+
+### Campaign trees (levelling)
+
+Eric wants the smoothest levelling: damage and quality of life (movement speed, moving while shooting, attack and
+reload speed), not just DPS. Lesson from the Permafrost crossbow plan (2026-12-12): a campaign tree cut backwards
+out of the endgame tree, tested at level 90 against a pinnacle boss, lost to a public tree by 24% damage at fewer
+points, because every early point went towards far endgame nodes, near nodes that are only good while levelling
+never showed up, and PoB gives speed nodes no value. Build campaign trees forwards instead:
+
+1. Template build with campaign conditions: a levelling weapon and simple life/evasion pieces, the skills and
+   supports of that stage, `--config enemyIsBoss=None` for packs (normal monsters have no resistances in PoB;
+   `Boss` assumes 30% and shows what penetration is worth against act bosses), `conditionKilledRecently=true`.
+2. Point budget per stage: level - 1 + 4 quest points per finished act (1.0: Acts 1-6, 24 in all); ascendancy
+   points from the campaign trials only (Acts 2 and 3). Campaign rewards in detail: `docs/campaign.md` (PR 14).
+3. `python3 -I scripts/levelling_tree.py <template> --stages "12:4:15,25:7:32:<asc ids>,..."` spends the whole
+   campaign budget in one greedy run, scored per point on % DPS + 0.3 x % EHP + 2 x % movement speed + 0.5 x %
+   movement speed while using the main skill (`pob.py respec --ms-weight/--move-use-weight`; the weights are a
+   judgement call, tell Eric which you used). The pick order is the levelling order; each stage is a prefix of it,
+   so every tree adds to the last. Attribute nodes go to the attribute the stage's gems need, the rest to the best.
+4. During the campaign put every point in the main tree: a weapon set split costs the larger set's points, and
+   main-tree nodes help both skills. Start the split at the endgame switch.
+5. Check by hand what the scoring cannot see: nodes that only matter against bosses (penetration, rare/unique
+   damage), a downside Eric dislikes (attack speed loss, e.g. Heavy Ammunition), attribute shortfalls the gear
+   must cover. Then benchmark (above) at each stage.
+6. Accept a respec at the endgame switch rather than forcing the campaign tree to be a subset of the endgame
+   tree; give the refund count and a `treemap.py <campaign> --to <endgame>` map.
+7. Numbered map in levelling order: `python3 -I scripts/treemap.py <empty build> --to <last stage>
+   --order "$(cat <out>.order.txt)" --png map.png` (attribute picks are listed by name).
 
 ## 5. Uniques worth building around
 
