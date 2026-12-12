@@ -52,7 +52,8 @@ Meta gems (Cast on X, etc.) socket other skills; check the meta gem's own rules 
   Higher tiers of a family (e.g. "II", "III") replace lower ones.
 - Each skill gem starts with 2 support sockets; Lesser/Greater/Perfect Jeweller's Orbs set 3/4/5.
 - Spirit gems (`gem_type: spirit`) reserve Spirit while active; Spirit comes from quests, body armour,
-  sceptres and some nodes/mods.
+  sceptres and some nodes/mods. Reservation is per weapon set (a skill set to one weapon set reserves only while
+  that set is wielded); campaign Spirit per act in `docs/campaign.md`.
 - Attribute requirements scale with gem level and `requirement_weights`.
 - Unverified in data: the rule that each support gem can be socketed only once across all your skills.
   Confirm in game before relying on duplicates.

@@ -15,7 +15,8 @@ sources: build review on 2026-12-10
 | Master-at-Arms | Press release (2026-11-12): arrives "at a later date". 1.0 patch notes (2026-12-08): listed as a new ascendancy, no details | Check the ascendancy altar at launch (row 10 below) |
 | Ascendancy nodes | Resolved 2026-12-11: the 1.0 tree export has the new and renamed nodes; removed ones are gone. Skills granted by new nodes are in the gem data since 2026-12-12 when the game lists them as gems | `docs/classes/README.md`; rebuild when RePoE has 1.0 |
 | Mod weights | Real weights are server-side. Craft of Exile estimates (data dated 2026-06-16) cover most single and hybrid mods on gear; a few tiers per base still lack a weight | `odds.py` lists unknown-weight tiers separately |
-| Passive points | 0.5 total 123 (99 levels + 24 quests); 1.0 quest total unknown after Interludes removal | Verify in game |
+| Passive points | 1.0: 24 quest points by launch-week guides (Acts 1-4: 16 as in 0.5; Act 5: 4, one book tentative; Act 6: 4), so 123 at level 100 as in 0.5. Not yet confirmed in game | `docs/campaign.md`; check level - 1 + quest points in game |
+| Spirit reservation data | `gem_levels.spirit_reservation` is empty for persistent buffs (Herald of Ice, Shard Scavenger, Wind Dancer, Berserk, Eternal Rage); only minion gems carry it. poe2db 1.0: 30 each, Eternal Rage 100 | Read the gem tooltip or poe2db; fix the export field in `scripts/build.py` |
 | Gem rules | Resolved from the game glossary: only Lineage supports (and global persistent-skill supports) are limited to one skill | |
 | Conversion scaling | Resolved: converted/gained damage scales only with final-type mods (glossary + PoB) | |
 | Defence formulas | 0.5 formulas from PoB; 1.0 notes do not mention formula changes | Recheck when PoB ships 1.0 |
@@ -43,7 +44,7 @@ sources: build review on 2026-12-10
 | PoB: weapon set 2 | PoB calculates with weapon set 1 active: weapon set 2 passives read 0, and buffs from skills used in weapon set 2 (e.g. Rend's damage gained as Lightning) are not applied to the main skill | Ask what each weapon set is for; never call weapon set 2 nodes useless from PoB alone (`docs/pob.md`) |
 | Synergy links | `data/synergy/links.jsonl` roles are derived from stat id words, PoB's reading and skill text; some roles are wrong, and some lines no rule explains (433 in the queue on 2026-12-11). Built from 1.0 ascendancy nodes since 2026-12-11; mechanic `infernal_flame` now matches nothing (its 0.5 nodes were reworked) | Quote the exact line before recommending; `synergy.py queue`; curate after the 1.0 export (`docs/synergy.md`) |
 | Armour Explosion 1.0 values | Patch notes conflict: "Support Gem Changes" says 75-365% Attack Damage at levels 1-20; GGG's addendum ("Updates for 11/12/26 (NZT)", fetched 2026-12-11) says 40-145% | Addendum is later, so docs use 40-145%; confirm in game or the 1.0 export |
-| PoB: Spirit over-reservation | PoB lets reservations exceed Spirit (test character: 150 of 100) and still applies every buff | Check `pob.py value` spirit lines and ask which buffs really run |
+| PoB: Spirit over-reservation | PoB lets reservations exceed Spirit (test character: 150 of 100) and still applies every buff. Note: reservation is per weapon set (`docs/campaign.md`), so a sum over both sets overstates the need | Check `pob.py value` spirit lines and ask which buffs really run |
 
 ## Verify after the 1.0 release (check daily until each is closed)
 
@@ -52,7 +53,7 @@ Record the answer and the source here, then fix the doc it belongs to.
 
 | # | Check | How | Fix in |
 | --- | --- | --- | --- |
-| 1 | Total passive points in 1.0 (quest rewards after the Interludes were removed) | PoB 1.0 `Data/QuestRewards.lua`, or poe2wiki "Passive skill" page after launch. 2026-12-11: PoB 0.25.0 still has the 0.5 list (Interludes, 12 rewards of 2), so not usable yet | `docs/mechanics/README.md` "Passive points", `docs/tree/README.md` |
+| 1 | Total passive points in 1.0 (quest rewards after the Interludes were removed) | PoB 1.0 `Data/QuestRewards.lua`, or poe2wiki "Passive skill" page after launch. 2026-12-11: PoB 0.25.0 still has the 0.5 list (Interludes, 12 rewards of 2), so not usable yet. 2026-12-12: PoB dev still 0.5; guides (outputlag, poe2dex, checked against poe2db 1.0 quests) give 24 = 16 (Acts 1-4) + 4 (Act 5) + 4 (Act 6); confirm in game, see `docs/campaign.md` | `docs/mechanics/README.md` "Passive points", `docs/tree/README.md` |
 | 2 | Armour, evasion, deflect, ES formulas unchanged in 1.0 | `scripts/pob_check.py` exit 20, then compare `CalcDefence.lua` and `Data.lua` constants with the 0.5 values in the mechanics doc. 2026-12-11: PoB 0.24.0 to 0.25.0 changed no armour, evasion, deflect or ES formula code or constants (only leech and ES recharge plumbing), but PoB's game constants are still 0.5 data; keep open until PoB loads 1.0 data or the game confirms | `docs/mechanics/README.md` "Formulas" |
 | 3 | Glossary values that 1.0 changed (exposure -30%, ailment durations, Critical Weakness). **Closed 2026-12-12**: the 1.0 glossary (`data/keywords.jsonl`, RePoE 1.0.0.2.4) matches the mechanics 1.0 table: Exposure -30%, Ignite 5 s, Poison 4 s, Bleeding 30% and 8 s on monsters, Armour Break 15 s, Critical Weakness +1% per stack up to 10, Arcane Surge 8 s | `data/keywords.jsonl` | `docs/mechanics/README.md` 1.0 table |
 | 4 | 1.0 unique mods (69 new without data, 126 changed) | PoB 1.0 data, then rebuild. 2026-12-11: PoB 0.25.0 has no 1.0 uniques yet (Ako's Answer missing) | `data/uniques/` via rebuild |

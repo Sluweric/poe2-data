@@ -74,6 +74,8 @@ hits and uses per second), measure each layer, and invest in the smallest. Every
   `MaximumResistances`) before more damage; the glossary entry `Resistances` says they drop as the campaign goes on.
 - Spirit budget: persistent skills and auras must fit the build's Spirit (`stats` shows it; `value` lists
   each skill's reservation). PoB does not stop over-reservation, so a build can show buffs the game would not run.
+  Spirit is budgeted per weapon set (each set's skills plus `ReserveInAllSets` skills); campaign Spirit by act
+  (30 / 60 / 100 after Acts 1 / 3 / 5) is in `docs/campaign.md`.
 - Upgrades for an existing character: price on the trade site (`scripts/trade.js`) and test with
   `scripts/pob.py swap`; rank by gain per divine.
 

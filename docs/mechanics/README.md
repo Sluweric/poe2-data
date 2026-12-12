@@ -64,7 +64,8 @@ needs projectile damage, element mods need that element (after conversion).
 
 0.5: 99 from levels plus 24 from quests (12 rewards of 2, Acts 1-4 plus Interludes) = 123, plus 24 weapon-set
 points equal to the quest points, and 8 ascendancy points [PoB `Data/QuestRewards.lua`, `Modules/Build.lua`].
-1.0 removes the Interludes and adds Acts 5 and 6; the new quest point total is not stated. Verify in game.
+1.0 removes the Interludes and adds Acts 5 and 6; guides give 24 quest points again (4 in Act 5, 4 in Act 6), so
+123 still holds. Not yet confirmed in game; per-act list in `docs/campaign.md`.
 
 ## What is still uncertain (tracked in `docs/known-gaps.md`, "Verify after the 1.0 release")
 
