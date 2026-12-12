@@ -31,7 +31,7 @@ are in the 1.0 export with full node text. Classes, ascendancies and their 1.0 c
 - **Multiple-choice nodes** (`multiple_choice`): allocating the parent lets you pick one `choice_option` node.
   1.0 shows several ascendancy choices as lists and makes existing characters reselect.
 - **Ascendancy**: separate small trees (`ascendancy` field, ~17-24 nodes each). Points come from ascension
-  trials (8 in 0.5: 4 ascensions x 2; verify for 1.0). Some ascendancy nodes grant extra passive points or let you
+  trials (8: 4 ascensions x 2; two campaign trials in Acts 2 and 3, the rest in the endgame, `docs/campaign.md`). Some ascendancy nodes grant extra passive points or let you
   start from another class's start (e.g. "Path of the Warrior").
 - **Class-specific node variants** (`class_variants`, 156 nodes in 1.0): some nodes are replaced for one class.
   Shadow and Monk (35 each), Warrior (32), Duelist and Mercenary (30 each), Witch (23), Druid (18) and Huntress
@@ -94,5 +94,6 @@ The patch notes summary:
 
 - `tags` on nodes are keyword matches on stat text, not game logic. For "does it apply", use Path of Building.
 
-- Total passive points from levels and quests in 1.0 (Interludes removed) is not in the data; verify in game.
+- Total passive points from levels and quests in 1.0 (Interludes removed) is not in the data; guides say 24 quest
+  points as before (`docs/campaign.md`); verify in game.
 - Mastery nodes in the export carry no stats in 0.5; they are treated as non-allocatable markers.

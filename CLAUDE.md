@@ -32,6 +32,7 @@ notes override the data** wherever they disagree. Each doc's "1.0" section lists
 | What strong players run (weekly meta) | `docs/meta/README.md` | |
 | How a skill's damage scales (read first for any build question) | `docs/scaling.md` | |
 | Synergies: what makes, spends or pays off on a mechanic (charges, Infusions, ailments, Combo, ...) | `docs/synergy.md` | `data/synergy/`, `sources/synergy/`, `sources/wiki/interactions.jsonl` |
+| Campaign rewards: Spirit, quest passive points, permanent stats per act (1.0) | `docs/campaign.md` | |
 | Plan a build step by step | `docs/build-planning.md` (skill: `.claude/skills/plan-build/SKILL.md`) | |
 | Eric's own characters | `docs/my-characters.md` | `my-builds/` |
 | Base items | | `data/items/bases.jsonl` |
