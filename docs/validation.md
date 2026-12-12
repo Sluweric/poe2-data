@@ -1,6 +1,6 @@
 ---
-verified_patch: 0.5.5.10
-confidence: checks run on 2026-12-10
+verified_patch: 1.0.0.2.4
+confidence: checks run on 2026-12-10 (0.5.5.10) and 2026-12-12 (1.0.0.2.4)
 sources: data/, sources/patch-notes/1.0.0.md, poe2db.tw, Craft of Exile
 ---
 # Validation log
@@ -20,6 +20,13 @@ Checks that the generated data matches independent sources. Re-run the spirit of
 | Mod tiers vs Craft of Exile | same group, level and ranges | 12,000 of 19,332 CoE tiers matched one-to-one; most unmatched are weight-1 placeholders | ok |
 | Tree pathing | path cost from class start | Warrior to Avatar of Fire 16 points, Sorceress 25 (same on the 1.0 tree, 2026-12-11); Shadow to Embrace the Night 14 | plausible, not checked in game |
 | 1.0 tree export (2026-12-11) | patch notes "Passive Skill Tree Changes" | new keystones present (Emergency Aid, Trarthan Ingenuity, Arcane Archery, Withering Disintegration, Indomitable Will, Embrace the Night); Dance with Death and the removed ascendancy nodes (Gore Spike, Inner Turmoil, ...) absent; all revealed Knight/Master at Arms/Assassin/Infiltrator notable names present | match |
+| 1.0 body armour life T1 (2026-12-12) | +225-250 (1.0 notes "Item Changes") | `IncreasedLife13` +(225-250), mod level 80 | match |
+| 1.0 Iron Rune on wand/staff | 25/40/50/60% (1.0 notes) | Lesser 25, normal 40, Greater 50, Perfect 60 | match |
+| 1.0 spell levels on staff/wand/focus | prefixes (1.0 notes) | `GlobalSpellGemsLevel*Prefix*`, staff +4 at mod level 78 | match |
+| 1.0 renames | Compound Fracture, Galvanic Rounds, Shockburst Shards, Projected Mirage (notes) | present; old names gone | match |
+| 1.0 ammo mana cost | High Velocity Rounds 7 at 1, 53 at 20 (addendum) | 7 / 53 | match |
+| 1.0 Galvanic Rounds damage | 30-190% at levels 1-20 (notes) | 30% at 1, 109% at 20 | **conflict**, logged in `known-gaps.md` |
+| 1.0 shield classes | Tower Shields, Crest Shields, Targes (notes) | `TowerShield` 59, `CrestShield` 45, `Targe` 47 bases | match (after a `build.py` fix) |
 | Support compatibility | Path of Building rule (CalcTools.lua) | Fork supports Fireball and Spark; projectile supports absent from melee | spot-checked |
 
 Not yet validated in game: tree path costs, support compatibility edge cases (types added by other supports).

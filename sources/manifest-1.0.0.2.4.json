@@ -1,0 +1,542 @@
+{
+ "label": "1.0.0.2.4",
+ "repoe_game_version": "1.0.0.2.4",
+ "pob_tree_version": "1_0",
+ "fetched_utc": "2026-12-12T06:42:55Z",
+ "files": [
+  {
+   "path": "repoe/skill_gems.json",
+   "url": "https://repoe-fork.github.io/poe2/skill_gems.json",
+   "bytes": 1748810,
+   "sha256": "34b7419b3d46008d2f8b06f08adc1013f6afe946faf75482fba044f1a8720545"
+  },
+  {
+   "path": "repoe/skills.json",
+   "url": "https://repoe-fork.github.io/poe2/skills.json",
+   "bytes": 36813439,
+   "sha256": "b846a01002c2401236e1c0d4fb610e43a15b3b49bab13c46a83a6184df72e9eb"
+  },
+  {
+   "path": "repoe/gem_tags.json",
+   "url": "https://repoe-fork.github.io/poe2/gem_tags.json",
+   "bytes": 1883,
+   "sha256": "510a51d1ada9da6c5266ea02a97121d5985f36fe40927f950d5b00306803e5dc"
+  },
+  {
+   "path": "repoe/base_items.json",
+   "url": "https://repoe-fork.github.io/poe2/base_items.json",
+   "bytes": 8855847,
+   "sha256": "8116f0177c49cf6bf657fc416bdabb3bba43ee2e34efdacf546ef2e247012475"
+  },
+  {
+   "path": "repoe/mods.json",
+   "url": "https://repoe-fork.github.io/poe2/mods.json",
+   "bytes": 14868547,
+   "sha256": "f07c3b90cecd2167eb282117fc8cff62a1745b2150fbe8bb452c120c921a0ef3"
+  },
+  {
+   "path": "repoe/mods_by_base.json",
+   "url": "https://repoe-fork.github.io/poe2/mods_by_base.json",
+   "bytes": 6604187,
+   "sha256": "fdcab0eed044f0ff343cf81a01c85debe1aec417af578ee88c5c79b85945725d"
+  },
+  {
+   "path": "repoe/uniques.json",
+   "url": "https://repoe-fork.github.io/poe2/uniques.json",
+   "bytes": 197402,
+   "sha256": "145b7fc17e0c4a9615a31a9a236ed00755f635d03cd4b5d75fe37c14b2ff21c2"
+  },
+  {
+   "path": "repoe/item_classes.json",
+   "url": "https://repoe-fork.github.io/poe2/item_classes.json",
+   "bytes": 16808,
+   "sha256": "6c7e99d0ea3888d9bb33a13d9ace5f98d5c06873aa71989544a7d1fda260e872"
+  },
+  {
+   "path": "repoe/tags.json",
+   "url": "https://repoe-fork.github.io/poe2/tags.json",
+   "bytes": 29690,
+   "sha256": "3760ed3c9043633190452500891bb8df926e9563e8a9df0031bee43ce901ec4c"
+  },
+  {
+   "path": "repoe/keywords.json",
+   "url": "https://repoe-fork.github.io/poe2/keywords.json",
+   "bytes": 310994,
+   "sha256": "e1a31deb06ea8af13e2fcfcff0cb31c98271f889c05541edd37796220f1fcd05"
+  },
+  {
+   "path": "repoe/ascendancies.json",
+   "url": "https://repoe-fork.github.io/poe2/ascendancies.json",
+   "bytes": 7438663,
+   "sha256": "cce5479e6edc635b36a064e481600f225f32d99a051b315773f1e45a933f506c"
+  },
+  {
+   "path": "repoe/characters.json",
+   "url": "https://repoe-fork.github.io/poe2/characters.json",
+   "bytes": 6985,
+   "sha256": "2a568112b0f5b0ba341afd97a135820b5dd5b570dfcfcbf94a2561d09c56a221"
+  },
+  {
+   "path": "repoe/augments.json",
+   "url": "https://repoe-fork.github.io/poe2/augments.json",
+   "bytes": 344089,
+   "sha256": "01399692697ca5beafe94e70cdbdb026e387010bf8c17a39a65b53cf9d533285"
+  },
+  {
+   "path": "repoe/active_skill_types.json",
+   "url": "https://repoe-fork.github.io/poe2/active_skill_types.json",
+   "bytes": 6982,
+   "sha256": "92c9c45b15c97516a66e74572840b592f3bdb0d32066709952601170e9492a8b"
+  },
+  {
+   "path": "repoe/tag_details.json",
+   "url": "https://repoe-fork.github.io/poe2/tag_details.json",
+   "bytes": 102111,
+   "sha256": "063f0d33d9a3d1ed4e21c1cb966c49db87d6edacd4312f008c6bbafb3f0c1a66"
+  },
+  {
+   "path": "repoe/buffs.json",
+   "url": "https://repoe-fork.github.io/poe2/buffs.json",
+   "bytes": 1606492,
+   "sha256": "1df7b4050ba967ad2d0b64d2d28b870bc92becad7a810c3e8b69acdde2392166"
+  },
+  {
+   "path": "repoe/cost_types.json",
+   "url": "https://repoe-fork.github.io/poe2/cost_types.json",
+   "bytes": 1769,
+   "sha256": "9e0d84ef4575f451550670af5fc878fd267cbe6fdc5a806d1ab9071b17f45b5f"
+  },
+  {
+   "path": "repoe/stat_translations/stat_descriptions.json",
+   "url": "https://repoe-fork.github.io/poe2/stat_translations/stat_descriptions.json",
+   "bytes": 3915364,
+   "sha256": "8b2ec089d22e951ed32b478c1417fd8029f50baeeeef8785fe1d18d8e28f53a0"
+  },
+  {
+   "path": "repoe/stat_translations/passive_skill_stat_descriptions.json",
+   "url": "https://repoe-fork.github.io/poe2/stat_translations/passive_skill_stat_descriptions.json",
+   "bytes": 97213,
+   "sha256": "7396ef2a417299e25237bc1092fe24e071aea0853855b4ffa7b7e7c4526c2e15"
+  },
+  {
+   "path": "repoe/stat_translations/gem_stat_descriptions.json",
+   "url": "https://repoe-fork.github.io/poe2/stat_translations/gem_stat_descriptions.json",
+   "bytes": 499554,
+   "sha256": "c84229f19195875bd29a70dfaf1f73b0ee7d8d896c93f5e019336744c5d7dc0b"
+  },
+  {
+   "path": "repoe/stat_translations/skill_stat_descriptions.json",
+   "url": "https://repoe-fork.github.io/poe2/stat_translations/skill_stat_descriptions.json",
+   "bytes": 678329,
+   "sha256": "7acaf1eb3ff0cae6c8aa86183b7474133a1258a3aa0dd3149e834cb5b3355e1f"
+  },
+  {
+   "path": "repoe/stat_translations/meta_gem_stat_descriptions.json",
+   "url": "https://repoe-fork.github.io/poe2/stat_translations/meta_gem_stat_descriptions.json",
+   "bytes": 12318,
+   "sha256": "7aae4754f9c4f2cdc23c81e70dbd45aec330bfa21a9414a70eb01f2e0118468c"
+  },
+  {
+   "path": "pob/Gems.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Gems.json",
+   "bytes": 549954,
+   "sha256": "f65a7fef890f4ef50e94452a7e64b203fa3c6718c4e83b6c9601d1eba5761d28"
+  },
+  {
+   "path": "pob/CurrencyNames.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/CurrencyNames.json",
+   "bytes": 35655,
+   "sha256": "27565eef89a17f6f1027a5cf86e0cf320dd775e87370cd03de6e9768b692a1fb"
+  },
+  {
+   "path": "pob/Essence.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Essence.json",
+   "bytes": 43429,
+   "sha256": "1f94a8414d4f0cdcaeb3f59d338d0ecdf8519695fdaaa979948ed143ea9dd6e6"
+  },
+  {
+   "path": "pob/ModRunes.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/ModRunes.json",
+   "bytes": 328860,
+   "sha256": "6c54b09042d3a94b9ccb30c8e9ced50d354bb30aafeb90e20de12b52dc40ed51"
+  },
+  {
+   "path": "pob/ModItem.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/ModItem.json",
+   "bytes": 1151859,
+   "sha256": "954b8367a3631e352a544aa646daff7b8162a374626185d3610a1b913d8dd5d5"
+  },
+  {
+   "path": "pob/ModItemExclusive.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/ModItemExclusive.json",
+   "bytes": 2062645,
+   "sha256": "13bb5e1e1d9a0a6b02e46cbf3ed7f3eca69a62b515be3d9729c0c2d619788489"
+  },
+  {
+   "path": "pob/ModCorrupted.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/ModCorrupted.json",
+   "bytes": 51952,
+   "sha256": "c9bc1c9e66fc9b535b1d31a98c1ab458812db9c0f21c3730b437f9591d85a6c2"
+  },
+  {
+   "path": "pob/ModJewel.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/ModJewel.json",
+   "bytes": 164518,
+   "sha256": "2fe7285f9f529d1f7132bbc13bb68efc0af8f0f18e4bc3069f9dad8da1539265"
+  },
+  {
+   "path": "pob/ModFlask.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/ModFlask.json",
+   "bytes": 33291,
+   "sha256": "dd189d1be2c1735087670e6ca3503028d6978068ef217ba1fd2177a88f34f817"
+  },
+  {
+   "path": "pob/ModCharm.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/ModCharm.json",
+   "bytes": 18999,
+   "sha256": "4a47973bf718c7d5cc9536f2f2dde2f2bea1a9af29f65f4a287dcba72865ce25"
+  },
+  {
+   "path": "pob/SkillStatMap.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/SkillStatMap.json",
+   "bytes": 196804,
+   "sha256": "2b31e672cd86aef51cef0ef87d5ea5df573004e5537695fbdc7c19b31bf621b1"
+  },
+  {
+   "path": "pob/TradeSiteStats.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/TradeSiteStats.json",
+   "bytes": 1134801,
+   "sha256": "24509b93fa0c1b922c3aa18591b8d504c0555f63c69b59c4ab98f31aaf61ebcf"
+  },
+  {
+   "path": "pob/Misc.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Misc.json",
+   "bytes": 20209,
+   "sha256": "97816e6a120bc9c2a03c8fc15108a9ef05c38c43efd769981c4f42ba0cca81b7"
+  },
+  {
+   "path": "pob/Costs.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Costs.json",
+   "bytes": 2437,
+   "sha256": "c958bc3bd0e9286aff51c51e11fcad1033312b7a695e356471e5b3608d397337"
+  },
+  {
+   "path": "pob/Uniques/amulet.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/amulet.json",
+   "bytes": 9914,
+   "sha256": "2d58ad747b829cd48a1662ad191a201e7b81faae2face45069eced66ab969f87"
+  },
+  {
+   "path": "pob/Uniques/axe.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/axe.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "path": "pob/Uniques/belt.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/belt.json",
+   "bytes": 8651,
+   "sha256": "77b36a5060242007c1ad19a06958fa93d932f91d7859795429ff15bcda8e4e16"
+  },
+  {
+   "path": "pob/Uniques/body.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/body.json",
+   "bytes": 28007,
+   "sha256": "f48778789586f7b8ba2b2a5bd62aa2e14838a8c85bc501ebc6832207061b51a9"
+  },
+  {
+   "path": "pob/Uniques/boots.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/boots.json",
+   "bytes": 8021,
+   "sha256": "9d213096adbbad5d339f89aa361ae0d0f43314e6afd5214dabaf3fd5e8b03334"
+  },
+  {
+   "path": "pob/Uniques/bow.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/bow.json",
+   "bytes": 3727,
+   "sha256": "65fc2f40f1907216fe51d8c15024c4f19e11e4f3de0db5053a4834bdcc55f6c0"
+  },
+  {
+   "path": "pob/Uniques/claw.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/claw.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "path": "pob/Uniques/crossbow.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/crossbow.json",
+   "bytes": 1781,
+   "sha256": "d7fd7658052ab1bb6d231af65f8d9b33d85f6d7e2a7d2f2f503515947e176ad2"
+  },
+  {
+   "path": "pob/Uniques/dagger.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/dagger.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "path": "pob/Uniques/fishing.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/fishing.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "path": "pob/Uniques/flail.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/flail.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "path": "pob/Uniques/flask.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/flask.json",
+   "bytes": 5360,
+   "sha256": "2f1e97f84edf9f7f12c6f6b617aaf4cc664383579b7f351892897ac2b299018d"
+  },
+  {
+   "path": "pob/Uniques/focus.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/focus.json",
+   "bytes": 2658,
+   "sha256": "b225f9ee08d0b2d6c9c5640df7c387d04e7fa95232fd12fdf62066c4eb601d4b"
+  },
+  {
+   "path": "pob/Uniques/gloves.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/gloves.json",
+   "bytes": 11957,
+   "sha256": "0c6d82bba9e32c93aefc10661cb7b678ce49ebc600a2f8c1bfbbaed794ebc6ca"
+  },
+  {
+   "path": "pob/Uniques/helmet.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/helmet.json",
+   "bytes": 16879,
+   "sha256": "fbd9f224e820e955e12a0d910d07f1788556e030443fdc5137bb21142ca83a0b"
+  },
+  {
+   "path": "pob/Uniques/incursionlimb.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/incursionlimb.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "path": "pob/Uniques/jewel.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/jewel.json",
+   "bytes": 3833,
+   "sha256": "f4d85c2ac45de6f4aa2b4ec42cd1224d1c03c83d71bf337661662097fb43a6e3"
+  },
+  {
+   "path": "pob/Uniques/mace.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/mace.json",
+   "bytes": 8695,
+   "sha256": "2dc335bf91e3832d1f65d9cf3bcb931cae5b7688b63b31a4d98537a91d3781df"
+  },
+  {
+   "path": "pob/Uniques/quiver.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/quiver.json",
+   "bytes": 3121,
+   "sha256": "b45a5a46bdfbcd9be515761e80097e49fadb90ef7806e8ed52418bbf4d240bb6"
+  },
+  {
+   "path": "pob/Uniques/ring.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/ring.json",
+   "bytes": 14952,
+   "sha256": "349626428a8617ed379f10c63d7d4f55974b09a6a3711dbf8b6133c17569f720"
+  },
+  {
+   "path": "pob/Uniques/sceptre.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/sceptre.json",
+   "bytes": 4207,
+   "sha256": "8ec1d1d89169b661b44b5cf491efceff377c5d79f325dfe74fd5740cb6308d18"
+  },
+  {
+   "path": "pob/Uniques/shield.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/shield.json",
+   "bytes": 12698,
+   "sha256": "9e93435549960d06b8a5d40409d0814565c053b20ac93906096b7fc75508223f"
+  },
+  {
+   "path": "pob/Uniques/soulcore.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/soulcore.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "path": "pob/Uniques/spear.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/spear.json",
+   "bytes": 4029,
+   "sha256": "45276b4fd7388b6c2c20bad65203de953a3bb20a6bd6c56713e01ae28f328828"
+  },
+  {
+   "path": "pob/Uniques/staff.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/staff.json",
+   "bytes": 8095,
+   "sha256": "f3e04bb0abfe6d18cc9fd435b99222d436b98032488add7d582855c977fd8500"
+  },
+  {
+   "path": "pob/Uniques/sword.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/sword.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "path": "pob/Uniques/talisman.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/talisman.json",
+   "bytes": 2032,
+   "sha256": "d13dacad17f1a3f8c30294777d1ddd5eb6069b4d6a4693f04bf1cbb02e88e6e5"
+  },
+  {
+   "path": "pob/Uniques/tincture.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/tincture.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "path": "pob/Uniques/traptool.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/traptool.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "path": "pob/Uniques/wand.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/wand.json",
+   "bytes": 2585,
+   "sha256": "2db8089db3e6a9dbf76a0e23d5b965ce73871505a031d43ea1fff9b1ea251f2a"
+  },
+  {
+   "path": "pob/Uniques/Special/Generated.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/Special/Generated.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "path": "pob/Uniques/Special/New.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/Special/New.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "path": "pob/Uniques/Special/WatchersEye.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/Special/WatchersEye.json",
+   "bytes": 51112,
+   "sha256": "978f493244890b49872b2ef5a6a8f35568e214b17bf82af9cab6d57cb2fbd3b1"
+  },
+  {
+   "path": "pob/Uniques/Special/race.json",
+   "url": "https://repoe-fork.github.io/pob-data/poe2/Uniques/Special/race.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "path": "ggg/data.json",
+   "url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/main/data.json",
+   "bytes": 5332408,
+   "sha256": "765bcfa6f95d7361d8f0dbd820a38b32fe0a02ecf616bfbac75eba4b8e0f5966"
+  },
+  {
+   "path": "pob-src/Modules/CalcTools.lua",
+   "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Modules/CalcTools.lua",
+   "bytes": 11517,
+   "sha256": "83bdbea3790a49ef05fe1050acf1d489cf8cac90865ba31f7bc4a7a5abefcd2c"
+  },
+  {
+   "path": "pob-src/Modules/CalcOffence.lua",
+   "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Modules/CalcOffence.lua",
+   "bytes": 381328,
+   "sha256": "cd591d296ccf355a3c884ff5ff7175c8ca2f135d388851fab4f341451dab8494"
+  },
+  {
+   "path": "pob-src/Modules/CalcDefence.lua",
+   "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Modules/CalcDefence.lua",
+   "bytes": 239489,
+   "sha256": "73b87371a41a71d9bfc676a170dfefcd21e509dd42e92e55298bbcc32160f304"
+  },
+  {
+   "path": "pob-src/Modules/CalcPerform.lua",
+   "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Modules/CalcPerform.lua",
+   "bytes": 191796,
+   "sha256": "15512e069ccab546ff0b18ec16b7b90a71aa1be2a3e3fbd0c44924335822a525"
+  },
+  {
+   "path": "pob-src/Modules/ModParser.lua",
+   "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Modules/ModParser.lua",
+   "bytes": 681452,
+   "sha256": "cd343c98d1d62e4718819078e35905ad566ab9c23270928400c00c254dcaed3a"
+  },
+  {
+   "path": "pob-src/Data/Global.lua",
+   "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Data/Global.lua",
+   "bytes": 20070,
+   "sha256": "9dc7c50448b41fff60f809ec2db5abe08e0541d82e2c7630a7598c0720f6a99d"
+  },
+  {
+   "path": "pob-src/Data/Skills/act_int.lua",
+   "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Data/Skills/act_int.lua",
+   "bytes": 1953452,
+   "sha256": "11559e2f881df1944d1c2770898ebe4227f60381734b4838e9820ae3c7c8624e"
+  },
+  {
+   "path": "pob-src/tree.json",
+   "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/TreeData/1_0/tree.json",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "path": "../coe/poec_data.json",
+   "url": "https://www.craftofexile.com/json/poe2/main/poec_data.json?v=1781640702",
+   "bytes": 3075741,
+   "sha256": "0bfc2395f8b3f9421a24915e93e464d513369c0fb616f4ddad137df7d9491ff8"
+  },
+  {
+   "path": "pob-generated/Generated.json",
+   "url": "local Path of Building: data.uniques.generated",
+   "bytes": 78143,
+   "sha256": "7d379bd4fc9451d0e1647efa4b73404c7f3a7905f1224a78875d24e9fd2a2b95"
+  },
+  {
+   "path": "pob-generated/stat_map.jsonl",
+   "url": "local Path of Building (pob/*.lua)",
+   "bytes": 325511,
+   "sha256": "4ca9cccf4f9542f7fcdb318eacb4740c5916cd5b7daabe3d6a0936552c5e2034"
+  },
+  {
+   "path": "pob-generated/modparse.jsonl",
+   "url": "local Path of Building (pob/*.lua)",
+   "bytes": 1532861,
+   "sha256": "4b16925461d52aa93ccf493e9e45089416bd8593bb0baecebcd7fbf09e023fd0"
+  }
+ ],
+ "translation_fallback": [
+  {
+   "file": "stat_descriptions",
+   "english_from": "https://raw.githubusercontent.com/repoe-fork/poe2/c7cad94d644b4564ba3102436f250de3f63874bc/data/stat_translations/stat_descriptions.json",
+   "filled": 10478,
+   "appended": 272,
+   "still_missing": 897
+  },
+  {
+   "file": "passive_skill_stat_descriptions",
+   "english_from": "https://raw.githubusercontent.com/repoe-fork/poe2/c7cad94d644b4564ba3102436f250de3f63874bc/data/stat_translations/passive_skill_stat_descriptions.json",
+   "filled": 193,
+   "appended": 14,
+   "still_missing": 91
+  },
+  {
+   "file": "gem_stat_descriptions",
+   "english_from": "https://raw.githubusercontent.com/repoe-fork/poe2/c7cad94d644b4564ba3102436f250de3f63874bc/data/stat_translations/gem_stat_descriptions.json",
+   "filled": 1225,
+   "appended": 103,
+   "still_missing": 215
+  },
+  {
+   "file": "skill_stat_descriptions",
+   "english_from": "https://raw.githubusercontent.com/repoe-fork/poe2/c7cad94d644b4564ba3102436f250de3f63874bc/data/stat_translations/skill_stat_descriptions.json",
+   "filled": 1763,
+   "appended": 128,
+   "still_missing": 189
+  },
+  {
+   "file": "meta_gem_stat_descriptions",
+   "english_from": "https://raw.githubusercontent.com/repoe-fork/poe2/c7cad94d644b4564ba3102436f250de3f63874bc/data/stat_translations/meta_gem_stat_descriptions.json",
+   "filled": 24,
+   "appended": 2,
+   "still_missing": 12
+  }
+ ]
+}

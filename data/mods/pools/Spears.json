@@ -3,10 +3,19 @@
   "bases": [
    "Hardwood Spear",
    "Hunting Spear",
-   "Ironhead Spear"
+   "Ironhead Spear",
+   "Orichalcum Spear",
+   "Stalking Spear"
   ],
   "mods": {
    "suffix": {
+    "AdditionalFrenzyChargeChance": {
+     "ChanceForAdditionalFrenzy1": 50
+    },
+    "DamagingAilmentEffect": {
+     "DamagingAilmentMagnitude1": 55,
+     "DamagingAilmentMagnitude2": 70
+    },
     "Dexterity": {
      "Dexterity1": 1,
      "Dexterity2": 11,
@@ -58,13 +67,13 @@
      "ReducedLocalAttributeRequirements4": 52,
      "ReducedLocalAttributeRequirements5": 60
     },
-    "LocalBaseCriticalStrikeChance": {
-     "LocalCriticalStrikeChance1": 1,
-     "LocalCriticalStrikeChance2": 20,
-     "LocalCriticalStrikeChance3": 30,
-     "LocalCriticalStrikeChance4": 44,
-     "LocalCriticalStrikeChance5": 59,
-     "LocalCriticalStrikeChance6": 73
+    "LocalCriticalStrikeChance": {
+     "LocalIncreasedCriticalStrikeChance1": 1,
+     "LocalIncreasedCriticalStrikeChance2": 20,
+     "LocalIncreasedCriticalStrikeChance3": 30,
+     "LocalIncreasedCriticalStrikeChance4": 44,
+     "LocalIncreasedCriticalStrikeChance5": 59,
+     "LocalIncreasedCriticalStrikeChance6": 73
     },
     "LocalCriticalStrikeMultiplier": {
      "LocalCriticalMultiplier1": 8,
@@ -97,14 +106,6 @@
      "StunDamageIncrease5": 58,
      "StunDamageIncrease6": 74
     },
-    "LocalStunDuration": {
-     "StunDuration1": 5,
-     "StunDuration2": 18,
-     "StunDuration3": 30,
-     "StunDuration4": 44,
-     "StunDuration5": 58,
-     "StunDuration6": 71
-    },
     "ManaGainedFromEnemyDeath": {
      "ManaGainedFromEnemyDeath1": 1,
      "ManaGainedFromEnemyDeath2": 12,
@@ -120,6 +121,9 @@
      "ManaLeechLocal3": 38,
      "ManaLeechLocal4": 54,
      "ManaLeechLocal5": 65
+    },
+    "MovementVelocityPenaltyWhilePerformingAction": {
+     "ReducedMovementSpeedPenalty1": 55
     },
     "Strength": {
      "Strength1": 1,
@@ -226,9 +230,6 @@
     },
     "LocalAttributeRequirements": {
      "CorruptionReducedLocalAttributeRequirements1": 1
-    },
-    "LocalChanceToPoisonOnHit": {
-     "CorruptionLocalChanceToPoison1": 1
     },
     "LocalChaosDamage": {
      "CorruptionLocalAddedChaosDamage1": 1
@@ -265,13 +266,22 @@
  },
  "maraketh_basetype,spear,one_hand_weapon,onehand,weapon,default": {
   "bases": [
+   "Flying Spear",
    "Forked Spear",
+   "Pronged Spear",
    "Soaring Spear",
    "War Spear",
    "Winged Spear"
   ],
   "mods": {
    "suffix": {
+    "AdditionalFrenzyChargeChance": {
+     "ChanceForAdditionalFrenzy1": 50
+    },
+    "DamagingAilmentEffect": {
+     "DamagingAilmentMagnitude1": 55,
+     "DamagingAilmentMagnitude2": 70
+    },
     "Dexterity": {
      "Dexterity1": 1,
      "Dexterity2": 11,
@@ -323,13 +333,13 @@
      "ReducedLocalAttributeRequirements4": 52,
      "ReducedLocalAttributeRequirements5": 60
     },
-    "LocalBaseCriticalStrikeChance": {
-     "LocalCriticalStrikeChance1": 1,
-     "LocalCriticalStrikeChance2": 20,
-     "LocalCriticalStrikeChance3": 30,
-     "LocalCriticalStrikeChance4": 44,
-     "LocalCriticalStrikeChance5": 59,
-     "LocalCriticalStrikeChance6": 73
+    "LocalCriticalStrikeChance": {
+     "LocalIncreasedCriticalStrikeChance1": 1,
+     "LocalIncreasedCriticalStrikeChance2": 20,
+     "LocalIncreasedCriticalStrikeChance3": 30,
+     "LocalIncreasedCriticalStrikeChance4": 44,
+     "LocalIncreasedCriticalStrikeChance5": 59,
+     "LocalIncreasedCriticalStrikeChance6": 73
     },
     "LocalCriticalStrikeMultiplier": {
      "LocalCriticalMultiplier1": 8,
@@ -362,14 +372,6 @@
      "StunDamageIncrease5": 58,
      "StunDamageIncrease6": 74
     },
-    "LocalStunDuration": {
-     "StunDuration1": 5,
-     "StunDuration2": 18,
-     "StunDuration3": 30,
-     "StunDuration4": 44,
-     "StunDuration5": 58,
-     "StunDuration6": 71
-    },
     "ManaGainedFromEnemyDeath": {
      "ManaGainedFromEnemyDeath1": 1,
      "ManaGainedFromEnemyDeath2": 12,
@@ -385,6 +387,9 @@
      "ManaLeechLocal3": 38,
      "ManaLeechLocal4": 54,
      "ManaLeechLocal5": 65
+    },
+    "MovementVelocityPenaltyWhilePerformingAction": {
+     "ReducedMovementSpeedPenalty1": 55
     },
     "Strength": {
      "Strength1": 1,
@@ -491,9 +496,6 @@
     },
     "LocalAttributeRequirements": {
      "CorruptionReducedLocalAttributeRequirements1": 1
-    },
-    "LocalChanceToPoisonOnHit": {
-     "CorruptionLocalChanceToPoison1": 1
     },
     "LocalChaosDamage": {
      "CorruptionLocalAddedChaosDamage1": 1
@@ -531,10 +533,19 @@
  "vaal_basetype,spear,one_hand_weapon,onehand,weapon,default": {
   "bases": [
    "Barbed Spear",
-   "Broad Spear"
+   "Broad Spear",
+   "Grand Spear",
+   "Spiked Spear"
   ],
   "mods": {
    "suffix": {
+    "AdditionalFrenzyChargeChance": {
+     "ChanceForAdditionalFrenzy1": 50
+    },
+    "DamagingAilmentEffect": {
+     "DamagingAilmentMagnitude1": 55,
+     "DamagingAilmentMagnitude2": 70
+    },
     "Dexterity": {
      "Dexterity1": 1,
      "Dexterity2": 11,
@@ -586,13 +597,13 @@
      "ReducedLocalAttributeRequirements4": 52,
      "ReducedLocalAttributeRequirements5": 60
     },
-    "LocalBaseCriticalStrikeChance": {
-     "LocalCriticalStrikeChance1": 1,
-     "LocalCriticalStrikeChance2": 20,
-     "LocalCriticalStrikeChance3": 30,
-     "LocalCriticalStrikeChance4": 44,
-     "LocalCriticalStrikeChance5": 59,
-     "LocalCriticalStrikeChance6": 73
+    "LocalCriticalStrikeChance": {
+     "LocalIncreasedCriticalStrikeChance1": 1,
+     "LocalIncreasedCriticalStrikeChance2": 20,
+     "LocalIncreasedCriticalStrikeChance3": 30,
+     "LocalIncreasedCriticalStrikeChance4": 44,
+     "LocalIncreasedCriticalStrikeChance5": 59,
+     "LocalIncreasedCriticalStrikeChance6": 73
     },
     "LocalCriticalStrikeMultiplier": {
      "LocalCriticalMultiplier1": 8,
@@ -625,14 +636,6 @@
      "StunDamageIncrease5": 58,
      "StunDamageIncrease6": 74
     },
-    "LocalStunDuration": {
-     "StunDuration1": 5,
-     "StunDuration2": 18,
-     "StunDuration3": 30,
-     "StunDuration4": 44,
-     "StunDuration5": 58,
-     "StunDuration6": 71
-    },
     "ManaGainedFromEnemyDeath": {
      "ManaGainedFromEnemyDeath1": 1,
      "ManaGainedFromEnemyDeath2": 12,
@@ -648,6 +651,9 @@
      "ManaLeechLocal3": 38,
      "ManaLeechLocal4": 54,
      "ManaLeechLocal5": 65
+    },
+    "MovementVelocityPenaltyWhilePerformingAction": {
+     "ReducedMovementSpeedPenalty1": 55
     },
     "Strength": {
      "Strength1": 1,
@@ -754,9 +760,6 @@
     },
     "LocalAttributeRequirements": {
      "CorruptionReducedLocalAttributeRequirements1": 1
-    },
-    "LocalChanceToPoisonOnHit": {
-     "CorruptionLocalChanceToPoison1": 1
     },
     "LocalChaosDamage": {
      "CorruptionLocalAddedChaosDamage1": 1
@@ -800,6 +803,13 @@
   ],
   "mods": {
    "suffix": {
+    "AdditionalFrenzyChargeChance": {
+     "ChanceForAdditionalFrenzy1": 50
+    },
+    "DamagingAilmentEffect": {
+     "DamagingAilmentMagnitude1": 55,
+     "DamagingAilmentMagnitude2": 70
+    },
     "Dexterity": {
      "Dexterity1": 1,
      "Dexterity2": 11,
@@ -851,13 +861,13 @@
      "ReducedLocalAttributeRequirements4": 52,
      "ReducedLocalAttributeRequirements5": 60
     },
-    "LocalBaseCriticalStrikeChance": {
-     "LocalCriticalStrikeChance1": 1,
-     "LocalCriticalStrikeChance2": 20,
-     "LocalCriticalStrikeChance3": 30,
-     "LocalCriticalStrikeChance4": 44,
-     "LocalCriticalStrikeChance5": 59,
-     "LocalCriticalStrikeChance6": 73
+    "LocalCriticalStrikeChance": {
+     "LocalIncreasedCriticalStrikeChance1": 1,
+     "LocalIncreasedCriticalStrikeChance2": 20,
+     "LocalIncreasedCriticalStrikeChance3": 30,
+     "LocalIncreasedCriticalStrikeChance4": 44,
+     "LocalIncreasedCriticalStrikeChance5": 59,
+     "LocalIncreasedCriticalStrikeChance6": 73
     },
     "LocalCriticalStrikeMultiplier": {
      "LocalCriticalMultiplier1": 8,
@@ -890,14 +900,6 @@
      "StunDamageIncrease5": 58,
      "StunDamageIncrease6": 74
     },
-    "LocalStunDuration": {
-     "StunDuration1": 5,
-     "StunDuration2": 18,
-     "StunDuration3": 30,
-     "StunDuration4": 44,
-     "StunDuration5": 58,
-     "StunDuration6": 71
-    },
     "ManaGainedFromEnemyDeath": {
      "ManaGainedFromEnemyDeath1": 1,
      "ManaGainedFromEnemyDeath2": 12,
@@ -913,6 +915,9 @@
      "ManaLeechLocal3": 38,
      "ManaLeechLocal4": 54,
      "ManaLeechLocal5": 65
+    },
+    "MovementVelocityPenaltyWhilePerformingAction": {
+     "ReducedMovementSpeedPenalty1": 55
     },
     "Strength": {
      "Strength1": 1,
@@ -1020,8 +1025,529 @@
     "LocalAttributeRequirements": {
      "CorruptionReducedLocalAttributeRequirements1": 1
     },
-    "LocalChanceToPoisonOnHit": {
-     "CorruptionLocalChanceToPoison1": 1
+    "LocalChaosDamage": {
+     "CorruptionLocalAddedChaosDamage1": 1
+    },
+    "LocalColdDamage": {
+     "CorruptionLocalAddedColdDamage1": 1
+    },
+    "LocalCriticalStrikeMultiplier": {
+     "CorruptionLocalCriticalStrikeMultiplier1": 1
+    },
+    "LocalFireDamage": {
+     "CorruptionLocalAddedFireDamage1": 1
+    },
+    "LocalIncreasedAttackSpeed": {
+     "CorruptionLocalIncreasedAttackSpeed1": 1
+    },
+    "LocalLightningDamage": {
+     "CorruptionLocalAddedLightningDamage1": 1
+    },
+    "LocalPhysicalDamagePercent": {
+     "CorruptionLocalIncreasedPhysicalDamagePercent1": 1
+    },
+    "LocalRageOnHit": {
+     "CorruptionLocalRageOnHit1": 1
+    },
+    "LocalStunDamageIncrease": {
+     "CorruptionLocalStunDamageIncrease1": 1
+    },
+    "LocalWeaponRangeIncrease": {
+     "CorruptionLocalWeaponRangeIncrease1": 1
+    }
+   }
+  }
+ },
+ "oriath_basetype,spear,one_hand_weapon,onehand,weapon,default": {
+  "bases": [
+   "Bladed Spear",
+   "Striking Spear",
+   "Temple Spear"
+  ],
+  "mods": {
+   "suffix": {
+    "AdditionalFrenzyChargeChance": {
+     "ChanceForAdditionalFrenzy1": 50
+    },
+    "DamagingAilmentEffect": {
+     "DamagingAilmentMagnitude1": 55,
+     "DamagingAilmentMagnitude2": 70
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "GlobalMeleeSkillGemLevelWeapon2": 18,
+     "GlobalMeleeSkillGemLevelWeapon3": 36,
+     "GlobalMeleeSkillGemLevelWeapon4": 55,
+     "GlobalMeleeSkillGemLevelWeapon5": 81
+    },
+    "GlobalIncreaseProjectileSkillGemLevelWeapon": {
+     "GlobalProjectileSkillGemLevelWeapon2": 18,
+     "GlobalProjectileSkillGemLevelWeapon3": 36,
+     "GlobalProjectileSkillGemLevelWeapon4": 55,
+     "GlobalProjectileSkillGemLevelWeapon5": 81
+    },
+    "LifeGainPerTargetLocal": {
+     "LifeGainPerTargetLocal1": 8,
+     "LifeGainPerTargetLocal2": 20,
+     "LifeGainPerTargetLocal3": 30,
+     "LifeGainPerTargetLocal4": 40
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LifeLeechLocalPermyriad": {
+     "LifeLeechLocal2": 21,
+     "LifeLeechLocal3": 38,
+     "LifeLeechLocal4": 54,
+     "LifeLeechLocal5": 65
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "LocalCriticalStrikeChance": {
+     "LocalIncreasedCriticalStrikeChance1": 1,
+     "LocalIncreasedCriticalStrikeChance2": 20,
+     "LocalIncreasedCriticalStrikeChance3": 30,
+     "LocalIncreasedCriticalStrikeChance4": 44,
+     "LocalIncreasedCriticalStrikeChance5": 59,
+     "LocalIncreasedCriticalStrikeChance6": 73
+    },
+    "LocalCriticalStrikeMultiplier": {
+     "LocalCriticalMultiplier1": 8,
+     "LocalCriticalMultiplier2": 21,
+     "LocalCriticalMultiplier3": 30,
+     "LocalCriticalMultiplier4": 44,
+     "LocalCriticalMultiplier5": 59,
+     "LocalCriticalMultiplier6": 73
+    },
+    "LocalIncreasedAttackSpeed": {
+     "LocalIncreasedAttackSpeed1": 1,
+     "LocalIncreasedAttackSpeed2": 11,
+     "LocalIncreasedAttackSpeed3": 22,
+     "LocalIncreasedAttackSpeed4": 30,
+     "LocalIncreasedAttackSpeed5": 37,
+     "LocalIncreasedAttackSpeed6": 45,
+     "LocalIncreasedAttackSpeed7": 60,
+     "LocalIncreasedAttackSpeed8": 77
+    },
+    "LocalLightRadiusAndAccuracy": {
+     "LocalLightRadiusAndAccuracy1": 8,
+     "LocalLightRadiusAndAccuracy2": 15,
+     "LocalLightRadiusAndAccuracy3": 30
+    },
+    "LocalStunDamageIncrease": {
+     "StunDamageIncrease1": 5,
+     "StunDamageIncrease2": 20,
+     "StunDamageIncrease3": 30,
+     "StunDamageIncrease4": 44,
+     "StunDamageIncrease5": 58,
+     "StunDamageIncrease6": 74
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaLeechLocalPermyriad": {
+     "ManaLeechLocal2": 21,
+     "ManaLeechLocal3": 38,
+     "ManaLeechLocal4": 54,
+     "ManaLeechLocal5": 65
+    },
+    "MovementVelocityPenaltyWhilePerformingAction": {
+     "ReducedMovementSpeedPenalty1": 55
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    }
+   },
+   "prefix": {
+    "IncreasedWeaponElementalDamagePercent": {
+     "WeaponElementalDamage1": 4,
+     "WeaponElementalDamage2": 16,
+     "WeaponElementalDamage3": 33,
+     "WeaponElementalDamage4": 46,
+     "WeaponElementalDamage5": 60,
+     "WeaponElementalDamage6_": 81
+    },
+    "LocalAccuracyRating": {
+     "LocalIncreasedAccuracy1": 8,
+     "LocalIncreasedAccuracy2": 13,
+     "LocalIncreasedAccuracy3": 18,
+     "LocalIncreasedAccuracy4": 26,
+     "LocalIncreasedAccuracy5": 36,
+     "LocalIncreasedAccuracy6": 48,
+     "LocalIncreasedAccuracy7": 58,
+     "LocalIncreasedAccuracy8": 67,
+     "LocalIncreasedAccuracy9_": 76
+    },
+    "LocalColdDamage": {
+     "LocalAddedColdDamage1": 1,
+     "LocalAddedColdDamage2": 8,
+     "LocalAddedColdDamage3": 16,
+     "LocalAddedColdDamage4": 33,
+     "LocalAddedColdDamage5": 46,
+     "LocalAddedColdDamage6": 54,
+     "LocalAddedColdDamage7": 60,
+     "LocalAddedColdDamage8": 65,
+     "LocalAddedColdDamage9": 75,
+     "LocalAddedColdDamage10__": 81
+    },
+    "LocalFireDamage": {
+     "LocalAddedFireDamage1": 1,
+     "LocalAddedFireDamage2": 8,
+     "LocalAddedFireDamage3": 16,
+     "LocalAddedFireDamage4": 33,
+     "LocalAddedFireDamage5": 46,
+     "LocalAddedFireDamage6": 54,
+     "LocalAddedFireDamage7": 60,
+     "LocalAddedFireDamage8": 65,
+     "LocalAddedFireDamage9": 75,
+     "LocalAddedFireDamage10_": 81
+    },
+    "LocalIncreasedPhysicalDamagePercentAndAccuracyRating": {
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating1": 8,
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating2": 14,
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating3": 23,
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating4": 38,
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating5": 54,
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating6": 65,
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating7": 70,
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating8": 81
+    },
+    "LocalLightningDamage": {
+     "LocalAddedLightningDamage1": 1,
+     "LocalAddedLightningDamage2": 8,
+     "LocalAddedLightningDamage3": 16,
+     "LocalAddedLightningDamage4": 33,
+     "LocalAddedLightningDamage5": 46,
+     "LocalAddedLightningDamage6": 54,
+     "LocalAddedLightningDamage7": 60,
+     "LocalAddedLightningDamage8": 65,
+     "LocalAddedLightningDamage9": 75,
+     "LocalAddedLightningDamage10": 81
+    },
+    "LocalPhysicalDamage": {
+     "LocalAddedPhysicalDamage1": 1,
+     "LocalAddedPhysicalDamage2": 8,
+     "LocalAddedPhysicalDamage3": 16,
+     "LocalAddedPhysicalDamage4": 33,
+     "LocalAddedPhysicalDamage5": 46,
+     "LocalAddedPhysicalDamage6": 54,
+     "LocalAddedPhysicalDamage7": 60,
+     "LocalAddedPhysicalDamage8": 65,
+     "LocalAddedPhysicalDamage9": 75
+    },
+    "LocalPhysicalDamagePercent": {
+     "LocalIncreasedPhysicalDamagePercent1": 1,
+     "LocalIncreasedPhysicalDamagePercent2": 8,
+     "LocalIncreasedPhysicalDamagePercent3": 16,
+     "LocalIncreasedPhysicalDamagePercent4": 33,
+     "LocalIncreasedPhysicalDamagePercent5": 46,
+     "LocalIncreasedPhysicalDamagePercent6": 60,
+     "LocalIncreasedPhysicalDamagePercent7": 75,
+     "LocalIncreasedPhysicalDamagePercent8": 82
+    }
+   },
+   "corrupted": {
+    "IncreasedWeaponElementalDamagePercent": {
+     "CorruptionWeaponElementalDamage1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalChaosDamage": {
+     "CorruptionLocalAddedChaosDamage1": 1
+    },
+    "LocalColdDamage": {
+     "CorruptionLocalAddedColdDamage1": 1
+    },
+    "LocalCriticalStrikeMultiplier": {
+     "CorruptionLocalCriticalStrikeMultiplier1": 1
+    },
+    "LocalFireDamage": {
+     "CorruptionLocalAddedFireDamage1": 1
+    },
+    "LocalIncreasedAttackSpeed": {
+     "CorruptionLocalIncreasedAttackSpeed1": 1
+    },
+    "LocalLightningDamage": {
+     "CorruptionLocalAddedLightningDamage1": 1
+    },
+    "LocalPhysicalDamagePercent": {
+     "CorruptionLocalIncreasedPhysicalDamagePercent1": 1
+    },
+    "LocalRageOnHit": {
+     "CorruptionLocalRageOnHit1": 1
+    },
+    "LocalStunDamageIncrease": {
+     "CorruptionLocalStunDamageIncrease1": 1
+    },
+    "LocalWeaponRangeIncrease": {
+     "CorruptionLocalWeaponRangeIncrease1": 1
+    }
+   }
+  }
+ },
+ "thebeast_basetype,spear,one_hand_weapon,onehand,weapon,default": {
+  "bases": [
+   "Helix Spear"
+  ],
+  "mods": {
+   "suffix": {
+    "AdditionalFrenzyChargeChance": {
+     "ChanceForAdditionalFrenzy1": 50
+    },
+    "DamagingAilmentEffect": {
+     "DamagingAilmentMagnitude1": 55,
+     "DamagingAilmentMagnitude2": 70
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "GlobalMeleeSkillGemLevelWeapon2": 18,
+     "GlobalMeleeSkillGemLevelWeapon3": 36,
+     "GlobalMeleeSkillGemLevelWeapon4": 55,
+     "GlobalMeleeSkillGemLevelWeapon5": 81
+    },
+    "GlobalIncreaseProjectileSkillGemLevelWeapon": {
+     "GlobalProjectileSkillGemLevelWeapon2": 18,
+     "GlobalProjectileSkillGemLevelWeapon3": 36,
+     "GlobalProjectileSkillGemLevelWeapon4": 55,
+     "GlobalProjectileSkillGemLevelWeapon5": 81
+    },
+    "LifeGainPerTargetLocal": {
+     "LifeGainPerTargetLocal1": 8,
+     "LifeGainPerTargetLocal2": 20,
+     "LifeGainPerTargetLocal3": 30,
+     "LifeGainPerTargetLocal4": 40
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LifeLeechLocalPermyriad": {
+     "LifeLeechLocal2": 21,
+     "LifeLeechLocal3": 38,
+     "LifeLeechLocal4": 54,
+     "LifeLeechLocal5": 65
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "LocalCriticalStrikeChance": {
+     "LocalIncreasedCriticalStrikeChance1": 1,
+     "LocalIncreasedCriticalStrikeChance2": 20,
+     "LocalIncreasedCriticalStrikeChance3": 30,
+     "LocalIncreasedCriticalStrikeChance4": 44,
+     "LocalIncreasedCriticalStrikeChance5": 59,
+     "LocalIncreasedCriticalStrikeChance6": 73
+    },
+    "LocalCriticalStrikeMultiplier": {
+     "LocalCriticalMultiplier1": 8,
+     "LocalCriticalMultiplier2": 21,
+     "LocalCriticalMultiplier3": 30,
+     "LocalCriticalMultiplier4": 44,
+     "LocalCriticalMultiplier5": 59,
+     "LocalCriticalMultiplier6": 73
+    },
+    "LocalIncreasedAttackSpeed": {
+     "LocalIncreasedAttackSpeed1": 1,
+     "LocalIncreasedAttackSpeed2": 11,
+     "LocalIncreasedAttackSpeed3": 22,
+     "LocalIncreasedAttackSpeed4": 30,
+     "LocalIncreasedAttackSpeed5": 37,
+     "LocalIncreasedAttackSpeed6": 45,
+     "LocalIncreasedAttackSpeed7": 60,
+     "LocalIncreasedAttackSpeed8": 77
+    },
+    "LocalLightRadiusAndAccuracy": {
+     "LocalLightRadiusAndAccuracy1": 8,
+     "LocalLightRadiusAndAccuracy2": 15,
+     "LocalLightRadiusAndAccuracy3": 30
+    },
+    "LocalStunDamageIncrease": {
+     "StunDamageIncrease1": 5,
+     "StunDamageIncrease2": 20,
+     "StunDamageIncrease3": 30,
+     "StunDamageIncrease4": 44,
+     "StunDamageIncrease5": 58,
+     "StunDamageIncrease6": 74
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaLeechLocalPermyriad": {
+     "ManaLeechLocal2": 21,
+     "ManaLeechLocal3": 38,
+     "ManaLeechLocal4": 54,
+     "ManaLeechLocal5": 65
+    },
+    "MovementVelocityPenaltyWhilePerformingAction": {
+     "ReducedMovementSpeedPenalty1": 55
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    }
+   },
+   "prefix": {
+    "IncreasedWeaponElementalDamagePercent": {
+     "WeaponElementalDamage1": 4,
+     "WeaponElementalDamage2": 16,
+     "WeaponElementalDamage3": 33,
+     "WeaponElementalDamage4": 46,
+     "WeaponElementalDamage5": 60,
+     "WeaponElementalDamage6_": 81
+    },
+    "LocalAccuracyRating": {
+     "LocalIncreasedAccuracy1": 8,
+     "LocalIncreasedAccuracy2": 13,
+     "LocalIncreasedAccuracy3": 18,
+     "LocalIncreasedAccuracy4": 26,
+     "LocalIncreasedAccuracy5": 36,
+     "LocalIncreasedAccuracy6": 48,
+     "LocalIncreasedAccuracy7": 58,
+     "LocalIncreasedAccuracy8": 67,
+     "LocalIncreasedAccuracy9_": 76
+    },
+    "LocalColdDamage": {
+     "LocalAddedColdDamage1": 1,
+     "LocalAddedColdDamage2": 8,
+     "LocalAddedColdDamage3": 16,
+     "LocalAddedColdDamage4": 33,
+     "LocalAddedColdDamage5": 46,
+     "LocalAddedColdDamage6": 54,
+     "LocalAddedColdDamage7": 60,
+     "LocalAddedColdDamage8": 65,
+     "LocalAddedColdDamage9": 75,
+     "LocalAddedColdDamage10__": 81
+    },
+    "LocalFireDamage": {
+     "LocalAddedFireDamage1": 1,
+     "LocalAddedFireDamage2": 8,
+     "LocalAddedFireDamage3": 16,
+     "LocalAddedFireDamage4": 33,
+     "LocalAddedFireDamage5": 46,
+     "LocalAddedFireDamage6": 54,
+     "LocalAddedFireDamage7": 60,
+     "LocalAddedFireDamage8": 65,
+     "LocalAddedFireDamage9": 75,
+     "LocalAddedFireDamage10_": 81
+    },
+    "LocalIncreasedPhysicalDamagePercentAndAccuracyRating": {
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating1": 8,
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating2": 14,
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating3": 23,
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating4": 38,
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating5": 54,
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating6": 65,
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating7": 70,
+     "LocalIncreasedPhysicalDamagePercentAndAccuracyRating8": 81
+    },
+    "LocalLightningDamage": {
+     "LocalAddedLightningDamage1": 1,
+     "LocalAddedLightningDamage2": 8,
+     "LocalAddedLightningDamage3": 16,
+     "LocalAddedLightningDamage4": 33,
+     "LocalAddedLightningDamage5": 46,
+     "LocalAddedLightningDamage6": 54,
+     "LocalAddedLightningDamage7": 60,
+     "LocalAddedLightningDamage8": 65,
+     "LocalAddedLightningDamage9": 75,
+     "LocalAddedLightningDamage10": 81
+    },
+    "LocalPhysicalDamage": {
+     "LocalAddedPhysicalDamage1": 1,
+     "LocalAddedPhysicalDamage2": 8,
+     "LocalAddedPhysicalDamage3": 16,
+     "LocalAddedPhysicalDamage4": 33,
+     "LocalAddedPhysicalDamage5": 46,
+     "LocalAddedPhysicalDamage6": 54,
+     "LocalAddedPhysicalDamage7": 60,
+     "LocalAddedPhysicalDamage8": 65,
+     "LocalAddedPhysicalDamage9": 75
+    },
+    "LocalPhysicalDamagePercent": {
+     "LocalIncreasedPhysicalDamagePercent1": 1,
+     "LocalIncreasedPhysicalDamagePercent2": 8,
+     "LocalIncreasedPhysicalDamagePercent3": 16,
+     "LocalIncreasedPhysicalDamagePercent4": 33,
+     "LocalIncreasedPhysicalDamagePercent5": 46,
+     "LocalIncreasedPhysicalDamagePercent6": 60,
+     "LocalIncreasedPhysicalDamagePercent7": 75,
+     "LocalIncreasedPhysicalDamagePercent8": 82
+    }
+   },
+   "corrupted": {
+    "IncreasedWeaponElementalDamagePercent": {
+     "CorruptionWeaponElementalDamage1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
     },
     "LocalChaosDamage": {
      "CorruptionLocalAddedChaosDamage1": 1
@@ -1060,22 +1586,20 @@
   "bases": [
    "Branched Spear",
    "Coursing Spear",
-   "Flying Spear",
-   "Grand Spear",
-   "Helix Spear",
    "Jagged Spear",
    "Massive Spear",
-   "Orichalcum Spear",
-   "Pronged Spear",
-   "Spiked Spear",
-   "Stalking Spear",
    "Steelhead Spear",
-   "Striking Spear",
-   "Swift Spear",
-   "Sword Spear"
+   "Swift Spear"
   ],
   "mods": {
    "suffix": {
+    "AdditionalFrenzyChargeChance": {
+     "ChanceForAdditionalFrenzy1": 50
+    },
+    "DamagingAilmentEffect": {
+     "DamagingAilmentMagnitude1": 55,
+     "DamagingAilmentMagnitude2": 70
+    },
     "Dexterity": {
      "Dexterity1": 1,
      "Dexterity2": 11,
@@ -1127,13 +1651,13 @@
      "ReducedLocalAttributeRequirements4": 52,
      "ReducedLocalAttributeRequirements5": 60
     },
-    "LocalBaseCriticalStrikeChance": {
-     "LocalCriticalStrikeChance1": 1,
-     "LocalCriticalStrikeChance2": 20,
-     "LocalCriticalStrikeChance3": 30,
-     "LocalCriticalStrikeChance4": 44,
-     "LocalCriticalStrikeChance5": 59,
-     "LocalCriticalStrikeChance6": 73
+    "LocalCriticalStrikeChance": {
+     "LocalIncreasedCriticalStrikeChance1": 1,
+     "LocalIncreasedCriticalStrikeChance2": 20,
+     "LocalIncreasedCriticalStrikeChance3": 30,
+     "LocalIncreasedCriticalStrikeChance4": 44,
+     "LocalIncreasedCriticalStrikeChance5": 59,
+     "LocalIncreasedCriticalStrikeChance6": 73
     },
     "LocalCriticalStrikeMultiplier": {
      "LocalCriticalMultiplier1": 8,
@@ -1166,14 +1690,6 @@
      "StunDamageIncrease5": 58,
      "StunDamageIncrease6": 74
     },
-    "LocalStunDuration": {
-     "StunDuration1": 5,
-     "StunDuration2": 18,
-     "StunDuration3": 30,
-     "StunDuration4": 44,
-     "StunDuration5": 58,
-     "StunDuration6": 71
-    },
     "ManaGainedFromEnemyDeath": {
      "ManaGainedFromEnemyDeath1": 1,
      "ManaGainedFromEnemyDeath2": 12,
@@ -1189,6 +1705,9 @@
      "ManaLeechLocal3": 38,
      "ManaLeechLocal4": 54,
      "ManaLeechLocal5": 65
+    },
+    "MovementVelocityPenaltyWhilePerformingAction": {
+     "ReducedMovementSpeedPenalty1": 55
     },
     "Strength": {
      "Strength1": 1,
@@ -1295,9 +1814,6 @@
     },
     "LocalAttributeRequirements": {
      "CorruptionReducedLocalAttributeRequirements1": 1
-    },
-    "LocalChanceToPoisonOnHit": {
-     "CorruptionLocalChanceToPoison1": 1
     },
     "LocalChaosDamage": {
      "CorruptionLocalAddedChaosDamage1": 1
@@ -1341,6 +1857,13 @@
   ],
   "mods": {
    "suffix": {
+    "AdditionalFrenzyChargeChance": {
+     "ChanceForAdditionalFrenzy1": 50
+    },
+    "DamagingAilmentEffect": {
+     "DamagingAilmentMagnitude1": 55,
+     "DamagingAilmentMagnitude2": 70
+    },
     "Dexterity": {
      "Dexterity1": 1,
      "Dexterity2": 11,
@@ -1392,13 +1915,13 @@
      "ReducedLocalAttributeRequirements4": 52,
      "ReducedLocalAttributeRequirements5": 60
     },
-    "LocalBaseCriticalStrikeChance": {
-     "LocalCriticalStrikeChance1": 1,
-     "LocalCriticalStrikeChance2": 20,
-     "LocalCriticalStrikeChance3": 30,
-     "LocalCriticalStrikeChance4": 44,
-     "LocalCriticalStrikeChance5": 59,
-     "LocalCriticalStrikeChance6": 73
+    "LocalCriticalStrikeChance": {
+     "LocalIncreasedCriticalStrikeChance1": 1,
+     "LocalIncreasedCriticalStrikeChance2": 20,
+     "LocalIncreasedCriticalStrikeChance3": 30,
+     "LocalIncreasedCriticalStrikeChance4": 44,
+     "LocalIncreasedCriticalStrikeChance5": 59,
+     "LocalIncreasedCriticalStrikeChance6": 73
     },
     "LocalCriticalStrikeMultiplier": {
      "LocalCriticalMultiplier1": 8,
@@ -1431,14 +1954,6 @@
      "StunDamageIncrease5": 58,
      "StunDamageIncrease6": 74
     },
-    "LocalStunDuration": {
-     "StunDuration1": 5,
-     "StunDuration2": 18,
-     "StunDuration3": 30,
-     "StunDuration4": 44,
-     "StunDuration5": 58,
-     "StunDuration6": 71
-    },
     "ManaGainedFromEnemyDeath": {
      "ManaGainedFromEnemyDeath1": 1,
      "ManaGainedFromEnemyDeath2": 12,
@@ -1454,6 +1969,9 @@
      "ManaLeechLocal3": 38,
      "ManaLeechLocal4": 54,
      "ManaLeechLocal5": 65
+    },
+    "MovementVelocityPenaltyWhilePerformingAction": {
+     "ReducedMovementSpeedPenalty1": 55
     },
     "Strength": {
      "Strength1": 1,
@@ -1560,9 +2078,6 @@
     },
     "LocalAttributeRequirements": {
      "CorruptionReducedLocalAttributeRequirements1": 1
-    },
-    "LocalChanceToPoisonOnHit": {
-     "CorruptionLocalChanceToPoison1": 1
     },
     "LocalChaosDamage": {
      "CorruptionLocalAddedChaosDamage1": 1
@@ -1605,6 +2120,13 @@
   ],
   "mods": {
    "suffix": {
+    "AdditionalFrenzyChargeChance": {
+     "ChanceForAdditionalFrenzy1": 50
+    },
+    "DamagingAilmentEffect": {
+     "DamagingAilmentMagnitude1": 55,
+     "DamagingAilmentMagnitude2": 70
+    },
     "Dexterity": {
      "Dexterity1": 1,
      "Dexterity2": 11,
@@ -1656,13 +2178,13 @@
      "ReducedLocalAttributeRequirements4": 52,
      "ReducedLocalAttributeRequirements5": 60
     },
-    "LocalBaseCriticalStrikeChance": {
-     "LocalCriticalStrikeChance1": 1,
-     "LocalCriticalStrikeChance2": 20,
-     "LocalCriticalStrikeChance3": 30,
-     "LocalCriticalStrikeChance4": 44,
-     "LocalCriticalStrikeChance5": 59,
-     "LocalCriticalStrikeChance6": 73
+    "LocalCriticalStrikeChance": {
+     "LocalIncreasedCriticalStrikeChance1": 1,
+     "LocalIncreasedCriticalStrikeChance2": 20,
+     "LocalIncreasedCriticalStrikeChance3": 30,
+     "LocalIncreasedCriticalStrikeChance4": 44,
+     "LocalIncreasedCriticalStrikeChance5": 59,
+     "LocalIncreasedCriticalStrikeChance6": 73
     },
     "LocalCriticalStrikeMultiplier": {
      "LocalCriticalMultiplier1": 8,
@@ -1695,14 +2217,6 @@
      "StunDamageIncrease5": 58,
      "StunDamageIncrease6": 74
     },
-    "LocalStunDuration": {
-     "StunDuration1": 5,
-     "StunDuration2": 18,
-     "StunDuration3": 30,
-     "StunDuration4": 44,
-     "StunDuration5": 58,
-     "StunDuration6": 71
-    },
     "ManaGainedFromEnemyDeath": {
      "ManaGainedFromEnemyDeath1": 1,
      "ManaGainedFromEnemyDeath2": 12,
@@ -1718,6 +2232,9 @@
      "ManaLeechLocal3": 38,
      "ManaLeechLocal4": 54,
      "ManaLeechLocal5": 65
+    },
+    "MovementVelocityPenaltyWhilePerformingAction": {
+     "ReducedMovementSpeedPenalty1": 55
     },
     "Strength": {
      "Strength1": 1,
@@ -1824,9 +2341,6 @@
     },
     "LocalAttributeRequirements": {
      "CorruptionReducedLocalAttributeRequirements1": 1
-    },
-    "LocalChanceToPoisonOnHit": {
-     "CorruptionLocalChanceToPoison1": 1
     },
     "LocalChaosDamage": {
      "CorruptionLocalAddedChaosDamage1": 1
@@ -1867,6 +2381,13 @@
   ],
   "mods": {
    "suffix": {
+    "AdditionalFrenzyChargeChance": {
+     "ChanceForAdditionalFrenzy1": 50
+    },
+    "DamagingAilmentEffect": {
+     "DamagingAilmentMagnitude1": 55,
+     "DamagingAilmentMagnitude2": 70
+    },
     "Dexterity": {
      "Dexterity1": 1,
      "Dexterity2": 11,
@@ -1918,13 +2439,13 @@
      "ReducedLocalAttributeRequirements4": 52,
      "ReducedLocalAttributeRequirements5": 60
     },
-    "LocalBaseCriticalStrikeChance": {
-     "LocalCriticalStrikeChance1": 1,
-     "LocalCriticalStrikeChance2": 20,
-     "LocalCriticalStrikeChance3": 30,
-     "LocalCriticalStrikeChance4": 44,
-     "LocalCriticalStrikeChance5": 59,
-     "LocalCriticalStrikeChance6": 73
+    "LocalCriticalStrikeChance": {
+     "LocalIncreasedCriticalStrikeChance1": 1,
+     "LocalIncreasedCriticalStrikeChance2": 20,
+     "LocalIncreasedCriticalStrikeChance3": 30,
+     "LocalIncreasedCriticalStrikeChance4": 44,
+     "LocalIncreasedCriticalStrikeChance5": 59,
+     "LocalIncreasedCriticalStrikeChance6": 73
     },
     "LocalCriticalStrikeMultiplier": {
      "LocalCriticalMultiplier1": 8,
@@ -1957,14 +2478,6 @@
      "StunDamageIncrease5": 58,
      "StunDamageIncrease6": 74
     },
-    "LocalStunDuration": {
-     "StunDuration1": 5,
-     "StunDuration2": 18,
-     "StunDuration3": 30,
-     "StunDuration4": 44,
-     "StunDuration5": 58,
-     "StunDuration6": 71
-    },
     "ManaGainedFromEnemyDeath": {
      "ManaGainedFromEnemyDeath1": 1,
      "ManaGainedFromEnemyDeath2": 12,
@@ -1980,6 +2493,9 @@
      "ManaLeechLocal3": 38,
      "ManaLeechLocal4": 54,
      "ManaLeechLocal5": 65
+    },
+    "MovementVelocityPenaltyWhilePerformingAction": {
+     "ReducedMovementSpeedPenalty1": 55
     },
     "Strength": {
      "Strength1": 1,
@@ -2086,9 +2602,6 @@
     },
     "LocalAttributeRequirements": {
      "CorruptionReducedLocalAttributeRequirements1": 1
-    },
-    "LocalChanceToPoisonOnHit": {
-     "CorruptionLocalChanceToPoison1": 1
     },
     "LocalChaosDamage": {
      "CorruptionLocalAddedChaosDamage1": 1

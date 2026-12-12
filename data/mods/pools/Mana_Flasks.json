@@ -1,6 +1,7 @@
 {
  "mana_flask,flask,default": {
   "bases": [
+   "Anemic Flask",
    "Colossal Mana Flask",
    "Gargantuan Mana Flask",
    "Giant Mana Flask",

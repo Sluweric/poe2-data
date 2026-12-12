@@ -18,6 +18,7 @@
    "Pearlescent Amulet",
    "Penumbra Amulet",
    "Portent Amulet",
+   "Scarlet Pendant",
    "Solar Amulet",
    "Stellar Amulet",
    "Tenebrous Amulet",
@@ -125,6 +126,11 @@
      "GlobalSpellGemsLevel1": 10,
      "GlobalSpellGemsLevel2": 41,
      "GlobalSpellGemsLevel3": 75
+    },
+    "GlobalIncreaseTrapSkillGemLevel": {
+     "GlobalTrapSkillGemLevel1": 5,
+     "GlobalTrapSkillGemLevel2": 41,
+     "GlobalTrapSkillGemLevel3": 75
     },
     "IncreasedCastSpeed": {
      "CastSpeedJewellery1": 1,
@@ -449,6 +455,11 @@
      "GlobalSpellGemsLevel1": 10,
      "GlobalSpellGemsLevel2": 41,
      "GlobalSpellGemsLevel3": 75
+    },
+    "GlobalIncreaseTrapSkillGemLevel": {
+     "GlobalTrapSkillGemLevel1": 5,
+     "GlobalTrapSkillGemLevel2": 41,
+     "GlobalTrapSkillGemLevel3": 75
     },
     "IncreasedCastSpeed": {
      "CastSpeedJewellery1": 1,

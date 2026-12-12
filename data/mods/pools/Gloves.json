@@ -31,12 +31,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -308,12 +308,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -584,12 +584,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -861,12 +861,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -1106,17 +1106,9 @@
    }
   }
  },
- "str_armour,gloves,armour,default": {
+ "str_armour,oriath_basetype,gloves,armour,default": {
   "bases": [
-   "Ancient Mitts",
-   "Elegant Mitts",
-   "Feathered Mitts",
-   "Grand Mitts",
-   "Knightly Mitts",
-   "Ornate Mitts",
-   "Plated Mitts",
-   "Titan Mitts",
-   "Vaal Mitts"
+   "Titan Mitts"
   ],
   "mods": {
    "suffix": {
@@ -1145,12 +1137,288 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74,
+     "Dexterity9": 81
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "GlobalMeleeSkillGemLevel1": 5,
+     "GlobalMeleeSkillGemLevel2": 41
+    },
+    "IncreasedAttackSpeed": {
+     "IncreasedAttackSpeed1": 1,
+     "IncreasedAttackSpeed2": 22,
+     "IncreasedAttackSpeed3": 37,
+     "IncreasedAttackSpeed4": 60
+    },
+    "ItemFoundRarityIncrease": {
+     "ItemFoundRarityIncrease1": 3,
+     "ItemFoundRarityIncrease2": 24,
+     "ItemFoundRarityIncrease3": 40
+    },
+    "LifeGainPerTarget": {
+     "LifeGainPerTarget1": 8,
+     "LifeGainPerTarget2": 20,
+     "LifeGainPerTarget3": 30,
+     "LifeGainPerTarget4": 40
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LifeLeechPermyriad": {
+     "LifeLeech2": 21,
+     "LifeLeech3": 38,
+     "LifeLeech4": 54,
+     "LifeLeech5": 65
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaLeechPermyriad": {
+     "ManaLeech2": 21,
+     "ManaLeech3": 38,
+     "ManaLeech4": 54,
+     "ManaLeech5": 65
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    }
+   },
+   "prefix": {
+    "ColdDamage": {
+     "AddedColdDamage1": 1,
+     "AddedColdDamage2": 8,
+     "AddedColdDamage3": 16,
+     "AddedColdDamage4": 33,
+     "AddedColdDamage5": 46,
+     "AddedColdDamage6": 54,
+     "AddedColdDamage7": 60,
+     "AddedColdDamage8": 65,
+     "AddedColdDamage9": 75
+    },
+    "FireDamage": {
+     "AddedFireDamage1": 1,
+     "AddedFireDamage2": 8,
+     "AddedFireDamage3": 16,
+     "AddedFireDamage4": 33,
+     "AddedFireDamage5": 46,
+     "AddedFireDamage6": 54,
+     "AddedFireDamage7": 60,
+     "AddedFireDamage8": 65,
+     "AddedFireDamage9": 75
+    },
+    "IncreasedAccuracy": {
+     "IncreasedAccuracy1": 1,
+     "IncreasedAccuracy2": 11,
+     "IncreasedAccuracy3": 18,
+     "IncreasedAccuracy4": 26,
+     "IncreasedAccuracy5": 36,
+     "IncreasedAccuracy6": 48,
+     "IncreasedAccuracy7": 58,
+     "IncreasedAccuracy8": 67,
+     "IncreasedAccuracy9": 76
+    },
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "LightningDamage": {
+     "AddedLightningDamage1": 1,
+     "AddedLightningDamage2": 8,
+     "AddedLightningDamage3": 16,
+     "AddedLightningDamage4": 33,
+     "AddedLightningDamage5": 46,
+     "AddedLightningDamage6": 54,
+     "AddedLightningDamage7": 60,
+     "AddedLightningDamage8": 65,
+     "AddedLightningDamage9": 75
+    },
+    "LocalIncreasedArmourAndLife": {
+     "LocalIncreasedArmourAndLife1": 8,
+     "LocalIncreasedArmourAndLife2": 16,
+     "LocalIncreasedArmourAndLife3": 33,
+     "LocalIncreasedArmourAndLife4": 46,
+     "LocalIncreasedArmourAndLife5": 60,
+     "LocalIncreasedArmourAndLife6": 78
+    },
+    "LocalPhysicalDamageReductionRating": {
+     "LocalIncreasedPhysicalDamageReductionRating1": 1,
+     "LocalIncreasedPhysicalDamageReductionRating2": 8,
+     "LocalIncreasedPhysicalDamageReductionRating3": 16,
+     "LocalIncreasedPhysicalDamageReductionRating4": 25,
+     "LocalIncreasedPhysicalDamageReductionRating5": 33,
+     "LocalIncreasedPhysicalDamageReductionRating6": 46,
+     "LocalIncreasedPhysicalDamageReductionRating7__": 54
+    },
+    "LocalPhysicalDamageReductionRatingPercent": {
+     "LocalIncreasedPhysicalDamageReductionRatingPercent1": 2,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent2": 16,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent3": 35,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent4": 46,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent5": 54,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent6": 60,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent7": 65
+    },
+    "PhysicalDamage": {
+     "AddedPhysicalDamage1": 1,
+     "AddedPhysicalDamage2": 8,
+     "AddedPhysicalDamage3": 16,
+     "AddedPhysicalDamage4": 33,
+     "AddedPhysicalDamage5": 46,
+     "AddedPhysicalDamage6": 54,
+     "AddedPhysicalDamage7": 60,
+     "AddedPhysicalDamage8": 65,
+     "AddedPhysicalDamage9": 75
+    }
+   },
+   "corrupted": {
+    "ArmourBreak": {
+     "CorruptionArmourBreak1": 1
+    },
+    "ColdResistancePenetration": {
+     "CorruptionColdPenetration1": 1
+    },
+    "FireResistancePenetration": {
+     "CorruptionFirePenetration1": 1
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "CorruptionGlobalMeleeSkillGemsLevel1": 1
+    },
+    "GoldFoundIncrease": {
+     "CorruptionGoldFoundIncrease1": 1
+    },
+    "LightningResistancePenetration": {
+     "CorruptionLightningPenetration1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalPhysicalDamageReductionRatingPercent": {
+     "CorruptionLocalIncreasedPhysicalDamageReductionRatingPercent1": 1
+    },
+    "MaximumFrenzyCharges": {
+     "CorruptionMaximumFrenzyCharges1": 1
+    }
+   }
+  }
+ },
+ "str_armour,thebeast_basetype,gloves,armour,default": {
+  "bases": [
+   "Destroyer Mitts"
+  ],
+  "mods": {
+   "suffix": {
+    "ArmourAppliesToElementalDamage": {
+     "ArmourAppliesToElementalDamage1": 1,
+     "ArmourAppliesToElementalDamage2": 16,
+     "ArmourAppliesToElementalDamage3": 36,
+     "ArmourAppliesToElementalDamage4": 48,
+     "ArmourAppliesToElementalDamage5": 66
+    },
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -1415,12 +1683,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -1682,12 +1950,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -1948,12 +2216,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -2215,12 +2483,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -2457,17 +2725,9 @@
    }
   }
  },
- "dex_armour,gloves,armour,default": {
+ "dex_armour,oriath_basetype,gloves,armour,default": {
   "bases": [
-   "Barbed Bracers",
-   "Engraved Bracers",
-   "Grand Bracers",
-   "Hardened Bracers",
-   "Hunting Bracers",
-   "Refined Bracers",
-   "Spiked Bracers",
-   "Stalking Bracers",
-   "Swift Bracers"
+   "Hardened Bracers"
   ],
   "mods": {
    "suffix": {
@@ -2489,12 +2749,278 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74,
+     "Dexterity9": 81
+    },
+    "EvasionAppliesToDeflection": {
+     "EvasionGrantsDeflection1": 1,
+     "EvasionGrantsDeflection2": 16,
+     "EvasionGrantsDeflection3": 36,
+     "EvasionGrantsDeflection4": 48,
+     "EvasionGrantsDeflection5": 66
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "GlobalMeleeSkillGemLevel1": 5,
+     "GlobalMeleeSkillGemLevel2": 41
+    },
+    "IncreasedAttackSpeed": {
+     "IncreasedAttackSpeed1": 1,
+     "IncreasedAttackSpeed2": 22,
+     "IncreasedAttackSpeed3": 37,
+     "IncreasedAttackSpeed4": 60
+    },
+    "ItemFoundRarityIncrease": {
+     "ItemFoundRarityIncrease1": 3,
+     "ItemFoundRarityIncrease2": 24,
+     "ItemFoundRarityIncrease3": 40
+    },
+    "LifeGainPerTarget": {
+     "LifeGainPerTarget1": 8,
+     "LifeGainPerTarget2": 20,
+     "LifeGainPerTarget3": 30,
+     "LifeGainPerTarget4": 40
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LifeLeechPermyriad": {
+     "LifeLeech2": 21,
+     "LifeLeech3": 38,
+     "LifeLeech4": 54,
+     "LifeLeech5": 65
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaLeechPermyriad": {
+     "ManaLeech2": 21,
+     "ManaLeech3": 38,
+     "ManaLeech4": 54,
+     "ManaLeech5": 65
+    }
+   },
+   "prefix": {
+    "ColdDamage": {
+     "AddedColdDamage1": 1,
+     "AddedColdDamage2": 8,
+     "AddedColdDamage3": 16,
+     "AddedColdDamage4": 33,
+     "AddedColdDamage5": 46,
+     "AddedColdDamage6": 54,
+     "AddedColdDamage7": 60,
+     "AddedColdDamage8": 65,
+     "AddedColdDamage9": 75
+    },
+    "FireDamage": {
+     "AddedFireDamage1": 1,
+     "AddedFireDamage2": 8,
+     "AddedFireDamage3": 16,
+     "AddedFireDamage4": 33,
+     "AddedFireDamage5": 46,
+     "AddedFireDamage6": 54,
+     "AddedFireDamage7": 60,
+     "AddedFireDamage8": 65,
+     "AddedFireDamage9": 75
+    },
+    "IncreasedAccuracy": {
+     "IncreasedAccuracy1": 1,
+     "IncreasedAccuracy2": 11,
+     "IncreasedAccuracy3": 18,
+     "IncreasedAccuracy4": 26,
+     "IncreasedAccuracy5": 36,
+     "IncreasedAccuracy6": 48,
+     "IncreasedAccuracy7": 58,
+     "IncreasedAccuracy8": 67,
+     "IncreasedAccuracy9": 76
+    },
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "LightningDamage": {
+     "AddedLightningDamage1": 1,
+     "AddedLightningDamage2": 8,
+     "AddedLightningDamage3": 16,
+     "AddedLightningDamage4": 33,
+     "AddedLightningDamage5": 46,
+     "AddedLightningDamage6": 54,
+     "AddedLightningDamage7": 60,
+     "AddedLightningDamage8": 65,
+     "AddedLightningDamage9": 75
+    },
+    "LocalEvasionRating": {
+     "LocalIncreasedEvasionRating1": 1,
+     "LocalIncreasedEvasionRating2": 8,
+     "LocalIncreasedEvasionRating3": 16,
+     "LocalIncreasedEvasionRating4": 25,
+     "LocalIncreasedEvasionRating5": 33,
+     "LocalIncreasedEvasionRating6": 46,
+     "LocalIncreasedEvasionRating7_": 54
+    },
+    "LocalEvasionRatingIncreasePercent": {
+     "LocalIncreasedEvasionRatingPercent1": 2,
+     "LocalIncreasedEvasionRatingPercent2": 16,
+     "LocalIncreasedEvasionRatingPercent3": 33,
+     "LocalIncreasedEvasionRatingPercent4": 46,
+     "LocalIncreasedEvasionRatingPercent5": 54,
+     "LocalIncreasedEvasionRatingPercent6": 60,
+     "LocalIncreasedEvasionRatingPercent7": 65
+    },
+    "LocalIncreasedEvasionAndLife": {
+     "LocalIncreasedEvasionAndLife1": 8,
+     "LocalIncreasedEvasionAndLife2": 16,
+     "LocalIncreasedEvasionAndLife3": 33,
+     "LocalIncreasedEvasionAndLife4": 46,
+     "LocalIncreasedEvasionAndLife5": 60,
+     "LocalIncreasedEvasionAndLife6": 78
+    },
+    "PhysicalDamage": {
+     "AddedPhysicalDamage1": 1,
+     "AddedPhysicalDamage2": 8,
+     "AddedPhysicalDamage3": 16,
+     "AddedPhysicalDamage4": 33,
+     "AddedPhysicalDamage5": 46,
+     "AddedPhysicalDamage6": 54,
+     "AddedPhysicalDamage7": 60,
+     "AddedPhysicalDamage8": 65,
+     "AddedPhysicalDamage9": 75
+    }
+   },
+   "corrupted": {
+    "ArmourBreak": {
+     "CorruptionArmourBreak1": 1
+    },
+    "ColdResistancePenetration": {
+     "CorruptionColdPenetration1": 1
+    },
+    "FireResistancePenetration": {
+     "CorruptionFirePenetration1": 1
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "CorruptionGlobalMeleeSkillGemsLevel1": 1
+    },
+    "GoldFoundIncrease": {
+     "CorruptionGoldFoundIncrease1": 1
+    },
+    "LightningResistancePenetration": {
+     "CorruptionLightningPenetration1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalEvasionRatingIncreasePercent": {
+     "CorruptionLocalIncreasedEvasionRatingPercent1": 1
+    },
+    "MaximumFrenzyCharges": {
+     "CorruptionMaximumFrenzyCharges1": 1
+    }
+   }
+  }
+ },
+ "dex_armour,thebeast_basetype,gloves,armour,default": {
+  "bases": [
+   "Engraved Bracers"
+  ],
+  "mods": {
+   "suffix": {
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -2756,12 +3282,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -3029,12 +3555,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -3301,12 +3827,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -3574,12 +4100,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -3822,17 +4348,9 @@
    }
   }
  },
- "int_armour,gloves,armour,default": {
+ "int_armour,oriath_basetype,gloves,armour,default": {
   "bases": [
-   "Adorned Gloves",
-   "Baroque Gloves",
-   "Embellished Gloves",
-   "Embroidered Gloves",
-   "Gold Gloves",
-   "Grim Gloves",
-   "Ominous Gloves",
-   "Opulent Gloves",
-   "Vaal Gloves"
+   "Embroidered Gloves"
   ],
   "mods": {
    "suffix": {
@@ -3854,12 +4372,284 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74,
+     "Dexterity9": 81
+    },
+    "EnergyShieldRegeneration": {
+     "EnergyShieldRechargeRate4": 48
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "GlobalMeleeSkillGemLevel1": 5,
+     "GlobalMeleeSkillGemLevel2": 41
+    },
+    "IncreasedAttackSpeed": {
+     "IncreasedAttackSpeed1": 1,
+     "IncreasedAttackSpeed2": 22,
+     "IncreasedAttackSpeed3": 37,
+     "IncreasedAttackSpeed4": 60
+    },
+    "Intelligence": {
+     "Intelligence1": 1,
+     "Intelligence2": 11,
+     "Intelligence3": 22,
+     "Intelligence4": 33,
+     "Intelligence5": 44,
+     "Intelligence6": 55,
+     "Intelligence7": 66,
+     "Intelligence8": 74
+    },
+    "ItemFoundRarityIncrease": {
+     "ItemFoundRarityIncrease1": 3,
+     "ItemFoundRarityIncrease2": 24,
+     "ItemFoundRarityIncrease3": 40
+    },
+    "LifeGainPerTarget": {
+     "LifeGainPerTarget1": 8,
+     "LifeGainPerTarget2": 20,
+     "LifeGainPerTarget3": 30,
+     "LifeGainPerTarget4": 40
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LifeLeechPermyriad": {
+     "LifeLeech2": 21,
+     "LifeLeech3": 38,
+     "LifeLeech4": 54,
+     "LifeLeech5": 65
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaLeechPermyriad": {
+     "ManaLeech2": 21,
+     "ManaLeech3": 38,
+     "ManaLeech4": 54,
+     "ManaLeech5": 65
+    }
+   },
+   "prefix": {
+    "ColdDamage": {
+     "AddedColdDamage1": 1,
+     "AddedColdDamage2": 8,
+     "AddedColdDamage3": 16,
+     "AddedColdDamage4": 33,
+     "AddedColdDamage5": 46,
+     "AddedColdDamage6": 54,
+     "AddedColdDamage7": 60,
+     "AddedColdDamage8": 65,
+     "AddedColdDamage9": 75
+    },
+    "FireDamage": {
+     "AddedFireDamage1": 1,
+     "AddedFireDamage2": 8,
+     "AddedFireDamage3": 16,
+     "AddedFireDamage4": 33,
+     "AddedFireDamage5": 46,
+     "AddedFireDamage6": 54,
+     "AddedFireDamage7": 60,
+     "AddedFireDamage8": 65,
+     "AddedFireDamage9": 75
+    },
+    "IncreasedAccuracy": {
+     "IncreasedAccuracy1": 1,
+     "IncreasedAccuracy2": 11,
+     "IncreasedAccuracy3": 18,
+     "IncreasedAccuracy4": 26,
+     "IncreasedAccuracy5": 36,
+     "IncreasedAccuracy6": 48,
+     "IncreasedAccuracy7": 58,
+     "IncreasedAccuracy8": 67,
+     "IncreasedAccuracy9": 76
+    },
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "LightningDamage": {
+     "AddedLightningDamage1": 1,
+     "AddedLightningDamage2": 8,
+     "AddedLightningDamage3": 16,
+     "AddedLightningDamage4": 33,
+     "AddedLightningDamage5": 46,
+     "AddedLightningDamage6": 54,
+     "AddedLightningDamage7": 60,
+     "AddedLightningDamage8": 65,
+     "AddedLightningDamage9": 75
+    },
+    "LocalEnergyShield": {
+     "LocalIncreasedEnergyShield1": 1,
+     "LocalIncreasedEnergyShield2": 8,
+     "LocalIncreasedEnergyShield3": 16,
+     "LocalIncreasedEnergyShield4": 25,
+     "LocalIncreasedEnergyShield5": 33,
+     "LocalIncreasedEnergyShield6": 46,
+     "LocalIncreasedEnergyShield7": 54
+    },
+    "LocalEnergyShieldPercent": {
+     "LocalIncreasedEnergyShieldPercent1": 2,
+     "LocalIncreasedEnergyShieldPercent2": 16,
+     "LocalIncreasedEnergyShieldPercent3": 33,
+     "LocalIncreasedEnergyShieldPercent4": 46,
+     "LocalIncreasedEnergyShieldPercent5": 54,
+     "LocalIncreasedEnergyShieldPercent6": 60,
+     "LocalIncreasedEnergyShieldPercent7_": 65
+    },
+    "LocalIncreasedEnergyShieldAndLife": {
+     "LocalIncreasedEnergyShieldAndLife1": 8,
+     "LocalIncreasedEnergyShieldAndLife2": 16,
+     "LocalIncreasedEnergyShieldAndLife3": 33,
+     "LocalIncreasedEnergyShieldAndLife4": 46,
+     "LocalIncreasedEnergyShieldAndLife5": 60,
+     "LocalIncreasedEnergyShieldAndLife6": 78
+    },
+    "PhysicalDamage": {
+     "AddedPhysicalDamage1": 1,
+     "AddedPhysicalDamage2": 8,
+     "AddedPhysicalDamage3": 16,
+     "AddedPhysicalDamage4": 33,
+     "AddedPhysicalDamage5": 46,
+     "AddedPhysicalDamage6": 54,
+     "AddedPhysicalDamage7": 60,
+     "AddedPhysicalDamage8": 65,
+     "AddedPhysicalDamage9": 75
+    }
+   },
+   "corrupted": {
+    "ArmourBreak": {
+     "CorruptionArmourBreak1": 1
+    },
+    "ColdResistancePenetration": {
+     "CorruptionColdPenetration1": 1
+    },
+    "FireResistancePenetration": {
+     "CorruptionFirePenetration1": 1
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "CorruptionGlobalMeleeSkillGemsLevel1": 1
+    },
+    "GoldFoundIncrease": {
+     "CorruptionGoldFoundIncrease1": 1
+    },
+    "LightningResistancePenetration": {
+     "CorruptionLightningPenetration1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalEnergyShieldPercent": {
+     "CorruptionLocalIncreasedEnergyShieldPercent1": 1
+    },
+    "MaximumFrenzyCharges": {
+     "CorruptionMaximumFrenzyCharges1": 1
+    }
+   }
+  }
+ },
+ "int_armour,thebeast_basetype,gloves,armour,default": {
+  "bases": [
+   "Adorned Gloves"
+  ],
+  "mods": {
+   "suffix": {
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -4133,12 +4923,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -4413,12 +5203,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -4693,12 +5483,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -4974,12 +5764,572 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74,
+     "Dexterity9": 81
+    },
+    "EvasionAppliesToDeflection": {
+     "EvasionGrantsDeflection1": 1,
+     "EvasionGrantsDeflection2": 16,
+     "EvasionGrantsDeflection3": 36,
+     "EvasionGrantsDeflection4": 48,
+     "EvasionGrantsDeflection5": 66
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "GlobalMeleeSkillGemLevel1": 5,
+     "GlobalMeleeSkillGemLevel2": 41
+    },
+    "IncreasedAttackSpeed": {
+     "IncreasedAttackSpeed1": 1,
+     "IncreasedAttackSpeed2": 22,
+     "IncreasedAttackSpeed3": 37,
+     "IncreasedAttackSpeed4": 60
+    },
+    "ItemFoundRarityIncrease": {
+     "ItemFoundRarityIncrease1": 3,
+     "ItemFoundRarityIncrease2": 24,
+     "ItemFoundRarityIncrease3": 40
+    },
+    "LifeGainPerTarget": {
+     "LifeGainPerTarget1": 8,
+     "LifeGainPerTarget2": 20,
+     "LifeGainPerTarget3": 30,
+     "LifeGainPerTarget4": 40
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LifeLeechPermyriad": {
+     "LifeLeech2": 21,
+     "LifeLeech3": 38,
+     "LifeLeech4": 54,
+     "LifeLeech5": 65
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaLeechPermyriad": {
+     "ManaLeech2": 21,
+     "ManaLeech3": 38,
+     "ManaLeech4": 54,
+     "ManaLeech5": 65
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    }
+   },
+   "prefix": {
+    "ColdDamage": {
+     "AddedColdDamage1": 1,
+     "AddedColdDamage2": 8,
+     "AddedColdDamage3": 16,
+     "AddedColdDamage4": 33,
+     "AddedColdDamage5": 46,
+     "AddedColdDamage6": 54,
+     "AddedColdDamage7": 60,
+     "AddedColdDamage8": 65,
+     "AddedColdDamage9": 75
+    },
+    "FireDamage": {
+     "AddedFireDamage1": 1,
+     "AddedFireDamage2": 8,
+     "AddedFireDamage3": 16,
+     "AddedFireDamage4": 33,
+     "AddedFireDamage5": 46,
+     "AddedFireDamage6": 54,
+     "AddedFireDamage7": 60,
+     "AddedFireDamage8": 65,
+     "AddedFireDamage9": 75
+    },
+    "IncreasedAccuracy": {
+     "IncreasedAccuracy1": 1,
+     "IncreasedAccuracy2": 11,
+     "IncreasedAccuracy3": 18,
+     "IncreasedAccuracy4": 26,
+     "IncreasedAccuracy5": 36,
+     "IncreasedAccuracy6": 48,
+     "IncreasedAccuracy7": 58,
+     "IncreasedAccuracy8": 67,
+     "IncreasedAccuracy9": 76
+    },
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "LightningDamage": {
+     "AddedLightningDamage1": 1,
+     "AddedLightningDamage2": 8,
+     "AddedLightningDamage3": 16,
+     "AddedLightningDamage4": 33,
+     "AddedLightningDamage5": 46,
+     "AddedLightningDamage6": 54,
+     "AddedLightningDamage7": 60,
+     "AddedLightningDamage8": 65,
+     "AddedLightningDamage9": 75
+    },
+    "LocalArmourAndEvasion": {
+     "LocalIncreasedArmourAndEvasion1": 2,
+     "LocalIncreasedArmourAndEvasion2": 16,
+     "LocalIncreasedArmourAndEvasion3": 33,
+     "LocalIncreasedArmourAndEvasion4": 46,
+     "LocalIncreasedArmourAndEvasion5": 54,
+     "LocalIncreasedArmourAndEvasion6": 60,
+     "LocalIncreasedArmourAndEvasion7": 65
+    },
+    "LocalBaseArmourAndEvasionRating": {
+     "LocalBaseArmourAndEvasionRating1": 1,
+     "LocalBaseArmourAndEvasionRating2": 16,
+     "LocalBaseArmourAndEvasionRating3": 33,
+     "LocalBaseArmourAndEvasionRating4": 46
+    },
+    "LocalIncreasedArmourAndEvasionAndLife": {
+     "LocalIncreasedArmourAndEvasionAndLife1": 8,
+     "LocalIncreasedArmourAndEvasionAndLife2": 16,
+     "LocalIncreasedArmourAndEvasionAndLife3": 33,
+     "LocalIncreasedArmourAndEvasionAndLife4": 46,
+     "LocalIncreasedArmourAndEvasionAndLife5": 60,
+     "LocalIncreasedArmourAndEvasionAndLife6": 78
+    },
+    "PhysicalDamage": {
+     "AddedPhysicalDamage1": 1,
+     "AddedPhysicalDamage2": 8,
+     "AddedPhysicalDamage3": 16,
+     "AddedPhysicalDamage4": 33,
+     "AddedPhysicalDamage5": 46,
+     "AddedPhysicalDamage6": 54,
+     "AddedPhysicalDamage7": 60,
+     "AddedPhysicalDamage8": 65,
+     "AddedPhysicalDamage9": 75
+    }
+   },
+   "corrupted": {
+    "ArmourBreak": {
+     "CorruptionArmourBreak1": 1
+    },
+    "ColdResistancePenetration": {
+     "CorruptionColdPenetration1": 1
+    },
+    "FireResistancePenetration": {
+     "CorruptionFirePenetration1": 1
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "CorruptionGlobalMeleeSkillGemsLevel1": 1
+    },
+    "GoldFoundIncrease": {
+     "CorruptionGoldFoundIncrease1": 1
+    },
+    "LightningResistancePenetration": {
+     "CorruptionLightningPenetration1": 1
+    },
+    "LocalArmourAndEvasion": {
+     "CorruptionLocalIncreasedArmourAndEvasion1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "MaximumFrenzyCharges": {
+     "CorruptionMaximumFrenzyCharges1": 1
+    }
+   }
+  }
+ },
+ "str_dex_armour,oriath_basetype,gloves,armour,default": {
+  "bases": [
+   "Burnished Gauntlets"
+  ],
+  "mods": {
+   "suffix": {
+    "ArmourAppliesToElementalDamage": {
+     "ArmourAppliesToElementalDamage1": 1,
+     "ArmourAppliesToElementalDamage2": 16,
+     "ArmourAppliesToElementalDamage3": 36,
+     "ArmourAppliesToElementalDamage4": 48,
+     "ArmourAppliesToElementalDamage5": 66
+    },
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74,
+     "Dexterity9": 81
+    },
+    "EvasionAppliesToDeflection": {
+     "EvasionGrantsDeflection1": 1,
+     "EvasionGrantsDeflection2": 16,
+     "EvasionGrantsDeflection3": 36,
+     "EvasionGrantsDeflection4": 48,
+     "EvasionGrantsDeflection5": 66
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "GlobalMeleeSkillGemLevel1": 5,
+     "GlobalMeleeSkillGemLevel2": 41
+    },
+    "IncreasedAttackSpeed": {
+     "IncreasedAttackSpeed1": 1,
+     "IncreasedAttackSpeed2": 22,
+     "IncreasedAttackSpeed3": 37,
+     "IncreasedAttackSpeed4": 60
+    },
+    "ItemFoundRarityIncrease": {
+     "ItemFoundRarityIncrease1": 3,
+     "ItemFoundRarityIncrease2": 24,
+     "ItemFoundRarityIncrease3": 40
+    },
+    "LifeGainPerTarget": {
+     "LifeGainPerTarget1": 8,
+     "LifeGainPerTarget2": 20,
+     "LifeGainPerTarget3": 30,
+     "LifeGainPerTarget4": 40
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LifeLeechPermyriad": {
+     "LifeLeech2": 21,
+     "LifeLeech3": 38,
+     "LifeLeech4": 54,
+     "LifeLeech5": 65
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaLeechPermyriad": {
+     "ManaLeech2": 21,
+     "ManaLeech3": 38,
+     "ManaLeech4": 54,
+     "ManaLeech5": 65
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    }
+   },
+   "prefix": {
+    "ColdDamage": {
+     "AddedColdDamage1": 1,
+     "AddedColdDamage2": 8,
+     "AddedColdDamage3": 16,
+     "AddedColdDamage4": 33,
+     "AddedColdDamage5": 46,
+     "AddedColdDamage6": 54,
+     "AddedColdDamage7": 60,
+     "AddedColdDamage8": 65,
+     "AddedColdDamage9": 75
+    },
+    "FireDamage": {
+     "AddedFireDamage1": 1,
+     "AddedFireDamage2": 8,
+     "AddedFireDamage3": 16,
+     "AddedFireDamage4": 33,
+     "AddedFireDamage5": 46,
+     "AddedFireDamage6": 54,
+     "AddedFireDamage7": 60,
+     "AddedFireDamage8": 65,
+     "AddedFireDamage9": 75
+    },
+    "IncreasedAccuracy": {
+     "IncreasedAccuracy1": 1,
+     "IncreasedAccuracy2": 11,
+     "IncreasedAccuracy3": 18,
+     "IncreasedAccuracy4": 26,
+     "IncreasedAccuracy5": 36,
+     "IncreasedAccuracy6": 48,
+     "IncreasedAccuracy7": 58,
+     "IncreasedAccuracy8": 67,
+     "IncreasedAccuracy9": 76
+    },
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "LightningDamage": {
+     "AddedLightningDamage1": 1,
+     "AddedLightningDamage2": 8,
+     "AddedLightningDamage3": 16,
+     "AddedLightningDamage4": 33,
+     "AddedLightningDamage5": 46,
+     "AddedLightningDamage6": 54,
+     "AddedLightningDamage7": 60,
+     "AddedLightningDamage8": 65,
+     "AddedLightningDamage9": 75
+    },
+    "LocalArmourAndEvasion": {
+     "LocalIncreasedArmourAndEvasion1": 2,
+     "LocalIncreasedArmourAndEvasion2": 16,
+     "LocalIncreasedArmourAndEvasion3": 33,
+     "LocalIncreasedArmourAndEvasion4": 46,
+     "LocalIncreasedArmourAndEvasion5": 54,
+     "LocalIncreasedArmourAndEvasion6": 60,
+     "LocalIncreasedArmourAndEvasion7": 65
+    },
+    "LocalBaseArmourAndEvasionRating": {
+     "LocalBaseArmourAndEvasionRating1": 1,
+     "LocalBaseArmourAndEvasionRating2": 16,
+     "LocalBaseArmourAndEvasionRating3": 33,
+     "LocalBaseArmourAndEvasionRating4": 46
+    },
+    "LocalIncreasedArmourAndEvasionAndLife": {
+     "LocalIncreasedArmourAndEvasionAndLife1": 8,
+     "LocalIncreasedArmourAndEvasionAndLife2": 16,
+     "LocalIncreasedArmourAndEvasionAndLife3": 33,
+     "LocalIncreasedArmourAndEvasionAndLife4": 46,
+     "LocalIncreasedArmourAndEvasionAndLife5": 60,
+     "LocalIncreasedArmourAndEvasionAndLife6": 78
+    },
+    "PhysicalDamage": {
+     "AddedPhysicalDamage1": 1,
+     "AddedPhysicalDamage2": 8,
+     "AddedPhysicalDamage3": 16,
+     "AddedPhysicalDamage4": 33,
+     "AddedPhysicalDamage5": 46,
+     "AddedPhysicalDamage6": 54,
+     "AddedPhysicalDamage7": 60,
+     "AddedPhysicalDamage8": 65,
+     "AddedPhysicalDamage9": 75
+    }
+   },
+   "corrupted": {
+    "ArmourBreak": {
+     "CorruptionArmourBreak1": 1
+    },
+    "ColdResistancePenetration": {
+     "CorruptionColdPenetration1": 1
+    },
+    "FireResistancePenetration": {
+     "CorruptionFirePenetration1": 1
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "CorruptionGlobalMeleeSkillGemsLevel1": 1
+    },
+    "GoldFoundIncrease": {
+     "CorruptionGoldFoundIncrease1": 1
+    },
+    "LightningResistancePenetration": {
+     "CorruptionLightningPenetration1": 1
+    },
+    "LocalArmourAndEvasion": {
+     "CorruptionLocalIncreasedArmourAndEvasion1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "MaximumFrenzyCharges": {
+     "CorruptionMaximumFrenzyCharges1": 1
+    }
+   }
+  }
+ },
+ "str_dex_armour,thebeast_basetype,gloves,armour,default": {
+  "bases": [
+   "Ornate Gauntlets"
+  ],
+  "mods": {
+   "suffix": {
+    "ArmourAppliesToElementalDamage": {
+     "ArmourAppliesToElementalDamage1": 1,
+     "ArmourAppliesToElementalDamage2": 16,
+     "ArmourAppliesToElementalDamage3": 36,
+     "ArmourAppliesToElementalDamage4": 48,
+     "ArmourAppliesToElementalDamage5": 66
+    },
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -5226,12 +6576,10 @@
  "str_dex_armour,gloves,armour,default": {
   "bases": [
    "Ancient Gauntlets",
-   "Burnished Gauntlets",
    "Captain Gauntlets",
    "Commander Gauntlets",
    "Cultist Gauntlets",
    "Ironmail Gauntlets",
-   "Ornate Gauntlets",
    "Steelmail Gauntlets",
    "Zealot Gauntlets"
   ],
@@ -5262,12 +6610,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -5542,12 +6890,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -5828,12 +7176,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -6114,12 +7462,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -6402,12 +7750,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -6657,15 +8005,294 @@
    }
   }
  },
- "str_int_armour,gloves,armour,default": {
+ "str_int_armour,oriath_basetype,gloves,armour,default": {
   "bases": [
-   "Ancient Cuffs",
-   "Bound Cuffs",
-   "Braided Cuffs",
-   "Gleaming Cuffs",
-   "Heirloom Cuffs",
-   "Ornate Cuffs",
-   "Righteous Cuffs",
+   "Righteous Cuffs"
+  ],
+  "mods": {
+   "suffix": {
+    "ArmourAppliesToElementalDamage": {
+     "ArmourAppliesToElementalDamage1": 1,
+     "ArmourAppliesToElementalDamage2": 16,
+     "ArmourAppliesToElementalDamage3": 36,
+     "ArmourAppliesToElementalDamage4": 48,
+     "ArmourAppliesToElementalDamage5": 66
+    },
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74,
+     "Dexterity9": 81
+    },
+    "EnergyShieldRegeneration": {
+     "EnergyShieldRechargeRate4": 48
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "GlobalMeleeSkillGemLevel1": 5,
+     "GlobalMeleeSkillGemLevel2": 41
+    },
+    "IncreasedAttackSpeed": {
+     "IncreasedAttackSpeed1": 1,
+     "IncreasedAttackSpeed2": 22,
+     "IncreasedAttackSpeed3": 37,
+     "IncreasedAttackSpeed4": 60
+    },
+    "Intelligence": {
+     "Intelligence1": 1,
+     "Intelligence2": 11,
+     "Intelligence3": 22,
+     "Intelligence4": 33,
+     "Intelligence5": 44,
+     "Intelligence6": 55,
+     "Intelligence7": 66,
+     "Intelligence8": 74
+    },
+    "ItemFoundRarityIncrease": {
+     "ItemFoundRarityIncrease1": 3,
+     "ItemFoundRarityIncrease2": 24,
+     "ItemFoundRarityIncrease3": 40
+    },
+    "LifeGainPerTarget": {
+     "LifeGainPerTarget1": 8,
+     "LifeGainPerTarget2": 20,
+     "LifeGainPerTarget3": 30,
+     "LifeGainPerTarget4": 40
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LifeLeechPermyriad": {
+     "LifeLeech2": 21,
+     "LifeLeech3": 38,
+     "LifeLeech4": 54,
+     "LifeLeech5": 65
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaLeechPermyriad": {
+     "ManaLeech2": 21,
+     "ManaLeech3": 38,
+     "ManaLeech4": 54,
+     "ManaLeech5": 65
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    }
+   },
+   "prefix": {
+    "ColdDamage": {
+     "AddedColdDamage1": 1,
+     "AddedColdDamage2": 8,
+     "AddedColdDamage3": 16,
+     "AddedColdDamage4": 33,
+     "AddedColdDamage5": 46,
+     "AddedColdDamage6": 54,
+     "AddedColdDamage7": 60,
+     "AddedColdDamage8": 65,
+     "AddedColdDamage9": 75
+    },
+    "FireDamage": {
+     "AddedFireDamage1": 1,
+     "AddedFireDamage2": 8,
+     "AddedFireDamage3": 16,
+     "AddedFireDamage4": 33,
+     "AddedFireDamage5": 46,
+     "AddedFireDamage6": 54,
+     "AddedFireDamage7": 60,
+     "AddedFireDamage8": 65,
+     "AddedFireDamage9": 75
+    },
+    "IncreasedAccuracy": {
+     "IncreasedAccuracy1": 1,
+     "IncreasedAccuracy2": 11,
+     "IncreasedAccuracy3": 18,
+     "IncreasedAccuracy4": 26,
+     "IncreasedAccuracy5": 36,
+     "IncreasedAccuracy6": 48,
+     "IncreasedAccuracy7": 58,
+     "IncreasedAccuracy8": 67,
+     "IncreasedAccuracy9": 76
+    },
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "LightningDamage": {
+     "AddedLightningDamage1": 1,
+     "AddedLightningDamage2": 8,
+     "AddedLightningDamage3": 16,
+     "AddedLightningDamage4": 33,
+     "AddedLightningDamage5": 46,
+     "AddedLightningDamage6": 54,
+     "AddedLightningDamage7": 60,
+     "AddedLightningDamage8": 65,
+     "AddedLightningDamage9": 75
+    },
+    "LocalArmourAndEnergyShield": {
+     "LocalIncreasedArmourAndEnergyShield1": 2,
+     "LocalIncreasedArmourAndEnergyShield2": 16,
+     "LocalIncreasedArmourAndEnergyShield3": 33,
+     "LocalIncreasedArmourAndEnergyShield4": 46,
+     "LocalIncreasedArmourAndEnergyShield5": 54,
+     "LocalIncreasedArmourAndEnergyShield6": 60,
+     "LocalIncreasedArmourAndEnergyShield7": 65
+    },
+    "LocalBaseArmourAndEnergyShield": {
+     "LocalBaseArmourAndEnergyShield1": 1,
+     "LocalBaseArmourAndEnergyShield2_": 16,
+     "LocalBaseArmourAndEnergyShield3": 33,
+     "LocalBaseArmourAndEnergyShield4": 46
+    },
+    "LocalIncreasedArmourAndEnergyShieldAndLife": {
+     "LocalIncreasedArmourAndEnergyShieldAndLife1": 8,
+     "LocalIncreasedArmourAndEnergyShieldAndLife2": 16,
+     "LocalIncreasedArmourAndEnergyShieldAndLife3": 33,
+     "LocalIncreasedArmourAndEnergyShieldAndLife4": 46,
+     "LocalIncreasedArmourAndEnergyShieldAndLife5": 60,
+     "LocalIncreasedArmourAndEnergyShieldAndLife6": 78
+    },
+    "PhysicalDamage": {
+     "AddedPhysicalDamage1": 1,
+     "AddedPhysicalDamage2": 8,
+     "AddedPhysicalDamage3": 16,
+     "AddedPhysicalDamage4": 33,
+     "AddedPhysicalDamage5": 46,
+     "AddedPhysicalDamage6": 54,
+     "AddedPhysicalDamage7": 60,
+     "AddedPhysicalDamage8": 65,
+     "AddedPhysicalDamage9": 75
+    }
+   },
+   "corrupted": {
+    "ArmourBreak": {
+     "CorruptionArmourBreak1": 1
+    },
+    "ColdResistancePenetration": {
+     "CorruptionColdPenetration1": 1
+    },
+    "FireResistancePenetration": {
+     "CorruptionFirePenetration1": 1
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "CorruptionGlobalMeleeSkillGemsLevel1": 1
+    },
+    "GoldFoundIncrease": {
+     "CorruptionGoldFoundIncrease1": 1
+    },
+    "LightningResistancePenetration": {
+     "CorruptionLightningPenetration1": 1
+    },
+    "LocalArmourAndEnergyShield": {
+     "CorruptionLocalIncreasedArmourAndEnergyShield1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "MaximumFrenzyCharges": {
+     "CorruptionMaximumFrenzyCharges1": 1
+    }
+   }
+  }
+ },
+ "str_int_armour,thebeast_basetype,gloves,armour,default": {
+  "bases": [
    "Signet Cuffs"
   ],
   "mods": {
@@ -6695,12 +8322,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -6974,12 +8601,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -7250,12 +8877,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -7504,7 +9131,6 @@
  },
  "dex_int_armour,vaal_basetype,gloves,armour,default": {
   "bases": [
-   "Runemastered Spiral Wraps",
    "Spiral Wraps"
   ],
   "mods": {
@@ -7527,12 +9153,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -7804,12 +9430,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -8056,16 +9682,9 @@
    }
   }
  },
- "dex_int_armour,gloves,armour,default": {
+ "dex_int_armour,oriath_basetype,gloves,armour,default": {
   "bases": [
-   "Adorned Wraps",
-   "Bandage Wraps",
-   "Cambric Wraps",
-   "Elegant Wraps",
-   "Furtive Wraps",
-   "Utility Wraps",
-   "Vaal Wraps",
-   "War Wraps"
+   "Furtive Wraps"
   ],
   "mods": {
    "suffix": {
@@ -8087,12 +9706,288 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74,
+     "Dexterity9": 81
+    },
+    "EnergyShieldRegeneration": {
+     "EnergyShieldRechargeRate4": 48
+    },
+    "EvasionAppliesToDeflection": {
+     "EvasionGrantsDeflection1": 1,
+     "EvasionGrantsDeflection2": 16,
+     "EvasionGrantsDeflection3": 36,
+     "EvasionGrantsDeflection4": 48,
+     "EvasionGrantsDeflection5": 66
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "GlobalMeleeSkillGemLevel1": 5,
+     "GlobalMeleeSkillGemLevel2": 41
+    },
+    "IncreasedAttackSpeed": {
+     "IncreasedAttackSpeed1": 1,
+     "IncreasedAttackSpeed2": 22,
+     "IncreasedAttackSpeed3": 37,
+     "IncreasedAttackSpeed4": 60
+    },
+    "Intelligence": {
+     "Intelligence1": 1,
+     "Intelligence2": 11,
+     "Intelligence3": 22,
+     "Intelligence4": 33,
+     "Intelligence5": 44,
+     "Intelligence6": 55,
+     "Intelligence7": 66,
+     "Intelligence8": 74
+    },
+    "ItemFoundRarityIncrease": {
+     "ItemFoundRarityIncrease1": 3,
+     "ItemFoundRarityIncrease2": 24,
+     "ItemFoundRarityIncrease3": 40
+    },
+    "LifeGainPerTarget": {
+     "LifeGainPerTarget1": 8,
+     "LifeGainPerTarget2": 20,
+     "LifeGainPerTarget3": 30,
+     "LifeGainPerTarget4": 40
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LifeLeechPermyriad": {
+     "LifeLeech2": 21,
+     "LifeLeech3": 38,
+     "LifeLeech4": 54,
+     "LifeLeech5": 65
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaLeechPermyriad": {
+     "ManaLeech2": 21,
+     "ManaLeech3": 38,
+     "ManaLeech4": 54,
+     "ManaLeech5": 65
+    }
+   },
+   "prefix": {
+    "ColdDamage": {
+     "AddedColdDamage1": 1,
+     "AddedColdDamage2": 8,
+     "AddedColdDamage3": 16,
+     "AddedColdDamage4": 33,
+     "AddedColdDamage5": 46,
+     "AddedColdDamage6": 54,
+     "AddedColdDamage7": 60,
+     "AddedColdDamage8": 65,
+     "AddedColdDamage9": 75
+    },
+    "FireDamage": {
+     "AddedFireDamage1": 1,
+     "AddedFireDamage2": 8,
+     "AddedFireDamage3": 16,
+     "AddedFireDamage4": 33,
+     "AddedFireDamage5": 46,
+     "AddedFireDamage6": 54,
+     "AddedFireDamage7": 60,
+     "AddedFireDamage8": 65,
+     "AddedFireDamage9": 75
+    },
+    "IncreasedAccuracy": {
+     "IncreasedAccuracy1": 1,
+     "IncreasedAccuracy2": 11,
+     "IncreasedAccuracy3": 18,
+     "IncreasedAccuracy4": 26,
+     "IncreasedAccuracy5": 36,
+     "IncreasedAccuracy6": 48,
+     "IncreasedAccuracy7": 58,
+     "IncreasedAccuracy8": 67,
+     "IncreasedAccuracy9": 76
+    },
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "LightningDamage": {
+     "AddedLightningDamage1": 1,
+     "AddedLightningDamage2": 8,
+     "AddedLightningDamage3": 16,
+     "AddedLightningDamage4": 33,
+     "AddedLightningDamage5": 46,
+     "AddedLightningDamage6": 54,
+     "AddedLightningDamage7": 60,
+     "AddedLightningDamage8": 65,
+     "AddedLightningDamage9": 75
+    },
+    "LocalBaseEvasionRatingAndEnergyShield": {
+     "LocalBaseEvasionRatingAndEnergyShield1": 1,
+     "LocalBaseEvasionRatingAndEnergyShield2": 16,
+     "LocalBaseEvasionRatingAndEnergyShield3": 33,
+     "LocalBaseEvasionRatingAndEnergyShield4": 46
+    },
+    "LocalEvasionAndEnergyShield": {
+     "LocalIncreasedEvasionAndEnergyShield1": 2,
+     "LocalIncreasedEvasionAndEnergyShield2": 16,
+     "LocalIncreasedEvasionAndEnergyShield3": 33,
+     "LocalIncreasedEvasionAndEnergyShield4": 46,
+     "LocalIncreasedEvasionAndEnergyShield5_": 54,
+     "LocalIncreasedEvasionAndEnergyShield6": 60,
+     "LocalIncreasedEvasionAndEnergyShield7": 65
+    },
+    "LocalIncreasedEvasionAndEnergyShieldAndLife": {
+     "LocalIncreasedEvasionAndEnergyShieldAndLife1": 8,
+     "LocalIncreasedEvasionAndEnergyShieldAndLife2": 16,
+     "LocalIncreasedEvasionAndEnergyShieldAndLife3": 33,
+     "LocalIncreasedEvasionAndEnergyShieldAndLife4": 46,
+     "LocalIncreasedEvasionAndEnergyShieldAndLife5": 60,
+     "LocalIncreasedEvasionAndEnergyShieldAndLife6": 78
+    },
+    "PhysicalDamage": {
+     "AddedPhysicalDamage1": 1,
+     "AddedPhysicalDamage2": 8,
+     "AddedPhysicalDamage3": 16,
+     "AddedPhysicalDamage4": 33,
+     "AddedPhysicalDamage5": 46,
+     "AddedPhysicalDamage6": 54,
+     "AddedPhysicalDamage7": 60,
+     "AddedPhysicalDamage8": 65,
+     "AddedPhysicalDamage9": 75
+    }
+   },
+   "corrupted": {
+    "ArmourBreak": {
+     "CorruptionArmourBreak1": 1
+    },
+    "ColdResistancePenetration": {
+     "CorruptionColdPenetration1": 1
+    },
+    "FireResistancePenetration": {
+     "CorruptionFirePenetration1": 1
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "CorruptionGlobalMeleeSkillGemsLevel1": 1
+    },
+    "GoldFoundIncrease": {
+     "CorruptionGoldFoundIncrease1": 1
+    },
+    "LightningResistancePenetration": {
+     "CorruptionLightningPenetration1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalEvasionAndEnergyShield": {
+     "CorruptionLocalIncreasedEvasionAndEnergyShield1": 1
+    },
+    "MaximumFrenzyCharges": {
+     "CorruptionMaximumFrenzyCharges1": 1
+    }
+   }
+  }
+ },
+ "dex_int_armour,thebeast_basetype,gloves,armour,default": {
+  "bases": [
+   "Utility Wraps"
+  ],
+  "mods": {
+   "suffix": {
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -8370,12 +10265,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -8685,12 +10580,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -8891,6 +10786,1410 @@
    }
   }
  },
+ "str_armour,gloves,armour,default": {
+  "bases": [
+   "Ancient Mitts",
+   "Elegant Mitts",
+   "Feathered Mitts",
+   "Knightly Mitts",
+   "Ornate Mitts",
+   "Plated Mitts",
+   "Vaal Mitts"
+  ],
+  "mods": {
+   "suffix": {
+    "ArmourAppliesToElementalDamage": {
+     "ArmourAppliesToElementalDamage1": 1,
+     "ArmourAppliesToElementalDamage2": 16,
+     "ArmourAppliesToElementalDamage3": 36,
+     "ArmourAppliesToElementalDamage4": 48,
+     "ArmourAppliesToElementalDamage5": 66
+    },
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74,
+     "Dexterity9": 81
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "GlobalMeleeSkillGemLevel1": 5,
+     "GlobalMeleeSkillGemLevel2": 41
+    },
+    "IncreasedAttackSpeed": {
+     "IncreasedAttackSpeed1": 1,
+     "IncreasedAttackSpeed2": 22,
+     "IncreasedAttackSpeed3": 37,
+     "IncreasedAttackSpeed4": 60
+    },
+    "ItemFoundRarityIncrease": {
+     "ItemFoundRarityIncrease1": 3,
+     "ItemFoundRarityIncrease2": 24,
+     "ItemFoundRarityIncrease3": 40
+    },
+    "LifeGainPerTarget": {
+     "LifeGainPerTarget1": 8,
+     "LifeGainPerTarget2": 20,
+     "LifeGainPerTarget3": 30,
+     "LifeGainPerTarget4": 40
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LifeLeechPermyriad": {
+     "LifeLeech2": 21,
+     "LifeLeech3": 38,
+     "LifeLeech4": 54,
+     "LifeLeech5": 65
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaLeechPermyriad": {
+     "ManaLeech2": 21,
+     "ManaLeech3": 38,
+     "ManaLeech4": 54,
+     "ManaLeech5": 65
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    }
+   },
+   "prefix": {
+    "ColdDamage": {
+     "AddedColdDamage1": 1,
+     "AddedColdDamage2": 8,
+     "AddedColdDamage3": 16,
+     "AddedColdDamage4": 33,
+     "AddedColdDamage5": 46,
+     "AddedColdDamage6": 54,
+     "AddedColdDamage7": 60,
+     "AddedColdDamage8": 65,
+     "AddedColdDamage9": 75
+    },
+    "FireDamage": {
+     "AddedFireDamage1": 1,
+     "AddedFireDamage2": 8,
+     "AddedFireDamage3": 16,
+     "AddedFireDamage4": 33,
+     "AddedFireDamage5": 46,
+     "AddedFireDamage6": 54,
+     "AddedFireDamage7": 60,
+     "AddedFireDamage8": 65,
+     "AddedFireDamage9": 75
+    },
+    "IncreasedAccuracy": {
+     "IncreasedAccuracy1": 1,
+     "IncreasedAccuracy2": 11,
+     "IncreasedAccuracy3": 18,
+     "IncreasedAccuracy4": 26,
+     "IncreasedAccuracy5": 36,
+     "IncreasedAccuracy6": 48,
+     "IncreasedAccuracy7": 58,
+     "IncreasedAccuracy8": 67,
+     "IncreasedAccuracy9": 76
+    },
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "LightningDamage": {
+     "AddedLightningDamage1": 1,
+     "AddedLightningDamage2": 8,
+     "AddedLightningDamage3": 16,
+     "AddedLightningDamage4": 33,
+     "AddedLightningDamage5": 46,
+     "AddedLightningDamage6": 54,
+     "AddedLightningDamage7": 60,
+     "AddedLightningDamage8": 65,
+     "AddedLightningDamage9": 75
+    },
+    "LocalIncreasedArmourAndLife": {
+     "LocalIncreasedArmourAndLife1": 8,
+     "LocalIncreasedArmourAndLife2": 16,
+     "LocalIncreasedArmourAndLife3": 33,
+     "LocalIncreasedArmourAndLife4": 46,
+     "LocalIncreasedArmourAndLife5": 60,
+     "LocalIncreasedArmourAndLife6": 78
+    },
+    "LocalPhysicalDamageReductionRating": {
+     "LocalIncreasedPhysicalDamageReductionRating1": 1,
+     "LocalIncreasedPhysicalDamageReductionRating2": 8,
+     "LocalIncreasedPhysicalDamageReductionRating3": 16,
+     "LocalIncreasedPhysicalDamageReductionRating4": 25,
+     "LocalIncreasedPhysicalDamageReductionRating5": 33,
+     "LocalIncreasedPhysicalDamageReductionRating6": 46,
+     "LocalIncreasedPhysicalDamageReductionRating7__": 54
+    },
+    "LocalPhysicalDamageReductionRatingPercent": {
+     "LocalIncreasedPhysicalDamageReductionRatingPercent1": 2,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent2": 16,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent3": 35,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent4": 46,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent5": 54,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent6": 60,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent7": 65
+    },
+    "PhysicalDamage": {
+     "AddedPhysicalDamage1": 1,
+     "AddedPhysicalDamage2": 8,
+     "AddedPhysicalDamage3": 16,
+     "AddedPhysicalDamage4": 33,
+     "AddedPhysicalDamage5": 46,
+     "AddedPhysicalDamage6": 54,
+     "AddedPhysicalDamage7": 60,
+     "AddedPhysicalDamage8": 65,
+     "AddedPhysicalDamage9": 75
+    }
+   },
+   "corrupted": {
+    "ArmourBreak": {
+     "CorruptionArmourBreak1": 1
+    },
+    "ColdResistancePenetration": {
+     "CorruptionColdPenetration1": 1
+    },
+    "FireResistancePenetration": {
+     "CorruptionFirePenetration1": 1
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "CorruptionGlobalMeleeSkillGemsLevel1": 1
+    },
+    "GoldFoundIncrease": {
+     "CorruptionGoldFoundIncrease1": 1
+    },
+    "LightningResistancePenetration": {
+     "CorruptionLightningPenetration1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalPhysicalDamageReductionRatingPercent": {
+     "CorruptionLocalIncreasedPhysicalDamageReductionRatingPercent1": 1
+    },
+    "MaximumFrenzyCharges": {
+     "CorruptionMaximumFrenzyCharges1": 1
+    }
+   }
+  }
+ },
+ "dex_armour,gloves,armour,default": {
+  "bases": [
+   "Barbed Bracers",
+   "Grand Bracers",
+   "Hunting Bracers",
+   "Refined Bracers",
+   "Spiked Bracers",
+   "Stalking Bracers",
+   "Swift Bracers"
+  ],
+  "mods": {
+   "suffix": {
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74,
+     "Dexterity9": 81
+    },
+    "EvasionAppliesToDeflection": {
+     "EvasionGrantsDeflection1": 1,
+     "EvasionGrantsDeflection2": 16,
+     "EvasionGrantsDeflection3": 36,
+     "EvasionGrantsDeflection4": 48,
+     "EvasionGrantsDeflection5": 66
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "GlobalMeleeSkillGemLevel1": 5,
+     "GlobalMeleeSkillGemLevel2": 41
+    },
+    "IncreasedAttackSpeed": {
+     "IncreasedAttackSpeed1": 1,
+     "IncreasedAttackSpeed2": 22,
+     "IncreasedAttackSpeed3": 37,
+     "IncreasedAttackSpeed4": 60
+    },
+    "ItemFoundRarityIncrease": {
+     "ItemFoundRarityIncrease1": 3,
+     "ItemFoundRarityIncrease2": 24,
+     "ItemFoundRarityIncrease3": 40
+    },
+    "LifeGainPerTarget": {
+     "LifeGainPerTarget1": 8,
+     "LifeGainPerTarget2": 20,
+     "LifeGainPerTarget3": 30,
+     "LifeGainPerTarget4": 40
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LifeLeechPermyriad": {
+     "LifeLeech2": 21,
+     "LifeLeech3": 38,
+     "LifeLeech4": 54,
+     "LifeLeech5": 65
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaLeechPermyriad": {
+     "ManaLeech2": 21,
+     "ManaLeech3": 38,
+     "ManaLeech4": 54,
+     "ManaLeech5": 65
+    }
+   },
+   "prefix": {
+    "ColdDamage": {
+     "AddedColdDamage1": 1,
+     "AddedColdDamage2": 8,
+     "AddedColdDamage3": 16,
+     "AddedColdDamage4": 33,
+     "AddedColdDamage5": 46,
+     "AddedColdDamage6": 54,
+     "AddedColdDamage7": 60,
+     "AddedColdDamage8": 65,
+     "AddedColdDamage9": 75
+    },
+    "FireDamage": {
+     "AddedFireDamage1": 1,
+     "AddedFireDamage2": 8,
+     "AddedFireDamage3": 16,
+     "AddedFireDamage4": 33,
+     "AddedFireDamage5": 46,
+     "AddedFireDamage6": 54,
+     "AddedFireDamage7": 60,
+     "AddedFireDamage8": 65,
+     "AddedFireDamage9": 75
+    },
+    "IncreasedAccuracy": {
+     "IncreasedAccuracy1": 1,
+     "IncreasedAccuracy2": 11,
+     "IncreasedAccuracy3": 18,
+     "IncreasedAccuracy4": 26,
+     "IncreasedAccuracy5": 36,
+     "IncreasedAccuracy6": 48,
+     "IncreasedAccuracy7": 58,
+     "IncreasedAccuracy8": 67,
+     "IncreasedAccuracy9": 76
+    },
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "LightningDamage": {
+     "AddedLightningDamage1": 1,
+     "AddedLightningDamage2": 8,
+     "AddedLightningDamage3": 16,
+     "AddedLightningDamage4": 33,
+     "AddedLightningDamage5": 46,
+     "AddedLightningDamage6": 54,
+     "AddedLightningDamage7": 60,
+     "AddedLightningDamage8": 65,
+     "AddedLightningDamage9": 75
+    },
+    "LocalEvasionRating": {
+     "LocalIncreasedEvasionRating1": 1,
+     "LocalIncreasedEvasionRating2": 8,
+     "LocalIncreasedEvasionRating3": 16,
+     "LocalIncreasedEvasionRating4": 25,
+     "LocalIncreasedEvasionRating5": 33,
+     "LocalIncreasedEvasionRating6": 46,
+     "LocalIncreasedEvasionRating7_": 54
+    },
+    "LocalEvasionRatingIncreasePercent": {
+     "LocalIncreasedEvasionRatingPercent1": 2,
+     "LocalIncreasedEvasionRatingPercent2": 16,
+     "LocalIncreasedEvasionRatingPercent3": 33,
+     "LocalIncreasedEvasionRatingPercent4": 46,
+     "LocalIncreasedEvasionRatingPercent5": 54,
+     "LocalIncreasedEvasionRatingPercent6": 60,
+     "LocalIncreasedEvasionRatingPercent7": 65
+    },
+    "LocalIncreasedEvasionAndLife": {
+     "LocalIncreasedEvasionAndLife1": 8,
+     "LocalIncreasedEvasionAndLife2": 16,
+     "LocalIncreasedEvasionAndLife3": 33,
+     "LocalIncreasedEvasionAndLife4": 46,
+     "LocalIncreasedEvasionAndLife5": 60,
+     "LocalIncreasedEvasionAndLife6": 78
+    },
+    "PhysicalDamage": {
+     "AddedPhysicalDamage1": 1,
+     "AddedPhysicalDamage2": 8,
+     "AddedPhysicalDamage3": 16,
+     "AddedPhysicalDamage4": 33,
+     "AddedPhysicalDamage5": 46,
+     "AddedPhysicalDamage6": 54,
+     "AddedPhysicalDamage7": 60,
+     "AddedPhysicalDamage8": 65,
+     "AddedPhysicalDamage9": 75
+    }
+   },
+   "corrupted": {
+    "ArmourBreak": {
+     "CorruptionArmourBreak1": 1
+    },
+    "ColdResistancePenetration": {
+     "CorruptionColdPenetration1": 1
+    },
+    "FireResistancePenetration": {
+     "CorruptionFirePenetration1": 1
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "CorruptionGlobalMeleeSkillGemsLevel1": 1
+    },
+    "GoldFoundIncrease": {
+     "CorruptionGoldFoundIncrease1": 1
+    },
+    "LightningResistancePenetration": {
+     "CorruptionLightningPenetration1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalEvasionRatingIncreasePercent": {
+     "CorruptionLocalIncreasedEvasionRatingPercent1": 1
+    },
+    "MaximumFrenzyCharges": {
+     "CorruptionMaximumFrenzyCharges1": 1
+    }
+   }
+  }
+ },
+ "int_armour,gloves,armour,default": {
+  "bases": [
+   "Baroque Gloves",
+   "Embellished Gloves",
+   "Gold Gloves",
+   "Grim Gloves",
+   "Ominous Gloves",
+   "Opulent Gloves",
+   "Vaal Gloves"
+  ],
+  "mods": {
+   "suffix": {
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74,
+     "Dexterity9": 81
+    },
+    "EnergyShieldRegeneration": {
+     "EnergyShieldRechargeRate4": 48
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "GlobalMeleeSkillGemLevel1": 5,
+     "GlobalMeleeSkillGemLevel2": 41
+    },
+    "IncreasedAttackSpeed": {
+     "IncreasedAttackSpeed1": 1,
+     "IncreasedAttackSpeed2": 22,
+     "IncreasedAttackSpeed3": 37,
+     "IncreasedAttackSpeed4": 60
+    },
+    "Intelligence": {
+     "Intelligence1": 1,
+     "Intelligence2": 11,
+     "Intelligence3": 22,
+     "Intelligence4": 33,
+     "Intelligence5": 44,
+     "Intelligence6": 55,
+     "Intelligence7": 66,
+     "Intelligence8": 74
+    },
+    "ItemFoundRarityIncrease": {
+     "ItemFoundRarityIncrease1": 3,
+     "ItemFoundRarityIncrease2": 24,
+     "ItemFoundRarityIncrease3": 40
+    },
+    "LifeGainPerTarget": {
+     "LifeGainPerTarget1": 8,
+     "LifeGainPerTarget2": 20,
+     "LifeGainPerTarget3": 30,
+     "LifeGainPerTarget4": 40
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LifeLeechPermyriad": {
+     "LifeLeech2": 21,
+     "LifeLeech3": 38,
+     "LifeLeech4": 54,
+     "LifeLeech5": 65
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaLeechPermyriad": {
+     "ManaLeech2": 21,
+     "ManaLeech3": 38,
+     "ManaLeech4": 54,
+     "ManaLeech5": 65
+    }
+   },
+   "prefix": {
+    "ColdDamage": {
+     "AddedColdDamage1": 1,
+     "AddedColdDamage2": 8,
+     "AddedColdDamage3": 16,
+     "AddedColdDamage4": 33,
+     "AddedColdDamage5": 46,
+     "AddedColdDamage6": 54,
+     "AddedColdDamage7": 60,
+     "AddedColdDamage8": 65,
+     "AddedColdDamage9": 75
+    },
+    "FireDamage": {
+     "AddedFireDamage1": 1,
+     "AddedFireDamage2": 8,
+     "AddedFireDamage3": 16,
+     "AddedFireDamage4": 33,
+     "AddedFireDamage5": 46,
+     "AddedFireDamage6": 54,
+     "AddedFireDamage7": 60,
+     "AddedFireDamage8": 65,
+     "AddedFireDamage9": 75
+    },
+    "IncreasedAccuracy": {
+     "IncreasedAccuracy1": 1,
+     "IncreasedAccuracy2": 11,
+     "IncreasedAccuracy3": 18,
+     "IncreasedAccuracy4": 26,
+     "IncreasedAccuracy5": 36,
+     "IncreasedAccuracy6": 48,
+     "IncreasedAccuracy7": 58,
+     "IncreasedAccuracy8": 67,
+     "IncreasedAccuracy9": 76
+    },
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "LightningDamage": {
+     "AddedLightningDamage1": 1,
+     "AddedLightningDamage2": 8,
+     "AddedLightningDamage3": 16,
+     "AddedLightningDamage4": 33,
+     "AddedLightningDamage5": 46,
+     "AddedLightningDamage6": 54,
+     "AddedLightningDamage7": 60,
+     "AddedLightningDamage8": 65,
+     "AddedLightningDamage9": 75
+    },
+    "LocalEnergyShield": {
+     "LocalIncreasedEnergyShield1": 1,
+     "LocalIncreasedEnergyShield2": 8,
+     "LocalIncreasedEnergyShield3": 16,
+     "LocalIncreasedEnergyShield4": 25,
+     "LocalIncreasedEnergyShield5": 33,
+     "LocalIncreasedEnergyShield6": 46,
+     "LocalIncreasedEnergyShield7": 54
+    },
+    "LocalEnergyShieldPercent": {
+     "LocalIncreasedEnergyShieldPercent1": 2,
+     "LocalIncreasedEnergyShieldPercent2": 16,
+     "LocalIncreasedEnergyShieldPercent3": 33,
+     "LocalIncreasedEnergyShieldPercent4": 46,
+     "LocalIncreasedEnergyShieldPercent5": 54,
+     "LocalIncreasedEnergyShieldPercent6": 60,
+     "LocalIncreasedEnergyShieldPercent7_": 65
+    },
+    "LocalIncreasedEnergyShieldAndLife": {
+     "LocalIncreasedEnergyShieldAndLife1": 8,
+     "LocalIncreasedEnergyShieldAndLife2": 16,
+     "LocalIncreasedEnergyShieldAndLife3": 33,
+     "LocalIncreasedEnergyShieldAndLife4": 46,
+     "LocalIncreasedEnergyShieldAndLife5": 60,
+     "LocalIncreasedEnergyShieldAndLife6": 78
+    },
+    "PhysicalDamage": {
+     "AddedPhysicalDamage1": 1,
+     "AddedPhysicalDamage2": 8,
+     "AddedPhysicalDamage3": 16,
+     "AddedPhysicalDamage4": 33,
+     "AddedPhysicalDamage5": 46,
+     "AddedPhysicalDamage6": 54,
+     "AddedPhysicalDamage7": 60,
+     "AddedPhysicalDamage8": 65,
+     "AddedPhysicalDamage9": 75
+    }
+   },
+   "corrupted": {
+    "ArmourBreak": {
+     "CorruptionArmourBreak1": 1
+    },
+    "ColdResistancePenetration": {
+     "CorruptionColdPenetration1": 1
+    },
+    "FireResistancePenetration": {
+     "CorruptionFirePenetration1": 1
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "CorruptionGlobalMeleeSkillGemsLevel1": 1
+    },
+    "GoldFoundIncrease": {
+     "CorruptionGoldFoundIncrease1": 1
+    },
+    "LightningResistancePenetration": {
+     "CorruptionLightningPenetration1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalEnergyShieldPercent": {
+     "CorruptionLocalIncreasedEnergyShieldPercent1": 1
+    },
+    "MaximumFrenzyCharges": {
+     "CorruptionMaximumFrenzyCharges1": 1
+    }
+   }
+  }
+ },
+ "str_int_armour,gloves,armour,default": {
+  "bases": [
+   "Ancient Cuffs",
+   "Bound Cuffs",
+   "Braided Cuffs",
+   "Gleaming Cuffs",
+   "Heirloom Cuffs",
+   "Ornate Cuffs"
+  ],
+  "mods": {
+   "suffix": {
+    "ArmourAppliesToElementalDamage": {
+     "ArmourAppliesToElementalDamage1": 1,
+     "ArmourAppliesToElementalDamage2": 16,
+     "ArmourAppliesToElementalDamage3": 36,
+     "ArmourAppliesToElementalDamage4": 48,
+     "ArmourAppliesToElementalDamage5": 66
+    },
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74,
+     "Dexterity9": 81
+    },
+    "EnergyShieldRegeneration": {
+     "EnergyShieldRechargeRate4": 48
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "GlobalMeleeSkillGemLevel1": 5,
+     "GlobalMeleeSkillGemLevel2": 41
+    },
+    "IncreasedAttackSpeed": {
+     "IncreasedAttackSpeed1": 1,
+     "IncreasedAttackSpeed2": 22,
+     "IncreasedAttackSpeed3": 37,
+     "IncreasedAttackSpeed4": 60
+    },
+    "Intelligence": {
+     "Intelligence1": 1,
+     "Intelligence2": 11,
+     "Intelligence3": 22,
+     "Intelligence4": 33,
+     "Intelligence5": 44,
+     "Intelligence6": 55,
+     "Intelligence7": 66,
+     "Intelligence8": 74
+    },
+    "ItemFoundRarityIncrease": {
+     "ItemFoundRarityIncrease1": 3,
+     "ItemFoundRarityIncrease2": 24,
+     "ItemFoundRarityIncrease3": 40
+    },
+    "LifeGainPerTarget": {
+     "LifeGainPerTarget1": 8,
+     "LifeGainPerTarget2": 20,
+     "LifeGainPerTarget3": 30,
+     "LifeGainPerTarget4": 40
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LifeLeechPermyriad": {
+     "LifeLeech2": 21,
+     "LifeLeech3": 38,
+     "LifeLeech4": 54,
+     "LifeLeech5": 65
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaLeechPermyriad": {
+     "ManaLeech2": 21,
+     "ManaLeech3": 38,
+     "ManaLeech4": 54,
+     "ManaLeech5": 65
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    }
+   },
+   "prefix": {
+    "ColdDamage": {
+     "AddedColdDamage1": 1,
+     "AddedColdDamage2": 8,
+     "AddedColdDamage3": 16,
+     "AddedColdDamage4": 33,
+     "AddedColdDamage5": 46,
+     "AddedColdDamage6": 54,
+     "AddedColdDamage7": 60,
+     "AddedColdDamage8": 65,
+     "AddedColdDamage9": 75
+    },
+    "FireDamage": {
+     "AddedFireDamage1": 1,
+     "AddedFireDamage2": 8,
+     "AddedFireDamage3": 16,
+     "AddedFireDamage4": 33,
+     "AddedFireDamage5": 46,
+     "AddedFireDamage6": 54,
+     "AddedFireDamage7": 60,
+     "AddedFireDamage8": 65,
+     "AddedFireDamage9": 75
+    },
+    "IncreasedAccuracy": {
+     "IncreasedAccuracy1": 1,
+     "IncreasedAccuracy2": 11,
+     "IncreasedAccuracy3": 18,
+     "IncreasedAccuracy4": 26,
+     "IncreasedAccuracy5": 36,
+     "IncreasedAccuracy6": 48,
+     "IncreasedAccuracy7": 58,
+     "IncreasedAccuracy8": 67,
+     "IncreasedAccuracy9": 76
+    },
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "LightningDamage": {
+     "AddedLightningDamage1": 1,
+     "AddedLightningDamage2": 8,
+     "AddedLightningDamage3": 16,
+     "AddedLightningDamage4": 33,
+     "AddedLightningDamage5": 46,
+     "AddedLightningDamage6": 54,
+     "AddedLightningDamage7": 60,
+     "AddedLightningDamage8": 65,
+     "AddedLightningDamage9": 75
+    },
+    "LocalArmourAndEnergyShield": {
+     "LocalIncreasedArmourAndEnergyShield1": 2,
+     "LocalIncreasedArmourAndEnergyShield2": 16,
+     "LocalIncreasedArmourAndEnergyShield3": 33,
+     "LocalIncreasedArmourAndEnergyShield4": 46,
+     "LocalIncreasedArmourAndEnergyShield5": 54,
+     "LocalIncreasedArmourAndEnergyShield6": 60,
+     "LocalIncreasedArmourAndEnergyShield7": 65
+    },
+    "LocalBaseArmourAndEnergyShield": {
+     "LocalBaseArmourAndEnergyShield1": 1,
+     "LocalBaseArmourAndEnergyShield2_": 16,
+     "LocalBaseArmourAndEnergyShield3": 33,
+     "LocalBaseArmourAndEnergyShield4": 46
+    },
+    "LocalIncreasedArmourAndEnergyShieldAndLife": {
+     "LocalIncreasedArmourAndEnergyShieldAndLife1": 8,
+     "LocalIncreasedArmourAndEnergyShieldAndLife2": 16,
+     "LocalIncreasedArmourAndEnergyShieldAndLife3": 33,
+     "LocalIncreasedArmourAndEnergyShieldAndLife4": 46,
+     "LocalIncreasedArmourAndEnergyShieldAndLife5": 60,
+     "LocalIncreasedArmourAndEnergyShieldAndLife6": 78
+    },
+    "PhysicalDamage": {
+     "AddedPhysicalDamage1": 1,
+     "AddedPhysicalDamage2": 8,
+     "AddedPhysicalDamage3": 16,
+     "AddedPhysicalDamage4": 33,
+     "AddedPhysicalDamage5": 46,
+     "AddedPhysicalDamage6": 54,
+     "AddedPhysicalDamage7": 60,
+     "AddedPhysicalDamage8": 65,
+     "AddedPhysicalDamage9": 75
+    }
+   },
+   "corrupted": {
+    "ArmourBreak": {
+     "CorruptionArmourBreak1": 1
+    },
+    "ColdResistancePenetration": {
+     "CorruptionColdPenetration1": 1
+    },
+    "FireResistancePenetration": {
+     "CorruptionFirePenetration1": 1
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "CorruptionGlobalMeleeSkillGemsLevel1": 1
+    },
+    "GoldFoundIncrease": {
+     "CorruptionGoldFoundIncrease1": 1
+    },
+    "LightningResistancePenetration": {
+     "CorruptionLightningPenetration1": 1
+    },
+    "LocalArmourAndEnergyShield": {
+     "CorruptionLocalIncreasedArmourAndEnergyShield1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "MaximumFrenzyCharges": {
+     "CorruptionMaximumFrenzyCharges1": 1
+    }
+   }
+  }
+ },
+ "dex_int_armour,gloves,armour,default": {
+  "bases": [
+   "Adorned Wraps",
+   "Bandage Wraps",
+   "Cambric Wraps",
+   "Elegant Wraps",
+   "Vaal Wraps",
+   "War Wraps"
+  ],
+  "mods": {
+   "suffix": {
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74,
+     "Dexterity9": 81
+    },
+    "EnergyShieldRegeneration": {
+     "EnergyShieldRechargeRate4": 48
+    },
+    "EvasionAppliesToDeflection": {
+     "EvasionGrantsDeflection1": 1,
+     "EvasionGrantsDeflection2": 16,
+     "EvasionGrantsDeflection3": 36,
+     "EvasionGrantsDeflection4": 48,
+     "EvasionGrantsDeflection5": 66
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "GlobalMeleeSkillGemLevel1": 5,
+     "GlobalMeleeSkillGemLevel2": 41
+    },
+    "IncreasedAttackSpeed": {
+     "IncreasedAttackSpeed1": 1,
+     "IncreasedAttackSpeed2": 22,
+     "IncreasedAttackSpeed3": 37,
+     "IncreasedAttackSpeed4": 60
+    },
+    "Intelligence": {
+     "Intelligence1": 1,
+     "Intelligence2": 11,
+     "Intelligence3": 22,
+     "Intelligence4": 33,
+     "Intelligence5": 44,
+     "Intelligence6": 55,
+     "Intelligence7": 66,
+     "Intelligence8": 74
+    },
+    "ItemFoundRarityIncrease": {
+     "ItemFoundRarityIncrease1": 3,
+     "ItemFoundRarityIncrease2": 24,
+     "ItemFoundRarityIncrease3": 40
+    },
+    "LifeGainPerTarget": {
+     "LifeGainPerTarget1": 8,
+     "LifeGainPerTarget2": 20,
+     "LifeGainPerTarget3": 30,
+     "LifeGainPerTarget4": 40
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LifeLeechPermyriad": {
+     "LifeLeech2": 21,
+     "LifeLeech3": 38,
+     "LifeLeech4": 54,
+     "LifeLeech5": 65
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaLeechPermyriad": {
+     "ManaLeech2": 21,
+     "ManaLeech3": 38,
+     "ManaLeech4": 54,
+     "ManaLeech5": 65
+    }
+   },
+   "prefix": {
+    "ColdDamage": {
+     "AddedColdDamage1": 1,
+     "AddedColdDamage2": 8,
+     "AddedColdDamage3": 16,
+     "AddedColdDamage4": 33,
+     "AddedColdDamage5": 46,
+     "AddedColdDamage6": 54,
+     "AddedColdDamage7": 60,
+     "AddedColdDamage8": 65,
+     "AddedColdDamage9": 75
+    },
+    "FireDamage": {
+     "AddedFireDamage1": 1,
+     "AddedFireDamage2": 8,
+     "AddedFireDamage3": 16,
+     "AddedFireDamage4": 33,
+     "AddedFireDamage5": 46,
+     "AddedFireDamage6": 54,
+     "AddedFireDamage7": 60,
+     "AddedFireDamage8": 65,
+     "AddedFireDamage9": 75
+    },
+    "IncreasedAccuracy": {
+     "IncreasedAccuracy1": 1,
+     "IncreasedAccuracy2": 11,
+     "IncreasedAccuracy3": 18,
+     "IncreasedAccuracy4": 26,
+     "IncreasedAccuracy5": 36,
+     "IncreasedAccuracy6": 48,
+     "IncreasedAccuracy7": 58,
+     "IncreasedAccuracy8": 67,
+     "IncreasedAccuracy9": 76
+    },
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "LightningDamage": {
+     "AddedLightningDamage1": 1,
+     "AddedLightningDamage2": 8,
+     "AddedLightningDamage3": 16,
+     "AddedLightningDamage4": 33,
+     "AddedLightningDamage5": 46,
+     "AddedLightningDamage6": 54,
+     "AddedLightningDamage7": 60,
+     "AddedLightningDamage8": 65,
+     "AddedLightningDamage9": 75
+    },
+    "LocalBaseEvasionRatingAndEnergyShield": {
+     "LocalBaseEvasionRatingAndEnergyShield1": 1,
+     "LocalBaseEvasionRatingAndEnergyShield2": 16,
+     "LocalBaseEvasionRatingAndEnergyShield3": 33,
+     "LocalBaseEvasionRatingAndEnergyShield4": 46
+    },
+    "LocalEvasionAndEnergyShield": {
+     "LocalIncreasedEvasionAndEnergyShield1": 2,
+     "LocalIncreasedEvasionAndEnergyShield2": 16,
+     "LocalIncreasedEvasionAndEnergyShield3": 33,
+     "LocalIncreasedEvasionAndEnergyShield4": 46,
+     "LocalIncreasedEvasionAndEnergyShield5_": 54,
+     "LocalIncreasedEvasionAndEnergyShield6": 60,
+     "LocalIncreasedEvasionAndEnergyShield7": 65
+    },
+    "LocalIncreasedEvasionAndEnergyShieldAndLife": {
+     "LocalIncreasedEvasionAndEnergyShieldAndLife1": 8,
+     "LocalIncreasedEvasionAndEnergyShieldAndLife2": 16,
+     "LocalIncreasedEvasionAndEnergyShieldAndLife3": 33,
+     "LocalIncreasedEvasionAndEnergyShieldAndLife4": 46,
+     "LocalIncreasedEvasionAndEnergyShieldAndLife5": 60,
+     "LocalIncreasedEvasionAndEnergyShieldAndLife6": 78
+    },
+    "PhysicalDamage": {
+     "AddedPhysicalDamage1": 1,
+     "AddedPhysicalDamage2": 8,
+     "AddedPhysicalDamage3": 16,
+     "AddedPhysicalDamage4": 33,
+     "AddedPhysicalDamage5": 46,
+     "AddedPhysicalDamage6": 54,
+     "AddedPhysicalDamage7": 60,
+     "AddedPhysicalDamage8": 65,
+     "AddedPhysicalDamage9": 75
+    }
+   },
+   "corrupted": {
+    "ArmourBreak": {
+     "CorruptionArmourBreak1": 1
+    },
+    "ColdResistancePenetration": {
+     "CorruptionColdPenetration1": 1
+    },
+    "FireResistancePenetration": {
+     "CorruptionFirePenetration1": 1
+    },
+    "GlobalIncreaseMeleeSkillGemLevel": {
+     "CorruptionGlobalMeleeSkillGemsLevel1": 1
+    },
+    "GoldFoundIncrease": {
+     "CorruptionGoldFoundIncrease1": 1
+    },
+    "LightningResistancePenetration": {
+     "CorruptionLightningPenetration1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalEvasionAndEnergyShield": {
+     "CorruptionLocalIncreasedEvasionAndEnergyShield1": 1
+    },
+    "MaximumFrenzyCharges": {
+     "CorruptionMaximumFrenzyCharges1": 1
+    }
+   }
+  }
+ },
  "dex_int_armour,gloves,gloves,armour,default": {
   "bases": [
    "Fists of Stone"
@@ -8915,12 +12214,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -9191,12 +12490,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -9477,12 +12776,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -9756,12 +13055,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -10033,12 +13332,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -10310,12 +13609,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -10558,8 +13857,8 @@
  "str_armour,runeforged,gloves,armour,default": {
   "bases": [
    "Runeforged Ancient Mitts",
+   "Runeforged Destroyer Mitts",
    "Runeforged Feathered Mitts",
-   "Runeforged Grand Mitts",
    "Runeforged Knightly Mitts",
    "Runeforged Ornate Mitts",
    "Runeforged Titan Mitts",
@@ -10593,12 +13892,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -10865,12 +14164,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -11133,12 +14432,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -11400,12 +14699,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -11668,12 +14967,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -11940,12 +15239,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -12209,12 +15508,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -12484,12 +15783,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -12757,12 +16056,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -13031,12 +16330,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -13310,12 +16609,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -13590,12 +16889,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -13871,12 +17170,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -14152,12 +17451,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -14434,12 +17733,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -14720,12 +18019,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -15001,12 +18300,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -15288,12 +18587,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -15575,12 +18874,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -15863,12 +19162,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -16154,12 +19453,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -16434,12 +19733,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -16711,12 +20010,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -16965,7 +20264,8 @@
  },
  "dex_int_armour,vaal_basetype,runeforged,gloves,armour,default": {
   "bases": [
-   "Runeforged Spiral Wraps"
+   "Runeforged Spiral Wraps",
+   "Runemastered Spiral Wraps"
   ],
   "mods": {
    "suffix": {
@@ -16987,12 +20287,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -17242,7 +20542,8 @@
  "dex_int_armour,karui_basetype,runeforged,gloves,armour,default": {
   "bases": [
    "Runeforged Buckled Wraps",
-   "Runeforged Secured Wraps"
+   "Runeforged Secured Wraps",
+   "Runemastered Buckled Wraps"
   ],
   "mods": {
    "suffix": {
@@ -17264,12 +20565,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -17547,12 +20848,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,
@@ -17831,12 +21132,12 @@
      "ColdResist7": 71,
      "ColdResist8": 82
     },
-    "CriticalStrikeMultiplier": {
-     "CriticalMultiplier1": 8,
-     "CriticalMultiplier2": 21,
-     "CriticalMultiplier3": 31,
-     "CriticalMultiplier4": 45,
-     "CriticalMultiplier5": 59
+    "CriticalStrikeChance": {
+     "CriticalStrikeChance1": 5,
+     "CriticalStrikeChance2": 20,
+     "CriticalStrikeChance3": 30,
+     "CriticalStrikeChance4": 44,
+     "CriticalStrikeChance5": 58
     },
     "Dexterity": {
      "Dexterity1": 1,

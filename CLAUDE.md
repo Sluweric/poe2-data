@@ -1,9 +1,11 @@
 # poe2-data: agent guide
 
 Local, versioned Path of Exile 2 game data plus short guidance docs, for planning builds and crafts.
-Current data: see `VERSION` (0.5.5.10 = last pre-1.0 data; the passive tree in `data/tree/` is GGG's 1.0 export since 2026-12-11). Patch 1.0.0 releases 2026-12-11; its full notes are
-in `sources/patch-notes/1.0.0.md`. **Until the data is rebuilt from a 1.0 export, the patch notes override the
-data** wherever they disagree. Each doc's "1.0" section lists the known differences.
+Current data: see `VERSION` (1.0.0.2.4 since 2026-12-12: RePoE's 1.0 export for gems, mods, bases, currency; GGG's 1.0
+tree export). Patch 1.0.0 released 2026-12-11; notes in `sources/patch-notes/` (1.0.0 plus hotfixes). Still pre-1.0:
+**uniques** (Path of Building's data, 0.5) and the English stat templates (RePoE's 1.0 export shipped them empty, so
+`scripts/fetch.py` fills them from 0.5.5.10). **For uniques, and for any stat line that has no stat id, the patch
+notes override the data** wherever they disagree. Each doc's "1.0" section lists the known differences.
 
 ## Rules
 

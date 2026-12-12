@@ -10,150 +10,39 @@
 {"mod_id":"AbyssModJewelSuffixIncreasedDexterity","coe_base":"200","weight":1,"coe_text":"#% increased Dexterity"}
 {"mod_id":"AbyssModJewelSuffixIncreasedIntelligence","coe_base":"200","weight":1,"coe_text":"#% increased Intelligence"}
 {"mod_id":"AbyssModJewelSuffixIncreasedStrength","coe_base":"200","weight":1,"coe_text":"#% increased Strength"}
-{"mod_id":"JewelAccuracy","coe_base":"200","weight":1,"coe_text":"#% increased Accuracy Rating"}
-{"mod_id":"JewelAilmentChance","coe_base":"200","weight":1,"coe_text":"#% increased chance to inflict Ailments"}
-{"mod_id":"JewelAilmentEffect","coe_base":"200","weight":1,"coe_text":"#% increased Magnitude of Ailments you inflict"}
-{"mod_id":"JewelAilmentThreshold","coe_base":"200","weight":1,"coe_text":"#% increased Elemental Ailment Threshold"}
 {"mod_id":"JewelAreaofEffect","coe_base":"200","weight":1,"coe_text":"#% increased Area of Effect"}
-{"mod_id":"JewelArmour","coe_base":"200","weight":1,"coe_text":"#% increased Armour"}
-{"mod_id":"JewelArmourBreak","coe_base":"200","weight":1,"coe_text":"Break #% increased Armour"}
-{"mod_id":"JewelArmourBreakDuration","coe_base":"200","weight":1,"coe_text":"#% increased Armour Break Duration"}
-{"mod_id":"JewelAttackCriticalChance","coe_base":"200","weight":1,"coe_text":"#% increased Critical Hit Chance for Attacks"}
-{"mod_id":"JewelAttackCriticalDamage","coe_base":"200","weight":1,"coe_text":"#% increased Critical Damage Bonus for Attack Damage"}
-{"mod_id":"JewelAttackDamage","coe_base":"200","weight":1,"coe_text":"#% increased Attack Damage"}
 {"mod_id":"JewelAttackSpeed","coe_base":"200","weight":1,"coe_text":"#% increased Attack Speed"}
-{"mod_id":"JewelAuraEffect","coe_base":"200","weight":1,"coe_text":"Aura Skills have #% increased Magnitudes"}
-{"mod_id":"JewelBleedingChance","coe_base":"200","weight":1,"coe_text":"#% chance to inflict Bleeding on Hit"}
-{"mod_id":"JewelBleedingDuration","coe_base":"200","weight":1,"coe_text":"#% increased Bleeding Duration"}
-{"mod_id":"JewelBleedingEffect","coe_base":"200","weight":1,"coe_text":"#% increased Magnitude of Bleeding you inflict"}
-{"mod_id":"JewelBlindEffect","coe_base":"200","weight":1,"coe_text":"#% increased Blind Effect"}
-{"mod_id":"JewelBlindonHit","coe_base":"200","weight":1,"coe_text":"#% chance to Blind Enemies on Hit with Attacks"}
-{"mod_id":"JewelBlock","coe_base":"200","weight":1,"coe_text":"#% increased Block chance"}
-{"mod_id":"JewelBowAccuracyRating","coe_base":"200","weight":1,"coe_text":"#% increased Accuracy Rating with Bows"}
-{"mod_id":"JewelBowDamage","coe_base":"200","weight":1,"coe_text":"#% increased Damage with Bows"}
 {"mod_id":"JewelBowSpeed","coe_base":"200","weight":1,"coe_text":"#% increased Attack Speed with Bows"}
 {"mod_id":"JewelCastSpeed","coe_base":"200","weight":1,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"JewelChainFromTerrain","coe_base":"200","weight":1,"coe_text":"Projectiles have #% chance to Chain an additional time from terrain"}
-{"mod_id":"JewelChaosDamage","coe_base":"200","weight":1,"coe_text":"#% increased Chaos Damage"}
-{"mod_id":"JewelCharmChargesGained","coe_base":"200","weight":1,"coe_text":"#% increased Charm Charges gained"}
-{"mod_id":"JewelCharmDamageWhileUsing","coe_base":"200","weight":1,"coe_text":"#% increased Damage while you have an active Charm"}
-{"mod_id":"JewelCharmDuration","coe_base":"200","weight":1,"coe_text":"#% increased Charm Effect Duration"}
-{"mod_id":"JewelChillDuration","coe_base":"200","weight":1,"coe_text":"#% increased Chill Duration on Enemies"}
-{"mod_id":"JewelColdDamage","coe_base":"200","weight":1,"coe_text":"#% increased Cold Damage"}
-{"mod_id":"JewelColdPenetration","coe_base":"200","weight":1,"coe_text":"Damage Penetrates #% Cold Resistance"}
 {"mod_id":"JewelCooldownSpeed","coe_base":"200","weight":1,"coe_text":"#% increased Cooldown Recovery Rate"}
-{"mod_id":"JewelCorpses","coe_base":"200","weight":1,"coe_text":"#% increased Damage if you have Consumed a Corpse Recently"}
-{"mod_id":"JewelCriticalAilmentEffect","coe_base":"200","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict with Critical Hits"}
-{"mod_id":"JewelCriticalChance","coe_base":"200","weight":1,"coe_text":"#% increased Critical Hit Chance"}
-{"mod_id":"JewelCriticalDamage","coe_base":"200","weight":1,"coe_text":"#% increased Critical Damage Bonus"}
-{"mod_id":"JewelCrossbowDamage","coe_base":"200","weight":1,"coe_text":"#% increased Damage with Crossbows"}
 {"mod_id":"JewelCrossbowReloadSpeed","coe_base":"200","weight":1,"coe_text":"#% increased Crossbow Reload Speed"}
 {"mod_id":"JewelCrossbowSpeed","coe_base":"200","weight":1,"coe_text":"#% increased Attack Speed with Crossbows"}
 {"mod_id":"JewelCurseArea","coe_base":"200","weight":1,"coe_text":"#% increased Area of Effect of Curses"}
 {"mod_id":"JewelCurseDelay","coe_base":"200","weight":1,"coe_text":"#% faster Curse Activation"}
-{"mod_id":"JewelCurseDuration","coe_base":"200","weight":1,"coe_text":"#% increased Curse Duration"}
 {"mod_id":"JewelCurseEffect","coe_base":"200","weight":1,"coe_text":"#% increased Curse Magnitudes"}
-{"mod_id":"JewelDamageVsRareOrUnique","coe_base":"200","weight":1,"coe_text":"#% increased Damage with Hits against Rare and Unique Enemies"}
-{"mod_id":"JewelDamagefromMana","coe_base":"200","weight":1,"coe_text":"#% of Damage is taken from Mana before Life"}
-{"mod_id":"JewelDamagevsArmourBrokenEnemies","coe_base":"200","weight":1,"coe_text":"#% increased Damage against Enemies with Fully Broken Armour"}
-{"mod_id":"JewelDamagingAilmentDuration","coe_base":"200","weight":1,"coe_text":"#% increased Duration of Damaging Ailments on Enemies"}
-{"mod_id":"JewelDazeBuildup","coe_base":"200","weight":1,"coe_text":"#% chance to Daze on Hit"}
-{"mod_id":"JewelDebuffExpiry","coe_base":"200","weight":1,"coe_text":"Debuffs on you expire #% faster"}
-{"mod_id":"JewelElementalAilmentDuration","coe_base":"200","weight":1,"coe_text":"#% increased Duration of Ignite, Shock and Chill on Enemies"}
-{"mod_id":"JewelElementalDamage","coe_base":"200","weight":1,"coe_text":"#% increased Elemental Damage"}
-{"mod_id":"JewelEmpoweredAttackDamage","coe_base":"200","weight":1,"coe_text":"Empowered Attacks deal #% increased Damage"}
 {"mod_id":"JewelEnergy","coe_base":"200","weight":1,"coe_text":"Meta Skills gain #% increased Energy"}
-{"mod_id":"JewelEnergyShield","coe_base":"200","weight":1,"coe_text":"#% increased maximum Energy Shield"}
 {"mod_id":"JewelEnergyShieldDelay","coe_base":"200","weight":1,"coe_text":"#% faster start of Energy Shield Recharge"}
-{"mod_id":"JewelEnergyShieldRecharge","coe_base":"200","weight":1,"coe_text":"#% increased Energy Shield Recharge Rate"}
-{"mod_id":"JewelEvasion","coe_base":"200","weight":1,"coe_text":"#% increased Evasion Rating"}
-{"mod_id":"JewelFasterAilments","coe_base":"200","weight":1,"coe_text":"Damaging Ailments deal damage #% faster"}
-{"mod_id":"JewelFireDamage","coe_base":"200","weight":1,"coe_text":"#% increased Fire Damage"}
-{"mod_id":"JewelFirePenetration","coe_base":"200","weight":1,"coe_text":"Damage Penetrates #% Fire Resistance"}
-{"mod_id":"JewelFlaskChargesGained","coe_base":"200","weight":1,"coe_text":"#% increased Flask Charges gained"}
-{"mod_id":"JewelFlaskDuration","coe_base":"200","weight":1,"coe_text":"#% increased Flask Effect Duration"}
-{"mod_id":"JewelFocusEnergyShield","coe_base":"200","weight":1,"coe_text":"#% increased Energy Shield from Equipped Focus"}
 {"mod_id":"JewelForkingProjectiles","coe_base":"200","weight":1,"coe_text":"Projectiles have #% chance for an additional Projectile when Forking"}
-{"mod_id":"JewelFreezeAmount","coe_base":"200","weight":1,"coe_text":"#% increased Freeze Buildup"}
-{"mod_id":"JewelFreezeThreshold","coe_base":"200","weight":1,"coe_text":"#% increased Freeze Threshold"}
-{"mod_id":"JewelHeraldDamage","coe_base":"200","weight":1,"coe_text":"Herald Skills deal #% increased Damage"}
-{"mod_id":"JewelIgniteChance","coe_base":"200","weight":1,"coe_text":"#% increased Flammability Magnitude"}
-{"mod_id":"JewelIgniteEffect","coe_base":"200","weight":1,"coe_text":"#% increased Ignite Magnitude"}
-{"mod_id":"JewelIncreasedDuration","coe_base":"200","weight":1,"coe_text":"#% increased Skill Effect Duration"}
-{"mod_id":"JewelKnockback","coe_base":"200","weight":1,"coe_text":"#% increased Knockback Distance"}
 {"mod_id":"JewelLifeCost","coe_base":"200","weight":1,"coe_text":"#% of Skill Mana Costs Converted to Life Costs"}
-{"mod_id":"JewelLifeFlaskChargeGen","coe_base":"200","weight":1,"coe_text":"#% increased Life Flask Charges gained"}
-{"mod_id":"JewelLifeFlaskRecovery","coe_base":"200","weight":1,"coe_text":"#% increased Life Recovery from Flasks"}
-{"mod_id":"JewelLifeLeech","coe_base":"200","weight":1,"coe_text":"#% increased amount of Life Leeched"}
 {"mod_id":"JewelLifeRecoup","coe_base":"200","weight":1,"coe_text":"#% of Damage taken Recouped as Life"}
-{"mod_id":"JewelLifeRegeneration","coe_base":"200","weight":1,"coe_text":"#% increased Life Regeneration rate"}
 {"mod_id":"JewelLifeonKill","coe_base":"200","weight":1,"coe_text":"Recover #% of maximum Life on Kill"}
-{"mod_id":"JewelLightningDamage","coe_base":"200","weight":1,"coe_text":"#% increased Lightning Damage"}
-{"mod_id":"JewelLightningPenetration","coe_base":"200","weight":1,"coe_text":"Damage Penetrates #% Lightning Resistance"}
-{"mod_id":"JewelMaceDamage","coe_base":"200","weight":1,"coe_text":"#% increased Damage with Maces"}
-{"mod_id":"JewelMaceStun","coe_base":"200","weight":1,"coe_text":"#% increased Stun Buildup with Maces"}
-{"mod_id":"JewelManaFlaskChargeGen","coe_base":"200","weight":1,"coe_text":"#% increased Mana Flask Charges gained"}
-{"mod_id":"JewelManaFlaskRecovery","coe_base":"200","weight":1,"coe_text":"#% increased Mana Recovery from Flasks"}
-{"mod_id":"JewelManaLeech","coe_base":"200","weight":1,"coe_text":"#% increased amount of Mana Leeched"}
-{"mod_id":"JewelManaRegeneration","coe_base":"200","weight":1,"coe_text":"#% increased Mana Regeneration Rate"}
 {"mod_id":"JewelManaonKill","coe_base":"200","weight":1,"coe_text":"Recover #% of maximum Mana on Kill"}
-{"mod_id":"JewelMarkCastSpeed","coe_base":"200","weight":1,"coe_text":"Mark Skills have #% increased Use Speed"}
-{"mod_id":"JewelMarkDuration","coe_base":"200","weight":1,"coe_text":"Mark Skills have #% increased Skill Effect Duration"}
 {"mod_id":"JewelMarkEffect","coe_base":"200","weight":1,"coe_text":"#% increased Effect of your Mark Skills"}
 {"mod_id":"JewelMaximumColdResistance","coe_base":"200","weight":1,"coe_text":"+#% to Maximum Cold Resistance"}
 {"mod_id":"JewelMaximumFireResistance","coe_base":"200","weight":1,"coe_text":"+#% to Maximum Fire Resistance"}
 {"mod_id":"JewelMaximumLightningResistance","coe_base":"200","weight":1,"coe_text":"+#% to Maximum Lightning Resistance"}
 {"mod_id":"JewelMaximumRage","coe_base":"200","weight":1,"coe_text":"+# to Maximum Rage"}
-{"mod_id":"JewelMeleeDamage","coe_base":"200","weight":1,"coe_text":"#% increased Melee Damage"}
-{"mod_id":"JewelMinionAccuracy","coe_base":"200","weight":1,"coe_text":"#% increased Minion Accuracy Rating"}
 {"mod_id":"JewelMinionArea","coe_base":"200","weight":1,"coe_text":"Minions have #% increased Area of Effect"}
 {"mod_id":"JewelMinionAttackandCastSpeed","coe_base":"200","weight":1,"coe_text":"Minions have #% increased Attack and Cast Speed"}
-{"mod_id":"JewelMinionChaosResistance","coe_base":"200","weight":1,"coe_text":"Minions have +#% to Chaos Resistance"}
-{"mod_id":"JewelMinionCriticalChance","coe_base":"200","weight":1,"coe_text":"Minions have #% increased Critical Hit Chance"}
-{"mod_id":"JewelMinionCriticalMultiplier","coe_base":"200","weight":1,"coe_text":"Minions have #% increased Critical Damage Bonus"}
-{"mod_id":"JewelMinionDamage","coe_base":"200","weight":1,"coe_text":"Minions deal #% increased Damage"}
-{"mod_id":"JewelMinionLife","coe_base":"200","weight":1,"coe_text":"Minions have #% increased maximum Life"}
-{"mod_id":"JewelMinionPhysicalDamageReduction","coe_base":"200","weight":1,"coe_text":"Minions have #% additional Physical Damage Reduction"}
-{"mod_id":"JewelMinionResistances","coe_base":"200","weight":1,"coe_text":"Minions have +#% to all Elemental Resistances"}
 {"mod_id":"JewelMovementSpeed","coe_base":"200","weight":1,"coe_text":"#% increased Movement Speed"}
-{"mod_id":"JewelOfferingDuration","coe_base":"200","weight":1,"coe_text":"Offering Skills have #% increased Duration"}
-{"mod_id":"JewelOfferingLife","coe_base":"200","weight":1,"coe_text":"Offerings have #% increased Maximum Life"}
-{"mod_id":"JewelPhysicalDamage","coe_base":"200","weight":1,"coe_text":"#% increased Global Physical Damage"}
-{"mod_id":"JewelPiercingProjectiles","coe_base":"200","weight":1,"coe_text":"#% chance to Pierce an Enemy"}
-{"mod_id":"JewelPinBuildup","coe_base":"200","weight":1,"coe_text":"#% increased Pin Buildup"}
-{"mod_id":"JewelPoisonChance","coe_base":"200","weight":1,"coe_text":"#% chance to Poison on Hit"}
-{"mod_id":"JewelPoisonDamage","coe_base":"200","weight":1,"coe_text":"#% increased Magnitude of Poison you inflict"}
-{"mod_id":"JewelPoisonDuration","coe_base":"200","weight":1,"coe_text":"#% increased Poison Duration"}
-{"mod_id":"JewelProjectileDamage","coe_base":"200","weight":1,"coe_text":"#% increased Projectile Damage"}
 {"mod_id":"JewelProjectileSpeed","coe_base":"200","weight":1,"coe_text":"#% increased Projectile Speed"}
-{"mod_id":"JewelQuarterstaffDamage","coe_base":"200","weight":1,"coe_text":"#% increased Damage with Quarterstaves"}
-{"mod_id":"JewelQuarterstaffFreezeBuildup","coe_base":"200","weight":1,"coe_text":"#% increased Freeze Buildup with Quarterstaves"}
 {"mod_id":"JewelQuarterstaffSpeed","coe_base":"200","weight":1,"coe_text":"#% increased Attack Speed with Quarterstaves"}
 {"mod_id":"JewelQuiverEffect","coe_base":"200","weight":1,"coe_text":"#% increased bonuses gained from Equipped Quiver"}
 {"mod_id":"JewelRadiusRageonHit","coe_base":"200","weight":1,"coe_text":"Gain # Rage on Melee Hit"}
 {"mod_id":"JewelRagewhenHit","coe_base":"200","weight":1,"coe_text":"Gain # Rage when Hit by an Enemy"}
-{"mod_id":"JewelShieldDefences","coe_base":"200","weight":1,"coe_text":"#% increased Armour, Evasion and Energy Shield from Equipped Shield"}
-{"mod_id":"JewelShockChance","coe_base":"200","weight":1,"coe_text":"#% increased chance to Shock"}
-{"mod_id":"JewelShockDuration","coe_base":"200","weight":1,"coe_text":"#% increased Shock Duration"}
 {"mod_id":"JewelShockEffect","coe_base":"200","weight":1,"coe_text":"#% increased Magnitude of Shock you inflict"}
-{"mod_id":"JewelSpellCriticalChance","coe_base":"200","weight":1,"coe_text":"#% increased Critical Hit Chance for Spells"}
-{"mod_id":"JewelSpellCriticalDamage","coe_base":"200","weight":1,"coe_text":"#% increased Critical Spell Damage Bonus"}
-{"mod_id":"JewelSpellDamage","coe_base":"200","weight":1,"coe_text":"#% increased Spell Damage"}
-{"mod_id":"JewelStunBuildup","coe_base":"200","weight":1,"coe_text":"#% increased Stun Buildup"}
-{"mod_id":"JewelStunThreshold","coe_base":"200","weight":1,"coe_text":"#% increased Stun Threshold"}
-{"mod_id":"JewelStunThresholdIfNotStunnedRecently","coe_base":"200","weight":1,"coe_text":"#% increased Stun Threshold if you haven't been Stunned Recently"}
-{"mod_id":"JewelStunThresholdfromEnergyShield","coe_base":"200","weight":1,"coe_text":"Gain additional Stun Threshold equal to #% of maximum Energy Shield"}
-{"mod_id":"JewelThorns","coe_base":"200","weight":1,"coe_text":"#% increased Thorns damage"}
-{"mod_id":"JewelTotemDamage","coe_base":"200","weight":1,"coe_text":"#% increased Totem Damage"}
-{"mod_id":"JewelTotemLife","coe_base":"200","weight":1,"coe_text":"#% increased Totem Life"}
-{"mod_id":"JewelTotemPlacementSpeed","coe_base":"200","weight":1,"coe_text":"#% increased Totem Placement speed"}
-{"mod_id":"JewelTriggeredSpellDamage","coe_base":"200","weight":1,"coe_text":"Triggered Spells deal #% increased Spell Damage"}
-{"mod_id":"JewelWarcryBuffEffect","coe_base":"200","weight":1,"coe_text":"#% increased Warcry Buff Effect"}
-{"mod_id":"JewelWarcryCooldown","coe_base":"200","weight":1,"coe_text":"#% increased Warcry Cooldown Recovery Rate"}
-{"mod_id":"JewelWarcryDamage","coe_base":"200","weight":1,"coe_text":"#% increased Damage with Warcries"}
-{"mod_id":"JewelWarcrySpeed","coe_base":"200","weight":1,"coe_text":"#% increased Warcry Speed"}
 {"mod_id":"JewelWeaponSwapSpeed","coe_base":"200","weight":1,"coe_text":"#% increased Weapon Swap Speed"}
-{"mod_id":"JewelWitheredEffect","coe_base":"200","weight":1,"coe_text":"#% increased Withered Magnitude"}
 {"mod_id":"AbyssModArmourJewelleryAmanamuSuffixFireChaosResistance","coe_base":"230","weight":1,"coe_text":"+#% to Fire and Chaos Resistances"}
 {"mod_id":"AbyssModArmourJewelleryAmanamuSuffixStrengthAndIntelligence","coe_base":"230","weight":1,"coe_text":"+# to Strength and Intelligence"}
 {"mod_id":"AbyssModArmourJewelleryKurgalSuffixColdChaosResistance","coe_base":"230","weight":1,"coe_text":"+#% to Cold and Chaos Resistances"}
@@ -237,7 +126,6 @@
 {"mod_id":"IncreasedAccuracy8","coe_base":"230","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedAccuracy9","coe_base":"230","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedLife1","coe_base":"230","weight":1,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"230","weight":1,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife2","coe_base":"230","weight":1,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife3","coe_base":"230","weight":1,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife4","coe_base":"230","weight":1,"coe_text":"+# to maximum Life"}
@@ -356,7 +244,6 @@
 {"mod_id":"AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit","coe_base":"231","weight":1,"coe_text":"#% chance to Gain Arcane Surge when you deal a Critical Hit"}
 {"mod_id":"AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana","coe_base":"231","weight":1,"coe_text":"#% increased Cast Speed when on Full Life"}
 {"mod_id":"AbyssModGlovesUlamanSuffixAilmentMagnitude","coe_base":"231","weight":1,"coe_text":"#% increased Magnitude of Ailments you inflict"}
-{"mod_id":"AbyssModGlovesUlamanSuffixBleedChance","coe_base":"231","weight":1,"coe_text":"#% increased chance to inflict Bleeding"}
 {"mod_id":"AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed","coe_base":"231","weight":1,"coe_text":"#% increased Skill Speed if you've consumed a Frenzy Charge Recently"}
 {"mod_id":"AbyssModGlovesUlamanSuffixIncisionChance","coe_base":"231","weight":1,"coe_text":"#% chance for Attack Hits to apply Incision"}
 {"mod_id":"AbyssModGlovesUlamanSuffixPoisonChance","coe_base":"231","weight":1,"coe_text":"#% increased chance to Poison"}
@@ -835,7 +722,6 @@
 {"mod_id":"FireResist7","coe_base":"51","weight":1,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"FireResist8","coe_base":"51","weight":1,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"IncreasedLife1","coe_base":"51","weight":1,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"51","weight":1,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife11","coe_base":"51","weight":1,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife12","coe_base":"51","weight":1,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife13","coe_base":"51","weight":1,"coe_text":"+# to maximum Life"}
@@ -1056,11 +942,11 @@
 {"mod_id":"AllResistances6","coe_base":"Amulet","weight":800,"coe_text":"+#% to all Elemental Resistances"}
 {"mod_id":"AlloyEffectOfResistanceMods1","coe_base":"Amulet","weight":0,"coe_text":"#% increased Explicit Resistance Modifier magnitudes"}
 {"mod_id":"AlloyMaximumRunicWardPercent1","coe_base":"Amulet","weight":0,"coe_text":"#% increased maximum Runic Ward"}
+{"mod_id":"AttackCriticalStrikeChance6","coe_base":"Amulet","weight":125,"coe_text":"#% increased Critical Hit Chance"}
 {"mod_id":"CastSpeedJewellery1","coe_base":"Amulet","weight":800,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"CastSpeedJewellery2","coe_base":"Amulet","weight":800,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"CastSpeedJewellery3","coe_base":"Amulet","weight":800,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"CastSpeedJewellery4","coe_base":"Amulet","weight":800,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"CastSpeedJewellery5","coe_base":"Amulet","weight":800,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"CastSpeedJewellery6","coe_base":"Amulet","weight":800,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"ChaosResist1","coe_base":"Amulet","weight":250,"coe_text":"+#% to Chaos Resistance"}
 {"mod_id":"ChaosResist2","coe_base":"Amulet","weight":250,"coe_text":"+#% to Chaos Resistance"}
@@ -1096,7 +982,6 @@
 {"mod_id":"CriticalStrikeChance3","coe_base":"Amulet","weight":1000,"coe_text":"#% increased Critical Hit Chance"}
 {"mod_id":"CriticalStrikeChance4","coe_base":"Amulet","weight":500,"coe_text":"#% increased Critical Hit Chance"}
 {"mod_id":"CriticalStrikeChance5","coe_base":"Amulet","weight":250,"coe_text":"#% increased Critical Hit Chance"}
-{"mod_id":"CriticalStrikeChance6","coe_base":"Amulet","weight":125,"coe_text":"#% increased Critical Hit Chance"}
 {"mod_id":"DamageTakenGainedAsLife1___","coe_base":"Amulet","weight":500,"coe_text":"#% of Damage taken Recouped as Life"}
 {"mod_id":"DamageTakenGainedAsLife2","coe_base":"Amulet","weight":500,"coe_text":"#% of Damage taken Recouped as Life"}
 {"mod_id":"DamageTakenGainedAsLife3","coe_base":"Amulet","weight":500,"coe_text":"#% of Damage taken Recouped as Life"}
@@ -1115,7 +1000,6 @@
 {"mod_id":"Dexterity6","coe_base":"Amulet","weight":1000,"coe_text":"+# to Dexterity"}
 {"mod_id":"Dexterity7","coe_base":"Amulet","weight":1000,"coe_text":"+# to Dexterity"}
 {"mod_id":"Dexterity8","coe_base":"Amulet","weight":1000,"coe_text":"+# to Dexterity"}
-{"mod_id":"EssenceBreach","coe_base":"Amulet","weight":0,"coe_text":"+#% to Maximum Quality"}
 {"mod_id":"EssenceGlobalDefences1","coe_base":"Amulet","weight":0,"coe_text":"#% increased Global Defences"}
 {"mod_id":"EssencePercentDexterity1","coe_base":"Amulet","weight":0,"coe_text":"#% increased Dexterity"}
 {"mod_id":"EssencePercentIntelligence1","coe_base":"Amulet","weight":0,"coe_text":"#% increased Intelligence"}
@@ -1148,6 +1032,7 @@
 {"mod_id":"IncreasedAccuracy6","coe_base":"Amulet","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedAccuracy7","coe_base":"Amulet","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedAccuracy8","coe_base":"Amulet","weight":400,"coe_text":"+# to Accuracy Rating"}
+{"mod_id":"IncreasedCastSpeed5","coe_base":"Amulet","weight":800,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedEnergyShield1","coe_base":"Amulet","weight":1000,"coe_text":"+# to maximum Energy Shield"}
 {"mod_id":"IncreasedEnergyShield10","coe_base":"Amulet","weight":1000,"coe_text":"+# to maximum Energy Shield"}
 {"mod_id":"IncreasedEnergyShield2","coe_base":"Amulet","weight":1000,"coe_text":"+# to maximum Energy Shield"}
@@ -1243,7 +1128,6 @@
 {"mod_id":"SpellDamage1","coe_base":"Amulet","weight":1000,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"SpellDamage2","coe_base":"Amulet","weight":1000,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"SpellDamage3","coe_base":"Amulet","weight":1000,"coe_text":"#% increased Spell Damage"}
-{"mod_id":"SpellDamage4","coe_base":"Amulet","weight":1000,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"SpellDamage5","coe_base":"Amulet","weight":1000,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"SpellDamage6","coe_base":"Amulet","weight":1000,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"Strength1","coe_base":"Amulet","weight":1000,"coe_text":"+# to Strength"}
@@ -1357,7 +1241,6 @@
 {"mod_id":"FireResist7","coe_base":"Belt","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"FireResist8","coe_base":"Belt","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"IncreasedLife1","coe_base":"Belt","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Belt","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife2","coe_base":"Belt","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife3","coe_base":"Belt","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife4","coe_base":"Belt","weight":1000,"coe_text":"+# to maximum Life"}
@@ -1483,7 +1366,6 @@
 {"mod_id":"FireResist7","coe_base":"Body Armour (DEX)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"FireResist8","coe_base":"Body Armour (DEX)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"IncreasedLife1","coe_base":"Body Armour (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Body Armour (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife11","coe_base":"Body Armour (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife12","coe_base":"Body Armour (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife13","coe_base":"Body Armour (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -1638,7 +1520,6 @@
 {"mod_id":"FireResist7","coe_base":"Body Armour (DEX/INT)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"FireResist8","coe_base":"Body Armour (DEX/INT)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"IncreasedLife1","coe_base":"Body Armour (DEX/INT)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Body Armour (DEX/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife11","coe_base":"Body Armour (DEX/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife12","coe_base":"Body Armour (DEX/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife13","coe_base":"Body Armour (DEX/INT)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -1782,7 +1663,6 @@
 {"mod_id":"FireResist7","coe_base":"Body Armour (INT)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"FireResist8","coe_base":"Body Armour (INT)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"IncreasedLife1","coe_base":"Body Armour (INT)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Body Armour (INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife11","coe_base":"Body Armour (INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife12","coe_base":"Body Armour (INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife13","coe_base":"Body Armour (INT)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -1931,7 +1811,6 @@
 {"mod_id":"FireResist7","coe_base":"Body Armour (STR)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"FireResist8","coe_base":"Body Armour (STR)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"IncreasedLife1","coe_base":"Body Armour (STR)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Body Armour (STR)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife11","coe_base":"Body Armour (STR)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife12","coe_base":"Body Armour (STR)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife13","coe_base":"Body Armour (STR)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -2096,7 +1975,6 @@
 {"mod_id":"FireResist7","coe_base":"Body Armour (STR/DEX)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"FireResist8","coe_base":"Body Armour (STR/DEX)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"IncreasedLife1","coe_base":"Body Armour (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Body Armour (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife11","coe_base":"Body Armour (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife12","coe_base":"Body Armour (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife13","coe_base":"Body Armour (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -2246,7 +2124,6 @@
 {"mod_id":"FireResist7","coe_base":"Body Armour (STR/INT)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"FireResist8","coe_base":"Body Armour (STR/INT)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"IncreasedLife1","coe_base":"Body Armour (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Body Armour (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife11","coe_base":"Body Armour (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife12","coe_base":"Body Armour (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife13","coe_base":"Body Armour (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -3370,7 +3247,6 @@
 {"mod_id":"LocalCriticalMultiplier4","coe_base":"Bow","weight":500,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier5","coe_base":"Bow","weight":250,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier6","coe_base":"Bow","weight":125,"coe_text":"+#% to Critical Damage Bonus"}
-{"mod_id":"LocalCriticalStrikeChance6","coe_base":"Bow","weight":125,"coe_text":"+#% to Critical Hit Chance"}
 {"mod_id":"LocalIncreasedAccuracy1","coe_base":"Bow","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy10","coe_base":"Bow","weight":100,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy2","coe_base":"Bow","weight":800,"coe_text":"+# to Accuracy Rating"}
@@ -3442,6 +3318,7 @@
 {"mod_id":"TowerRareChestCount1","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"Your Maps contain # additional Rare Chests"}
 {"mod_id":"TowerRarePackIncrease1","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased Rare Monsters"}
 {"mod_id":"TowerStoneCircleChance","coe_base":"Breach Precursor Tablet","weight":1,"coe_text":"#% increased chance of Summoning Circles"}
+{"mod_id":"AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude","coe_base":"Chaos Staff","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict"}
 {"mod_id":"AbyssModStaffAmanamuPrefixFlatSpirit","coe_base":"Chaos Staff","weight":1,"coe_text":"+# to Spirit"}
 {"mod_id":"AbyssModStaffAmanamuPrefixSpellDamageWithSpellsThatCostLife","coe_base":"Chaos Staff","weight":1,"coe_text":"#% increased Spell Damage with Spells that cost Life"}
 {"mod_id":"AbyssModStaffAmanamuSuffixArchonDuration","coe_base":"Chaos Staff","weight":1,"coe_text":"#% increased Archon Buff duration"}
@@ -3450,7 +3327,6 @@
 {"mod_id":"AbyssModStaffKurgalPrefixMaximumInfusions","coe_base":"Chaos Staff","weight":1,"coe_text":"+# to maximum number of Elemental Infusions"}
 {"mod_id":"AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana","coe_base":"Chaos Staff","weight":1,"coe_text":"#% increased Spell Damage per 100 maximum Mana"}
 {"mod_id":"AbyssModStaffKurgalSuffixArchonCooldownRecovery","coe_base":"Chaos Staff","weight":1,"coe_text":"Archon recovery period expires #% faster"}
-{"mod_id":"AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments","coe_base":"Chaos Staff","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict"}
 {"mod_id":"AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife","coe_base":"Chaos Staff","weight":1,"coe_text":"#% increased Spell Damage per 100 Maximum Life"}
 {"mod_id":"AbyssModStaffUlamanSuffixCastSpeedWhileLowLife","coe_base":"Chaos Staff","weight":1,"coe_text":"#% increased Cast Speed when on Low Life"}
 {"mod_id":"AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles","coe_base":"Chaos Staff","weight":1,"coe_text":"#% chance for Spell Skills to fire 2 additional Projectiles"}
@@ -3495,13 +3371,6 @@
 {"mod_id":"GlobalSpellGemsLevelTwoHandWeapon2","coe_base":"Chaos Staff","weight":150,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelTwoHandWeapon3","coe_base":"Chaos Staff","weight":100,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelTwoHandWeapon4","coe_base":"Chaos Staff","weight":50,"coe_text":"+# to Level of all Spell Skills"}
-{"mod_id":"IncreasedCastSpeedTwoHand1_","coe_base":"Chaos Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand2","coe_base":"Chaos Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand3","coe_base":"Chaos Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand4","coe_base":"Chaos Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand5","coe_base":"Chaos Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand6","coe_base":"Chaos Staff","weight":500,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand7","coe_base":"Chaos Staff","weight":250,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedManaTwoHandWeapon1","coe_base":"Chaos Staff","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedManaTwoHandWeapon10","coe_base":"Chaos Staff","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedManaTwoHandWeapon11","coe_base":"Chaos Staff","weight":1000,"coe_text":"+# to maximum Mana"}
@@ -3606,7 +3475,6 @@
 {"mod_id":"AbyssModWandKurgalPrefixInvocatedSpellDamage","coe_base":"Chaos Wand","weight":1,"coe_text":"Invocated Spells deal #% increased Damage"}
 {"mod_id":"AbyssModWandKurgalSuffixCastSpeedPerDifferentSpellCastRecently","coe_base":"Chaos Wand","weight":1,"coe_text":"#% increased Cast Speed for each different Non-Instant Spell you've Cast Recently"}
 {"mod_id":"AbyssModWandKurgalSuffixHinderedEnemiesTakeIncreasedChaos","coe_base":"Chaos Wand","weight":1,"coe_text":"Enemies Hindered by you take #% increased Chaos Damage"}
-{"mod_id":"AbyssModWandUlamanPrefixBleedMagnitude","coe_base":"Chaos Wand","weight":1,"coe_text":"#% increased Magnitude of Bleeding you inflict"}
 {"mod_id":"AbyssModWandUlamanPrefixDamageAsExtraPhysical","coe_base":"Chaos Wand","weight":1,"coe_text":"Gain #% of Damage as Extra Physical Damage"}
 {"mod_id":"AbyssModWandUlamanSuffixArmourBreakAmount","coe_base":"Chaos Wand","weight":1,"coe_text":"Break #% increased Armour"}
 {"mod_id":"AbyssModWandUlamanSuffixBreakArmourSpellCrits","coe_base":"Chaos Wand","weight":1,"coe_text":"Break Armour on Critical Hit with Spells equal to #% of Physical Damage dealt"}
@@ -3653,12 +3521,6 @@
 {"mod_id":"GlobalSpellGemsLevelWeapon2","coe_base":"Chaos Wand","weight":150,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelWeapon3","coe_base":"Chaos Wand","weight":100,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelWeapon4","coe_base":"Chaos Wand","weight":50,"coe_text":"+# to Level of all Spell Skills"}
-{"mod_id":"IncreasedCastSpeed2","coe_base":"Chaos Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed3","coe_base":"Chaos Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed4","coe_base":"Chaos Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed5","coe_base":"Chaos Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed6","coe_base":"Chaos Wand","weight":500,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed7","coe_base":"Chaos Wand","weight":250,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedMana1","coe_base":"Chaos Wand","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedMana10","coe_base":"Chaos Wand","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedMana11","coe_base":"Chaos Wand","weight":1000,"coe_text":"+# to maximum Mana"}
@@ -3899,7 +3761,6 @@
 {"mod_id":"LocalCriticalMultiplier4","coe_base":"Claw","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier5","coe_base":"Claw","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier6","coe_base":"Claw","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
-{"mod_id":"LocalCriticalStrikeChance6","coe_base":"Claw","weight":1,"coe_text":"+#% to Critical Hit Chance"}
 {"mod_id":"LocalIncreasedAccuracy1","coe_base":"Claw","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy2","coe_base":"Claw","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAttackSpeed2","coe_base":"Claw","weight":1,"coe_text":"#% increased Attack Speed"}
@@ -3979,6 +3840,8 @@
 {"mod_id":"AlloyBallistaLimit1","coe_base":"Crossbow","weight":0,"coe_text":"+# to maximum number of Summoned Ballista Totems"}
 {"mod_id":"AlloyEffectOfSocketedAugments1","coe_base":"Crossbow","weight":0,"coe_text":"#% increased effect of Socketed Augment Items"}
 {"mod_id":"AlloyMaximumRunicWardWeapon1","coe_base":"Crossbow","weight":0,"coe_text":"+# to maximum Runic Ward"}
+{"mod_id":"ConvertedLocalAddedChaosDamageTwoHand3","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Fire Damage"}
+{"mod_id":"ConvertedLocalAddedChaosDamageTwoHand8","coe_base":"Crossbow","weight":400,"coe_text":"Adds # to # Fire Damage"}
 {"mod_id":"CorruptionAdditionalAmmo1","coe_base":"Crossbow","weight":1,"coe_text":"Loads an additional bolt"}
 {"mod_id":"CorruptionLocalAddedChaosDamageTwoHand1","coe_base":"Crossbow","weight":1,"coe_text":"Adds # to # Chaos damage"}
 {"mod_id":"CorruptionLocalAddedColdDamageTwoHand1","coe_base":"Crossbow","weight":1,"coe_text":"Adds # to # Cold Damage"}
@@ -4033,51 +3896,20 @@
 {"mod_id":"LightRadiusAndAccuracy2","coe_base":"Crossbow","weight":1000,"coe_text":"#% increased Light Radius, +# to Accuracy Rating"}
 {"mod_id":"LightRadiusAndAccuracy3","coe_base":"Crossbow","weight":1000,"coe_text":"#% increased Light Radius, +# to Accuracy Rating"}
 {"mod_id":"LocalAddedColdDamageTwoHand1","coe_base":"Crossbow","weight":800,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand10","coe_base":"Crossbow","weight":80,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand2","coe_base":"Crossbow","weight":800,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand3","coe_base":"Crossbow","weight":800,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand4","coe_base":"Crossbow","weight":800,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand5","coe_base":"Crossbow","weight":800,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand6","coe_base":"Crossbow","weight":800,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand7","coe_base":"Crossbow","weight":480,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand8","coe_base":"Crossbow","weight":320,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand9","coe_base":"Crossbow","weight":200,"coe_text":"Adds # to # Cold Damage"}
 {"mod_id":"LocalAddedFireDamageTwoHand1","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand10","coe_base":"Crossbow","weight":100,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand2","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand3","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand4","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand5","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand6","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand7","coe_base":"Crossbow","weight":600,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand8_","coe_base":"Crossbow","weight":400,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand9","coe_base":"Crossbow","weight":250,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand10","coe_base":"Crossbow","weight":100,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand1_","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand2","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand3","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand4","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand5","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand6","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand7","coe_base":"Crossbow","weight":600,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand8","coe_base":"Crossbow","weight":400,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand9","coe_base":"Crossbow","weight":250,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedPhysicalDamageTwoHand1","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand2","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand3","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand4","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand5","coe_base":"Crossbow","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand6","coe_base":"Crossbow","weight":600,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand7","coe_base":"Crossbow","weight":400,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand8","coe_base":"Crossbow","weight":200,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand9","coe_base":"Crossbow","weight":100,"coe_text":"Adds # to # Physical Damage"}
 {"mod_id":"LocalCriticalMultiplier1","coe_base":"Crossbow","weight":1000,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier2","coe_base":"Crossbow","weight":1000,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier3","coe_base":"Crossbow","weight":1000,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier4","coe_base":"Crossbow","weight":500,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier5","coe_base":"Crossbow","weight":250,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier6","coe_base":"Crossbow","weight":125,"coe_text":"+#% to Critical Damage Bonus"}
-{"mod_id":"LocalCriticalStrikeChance6","coe_base":"Crossbow","weight":125,"coe_text":"+#% to Critical Hit Chance"}
 {"mod_id":"LocalIncreasedAccuracy1","coe_base":"Crossbow","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy10","coe_base":"Crossbow","weight":100,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy2","coe_base":"Crossbow","weight":800,"coe_text":"+# to Accuracy Rating"}
@@ -4247,7 +4079,6 @@
 {"mod_id":"LocalCriticalMultiplier4","coe_base":"Dagger","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier5","coe_base":"Dagger","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier6","coe_base":"Dagger","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
-{"mod_id":"LocalCriticalStrikeChance6","coe_base":"Dagger","weight":1,"coe_text":"+#% to Critical Hit Chance"}
 {"mod_id":"LocalIncreasedAccuracy1","coe_base":"Dagger","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy2","coe_base":"Dagger","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAttackSpeed2","coe_base":"Dagger","weight":1,"coe_text":"#% increased Attack Speed"}
@@ -4357,79 +4188,23 @@
 {"mod_id":"CorruptionJewelLightningResist1","coe_base":"Emerald","weight":1,"coe_text":"+#% to Lightning Resistance"}
 {"mod_id":"CorruptionJewelMaimImmunity1","coe_base":"Emerald","weight":1,"coe_text":"Immune to Maim"}
 {"mod_id":"CorruptionJewelStrength1","coe_base":"Emerald","weight":1,"coe_text":"+# to Strength"}
-{"mod_id":"JewelAccuracy","coe_base":"Emerald","weight":100,"coe_text":"#% increased Accuracy Rating"}
-{"mod_id":"JewelAilmentChance","coe_base":"Emerald","weight":100,"coe_text":"#% increased chance to inflict Ailments"}
-{"mod_id":"JewelAilmentEffect","coe_base":"Emerald","weight":100,"coe_text":"#% increased Magnitude of Ailments you inflict"}
-{"mod_id":"JewelAilmentThreshold","coe_base":"Emerald","weight":100,"coe_text":"#% increased Elemental Ailment Threshold"}
-{"mod_id":"JewelAttackCriticalChance","coe_base":"Emerald","weight":100,"coe_text":"#% increased Critical Hit Chance for Attacks"}
-{"mod_id":"JewelAttackCriticalDamage","coe_base":"Emerald","weight":100,"coe_text":"#% increased Critical Damage Bonus for Attack Damage"}
-{"mod_id":"JewelAttackDamage","coe_base":"Emerald","weight":100,"coe_text":"#% increased Attack Damage"}
 {"mod_id":"JewelAttackSpeed","coe_base":"Emerald","weight":100,"coe_text":"#% increased Attack Speed"}
-{"mod_id":"JewelBlindEffect","coe_base":"Emerald","weight":100,"coe_text":"#% increased Blind Effect"}
-{"mod_id":"JewelBlindonHit","coe_base":"Emerald","weight":100,"coe_text":"#% chance to Blind Enemies on Hit with Attacks"}
-{"mod_id":"JewelBowAccuracyRating","coe_base":"Emerald","weight":100,"coe_text":"#% increased Accuracy Rating with Bows"}
-{"mod_id":"JewelBowDamage","coe_base":"Emerald","weight":100,"coe_text":"#% increased Damage with Bows"}
 {"mod_id":"JewelBowSpeed","coe_base":"Emerald","weight":100,"coe_text":"#% increased Attack Speed with Bows"}
 {"mod_id":"JewelChainFromTerrain","coe_base":"Emerald","weight":100,"coe_text":"Projectiles have #% chance to Chain an additional time from terrain"}
-{"mod_id":"JewelCharmChargesGained","coe_base":"Emerald","weight":100,"coe_text":"#% increased Charm Charges gained"}
-{"mod_id":"JewelCharmDamageWhileUsing","coe_base":"Emerald","weight":100,"coe_text":"#% increased Damage while you have an active Charm"}
-{"mod_id":"JewelCharmDuration","coe_base":"Emerald","weight":100,"coe_text":"#% increased Charm Effect Duration"}
-{"mod_id":"JewelCompanionDamage","coe_base":"Emerald","weight":100,"coe_text":"Companions deal #% increased Damage"}
-{"mod_id":"JewelCompanionLife","coe_base":"Emerald","weight":100,"coe_text":"Companions have #% increased maximum Life"}
 {"mod_id":"JewelCooldownSpeed","coe_base":"Emerald","weight":100,"coe_text":"#% increased Cooldown Recovery Rate"}
-{"mod_id":"JewelCriticalAilmentEffect","coe_base":"Emerald","weight":100,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict with Critical Hits"}
-{"mod_id":"JewelCrossbowDamage","coe_base":"Emerald","weight":100,"coe_text":"#% increased Damage with Crossbows"}
 {"mod_id":"JewelCrossbowReloadSpeed","coe_base":"Emerald","weight":100,"coe_text":"#% increased Crossbow Reload Speed"}
 {"mod_id":"JewelCrossbowSpeed","coe_base":"Emerald","weight":100,"coe_text":"#% increased Attack Speed with Crossbows"}
-{"mod_id":"JewelDamageVsRareOrUnique","coe_base":"Emerald","weight":100,"coe_text":"#% increased Damage with Hits against Rare and Unique Enemies"}
-{"mod_id":"JewelDamagingAilmentDuration","coe_base":"Emerald","weight":100,"coe_text":"#% increased Duration of Damaging Ailments on Enemies"}
-{"mod_id":"JewelDazeBuildup","coe_base":"Emerald","weight":100,"coe_text":"#% chance to Daze on Hit"}
-{"mod_id":"JewelDebuffExpiry","coe_base":"Emerald","weight":100,"coe_text":"Debuffs on you expire #% faster"}
-{"mod_id":"JewelElementalAilmentDuration","coe_base":"Emerald","weight":100,"coe_text":"#% increased Duration of Ignite, Shock and Chill on Enemies"}
-{"mod_id":"JewelElementalDamage","coe_base":"Emerald","weight":100,"coe_text":"#% increased Elemental Damage"}
-{"mod_id":"JewelEvasion","coe_base":"Emerald","weight":100,"coe_text":"#% increased Evasion Rating"}
-{"mod_id":"JewelFasterAilments","coe_base":"Emerald","weight":100,"coe_text":"Damaging Ailments deal damage #% faster"}
-{"mod_id":"JewelFlaskChargesGained","coe_base":"Emerald","weight":100,"coe_text":"#% increased Flask Charges gained"}
-{"mod_id":"JewelFlaskDuration","coe_base":"Emerald","weight":100,"coe_text":"#% increased Flask Effect Duration"}
 {"mod_id":"JewelForkingProjectiles","coe_base":"Emerald","weight":100,"coe_text":"Projectiles have #% chance for an additional Projectile when Forking"}
-{"mod_id":"JewelHazardDamage","coe_base":"Emerald","weight":100,"coe_text":"#% increased Hazard Damage"}
-{"mod_id":"JewelHeraldDamage","coe_base":"Emerald","weight":100,"coe_text":"Herald Skills deal #% increased Damage"}
-{"mod_id":"JewelLifeFlaskChargeGen","coe_base":"Emerald","weight":100,"coe_text":"#% increased Life Flask Charges gained"}
-{"mod_id":"JewelLifeFlaskRecovery","coe_base":"Emerald","weight":100,"coe_text":"#% increased Life Recovery from Flasks"}
-{"mod_id":"JewelLightningDamage","coe_base":"Emerald","weight":100,"coe_text":"#% increased Lightning Damage"}
-{"mod_id":"JewelLightningPenetration","coe_base":"Emerald","weight":100,"coe_text":"Damage Penetrates #% Lightning Resistance"}
-{"mod_id":"JewelManaFlaskChargeGen","coe_base":"Emerald","weight":100,"coe_text":"#% increased Mana Flask Charges gained"}
-{"mod_id":"JewelManaFlaskRecovery","coe_base":"Emerald","weight":100,"coe_text":"#% increased Mana Recovery from Flasks"}
-{"mod_id":"JewelManaLeech","coe_base":"Emerald","weight":100,"coe_text":"#% increased amount of Mana Leeched"}
-{"mod_id":"JewelMarkCastSpeed","coe_base":"Emerald","weight":100,"coe_text":"Mark Skills have #% increased Use Speed"}
-{"mod_id":"JewelMarkDuration","coe_base":"Emerald","weight":100,"coe_text":"Mark Skills have #% increased Skill Effect Duration"}
 {"mod_id":"JewelMarkEffect","coe_base":"Emerald","weight":100,"coe_text":"#% increased Effect of your Mark Skills"}
 {"mod_id":"JewelMaximumLightningResistance","coe_base":"Emerald","weight":100,"coe_text":"+#% to Maximum Lightning Resistance"}
-{"mod_id":"JewelMeleeDamageIfProjectileHitRecently","coe_base":"Emerald","weight":100,"coe_text":"#% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds"}
 {"mod_id":"JewelMovementSpeed","coe_base":"Emerald","weight":100,"coe_text":"#% increased Movement Speed"}
 {"mod_id":"JewelParriedDebuffDuration","coe_base":"Emerald","weight":100,"coe_text":"#% increased Parried Debuff Duration"}
-{"mod_id":"JewelParryDamage","coe_base":"Emerald","weight":100,"coe_text":"#% increased Parry Damage"}
-{"mod_id":"JewelPiercingProjectiles","coe_base":"Emerald","weight":100,"coe_text":"#% chance to Pierce an Enemy"}
-{"mod_id":"JewelPinBuildup","coe_base":"Emerald","weight":100,"coe_text":"#% increased Pin Buildup"}
 {"mod_id":"JewelPlantDamage","coe_base":"Emerald","weight":100,"coe_text":"#% increased Damage with Plant Skills"}
-{"mod_id":"JewelPoisonChance","coe_base":"Emerald","weight":100,"coe_text":"#% chance to Poison on Hit"}
-{"mod_id":"JewelPoisonDamage","coe_base":"Emerald","weight":100,"coe_text":"#% increased Magnitude of Poison you inflict"}
-{"mod_id":"JewelPoisonDuration","coe_base":"Emerald","weight":100,"coe_text":"#% increased Poison Duration"}
-{"mod_id":"JewelProjectileDamage","coe_base":"Emerald","weight":100,"coe_text":"#% increased Projectile Damage"}
-{"mod_id":"JewelProjectileDamageIfMeleeHitRecently","coe_base":"Emerald","weight":100,"coe_text":"#% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds"}
 {"mod_id":"JewelProjectileSpeed","coe_base":"Emerald","weight":100,"coe_text":"#% increased Projectile Speed"}
-{"mod_id":"JewelQuarterstaffDamage","coe_base":"Emerald","weight":100,"coe_text":"#% increased Damage with Quarterstaves"}
-{"mod_id":"JewelQuarterstaffFreezeBuildup","coe_base":"Emerald","weight":100,"coe_text":"#% increased Freeze Buildup with Quarterstaves"}
 {"mod_id":"JewelQuarterstaffSpeed","coe_base":"Emerald","weight":100,"coe_text":"#% increased Attack Speed with Quarterstaves"}
 {"mod_id":"JewelQuiverEffect","coe_base":"Emerald","weight":100,"coe_text":"#% increased bonuses gained from Equipped Quiver"}
-{"mod_id":"JewelShockChance","coe_base":"Emerald","weight":100,"coe_text":"#% increased chance to Shock"}
-{"mod_id":"JewelShockDuration","coe_base":"Emerald","weight":100,"coe_text":"#% increased Shock Duration"}
 {"mod_id":"JewelShockEffect","coe_base":"Emerald","weight":100,"coe_text":"#% increased Magnitude of Shock you inflict"}
 {"mod_id":"JewelSpearAttackSpeed","coe_base":"Emerald","weight":100,"coe_text":"#% increased Attack Speed with Spears"}
-{"mod_id":"JewelSpearCriticalDamage","coe_base":"Emerald","weight":100,"coe_text":"#% increased Critical Damage Bonus with Spears"}
-{"mod_id":"JewelSpearDamage","coe_base":"Emerald","weight":100,"coe_text":"#% increased Damage with Spears"}
-{"mod_id":"JewelStunThresholdDuringParry","coe_base":"Emerald","weight":100,"coe_text":"#% increased Stun Threshold while Parrying"}
-{"mod_id":"JewelStunThresholdIfNotStunnedRecently","coe_base":"Emerald","weight":100,"coe_text":"#% increased Stun Threshold if you haven't been Stunned Recently"}
 {"mod_id":"FishingRarity","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased number of Rare Expedition Monsters"}
 {"mod_id":"TowerAdditionalAzmeriWisp1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"Area contains # additional Azmeri Spirit"}
 {"mod_id":"TowerAdditionalEssence1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"Your Maps contain an additional Essence"}
@@ -4456,6 +4231,7 @@
 {"mod_id":"TowerRareChestCount1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"Your Maps contain # additional Rare Chests"}
 {"mod_id":"TowerRarePackIncrease1","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased Rare Monsters"}
 {"mod_id":"TowerStoneCircleChance","coe_base":"Expedition Precursor Tablet","weight":1,"coe_text":"#% increased chance of Summoning Circles"}
+{"mod_id":"AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude","coe_base":"Fire Staff","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict"}
 {"mod_id":"AbyssModStaffAmanamuPrefixFlatSpirit","coe_base":"Fire Staff","weight":1,"coe_text":"+# to Spirit"}
 {"mod_id":"AbyssModStaffAmanamuPrefixSpellDamageWithSpellsThatCostLife","coe_base":"Fire Staff","weight":1,"coe_text":"#% increased Spell Damage with Spells that cost Life"}
 {"mod_id":"AbyssModStaffAmanamuSuffixArchonDuration","coe_base":"Fire Staff","weight":1,"coe_text":"#% increased Archon Buff duration"}
@@ -4464,7 +4240,6 @@
 {"mod_id":"AbyssModStaffKurgalPrefixMaximumInfusions","coe_base":"Fire Staff","weight":1,"coe_text":"+# to maximum number of Elemental Infusions"}
 {"mod_id":"AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana","coe_base":"Fire Staff","weight":1,"coe_text":"#% increased Spell Damage per 100 maximum Mana"}
 {"mod_id":"AbyssModStaffKurgalSuffixArchonCooldownRecovery","coe_base":"Fire Staff","weight":1,"coe_text":"Archon recovery period expires #% faster"}
-{"mod_id":"AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments","coe_base":"Fire Staff","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict"}
 {"mod_id":"AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife","coe_base":"Fire Staff","weight":1,"coe_text":"#% increased Spell Damage per 100 Maximum Life"}
 {"mod_id":"AbyssModStaffUlamanSuffixCastSpeedWhileLowLife","coe_base":"Fire Staff","weight":1,"coe_text":"#% increased Cast Speed when on Low Life"}
 {"mod_id":"AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles","coe_base":"Fire Staff","weight":1,"coe_text":"#% chance for Spell Skills to fire 2 additional Projectiles"}
@@ -4514,13 +4289,6 @@
 {"mod_id":"IgniteChanceIncrease3","coe_base":"Fire Staff","weight":1000,"coe_text":"#% increased Flammability Magnitude"}
 {"mod_id":"IgniteChanceIncrease4","coe_base":"Fire Staff","weight":500,"coe_text":"#% increased Flammability Magnitude"}
 {"mod_id":"IgniteChanceIncrease5","coe_base":"Fire Staff","weight":500,"coe_text":"#% increased Flammability Magnitude"}
-{"mod_id":"IncreasedCastSpeedTwoHand1_","coe_base":"Fire Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand2","coe_base":"Fire Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand3","coe_base":"Fire Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand4","coe_base":"Fire Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand5","coe_base":"Fire Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand6","coe_base":"Fire Staff","weight":500,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand7","coe_base":"Fire Staff","weight":250,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedManaTwoHandWeapon1","coe_base":"Fire Staff","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedManaTwoHandWeapon10","coe_base":"Fire Staff","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedManaTwoHandWeapon11","coe_base":"Fire Staff","weight":1000,"coe_text":"+# to maximum Mana"}
@@ -4625,7 +4393,6 @@
 {"mod_id":"AbyssModWandKurgalPrefixInvocatedSpellDamage","coe_base":"Fire Wand","weight":1,"coe_text":"Invocated Spells deal #% increased Damage"}
 {"mod_id":"AbyssModWandKurgalSuffixCastSpeedPerDifferentSpellCastRecently","coe_base":"Fire Wand","weight":1,"coe_text":"#% increased Cast Speed for each different Non-Instant Spell you've Cast Recently"}
 {"mod_id":"AbyssModWandKurgalSuffixHinderedEnemiesTakeIncreasedChaos","coe_base":"Fire Wand","weight":1,"coe_text":"Enemies Hindered by you take #% increased Chaos Damage"}
-{"mod_id":"AbyssModWandUlamanPrefixBleedMagnitude","coe_base":"Fire Wand","weight":1,"coe_text":"#% increased Magnitude of Bleeding you inflict"}
 {"mod_id":"AbyssModWandUlamanPrefixDamageAsExtraPhysical","coe_base":"Fire Wand","weight":1,"coe_text":"Gain #% of Damage as Extra Physical Damage"}
 {"mod_id":"AbyssModWandUlamanSuffixArmourBreakAmount","coe_base":"Fire Wand","weight":1,"coe_text":"Break #% increased Armour"}
 {"mod_id":"AbyssModWandUlamanSuffixBreakArmourSpellCrits","coe_base":"Fire Wand","weight":1,"coe_text":"Break Armour on Critical Hit with Spells equal to #% of Physical Damage dealt"}
@@ -4677,12 +4444,6 @@
 {"mod_id":"IgniteChanceIncrease3","coe_base":"Fire Wand","weight":1000,"coe_text":"#% increased Flammability Magnitude"}
 {"mod_id":"IgniteChanceIncrease4","coe_base":"Fire Wand","weight":500,"coe_text":"#% increased Flammability Magnitude"}
 {"mod_id":"IgniteChanceIncrease5","coe_base":"Fire Wand","weight":500,"coe_text":"#% increased Flammability Magnitude"}
-{"mod_id":"IncreasedCastSpeed2","coe_base":"Fire Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed3","coe_base":"Fire Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed4","coe_base":"Fire Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed5","coe_base":"Fire Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed6","coe_base":"Fire Wand","weight":500,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed7","coe_base":"Fire Wand","weight":250,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedMana1","coe_base":"Fire Wand","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedMana10","coe_base":"Fire Wand","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedMana11","coe_base":"Fire Wand","weight":1000,"coe_text":"+# to maximum Mana"}
@@ -4887,7 +4648,6 @@
 {"mod_id":"LocalCriticalMultiplier4","coe_base":"Flail","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier5","coe_base":"Flail","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier6","coe_base":"Flail","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
-{"mod_id":"LocalCriticalStrikeChance6","coe_base":"Flail","weight":1,"coe_text":"+#% to Critical Hit Chance"}
 {"mod_id":"LocalIncreasedAccuracy1","coe_base":"Flail","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy2","coe_base":"Flail","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAttackSpeed2","coe_base":"Flail","weight":1,"coe_text":"#% increased Attack Speed"}
@@ -4961,7 +4721,6 @@
 {"mod_id":"AbyssModFocusAmanamuPrefixCurseMagnitude","coe_base":"Focus","weight":1,"coe_text":"#% increased Curse Magnitudes"}
 {"mod_id":"AbyssModFocusAmanamuPrefixOfferingBuffEffect","coe_base":"Focus","weight":1,"coe_text":"Offering Skills have #% increased Buff effect"}
 {"mod_id":"AbyssModFocusAmanamuSuffixFasterCurseActivation","coe_base":"Focus","weight":1,"coe_text":"#% faster Curse Activation"}
-{"mod_id":"AbyssModFocusAmanamuSuffixGlobalMinionSkillLevels","coe_base":"Focus","weight":1,"coe_text":"+# to Level of all Minion Skills"}
 {"mod_id":"AbyssModFocusKurgalPrefixInvocationSpellDamage","coe_base":"Focus","weight":1,"coe_text":"Invocated Spells deal #% increased Damage"}
 {"mod_id":"AbyssModFocusKurgalPrefixSpellAreaOfEffect","coe_base":"Focus","weight":1,"coe_text":"Spell Skills have #% increased Area of Effect"}
 {"mod_id":"AbyssModFocusKurgalSuffixChanceForAdditionalInfusion","coe_base":"Focus","weight":1,"coe_text":"#% chance when collecting an Elemental Infusion to gain an, additional Elemental Infusion of the same type"}
@@ -5026,11 +4785,6 @@
 {"mod_id":"FireResist8","coe_base":"Focus","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"GlobalSpellGemsLevel1","coe_base":"Focus","weight":500,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevel2","coe_base":"Focus","weight":250,"coe_text":"+# to Level of all Spell Skills"}
-{"mod_id":"IncreasedCastSpeed2","coe_base":"Focus","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed3","coe_base":"Focus","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed4","coe_base":"Focus","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed5","coe_base":"Focus","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed6","coe_base":"Focus","weight":500,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedLife3","coe_base":"Focus","weight":0,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedMana1","coe_base":"Focus","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedMana10","coe_base":"Focus","weight":1000,"coe_text":"+# to maximum Mana"}
@@ -5132,7 +4886,6 @@
 {"mod_id":"AbyssModGlovesAmanamuSuffixDazeChance","coe_base":"Gloves (DEX)","weight":1,"coe_text":"#% chance to Daze on Hit"}
 {"mod_id":"AbyssModGlovesAmanamuSuffixImmobilisationBuildUp","coe_base":"Gloves (DEX)","weight":1,"coe_text":"#% increased Immobilisation buildup"}
 {"mod_id":"AbyssModGlovesUlamanSuffixAilmentMagnitude","coe_base":"Gloves (DEX)","weight":1,"coe_text":"#% increased Magnitude of Ailments you inflict"}
-{"mod_id":"AbyssModGlovesUlamanSuffixBleedChance","coe_base":"Gloves (DEX)","weight":1,"coe_text":"#% increased chance to inflict Bleeding"}
 {"mod_id":"AbyssModGlovesUlamanSuffixPoisonChance","coe_base":"Gloves (DEX)","weight":1,"coe_text":"#% increased chance to Poison"}
 {"mod_id":"AddedColdDamage1","coe_base":"Gloves (DEX)","weight":500,"coe_text":"Adds # to # Cold damage to Attacks"}
 {"mod_id":"AddedColdDamage2","coe_base":"Gloves (DEX)","weight":500,"coe_text":"Adds # to # Cold damage to Attacks"}
@@ -5331,7 +5084,6 @@
 {"mod_id":"AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit","coe_base":"Gloves (DEX/INT)","weight":1,"coe_text":"#% chance to Gain Arcane Surge when you deal a Critical Hit"}
 {"mod_id":"AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana","coe_base":"Gloves (DEX/INT)","weight":1,"coe_text":"#% increased Cast Speed when on Full Life"}
 {"mod_id":"AbyssModGlovesUlamanSuffixAilmentMagnitude","coe_base":"Gloves (DEX/INT)","weight":1,"coe_text":"#% increased Magnitude of Ailments you inflict"}
-{"mod_id":"AbyssModGlovesUlamanSuffixBleedChance","coe_base":"Gloves (DEX/INT)","weight":1,"coe_text":"#% increased chance to inflict Bleeding"}
 {"mod_id":"AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed","coe_base":"Gloves (DEX/INT)","weight":1,"coe_text":"#% increased Skill Speed if you've consumed a Frenzy Charge Recently"}
 {"mod_id":"AbyssModGlovesUlamanSuffixIncisionChance","coe_base":"Gloves (DEX/INT)","weight":1,"coe_text":"#% chance for Attack Hits to apply Incision"}
 {"mod_id":"AbyssModGlovesUlamanSuffixPoisonChance","coe_base":"Gloves (DEX/INT)","weight":1,"coe_text":"#% increased chance to Poison"}
@@ -5536,7 +5288,6 @@
 {"mod_id":"AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit","coe_base":"Gloves (INT)","weight":1,"coe_text":"#% chance to Gain Arcane Surge when you deal a Critical Hit"}
 {"mod_id":"AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana","coe_base":"Gloves (INT)","weight":1,"coe_text":"#% increased Cast Speed when on Full Life"}
 {"mod_id":"AbyssModGlovesUlamanSuffixAilmentMagnitude","coe_base":"Gloves (INT)","weight":1,"coe_text":"#% increased Magnitude of Ailments you inflict"}
-{"mod_id":"AbyssModGlovesUlamanSuffixBleedChance","coe_base":"Gloves (INT)","weight":1,"coe_text":"#% increased chance to inflict Bleeding"}
 {"mod_id":"AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed","coe_base":"Gloves (INT)","weight":1,"coe_text":"#% increased Skill Speed if you've consumed a Frenzy Charge Recently"}
 {"mod_id":"AbyssModGlovesUlamanSuffixIncisionChance","coe_base":"Gloves (INT)","weight":1,"coe_text":"#% chance for Attack Hits to apply Incision"}
 {"mod_id":"AbyssModGlovesUlamanSuffixPoisonChance","coe_base":"Gloves (INT)","weight":1,"coe_text":"#% increased chance to Poison"}
@@ -5738,7 +5489,6 @@
 {"mod_id":"AbyssModGlovesAmanamuSuffixDazeChance","coe_base":"Gloves (STR)","weight":1,"coe_text":"#% chance to Daze on Hit"}
 {"mod_id":"AbyssModGlovesAmanamuSuffixPercentOfLifeLeechInstant","coe_base":"Gloves (STR)","weight":1,"coe_text":"#% of Leech is Instant"}
 {"mod_id":"AbyssModGlovesUlamanSuffixAilmentMagnitude","coe_base":"Gloves (STR)","weight":1,"coe_text":"#% increased Magnitude of Ailments you inflict"}
-{"mod_id":"AbyssModGlovesUlamanSuffixBleedChance","coe_base":"Gloves (STR)","weight":1,"coe_text":"#% increased chance to inflict Bleeding"}
 {"mod_id":"AbyssModGlovesUlamanSuffixPoisonChance","coe_base":"Gloves (STR)","weight":1,"coe_text":"#% increased chance to Poison"}
 {"mod_id":"AddedColdDamage1","coe_base":"Gloves (STR)","weight":500,"coe_text":"Adds # to # Cold damage to Attacks"}
 {"mod_id":"AddedColdDamage2","coe_base":"Gloves (STR)","weight":500,"coe_text":"Adds # to # Cold damage to Attacks"}
@@ -5944,7 +5694,6 @@
 {"mod_id":"AbyssModGlovesAmanamuSuffixImmobilisationBuildUp","coe_base":"Gloves (STR/DEX)","weight":1,"coe_text":"#% increased Immobilisation buildup"}
 {"mod_id":"AbyssModGlovesAmanamuSuffixPercentOfLifeLeechInstant","coe_base":"Gloves (STR/DEX)","weight":1,"coe_text":"#% of Leech is Instant"}
 {"mod_id":"AbyssModGlovesUlamanSuffixAilmentMagnitude","coe_base":"Gloves (STR/DEX)","weight":1,"coe_text":"#% increased Magnitude of Ailments you inflict"}
-{"mod_id":"AbyssModGlovesUlamanSuffixBleedChance","coe_base":"Gloves (STR/DEX)","weight":1,"coe_text":"#% increased chance to inflict Bleeding"}
 {"mod_id":"AbyssModGlovesUlamanSuffixPoisonChance","coe_base":"Gloves (STR/DEX)","weight":1,"coe_text":"#% increased chance to Poison"}
 {"mod_id":"AddedColdDamage1","coe_base":"Gloves (STR/DEX)","weight":500,"coe_text":"Adds # to # Cold damage to Attacks"}
 {"mod_id":"AddedColdDamage2","coe_base":"Gloves (STR/DEX)","weight":500,"coe_text":"Adds # to # Cold damage to Attacks"}
@@ -6152,7 +5901,6 @@
 {"mod_id":"AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit","coe_base":"Gloves (STR/INT)","weight":1,"coe_text":"#% chance to Gain Arcane Surge when you deal a Critical Hit"}
 {"mod_id":"AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana","coe_base":"Gloves (STR/INT)","weight":1,"coe_text":"#% increased Cast Speed when on Full Life"}
 {"mod_id":"AbyssModGlovesUlamanSuffixAilmentMagnitude","coe_base":"Gloves (STR/INT)","weight":1,"coe_text":"#% increased Magnitude of Ailments you inflict"}
-{"mod_id":"AbyssModGlovesUlamanSuffixBleedChance","coe_base":"Gloves (STR/INT)","weight":1,"coe_text":"#% increased chance to inflict Bleeding"}
 {"mod_id":"AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed","coe_base":"Gloves (STR/INT)","weight":1,"coe_text":"#% increased Skill Speed if you've consumed a Frenzy Charge Recently"}
 {"mod_id":"AbyssModGlovesUlamanSuffixIncisionChance","coe_base":"Gloves (STR/INT)","weight":1,"coe_text":"#% chance for Attack Hits to apply Incision"}
 {"mod_id":"AbyssModGlovesUlamanSuffixPoisonChance","coe_base":"Gloves (STR/INT)","weight":1,"coe_text":"#% increased chance to Poison"}
@@ -6428,7 +6176,6 @@
 {"mod_id":"FireResist7","coe_base":"Grasping Mail","weight":1,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"FireResist8","coe_base":"Grasping Mail","weight":1,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"IncreasedLife1","coe_base":"Grasping Mail","weight":1,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Grasping Mail","weight":1,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife11","coe_base":"Grasping Mail","weight":1,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife12","coe_base":"Grasping Mail","weight":1,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife13","coe_base":"Grasping Mail","weight":1,"coe_text":"+# to maximum Life"}
@@ -6637,7 +6384,6 @@
 {"mod_id":"IncreasedAccuracy8","coe_base":"Helmet (DEX)","weight":400,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedAccuracy9","coe_base":"Helmet (DEX)","weight":200,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedLife1","coe_base":"Helmet (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Helmet (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife2","coe_base":"Helmet (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife3","coe_base":"Helmet (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife4","coe_base":"Helmet (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -6795,7 +6541,6 @@
 {"mod_id":"IncreasedAccuracy8","coe_base":"Helmet (DEX/INT)","weight":400,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedAccuracy9","coe_base":"Helmet (DEX/INT)","weight":200,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedLife1","coe_base":"Helmet (DEX/INT)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Helmet (DEX/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife2","coe_base":"Helmet (DEX/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife3","coe_base":"Helmet (DEX/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife4","coe_base":"Helmet (DEX/INT)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -6935,7 +6680,6 @@
 {"mod_id":"IncreasedAccuracy8","coe_base":"Helmet (INT)","weight":400,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedAccuracy9","coe_base":"Helmet (INT)","weight":200,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedLife1","coe_base":"Helmet (INT)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Helmet (INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife2","coe_base":"Helmet (INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife3","coe_base":"Helmet (INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife4","coe_base":"Helmet (INT)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -7085,7 +6829,6 @@
 {"mod_id":"IncreasedAccuracy8","coe_base":"Helmet (STR)","weight":400,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedAccuracy9","coe_base":"Helmet (STR)","weight":200,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedLife1","coe_base":"Helmet (STR)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Helmet (STR)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife2","coe_base":"Helmet (STR)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife3","coe_base":"Helmet (STR)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife4","coe_base":"Helmet (STR)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -7258,7 +7001,6 @@
 {"mod_id":"IncreasedAccuracy8","coe_base":"Helmet (STR/DEX)","weight":400,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedAccuracy9","coe_base":"Helmet (STR/DEX)","weight":200,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedLife1","coe_base":"Helmet (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Helmet (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife2","coe_base":"Helmet (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife3","coe_base":"Helmet (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife4","coe_base":"Helmet (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -7414,7 +7156,6 @@
 {"mod_id":"IncreasedAccuracy8","coe_base":"Helmet (STR/INT)","weight":400,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedAccuracy9","coe_base":"Helmet (STR/INT)","weight":200,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedLife1","coe_base":"Helmet (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Helmet (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife2","coe_base":"Helmet (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife3","coe_base":"Helmet (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife4","coe_base":"Helmet (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -7496,6 +7237,7 @@
 {"mod_id":"Strength6","coe_base":"Helmet (STR/INT)","weight":500,"coe_text":"+# to Strength"}
 {"mod_id":"Strength7","coe_base":"Helmet (STR/INT)","weight":500,"coe_text":"+# to Strength"}
 {"mod_id":"Strength8","coe_base":"Helmet (STR/INT)","weight":500,"coe_text":"+# to Strength"}
+{"mod_id":"AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude","coe_base":"Ice Staff","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict"}
 {"mod_id":"AbyssModStaffAmanamuPrefixFlatSpirit","coe_base":"Ice Staff","weight":1,"coe_text":"+# to Spirit"}
 {"mod_id":"AbyssModStaffAmanamuPrefixSpellDamageWithSpellsThatCostLife","coe_base":"Ice Staff","weight":1,"coe_text":"#% increased Spell Damage with Spells that cost Life"}
 {"mod_id":"AbyssModStaffAmanamuSuffixArchonDuration","coe_base":"Ice Staff","weight":1,"coe_text":"#% increased Archon Buff duration"}
@@ -7504,7 +7246,6 @@
 {"mod_id":"AbyssModStaffKurgalPrefixMaximumInfusions","coe_base":"Ice Staff","weight":1,"coe_text":"+# to maximum number of Elemental Infusions"}
 {"mod_id":"AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana","coe_base":"Ice Staff","weight":1,"coe_text":"#% increased Spell Damage per 100 maximum Mana"}
 {"mod_id":"AbyssModStaffKurgalSuffixArchonCooldownRecovery","coe_base":"Ice Staff","weight":1,"coe_text":"Archon recovery period expires #% faster"}
-{"mod_id":"AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments","coe_base":"Ice Staff","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict"}
 {"mod_id":"AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife","coe_base":"Ice Staff","weight":1,"coe_text":"#% increased Spell Damage per 100 Maximum Life"}
 {"mod_id":"AbyssModStaffUlamanSuffixCastSpeedWhileLowLife","coe_base":"Ice Staff","weight":1,"coe_text":"#% increased Cast Speed when on Low Life"}
 {"mod_id":"AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles","coe_base":"Ice Staff","weight":1,"coe_text":"#% chance for Spell Skills to fire 2 additional Projectiles"}
@@ -7554,13 +7295,6 @@
 {"mod_id":"GlobalSpellGemsLevelTwoHandWeapon2","coe_base":"Ice Staff","weight":150,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelTwoHandWeapon3","coe_base":"Ice Staff","weight":100,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelTwoHandWeapon4","coe_base":"Ice Staff","weight":50,"coe_text":"+# to Level of all Spell Skills"}
-{"mod_id":"IncreasedCastSpeedTwoHand1_","coe_base":"Ice Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand2","coe_base":"Ice Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand3","coe_base":"Ice Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand4","coe_base":"Ice Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand5","coe_base":"Ice Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand6","coe_base":"Ice Staff","weight":500,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand7","coe_base":"Ice Staff","weight":250,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedManaTwoHandWeapon1","coe_base":"Ice Staff","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedManaTwoHandWeapon10","coe_base":"Ice Staff","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedManaTwoHandWeapon11","coe_base":"Ice Staff","weight":1000,"coe_text":"+# to maximum Mana"}
@@ -7665,7 +7399,6 @@
 {"mod_id":"AbyssModWandKurgalPrefixInvocatedSpellDamage","coe_base":"Ice Wand","weight":1,"coe_text":"Invocated Spells deal #% increased Damage"}
 {"mod_id":"AbyssModWandKurgalSuffixCastSpeedPerDifferentSpellCastRecently","coe_base":"Ice Wand","weight":1,"coe_text":"#% increased Cast Speed for each different Non-Instant Spell you've Cast Recently"}
 {"mod_id":"AbyssModWandKurgalSuffixHinderedEnemiesTakeIncreasedChaos","coe_base":"Ice Wand","weight":1,"coe_text":"Enemies Hindered by you take #% increased Chaos Damage"}
-{"mod_id":"AbyssModWandUlamanPrefixBleedMagnitude","coe_base":"Ice Wand","weight":1,"coe_text":"#% increased Magnitude of Bleeding you inflict"}
 {"mod_id":"AbyssModWandUlamanPrefixDamageAsExtraPhysical","coe_base":"Ice Wand","weight":1,"coe_text":"Gain #% of Damage as Extra Physical Damage"}
 {"mod_id":"AbyssModWandUlamanSuffixArmourBreakAmount","coe_base":"Ice Wand","weight":1,"coe_text":"Break #% increased Armour"}
 {"mod_id":"AbyssModWandUlamanSuffixBreakArmourSpellCrits","coe_base":"Ice Wand","weight":1,"coe_text":"Break Armour on Critical Hit with Spells equal to #% of Physical Damage dealt"}
@@ -7717,12 +7450,6 @@
 {"mod_id":"GlobalSpellGemsLevelWeapon2","coe_base":"Ice Wand","weight":150,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelWeapon3","coe_base":"Ice Wand","weight":100,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelWeapon4","coe_base":"Ice Wand","weight":50,"coe_text":"+# to Level of all Spell Skills"}
-{"mod_id":"IncreasedCastSpeed2","coe_base":"Ice Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed3","coe_base":"Ice Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed4","coe_base":"Ice Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed5","coe_base":"Ice Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed6","coe_base":"Ice Wand","weight":500,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed7","coe_base":"Ice Wand","weight":250,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedMana1","coe_base":"Ice Wand","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedMana10","coe_base":"Ice Wand","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedMana11","coe_base":"Ice Wand","weight":1000,"coe_text":"+# to maximum Mana"}
@@ -7896,6 +7623,7 @@
 {"mod_id":"FlaskPartialInstantRecovery1","coe_base":"Life Flask","weight":700,"coe_text":"#% of Recovery applied Instantly"}
 {"mod_id":"FlaskPartialInstantRecovery2","coe_base":"Life Flask","weight":700,"coe_text":"#% of Recovery applied Instantly"}
 {"mod_id":"FlaskPartialInstantRecovery3","coe_base":"Life Flask","weight":700,"coe_text":"#% of Recovery applied Instantly"}
+{"mod_id":"AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude","coe_base":"Lightning Staff","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict"}
 {"mod_id":"AbyssModStaffAmanamuPrefixFlatSpirit","coe_base":"Lightning Staff","weight":1,"coe_text":"+# to Spirit"}
 {"mod_id":"AbyssModStaffAmanamuPrefixSpellDamageWithSpellsThatCostLife","coe_base":"Lightning Staff","weight":1,"coe_text":"#% increased Spell Damage with Spells that cost Life"}
 {"mod_id":"AbyssModStaffAmanamuSuffixArchonDuration","coe_base":"Lightning Staff","weight":1,"coe_text":"#% increased Archon Buff duration"}
@@ -7904,7 +7632,6 @@
 {"mod_id":"AbyssModStaffKurgalPrefixMaximumInfusions","coe_base":"Lightning Staff","weight":1,"coe_text":"+# to maximum number of Elemental Infusions"}
 {"mod_id":"AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana","coe_base":"Lightning Staff","weight":1,"coe_text":"#% increased Spell Damage per 100 maximum Mana"}
 {"mod_id":"AbyssModStaffKurgalSuffixArchonCooldownRecovery","coe_base":"Lightning Staff","weight":1,"coe_text":"Archon recovery period expires #% faster"}
-{"mod_id":"AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments","coe_base":"Lightning Staff","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict"}
 {"mod_id":"AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife","coe_base":"Lightning Staff","weight":1,"coe_text":"#% increased Spell Damage per 100 Maximum Life"}
 {"mod_id":"AbyssModStaffUlamanSuffixCastSpeedWhileLowLife","coe_base":"Lightning Staff","weight":1,"coe_text":"#% increased Cast Speed when on Low Life"}
 {"mod_id":"AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles","coe_base":"Lightning Staff","weight":1,"coe_text":"#% chance for Spell Skills to fire 2 additional Projectiles"}
@@ -7941,13 +7668,6 @@
 {"mod_id":"GlobalSpellGemsLevelTwoHandWeapon2","coe_base":"Lightning Staff","weight":150,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelTwoHandWeapon3","coe_base":"Lightning Staff","weight":100,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelTwoHandWeapon4","coe_base":"Lightning Staff","weight":50,"coe_text":"+# to Level of all Spell Skills"}
-{"mod_id":"IncreasedCastSpeedTwoHand1_","coe_base":"Lightning Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand2","coe_base":"Lightning Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand3","coe_base":"Lightning Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand4","coe_base":"Lightning Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand5","coe_base":"Lightning Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand6","coe_base":"Lightning Staff","weight":500,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand7","coe_base":"Lightning Staff","weight":250,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedManaTwoHandWeapon1","coe_base":"Lightning Staff","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedManaTwoHandWeapon10","coe_base":"Lightning Staff","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedManaTwoHandWeapon11","coe_base":"Lightning Staff","weight":1000,"coe_text":"+# to maximum Mana"}
@@ -8065,7 +7785,6 @@
 {"mod_id":"AbyssModWandKurgalPrefixInvocatedSpellDamage","coe_base":"Lightning Wand","weight":1,"coe_text":"Invocated Spells deal #% increased Damage"}
 {"mod_id":"AbyssModWandKurgalSuffixCastSpeedPerDifferentSpellCastRecently","coe_base":"Lightning Wand","weight":1,"coe_text":"#% increased Cast Speed for each different Non-Instant Spell you've Cast Recently"}
 {"mod_id":"AbyssModWandKurgalSuffixHinderedEnemiesTakeIncreasedChaos","coe_base":"Lightning Wand","weight":1,"coe_text":"Enemies Hindered by you take #% increased Chaos Damage"}
-{"mod_id":"AbyssModWandUlamanPrefixBleedMagnitude","coe_base":"Lightning Wand","weight":1,"coe_text":"#% increased Magnitude of Bleeding you inflict"}
 {"mod_id":"AbyssModWandUlamanPrefixDamageAsExtraPhysical","coe_base":"Lightning Wand","weight":1,"coe_text":"Gain #% of Damage as Extra Physical Damage"}
 {"mod_id":"AbyssModWandUlamanSuffixArmourBreakAmount","coe_base":"Lightning Wand","weight":1,"coe_text":"Break #% increased Armour"}
 {"mod_id":"AbyssModWandUlamanSuffixBreakArmourSpellCrits","coe_base":"Lightning Wand","weight":1,"coe_text":"Break Armour on Critical Hit with Spells equal to #% of Physical Damage dealt"}
@@ -8104,12 +7823,6 @@
 {"mod_id":"GlobalSpellGemsLevelWeapon2","coe_base":"Lightning Wand","weight":150,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelWeapon3","coe_base":"Lightning Wand","weight":100,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelWeapon4","coe_base":"Lightning Wand","weight":50,"coe_text":"+# to Level of all Spell Skills"}
-{"mod_id":"IncreasedCastSpeed2","coe_base":"Lightning Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed3","coe_base":"Lightning Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed4","coe_base":"Lightning Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed5","coe_base":"Lightning Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed6","coe_base":"Lightning Wand","weight":500,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed7","coe_base":"Lightning Wand","weight":250,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedMana1","coe_base":"Lightning Wand","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedMana10","coe_base":"Lightning Wand","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedMana11","coe_base":"Lightning Wand","weight":1000,"coe_text":"+# to maximum Mana"}
@@ -8395,7 +8108,6 @@
 {"mod_id":"LocalCriticalMultiplier4","coe_base":"One Hand Axe","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier5","coe_base":"One Hand Axe","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier6","coe_base":"One Hand Axe","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
-{"mod_id":"LocalCriticalStrikeChance6","coe_base":"One Hand Axe","weight":1,"coe_text":"+#% to Critical Hit Chance"}
 {"mod_id":"LocalIncreasedAccuracy1","coe_base":"One Hand Axe","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy2","coe_base":"One Hand Axe","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAttackSpeed2","coe_base":"One Hand Axe","weight":1,"coe_text":"#% increased Attack Speed"}
@@ -8463,7 +8175,6 @@
 {"mod_id":"AbyssMod1HMaceAmanamuPrefixDamageAgainstFullyArmourBrokenEnemies","coe_base":"One Hand Mace","weight":1,"coe_text":"#% increased Damage against Enemies with Fully Broken Armour"}
 {"mod_id":"AbyssMod1HMaceAmanamuSuffixAdditionalFissureChance","coe_base":"One Hand Mace","weight":1,"coe_text":"Skills which create Fissures have a #% chance to create an additional Fissure"}
 {"mod_id":"AbyssMod1HMaceAmanamuSuffixBreakPercentArmourPhysicalDamage","coe_base":"One Hand Mace","weight":1,"coe_text":"Break Armour equal to #% of Physical Damage dealt"}
-{"mod_id":"AbyssMod1HMaceAmanamuSuffixChanceSlamSkillsCauseAftershocks","coe_base":"One Hand Mace","weight":1,"coe_text":"#% chance for Mace Slam Skills you use yourself to cause an additional Aftershock"}
 {"mod_id":"AbyssMod1HMaceKurgalPrefixEmpoweredAttackDamage","coe_base":"One Hand Mace","weight":1,"coe_text":"Empowered Attacks deal #% increased Damage"}
 {"mod_id":"AbyssMod1HMaceKurgalSuffixWarcryCooldownRecoveryRate","coe_base":"One Hand Mace","weight":1,"coe_text":"#% increased Warcry Cooldown Recovery Rate"}
 {"mod_id":"AbyssMod1HMaceUlamanPrefixDamageWhileActiveTotem","coe_base":"One Hand Mace","weight":1,"coe_text":"#% increased Damage while you have a Totem"}
@@ -8471,6 +8182,7 @@
 {"mod_id":"AbyssModAllMacesKurgalPrefixIncreasedPhysicalDamageReducedAttackSpeed","coe_base":"One Hand Mace","weight":1,"coe_text":"#% increased Physical Damage, #% reduced Attack Speed"}
 {"mod_id":"AbyssModAllMacesKurgalSuffixCostEfficiencyOfAttackSkills","coe_base":"One Hand Mace","weight":1,"coe_text":"#% increased Cost Efficiency of Attacks"}
 {"mod_id":"AbyssModAllMacesUlamanPrefixMaximumMeleeAttackTotems","coe_base":"One Hand Mace","weight":1,"coe_text":"Melee Attack Skills have +# to maximum number of Summoned Totems"}
+{"mod_id":"AbyssModFocusUlamanSuffixChanceForTwoAdditionalSpellProjectiles","coe_base":"One Hand Mace","weight":1,"coe_text":"#% chance for Mace Slam Skills you use yourself to cause an additional Aftershock"}
 {"mod_id":"AbyssModGenWeaponAmanamuPrefixFirePenetration","coe_base":"One Hand Mace","weight":1,"coe_text":"Attacks with this Weapon Penetrate #% Fire Resistance"}
 {"mod_id":"AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency","coe_base":"One Hand Mace","weight":1,"coe_text":"#% increased Spirit Reservation Efficiency of Skills"}
 {"mod_id":"AbyssModGenWeaponKurgalPrefixColdPenetration","coe_base":"One Hand Mace","weight":1,"coe_text":"Attacks with this Weapon Penetrate #% Cold Resistance"}
@@ -8573,7 +8285,6 @@
 {"mod_id":"LocalCriticalMultiplier4","coe_base":"One Hand Mace","weight":500,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier5","coe_base":"One Hand Mace","weight":250,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier6","coe_base":"One Hand Mace","weight":125,"coe_text":"+#% to Critical Damage Bonus"}
-{"mod_id":"LocalCriticalStrikeChance6","coe_base":"One Hand Mace","weight":125,"coe_text":"+#% to Critical Hit Chance"}
 {"mod_id":"LocalIncreasedAccuracy1","coe_base":"One Hand Mace","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy2","coe_base":"One Hand Mace","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAttackSpeed2","coe_base":"One Hand Mace","weight":1000,"coe_text":"#% increased Attack Speed"}
@@ -8749,7 +8460,6 @@
 {"mod_id":"LocalCriticalMultiplier4","coe_base":"One Hand Sword","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier5","coe_base":"One Hand Sword","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier6","coe_base":"One Hand Sword","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
-{"mod_id":"LocalCriticalStrikeChance6","coe_base":"One Hand Sword","weight":1,"coe_text":"+#% to Critical Hit Chance"}
 {"mod_id":"LocalIncreasedAccuracy1","coe_base":"One Hand Sword","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy2","coe_base":"One Hand Sword","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAttackSpeed2","coe_base":"One Hand Sword","weight":1,"coe_text":"#% increased Attack Speed"}
@@ -8844,6 +8554,7 @@
 {"mod_id":"TowerRareChestCount1","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"Your Maps contain # additional Rare Chests"}
 {"mod_id":"TowerRarePackIncrease1","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased Rare Monsters"}
 {"mod_id":"TowerStoneCircleChance","coe_base":"Overseer Precursor Tablet","weight":1,"coe_text":"#% increased chance of Summoning Circles"}
+{"mod_id":"AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude","coe_base":"Physical Staff","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict"}
 {"mod_id":"AbyssModStaffAmanamuPrefixFlatSpirit","coe_base":"Physical Staff","weight":1,"coe_text":"+# to Spirit"}
 {"mod_id":"AbyssModStaffAmanamuPrefixSpellDamageWithSpellsThatCostLife","coe_base":"Physical Staff","weight":1,"coe_text":"#% increased Spell Damage with Spells that cost Life"}
 {"mod_id":"AbyssModStaffAmanamuSuffixArchonDuration","coe_base":"Physical Staff","weight":1,"coe_text":"#% increased Archon Buff duration"}
@@ -8852,7 +8563,6 @@
 {"mod_id":"AbyssModStaffKurgalPrefixMaximumInfusions","coe_base":"Physical Staff","weight":1,"coe_text":"+# to maximum number of Elemental Infusions"}
 {"mod_id":"AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana","coe_base":"Physical Staff","weight":1,"coe_text":"#% increased Spell Damage per 100 maximum Mana"}
 {"mod_id":"AbyssModStaffKurgalSuffixArchonCooldownRecovery","coe_base":"Physical Staff","weight":1,"coe_text":"Archon recovery period expires #% faster"}
-{"mod_id":"AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments","coe_base":"Physical Staff","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict"}
 {"mod_id":"AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife","coe_base":"Physical Staff","weight":1,"coe_text":"#% increased Spell Damage per 100 Maximum Life"}
 {"mod_id":"AbyssModStaffUlamanSuffixCastSpeedWhileLowLife","coe_base":"Physical Staff","weight":1,"coe_text":"#% increased Cast Speed when on Low Life"}
 {"mod_id":"AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles","coe_base":"Physical Staff","weight":1,"coe_text":"#% chance for Spell Skills to fire 2 additional Projectiles"}
@@ -8889,13 +8599,6 @@
 {"mod_id":"GlobalSpellGemsLevelTwoHandWeapon2","coe_base":"Physical Staff","weight":150,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelTwoHandWeapon3","coe_base":"Physical Staff","weight":100,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelTwoHandWeapon4","coe_base":"Physical Staff","weight":50,"coe_text":"+# to Level of all Spell Skills"}
-{"mod_id":"IncreasedCastSpeedTwoHand1_","coe_base":"Physical Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand2","coe_base":"Physical Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand3","coe_base":"Physical Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand4","coe_base":"Physical Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand5","coe_base":"Physical Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand6","coe_base":"Physical Staff","weight":500,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand7","coe_base":"Physical Staff","weight":250,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedManaTwoHandWeapon1","coe_base":"Physical Staff","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedManaTwoHandWeapon10","coe_base":"Physical Staff","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedManaTwoHandWeapon11","coe_base":"Physical Staff","weight":1000,"coe_text":"+# to maximum Mana"}
@@ -9008,7 +8711,6 @@
 {"mod_id":"AbyssModWandKurgalPrefixInvocatedSpellDamage","coe_base":"Physical Wand","weight":1,"coe_text":"Invocated Spells deal #% increased Damage"}
 {"mod_id":"AbyssModWandKurgalSuffixCastSpeedPerDifferentSpellCastRecently","coe_base":"Physical Wand","weight":1,"coe_text":"#% increased Cast Speed for each different Non-Instant Spell you've Cast Recently"}
 {"mod_id":"AbyssModWandKurgalSuffixHinderedEnemiesTakeIncreasedChaos","coe_base":"Physical Wand","weight":1,"coe_text":"Enemies Hindered by you take #% increased Chaos Damage"}
-{"mod_id":"AbyssModWandUlamanPrefixBleedMagnitude","coe_base":"Physical Wand","weight":1,"coe_text":"#% increased Magnitude of Bleeding you inflict"}
 {"mod_id":"AbyssModWandUlamanPrefixDamageAsExtraPhysical","coe_base":"Physical Wand","weight":1,"coe_text":"Gain #% of Damage as Extra Physical Damage"}
 {"mod_id":"AbyssModWandUlamanSuffixArmourBreakAmount","coe_base":"Physical Wand","weight":1,"coe_text":"Break #% increased Armour"}
 {"mod_id":"AbyssModWandUlamanSuffixBreakArmourSpellCrits","coe_base":"Physical Wand","weight":1,"coe_text":"Break Armour on Critical Hit with Spells equal to #% of Physical Damage dealt"}
@@ -9047,12 +8749,6 @@
 {"mod_id":"GlobalSpellGemsLevelWeapon2","coe_base":"Physical Wand","weight":150,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelWeapon3","coe_base":"Physical Wand","weight":100,"coe_text":"+# to Level of all Spell Skills"}
 {"mod_id":"GlobalSpellGemsLevelWeapon4","coe_base":"Physical Wand","weight":50,"coe_text":"+# to Level of all Spell Skills"}
-{"mod_id":"IncreasedCastSpeed2","coe_base":"Physical Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed3","coe_base":"Physical Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed4","coe_base":"Physical Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed5","coe_base":"Physical Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed6","coe_base":"Physical Wand","weight":500,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed7","coe_base":"Physical Wand","weight":250,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedMana1","coe_base":"Physical Wand","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedMana10","coe_base":"Physical Wand","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedMana11","coe_base":"Physical Wand","weight":1000,"coe_text":"+# to maximum Mana"}
@@ -9367,7 +9063,6 @@
 {"mod_id":"CastSpeedJewellery2","coe_base":"Ring","weight":1000,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"CastSpeedJewellery3","coe_base":"Ring","weight":1000,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"CastSpeedJewellery4","coe_base":"Ring","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"CastSpeedJewellery5","coe_base":"Ring","weight":1000,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"ChaosDamagePercent1","coe_base":"Ring","weight":500,"coe_text":"#% increased Chaos Damage"}
 {"mod_id":"ChaosDamagePercent2","coe_base":"Ring","weight":500,"coe_text":"#% increased Chaos Damage"}
 {"mod_id":"ChaosDamagePercent3","coe_base":"Ring","weight":500,"coe_text":"#% increased Chaos Damage"}
@@ -9414,7 +9109,6 @@
 {"mod_id":"Dexterity6","coe_base":"Ring","weight":1000,"coe_text":"+# to Dexterity"}
 {"mod_id":"Dexterity7","coe_base":"Ring","weight":1000,"coe_text":"+# to Dexterity"}
 {"mod_id":"Dexterity8","coe_base":"Ring","weight":1000,"coe_text":"+# to Dexterity"}
-{"mod_id":"EssenceBreach","coe_base":"Ring","weight":0,"coe_text":"+#% to Maximum Quality"}
 {"mod_id":"EssenceIncreasedManaPercent1","coe_base":"Ring","weight":0,"coe_text":"#% increased maximum Mana"}
 {"mod_id":"FireDamagePercent1","coe_base":"Ring","weight":500,"coe_text":"#% increased Fire Damage"}
 {"mod_id":"FireDamagePercent2","coe_base":"Ring","weight":500,"coe_text":"#% increased Fire Damage"}
@@ -9438,6 +9132,7 @@
 {"mod_id":"IncreasedAccuracy6","coe_base":"Ring","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedAccuracy7","coe_base":"Ring","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"IncreasedAccuracy8","coe_base":"Ring","weight":400,"coe_text":"+# to Accuracy Rating"}
+{"mod_id":"IncreasedCastSpeed5","coe_base":"Ring","weight":1000,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedEvasionRating1","coe_base":"Ring","weight":1000,"coe_text":"+# to Evasion Rating"}
 {"mod_id":"IncreasedEvasionRating2","coe_base":"Ring","weight":1000,"coe_text":"+# to Evasion Rating"}
 {"mod_id":"IncreasedEvasionRating3","coe_base":"Ring","weight":1000,"coe_text":"+# to Evasion Rating"}
@@ -9579,55 +9274,15 @@
 {"mod_id":"CorruptionJewelMaimImmunity1","coe_base":"Ruby","weight":1,"coe_text":"Immune to Maim"}
 {"mod_id":"CorruptionJewelStrength1","coe_base":"Ruby","weight":1,"coe_text":"+# to Strength"}
 {"mod_id":"JewelAreaofEffect","coe_base":"Ruby","weight":100,"coe_text":"#% increased Area of Effect"}
-{"mod_id":"JewelArmour","coe_base":"Ruby","weight":100,"coe_text":"#% increased Armour"}
-{"mod_id":"JewelArmourBreak","coe_base":"Ruby","weight":100,"coe_text":"Break #% increased Armour"}
-{"mod_id":"JewelArmourBreakDuration","coe_base":"Ruby","weight":100,"coe_text":"#% increased Armour Break Duration"}
-{"mod_id":"JewelAttackDamage","coe_base":"Ruby","weight":100,"coe_text":"#% increased Attack Damage"}
-{"mod_id":"JewelBannerArea","coe_base":"Ruby","weight":100,"coe_text":"Banner Skills have #% increased Area of Effect"}
-{"mod_id":"JewelBannerDuration","coe_base":"Ruby","weight":100,"coe_text":"Banner Skills have #% increased Duration"}
-{"mod_id":"JewelBannerValourGained","coe_base":"Ruby","weight":100,"coe_text":"#% increased Glory generation for Banner Skills"}
-{"mod_id":"JewelBleedingChance","coe_base":"Ruby","weight":100,"coe_text":"#% chance to inflict Bleeding on Hit"}
-{"mod_id":"JewelBleedingDuration","coe_base":"Ruby","weight":100,"coe_text":"#% increased Bleeding Duration"}
-{"mod_id":"JewelBleedingEffect","coe_base":"Ruby","weight":100,"coe_text":"#% increased Magnitude of Bleeding you inflict"}
-{"mod_id":"JewelBlock","coe_base":"Ruby","weight":100,"coe_text":"#% increased Block chance"}
-{"mod_id":"JewelDamagevsArmourBrokenEnemies","coe_base":"Ruby","weight":100,"coe_text":"#% increased Damage against Enemies with Fully Broken Armour"}
-{"mod_id":"JewelElementalDamage","coe_base":"Ruby","weight":100,"coe_text":"#% increased Elemental Damage"}
-{"mod_id":"JewelEmpoweredAttackDamage","coe_base":"Ruby","weight":100,"coe_text":"Empowered Attacks deal #% increased Damage"}
-{"mod_id":"JewelFireDamage","coe_base":"Ruby","weight":100,"coe_text":"#% increased Fire Damage"}
-{"mod_id":"JewelFirePenetration","coe_base":"Ruby","weight":100,"coe_text":"Damage Penetrates #% Fire Resistance"}
-{"mod_id":"JewelIgniteChance","coe_base":"Ruby","weight":100,"coe_text":"#% increased Flammability Magnitude"}
-{"mod_id":"JewelIgniteEffect","coe_base":"Ruby","weight":100,"coe_text":"#% increased Ignite Magnitude"}
-{"mod_id":"JewelIncisionChance","coe_base":"Ruby","weight":100,"coe_text":"#% chance for Attack Hits to apply Incision"}
-{"mod_id":"JewelIncreasedDuration","coe_base":"Ruby","weight":100,"coe_text":"#% increased Skill Effect Duration"}
-{"mod_id":"JewelKnockback","coe_base":"Ruby","weight":100,"coe_text":"#% increased Knockback Distance"}
 {"mod_id":"JewelLifeCost","coe_base":"Ruby","weight":100,"coe_text":"#% of Skill Mana Costs Converted to Life Costs"}
-{"mod_id":"JewelLifeLeech","coe_base":"Ruby","weight":100,"coe_text":"#% increased amount of Life Leeched"}
-{"mod_id":"JewelLifeRegeneration","coe_base":"Ruby","weight":100,"coe_text":"#% increased Life Regeneration rate"}
-{"mod_id":"JewelMaceDamage","coe_base":"Ruby","weight":100,"coe_text":"#% increased Damage with Maces"}
-{"mod_id":"JewelMaceStun","coe_base":"Ruby","weight":100,"coe_text":"#% increased Stun Buildup with Maces"}
 {"mod_id":"JewelMaximumFireResistance","coe_base":"Ruby","weight":100,"coe_text":"+#% to Maximum Fire Resistance"}
 {"mod_id":"JewelMaximumRage","coe_base":"Ruby","weight":100,"coe_text":"+# to Maximum Rage"}
-{"mod_id":"JewelMeleeDamage","coe_base":"Ruby","weight":100,"coe_text":"#% increased Melee Damage"}
 {"mod_id":"JewelMinionArea","coe_base":"Ruby","weight":100,"coe_text":"Minions have #% increased Area of Effect"}
-{"mod_id":"JewelMinionLife","coe_base":"Ruby","weight":100,"coe_text":"Minions have #% increased maximum Life"}
-{"mod_id":"JewelMinionPhysicalDamageReduction","coe_base":"Ruby","weight":100,"coe_text":"Minions have #% additional Physical Damage Reduction"}
-{"mod_id":"JewelPhysicalDamage","coe_base":"Ruby","weight":100,"coe_text":"#% increased Global Physical Damage"}
 {"mod_id":"JewelPlantDamage","coe_base":"Ruby","weight":100,"coe_text":"#% increased Damage with Plant Skills"}
-{"mod_id":"JewelPresenceRadius","coe_base":"Ruby","weight":100,"coe_text":"#% increased Presence Area of Effect"}
 {"mod_id":"JewelRadiusRageonHit","coe_base":"Ruby","weight":100,"coe_text":"Gain # Rage on Melee Hit"}
 {"mod_id":"JewelRagewhenHit","coe_base":"Ruby","weight":100,"coe_text":"Gain # Rage when Hit by an Enemy"}
 {"mod_id":"JewelShapeshiftDamage","coe_base":"Ruby","weight":100,"coe_text":"#% increased Damage while Shapeshifted"}
 {"mod_id":"JewelShapeshiftSpeed","coe_base":"Ruby","weight":100,"coe_text":"#% increased Skill Speed while Shapeshifted"}
-{"mod_id":"JewelShieldDefences","coe_base":"Ruby","weight":100,"coe_text":"#% increased Armour, Evasion and Energy Shield from Equipped Shield"}
-{"mod_id":"JewelStunBuildup","coe_base":"Ruby","weight":100,"coe_text":"#% increased Stun Buildup"}
-{"mod_id":"JewelStunThreshold","coe_base":"Ruby","weight":100,"coe_text":"#% increased Stun Threshold"}
-{"mod_id":"JewelThorns","coe_base":"Ruby","weight":100,"coe_text":"#% increased Thorns damage"}
-{"mod_id":"JewelTotemDamage","coe_base":"Ruby","weight":100,"coe_text":"#% increased Totem Damage"}
-{"mod_id":"JewelTotemLife","coe_base":"Ruby","weight":100,"coe_text":"#% increased Totem Life"}
-{"mod_id":"JewelTotemPlacementSpeed","coe_base":"Ruby","weight":100,"coe_text":"#% increased Totem Placement speed"}
-{"mod_id":"JewelWarcryCooldown","coe_base":"Ruby","weight":100,"coe_text":"#% increased Warcry Cooldown Recovery Rate"}
-{"mod_id":"JewelWarcryDamage","coe_base":"Ruby","weight":100,"coe_text":"#% increased Damage with Warcries"}
-{"mod_id":"JewelWarcrySpeed","coe_base":"Ruby","weight":100,"coe_text":"#% increased Warcry Speed"}
 {"mod_id":"AbyssModJewelPrefixAbyssalWastingEffect","coe_base":"Sapphire","weight":1,"coe_text":"#% increased Magnitude of Abyssal Wasting you inflict"}
 {"mod_id":"AbyssModJewelPrefixAttackDamageArmour","coe_base":"Sapphire","weight":1,"coe_text":"#% increased Armour, #% increased Attack Damage"}
 {"mod_id":"AbyssModJewelPrefixAuraSkillEffectPresenceAreaOfEffect","coe_base":"Sapphire","weight":1,"coe_text":"Aura Skills have #% increased Magnitudes, #% increased Presence Area of Effect"}
@@ -9651,70 +9306,28 @@
 {"mod_id":"CorruptionJewelLightningResist1","coe_base":"Sapphire","weight":1,"coe_text":"+#% to Lightning Resistance"}
 {"mod_id":"CorruptionJewelMaimImmunity1","coe_base":"Sapphire","weight":1,"coe_text":"Immune to Maim"}
 {"mod_id":"CorruptionJewelStrength1","coe_base":"Sapphire","weight":1,"coe_text":"+# to Strength"}
-{"mod_id":"JewelAilmentChance","coe_base":"Sapphire","weight":100,"coe_text":"#% increased chance to inflict Ailments"}
-{"mod_id":"JewelAilmentEffect","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Magnitude of Ailments you inflict"}
-{"mod_id":"JewelAilmentThresholdfromEnergyShield","coe_base":"Sapphire","weight":100,"coe_text":"Gain additional Ailment Threshold equal to #% of maximum Energy Shield"}
 {"mod_id":"JewelAreaofEffect","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Area of Effect"}
 {"mod_id":"JewelCastSpeed","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"JewelChaosDamage","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Chaos Damage"}
-{"mod_id":"JewelChillDuration","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Chill Duration on Enemies"}
-{"mod_id":"JewelColdDamage","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Cold Damage"}
-{"mod_id":"JewelColdPenetration","coe_base":"Sapphire","weight":100,"coe_text":"Damage Penetrates #% Cold Resistance"}
-{"mod_id":"JewelCorpses","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Damage if you have Consumed a Corpse Recently"}
-{"mod_id":"JewelCriticalAilmentEffect","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict with Critical Hits"}
-{"mod_id":"JewelCriticalChance","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Critical Hit Chance"}
-{"mod_id":"JewelCriticalDamage","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Critical Damage Bonus"}
 {"mod_id":"JewelCurseArea","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Area of Effect of Curses"}
 {"mod_id":"JewelCurseDelay","coe_base":"Sapphire","weight":100,"coe_text":"#% faster Curse Activation"}
-{"mod_id":"JewelCurseDuration","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Curse Duration"}
 {"mod_id":"JewelCurseEffect","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Curse Magnitudes"}
-{"mod_id":"JewelDamagefromMana","coe_base":"Sapphire","weight":100,"coe_text":"#% of Damage is taken from Mana before Life"}
-{"mod_id":"JewelDamagingAilmentDuration","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Duration of Damaging Ailments on Enemies"}
-{"mod_id":"JewelDebuffExpiry","coe_base":"Sapphire","weight":100,"coe_text":"Debuffs on you expire #% faster"}
-{"mod_id":"JewelElementalDamage","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Elemental Damage"}
 {"mod_id":"JewelEnergy","coe_base":"Sapphire","weight":100,"coe_text":"Meta Skills gain #% increased Energy"}
-{"mod_id":"JewelEnergyShield","coe_base":"Sapphire","weight":100,"coe_text":"#% increased maximum Energy Shield"}
 {"mod_id":"JewelEnergyShieldDelay","coe_base":"Sapphire","weight":100,"coe_text":"#% faster start of Energy Shield Recharge"}
-{"mod_id":"JewelFasterAilments","coe_base":"Sapphire","weight":100,"coe_text":"Damaging Ailments deal damage #% faster"}
-{"mod_id":"JewelFocusEnergyShield","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Energy Shield from Equipped Focus"}
-{"mod_id":"JewelFreezeAmount","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Freeze Buildup"}
-{"mod_id":"JewelFreezeThreshold","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Freeze Threshold"}
-{"mod_id":"JewelIgniteChance","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Flammability Magnitude"}
-{"mod_id":"JewelIgniteEffect","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Ignite Magnitude"}
-{"mod_id":"JewelIncreasedDuration","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Skill Effect Duration"}
 {"mod_id":"JewelLifeRecoup","coe_base":"Sapphire","weight":100,"coe_text":"#% of Damage taken Recouped as Life"}
 {"mod_id":"JewelLifeonKill","coe_base":"Sapphire","weight":100,"coe_text":"Recover #% of maximum Life on Kill"}
-{"mod_id":"JewelManaRegeneration","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Mana Regeneration Rate"}
 {"mod_id":"JewelManaonKill","coe_base":"Sapphire","weight":100,"coe_text":"Recover #% of maximum Mana on Kill"}
 {"mod_id":"JewelMaximumColdResistance","coe_base":"Sapphire","weight":100,"coe_text":"+#% to Maximum Cold Resistance"}
 {"mod_id":"JewelMinionAttackandCastSpeed","coe_base":"Sapphire","weight":100,"coe_text":"Minions have #% increased Attack and Cast Speed"}
-{"mod_id":"JewelMinionChaosResistance","coe_base":"Sapphire","weight":100,"coe_text":"Minions have +#% to Chaos Resistance"}
-{"mod_id":"JewelMinionCriticalChance","coe_base":"Sapphire","weight":100,"coe_text":"Minions have #% increased Critical Hit Chance"}
-{"mod_id":"JewelMinionCriticalMultiplier","coe_base":"Sapphire","weight":100,"coe_text":"Minions have #% increased Critical Damage Bonus"}
-{"mod_id":"JewelMinionDamage","coe_base":"Sapphire","weight":100,"coe_text":"Minions deal #% increased Damage"}
-{"mod_id":"JewelMinionResistances","coe_base":"Sapphire","weight":100,"coe_text":"Minions have +#% to all Elemental Resistances"}
-{"mod_id":"JewelOfferingDuration","coe_base":"Sapphire","weight":100,"coe_text":"Offering Skills have #% increased Duration"}
-{"mod_id":"JewelOfferingLife","coe_base":"Sapphire","weight":100,"coe_text":"Offerings have #% increased Maximum Life"}
 {"mod_id":"JewelPlantDamage","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Damage with Plant Skills"}
-{"mod_id":"JewelPresenceRadius","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Presence Area of Effect"}
-{"mod_id":"JewelQuarterstaffFreezeBuildup","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Freeze Buildup with Quarterstaves"}
 {"mod_id":"JewelShapeshiftDamage","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Damage while Shapeshifted"}
 {"mod_id":"JewelShapeshiftSpeed","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Skill Speed while Shapeshifted"}
-{"mod_id":"JewelShockChance","coe_base":"Sapphire","weight":100,"coe_text":"#% increased chance to Shock"}
-{"mod_id":"JewelShockDuration","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Shock Duration"}
 {"mod_id":"JewelShockEffect","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Magnitude of Shock you inflict"}
-{"mod_id":"JewelSpellCriticalChance","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Critical Hit Chance for Spells"}
-{"mod_id":"JewelSpellCriticalDamage","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Critical Spell Damage Bonus"}
-{"mod_id":"JewelSpellDamage","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Spell Damage"}
-{"mod_id":"JewelStunThresholdfromEnergyShield","coe_base":"Sapphire","weight":100,"coe_text":"Gain additional Stun Threshold equal to #% of maximum Energy Shield"}
-{"mod_id":"JewelTriggeredSpellDamage","coe_base":"Sapphire","weight":100,"coe_text":"Triggered Spells deal #% increased Spell Damage"}
-{"mod_id":"JewelWitheredEffect","coe_base":"Sapphire","weight":100,"coe_text":"#% increased Withered Magnitude"}
+{"mod_id":"AlloyBellLimit1","coe_base":"Sceptre","weight":0,"coe_text":"+# maximum stacks of Puppet Master"}
 {"mod_id":"AlloyEffectOfSocketedAugments1","coe_base":"Sceptre","weight":0,"coe_text":"#% increased effect of Socketed Augment Items"}
 {"mod_id":"AlloyMaximumElementalInfusions1","coe_base":"Sceptre","weight":0,"coe_text":"+# to maximum number of Elemental Infusions"}
 {"mod_id":"AlloyMaximumRunicWardWeapon1","coe_base":"Sceptre","weight":0,"coe_text":"+# to maximum Runic Ward"}
 {"mod_id":"AlloyMinionDamagingAilmentMagnitude1","coe_base":"Sceptre","weight":0,"coe_text":"Minions have #% increased Magnitude of Damaging Ailments"}
 {"mod_id":"AlloyPuppetMasterChance1","coe_base":"Sceptre","weight":0,"coe_text":"#% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill"}
-{"mod_id":"AlloyPuppeteerStacks1","coe_base":"Sceptre","weight":0,"coe_text":"+# maximum stacks of Puppet Master"}
 {"mod_id":"CorruptionAlliesInPresenceAllDamage1","coe_base":"Sceptre","weight":1,"coe_text":"Allies in your Presence deal #% increased Damage"}
 {"mod_id":"CorruptionAlliesInPresenceCriticalStrikeMultiplier1","coe_base":"Sceptre","weight":1,"coe_text":"Allies in your Presence have #% increased Critical Damage Bonus"}
 {"mod_id":"CorruptionAlliesInPresenceIncreasedAttackSpeed1","coe_base":"Sceptre","weight":1,"coe_text":"Allies in your Presence have #% increased Attack Speed"}
@@ -9935,7 +9548,6 @@
 {"mod_id":"FireResist7","coe_base":"Shield (DEX)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"FireResist8","coe_base":"Shield (DEX)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"IncreasedLife1","coe_base":"Shield (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Shield (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife11","coe_base":"Shield (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife2","coe_base":"Shield (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife3","coe_base":"Shield (DEX)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -10077,7 +9689,6 @@
 {"mod_id":"FireResist7","coe_base":"Shield (STR)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"FireResist8","coe_base":"Shield (STR)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"IncreasedLife1","coe_base":"Shield (STR)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Shield (STR)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife11","coe_base":"Shield (STR)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife2","coe_base":"Shield (STR)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife3","coe_base":"Shield (STR)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -10238,7 +9849,6 @@
 {"mod_id":"FireResist7","coe_base":"Shield (STR/DEX)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"FireResist8","coe_base":"Shield (STR/DEX)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"IncreasedLife1","coe_base":"Shield (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Shield (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife11","coe_base":"Shield (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife2","coe_base":"Shield (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife3","coe_base":"Shield (STR/DEX)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -10396,7 +10006,6 @@
 {"mod_id":"FireResist7","coe_base":"Shield (STR/INT)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"FireResist8","coe_base":"Shield (STR/INT)","weight":1000,"coe_text":"+#% to Fire Resistance"}
 {"mod_id":"IncreasedLife1","coe_base":"Shield (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
-{"mod_id":"IncreasedLife10","coe_base":"Shield (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife11","coe_base":"Shield (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife2","coe_base":"Shield (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
 {"mod_id":"IncreasedLife3","coe_base":"Shield (STR/INT)","weight":1000,"coe_text":"+# to maximum Life"}
@@ -10609,7 +10218,6 @@
 {"mod_id":"LocalCriticalMultiplier4","coe_base":"Spear","weight":500,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier5","coe_base":"Spear","weight":250,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier6","coe_base":"Spear","weight":125,"coe_text":"+#% to Critical Damage Bonus"}
-{"mod_id":"LocalCriticalStrikeChance6","coe_base":"Spear","weight":125,"coe_text":"+#% to Critical Hit Chance"}
 {"mod_id":"LocalIncreasedAccuracy1","coe_base":"Spear","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy2","coe_base":"Spear","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAttackSpeed2","coe_base":"Spear","weight":1000,"coe_text":"#% increased Attack Speed"}
@@ -10674,6 +10282,7 @@
 {"mod_id":"WeaponElementalDamage4","coe_base":"Spear","weight":500,"coe_text":"#% increased Elemental Damage with Attacks"}
 {"mod_id":"WeaponElementalDamage5","coe_base":"Spear","weight":500,"coe_text":"#% increased Elemental Damage with Attacks"}
 {"mod_id":"WeaponElementalDamage6_","coe_base":"Spear","weight":500,"coe_text":"#% increased Elemental Damage with Attacks"}
+{"mod_id":"AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude","coe_base":"Staff","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict"}
 {"mod_id":"AbyssModStaffAmanamuPrefixFlatSpirit","coe_base":"Staff","weight":1,"coe_text":"+# to Spirit"}
 {"mod_id":"AbyssModStaffAmanamuPrefixSpellDamageWithSpellsThatCostLife","coe_base":"Staff","weight":1,"coe_text":"#% increased Spell Damage with Spells that cost Life"}
 {"mod_id":"AbyssModStaffAmanamuSuffixArchonDuration","coe_base":"Staff","weight":1,"coe_text":"#% increased Archon Buff duration"}
@@ -10682,7 +10291,6 @@
 {"mod_id":"AbyssModStaffKurgalPrefixMaximumInfusions","coe_base":"Staff","weight":1,"coe_text":"+# to maximum number of Elemental Infusions"}
 {"mod_id":"AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana","coe_base":"Staff","weight":1,"coe_text":"#% increased Spell Damage per 100 maximum Mana"}
 {"mod_id":"AbyssModStaffKurgalSuffixArchonCooldownRecovery","coe_base":"Staff","weight":1,"coe_text":"Archon recovery period expires #% faster"}
-{"mod_id":"AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments","coe_base":"Staff","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict"}
 {"mod_id":"AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife","coe_base":"Staff","weight":1,"coe_text":"#% increased Spell Damage per 100 Maximum Life"}
 {"mod_id":"AbyssModStaffUlamanSuffixCastSpeedWhileLowLife","coe_base":"Staff","weight":1,"coe_text":"#% increased Cast Speed when on Low Life"}
 {"mod_id":"AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles","coe_base":"Staff","weight":1,"coe_text":"#% chance for Spell Skills to fire 2 additional Projectiles"}
@@ -10773,13 +10381,6 @@
 {"mod_id":"IgniteChanceIncrease3","coe_base":"Staff","weight":1000,"coe_text":"#% increased Flammability Magnitude"}
 {"mod_id":"IgniteChanceIncrease4","coe_base":"Staff","weight":500,"coe_text":"#% increased Flammability Magnitude"}
 {"mod_id":"IgniteChanceIncrease5","coe_base":"Staff","weight":500,"coe_text":"#% increased Flammability Magnitude"}
-{"mod_id":"IncreasedCastSpeedTwoHand1_","coe_base":"Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand2","coe_base":"Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand3","coe_base":"Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand4","coe_base":"Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand5","coe_base":"Staff","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand6","coe_base":"Staff","weight":500,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeedTwoHand7","coe_base":"Staff","weight":250,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedManaTwoHandWeapon1","coe_base":"Staff","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedManaTwoHandWeapon10","coe_base":"Staff","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedManaTwoHandWeapon11","coe_base":"Staff","weight":1000,"coe_text":"+# to maximum Mana"}
@@ -10918,6 +10519,8 @@
 {"mod_id":"AlloyAttributeIncreasedLocalPhysicalDamageHybrid1","coe_base":"Talisman","weight":0,"coe_text":"+# to all Attributes, #% increased Physical Damage"}
 {"mod_id":"AlloyEffectOfSocketedAugments1","coe_base":"Talisman","weight":0,"coe_text":"#% increased effect of Socketed Augment Items"}
 {"mod_id":"AlloyMaximumRunicWardWeapon1","coe_base":"Talisman","weight":0,"coe_text":"+# to maximum Runic Ward"}
+{"mod_id":"ConvertedLocalAddedChaosDamageTwoHand3","coe_base":"Talisman","weight":1100,"coe_text":"Adds # to # Fire Damage"}
+{"mod_id":"ConvertedLocalAddedChaosDamageTwoHand8","coe_base":"Talisman","weight":440,"coe_text":"Adds # to # Fire Damage"}
 {"mod_id":"CorruptionLocalAddedChaosDamageTwoHand1","coe_base":"Talisman","weight":1,"coe_text":"Adds # to # Chaos damage"}
 {"mod_id":"CorruptionLocalAddedColdDamageTwoHand1","coe_base":"Talisman","weight":1,"coe_text":"Adds # to # Cold Damage"}
 {"mod_id":"CorruptionLocalAddedFireDamageTwoHand1","coe_base":"Talisman","weight":1,"coe_text":"Adds # to # Fire Damage"}
@@ -10969,51 +10572,20 @@
 {"mod_id":"LightRadiusAndAccuracy2","coe_base":"Talisman","weight":1000,"coe_text":"#% increased Light Radius, +# to Accuracy Rating"}
 {"mod_id":"LightRadiusAndAccuracy3","coe_base":"Talisman","weight":1000,"coe_text":"#% increased Light Radius, +# to Accuracy Rating"}
 {"mod_id":"LocalAddedColdDamageTwoHand1","coe_base":"Talisman","weight":1000,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand10","coe_base":"Talisman","weight":100,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand2","coe_base":"Talisman","weight":1000,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand3","coe_base":"Talisman","weight":1000,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand4","coe_base":"Talisman","weight":1000,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand5","coe_base":"Talisman","weight":1000,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand6","coe_base":"Talisman","weight":1000,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand7","coe_base":"Talisman","weight":600,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand8","coe_base":"Talisman","weight":400,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand9","coe_base":"Talisman","weight":250,"coe_text":"Adds # to # Cold Damage"}
 {"mod_id":"LocalAddedFireDamageTwoHand1","coe_base":"Talisman","weight":1100,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand10","coe_base":"Talisman","weight":110,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand2","coe_base":"Talisman","weight":1100,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand3","coe_base":"Talisman","weight":1100,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand4","coe_base":"Talisman","weight":1100,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand5","coe_base":"Talisman","weight":1100,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand6","coe_base":"Talisman","weight":1100,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand7","coe_base":"Talisman","weight":660,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand8_","coe_base":"Talisman","weight":440,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand9","coe_base":"Talisman","weight":275,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand10","coe_base":"Talisman","weight":80,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand1_","coe_base":"Talisman","weight":800,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand2","coe_base":"Talisman","weight":800,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand3","coe_base":"Talisman","weight":800,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand4","coe_base":"Talisman","weight":800,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand5","coe_base":"Talisman","weight":800,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand6","coe_base":"Talisman","weight":800,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand7","coe_base":"Talisman","weight":480,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand8","coe_base":"Talisman","weight":360,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand9","coe_base":"Talisman","weight":200,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedPhysicalDamageTwoHand1","coe_base":"Talisman","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand2","coe_base":"Talisman","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand3","coe_base":"Talisman","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand4","coe_base":"Talisman","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand5","coe_base":"Talisman","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand6","coe_base":"Talisman","weight":600,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand7","coe_base":"Talisman","weight":400,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand8","coe_base":"Talisman","weight":200,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand9","coe_base":"Talisman","weight":100,"coe_text":"Adds # to # Physical Damage"}
 {"mod_id":"LocalCriticalMultiplier1","coe_base":"Talisman","weight":1000,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier2","coe_base":"Talisman","weight":1000,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier3","coe_base":"Talisman","weight":1000,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier4","coe_base":"Talisman","weight":500,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier5","coe_base":"Talisman","weight":250,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier6","coe_base":"Talisman","weight":125,"coe_text":"+#% to Critical Damage Bonus"}
-{"mod_id":"LocalCriticalStrikeChance6","coe_base":"Talisman","weight":125,"coe_text":"+#% to Critical Hit Chance"}
 {"mod_id":"LocalIncreasedAccuracy1","coe_base":"Talisman","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy2","coe_base":"Talisman","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAttackSpeed2","coe_base":"Talisman","weight":1000,"coe_text":"#% increased Attack Speed"}
@@ -11125,6 +10697,8 @@
 {"mod_id":"AlloyAttributeIncreasedLocalPhysicalDamageHybrid1","coe_base":"Two Hand Axe","weight":0,"coe_text":"+# to all Attributes, #% increased Physical Damage"}
 {"mod_id":"AlloyEffectOfSocketedAugments1","coe_base":"Two Hand Axe","weight":0,"coe_text":"#% increased effect of Socketed Augment Items"}
 {"mod_id":"AlloyMaximumRunicWardWeapon1","coe_base":"Two Hand Axe","weight":0,"coe_text":"+# to maximum Runic Ward"}
+{"mod_id":"ConvertedLocalAddedChaosDamageTwoHand3","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Fire Damage"}
+{"mod_id":"ConvertedLocalAddedChaosDamageTwoHand8","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Fire Damage"}
 {"mod_id":"CorruptionLocalAddedChaosDamageTwoHand1","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Chaos damage"}
 {"mod_id":"CorruptionLocalAddedColdDamageTwoHand1","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Cold Damage"}
 {"mod_id":"CorruptionLocalAddedFireDamageTwoHand1","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Fire Damage"}
@@ -11172,51 +10746,20 @@
 {"mod_id":"LightRadiusAndAccuracy2","coe_base":"Two Hand Axe","weight":1,"coe_text":"#% increased Light Radius, +# to Accuracy Rating"}
 {"mod_id":"LightRadiusAndAccuracy3","coe_base":"Two Hand Axe","weight":1,"coe_text":"#% increased Light Radius, +# to Accuracy Rating"}
 {"mod_id":"LocalAddedColdDamageTwoHand1","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand10","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand2","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand3","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand4","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand5","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand6","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand7","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand8","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand9","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Cold Damage"}
 {"mod_id":"LocalAddedFireDamageTwoHand1","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand10","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand2","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand3","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand4","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand5","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand6","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand7","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand8_","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand9","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand10","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand1_","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand2","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand3","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand4","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand5","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand6","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand7","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand8","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand9","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedPhysicalDamageTwoHand1","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand2","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand3","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand4","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand5","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand6","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand7","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand8","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand9","coe_base":"Two Hand Axe","weight":1,"coe_text":"Adds # to # Physical Damage"}
 {"mod_id":"LocalCriticalMultiplier1","coe_base":"Two Hand Axe","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier2","coe_base":"Two Hand Axe","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier3","coe_base":"Two Hand Axe","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier4","coe_base":"Two Hand Axe","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier5","coe_base":"Two Hand Axe","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier6","coe_base":"Two Hand Axe","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
-{"mod_id":"LocalCriticalStrikeChance6","coe_base":"Two Hand Axe","weight":1,"coe_text":"+#% to Critical Hit Chance"}
 {"mod_id":"LocalIncreasedAccuracy1","coe_base":"Two Hand Axe","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy2","coe_base":"Two Hand Axe","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAttackSpeed2","coe_base":"Two Hand Axe","weight":1,"coe_text":"#% increased Attack Speed"}
@@ -11284,7 +10827,6 @@
 {"mod_id":"AbyssMod2HMaceAmanamuPrefixDamageAgainstFullyArmourBrokenEnemies","coe_base":"Two Hand Mace","weight":1,"coe_text":"#% increased Damage against Enemies with Fully Broken Armour"}
 {"mod_id":"AbyssMod2HMaceAmanamuSuffixAdditionalFissureChance","coe_base":"Two Hand Mace","weight":1,"coe_text":"Skills which create Fissures have a #% chance to create an additional Fissure"}
 {"mod_id":"AbyssMod2HMaceAmanamuSuffixBreakPercentArmourPhysicalDamage","coe_base":"Two Hand Mace","weight":1,"coe_text":"Break Armour equal to #% of Physical Damage dealt"}
-{"mod_id":"AbyssMod2HMaceAmanamuSuffixChanceSlamSkillsCauseAftershocks","coe_base":"Two Hand Mace","weight":1,"coe_text":"#% chance for Mace Slam Skills you use yourself to cause an additional Aftershock"}
 {"mod_id":"AbyssMod2HMaceKurgalPrefixEmpoweredAttackDamage","coe_base":"Two Hand Mace","weight":1,"coe_text":"Empowered Attacks deal #% increased Damage"}
 {"mod_id":"AbyssMod2HMaceKurgalSuffixWarcryCooldownRecoveryRate","coe_base":"Two Hand Mace","weight":1,"coe_text":"#% increased Warcry Cooldown Recovery Rate"}
 {"mod_id":"AbyssMod2HMaceUlamanPrefixDamageWhileActiveTotem","coe_base":"Two Hand Mace","weight":1,"coe_text":"#% increased Damage while you have a Totem"}
@@ -11303,6 +10845,8 @@
 {"mod_id":"AlloyEffectOfSocketedAugments1","coe_base":"Two Hand Mace","weight":0,"coe_text":"#% increased effect of Socketed Augment Items"}
 {"mod_id":"AlloyMaximumRunicWardWeapon1","coe_base":"Two Hand Mace","weight":0,"coe_text":"+# to maximum Runic Ward"}
 {"mod_id":"AlloyRetainGlory1","coe_base":"Two Hand Mace","weight":0,"coe_text":"#% chance for Skills to retain 40% of Glory on use"}
+{"mod_id":"ConvertedLocalAddedChaosDamageTwoHand3","coe_base":"Two Hand Mace","weight":1200,"coe_text":"Adds # to # Fire Damage"}
+{"mod_id":"ConvertedLocalAddedChaosDamageTwoHand8","coe_base":"Two Hand Mace","weight":480,"coe_text":"Adds # to # Fire Damage"}
 {"mod_id":"CorruptionLocalAddedChaosDamageTwoHand1","coe_base":"Two Hand Mace","weight":1,"coe_text":"Adds # to # Chaos damage"}
 {"mod_id":"CorruptionLocalAddedColdDamageTwoHand1","coe_base":"Two Hand Mace","weight":1,"coe_text":"Adds # to # Cold Damage"}
 {"mod_id":"CorruptionLocalAddedFireDamageTwoHand1","coe_base":"Two Hand Mace","weight":1,"coe_text":"Adds # to # Fire Damage"}
@@ -11350,51 +10894,20 @@
 {"mod_id":"LightRadiusAndAccuracy2","coe_base":"Two Hand Mace","weight":1000,"coe_text":"#% increased Light Radius, +# to Accuracy Rating"}
 {"mod_id":"LightRadiusAndAccuracy3","coe_base":"Two Hand Mace","weight":1000,"coe_text":"#% increased Light Radius, +# to Accuracy Rating"}
 {"mod_id":"LocalAddedColdDamageTwoHand1","coe_base":"Two Hand Mace","weight":800,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand10","coe_base":"Two Hand Mace","weight":80,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand2","coe_base":"Two Hand Mace","weight":800,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand3","coe_base":"Two Hand Mace","weight":800,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand4","coe_base":"Two Hand Mace","weight":800,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand5","coe_base":"Two Hand Mace","weight":800,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand6","coe_base":"Two Hand Mace","weight":800,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand7","coe_base":"Two Hand Mace","weight":480,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand8","coe_base":"Two Hand Mace","weight":320,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand9","coe_base":"Two Hand Mace","weight":200,"coe_text":"Adds # to # Cold Damage"}
 {"mod_id":"LocalAddedFireDamageTwoHand1","coe_base":"Two Hand Mace","weight":1200,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand10","coe_base":"Two Hand Mace","weight":120,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand2","coe_base":"Two Hand Mace","weight":1200,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand3","coe_base":"Two Hand Mace","weight":1200,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand4","coe_base":"Two Hand Mace","weight":1200,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand5","coe_base":"Two Hand Mace","weight":1200,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand6","coe_base":"Two Hand Mace","weight":1200,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand7","coe_base":"Two Hand Mace","weight":720,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand8_","coe_base":"Two Hand Mace","weight":480,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand9","coe_base":"Two Hand Mace","weight":300,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand10","coe_base":"Two Hand Mace","weight":80,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand1_","coe_base":"Two Hand Mace","weight":800,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand2","coe_base":"Two Hand Mace","weight":800,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand3","coe_base":"Two Hand Mace","weight":800,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand4","coe_base":"Two Hand Mace","weight":800,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand5","coe_base":"Two Hand Mace","weight":800,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand6","coe_base":"Two Hand Mace","weight":800,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand7","coe_base":"Two Hand Mace","weight":480,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand8","coe_base":"Two Hand Mace","weight":320,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand9","coe_base":"Two Hand Mace","weight":200,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedPhysicalDamageTwoHand1","coe_base":"Two Hand Mace","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand2","coe_base":"Two Hand Mace","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand3","coe_base":"Two Hand Mace","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand4","coe_base":"Two Hand Mace","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand5","coe_base":"Two Hand Mace","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand6","coe_base":"Two Hand Mace","weight":600,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand7","coe_base":"Two Hand Mace","weight":400,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand8","coe_base":"Two Hand Mace","weight":200,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand9","coe_base":"Two Hand Mace","weight":100,"coe_text":"Adds # to # Physical Damage"}
 {"mod_id":"LocalCriticalMultiplier1","coe_base":"Two Hand Mace","weight":1000,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier2","coe_base":"Two Hand Mace","weight":1000,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier3","coe_base":"Two Hand Mace","weight":1000,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier4","coe_base":"Two Hand Mace","weight":500,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier5","coe_base":"Two Hand Mace","weight":250,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier6","coe_base":"Two Hand Mace","weight":125,"coe_text":"+#% to Critical Damage Bonus"}
-{"mod_id":"LocalCriticalStrikeChance6","coe_base":"Two Hand Mace","weight":125,"coe_text":"+#% to Critical Hit Chance"}
 {"mod_id":"LocalIncreasedAccuracy1","coe_base":"Two Hand Mace","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy2","coe_base":"Two Hand Mace","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAttackSpeed2","coe_base":"Two Hand Mace","weight":1000,"coe_text":"#% increased Attack Speed"}
@@ -11470,6 +10983,8 @@
 {"mod_id":"AlloyAttributeIncreasedLocalPhysicalDamageHybrid1","coe_base":"Two Hand Sword","weight":0,"coe_text":"+# to all Attributes, #% increased Physical Damage"}
 {"mod_id":"AlloyEffectOfSocketedAugments1","coe_base":"Two Hand Sword","weight":0,"coe_text":"#% increased effect of Socketed Augment Items"}
 {"mod_id":"AlloyMaximumRunicWardWeapon1","coe_base":"Two Hand Sword","weight":0,"coe_text":"+# to maximum Runic Ward"}
+{"mod_id":"ConvertedLocalAddedChaosDamageTwoHand3","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Fire Damage"}
+{"mod_id":"ConvertedLocalAddedChaosDamageTwoHand8","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Fire Damage"}
 {"mod_id":"CorruptionLocalAddedChaosDamageTwoHand1","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Chaos damage"}
 {"mod_id":"CorruptionLocalAddedColdDamageTwoHand1","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Cold Damage"}
 {"mod_id":"CorruptionLocalAddedFireDamageTwoHand1","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Fire Damage"}
@@ -11526,51 +11041,20 @@
 {"mod_id":"LightRadiusAndAccuracy2","coe_base":"Two Hand Sword","weight":1,"coe_text":"#% increased Light Radius, +# to Accuracy Rating"}
 {"mod_id":"LightRadiusAndAccuracy3","coe_base":"Two Hand Sword","weight":1,"coe_text":"#% increased Light Radius, +# to Accuracy Rating"}
 {"mod_id":"LocalAddedColdDamageTwoHand1","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand10","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand2","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand3","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand4","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand5","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand6","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand7","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand8","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand9","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Cold Damage"}
 {"mod_id":"LocalAddedFireDamageTwoHand1","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand10","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand2","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand3","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand4","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand5","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand6","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand7","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand8_","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand9","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand10","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand1_","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand2","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand3","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand4","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand5","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand6","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand7","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand8","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand9","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedPhysicalDamageTwoHand1","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand2","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand3","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand4","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand5","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand6","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand7","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand8","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand9","coe_base":"Two Hand Sword","weight":1,"coe_text":"Adds # to # Physical Damage"}
 {"mod_id":"LocalCriticalMultiplier1","coe_base":"Two Hand Sword","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier2","coe_base":"Two Hand Sword","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier3","coe_base":"Two Hand Sword","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier4","coe_base":"Two Hand Sword","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier5","coe_base":"Two Hand Sword","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier6","coe_base":"Two Hand Sword","weight":1,"coe_text":"+#% to Critical Damage Bonus"}
-{"mod_id":"LocalCriticalStrikeChance6","coe_base":"Two Hand Sword","weight":1,"coe_text":"+#% to Critical Hit Chance"}
 {"mod_id":"LocalIncreasedAccuracy1","coe_base":"Two Hand Sword","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy2","coe_base":"Two Hand Sword","weight":1,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAttackSpeed2","coe_base":"Two Hand Sword","weight":1,"coe_text":"#% increased Attack Speed"}
@@ -11645,7 +11129,6 @@
 {"mod_id":"AbyssModWandKurgalPrefixInvocatedSpellDamage","coe_base":"Wand","weight":1,"coe_text":"Invocated Spells deal #% increased Damage"}
 {"mod_id":"AbyssModWandKurgalSuffixCastSpeedPerDifferentSpellCastRecently","coe_base":"Wand","weight":1,"coe_text":"#% increased Cast Speed for each different Non-Instant Spell you've Cast Recently"}
 {"mod_id":"AbyssModWandKurgalSuffixHinderedEnemiesTakeIncreasedChaos","coe_base":"Wand","weight":1,"coe_text":"Enemies Hindered by you take #% increased Chaos Damage"}
-{"mod_id":"AbyssModWandUlamanPrefixBleedMagnitude","coe_base":"Wand","weight":1,"coe_text":"#% increased Magnitude of Bleeding you inflict"}
 {"mod_id":"AbyssModWandUlamanPrefixDamageAsExtraPhysical","coe_base":"Wand","weight":1,"coe_text":"Gain #% of Damage as Extra Physical Damage"}
 {"mod_id":"AbyssModWandUlamanSuffixArmourBreakAmount","coe_base":"Wand","weight":1,"coe_text":"Break #% increased Armour"}
 {"mod_id":"AbyssModWandUlamanSuffixBreakArmourSpellCrits","coe_base":"Wand","weight":1,"coe_text":"Break Armour on Critical Hit with Spells equal to #% of Physical Damage dealt"}
@@ -11738,12 +11221,6 @@
 {"mod_id":"IgniteChanceIncrease3","coe_base":"Wand","weight":1000,"coe_text":"#% increased Flammability Magnitude"}
 {"mod_id":"IgniteChanceIncrease4","coe_base":"Wand","weight":500,"coe_text":"#% increased Flammability Magnitude"}
 {"mod_id":"IgniteChanceIncrease5","coe_base":"Wand","weight":500,"coe_text":"#% increased Flammability Magnitude"}
-{"mod_id":"IncreasedCastSpeed2","coe_base":"Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed3","coe_base":"Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed4","coe_base":"Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed5","coe_base":"Wand","weight":1000,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed6","coe_base":"Wand","weight":500,"coe_text":"#% increased Cast Speed"}
-{"mod_id":"IncreasedCastSpeed7","coe_base":"Wand","weight":250,"coe_text":"#% increased Cast Speed"}
 {"mod_id":"IncreasedMana1","coe_base":"Wand","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedMana10","coe_base":"Wand","weight":1000,"coe_text":"+# to maximum Mana"}
 {"mod_id":"IncreasedMana11","coe_base":"Wand","weight":1000,"coe_text":"+# to maximum Mana"}
@@ -11877,6 +11354,8 @@
 {"mod_id":"AlloyBellLimit1","coe_base":"Warstaff","weight":0,"coe_text":"Tempest Bells are destroyed after an additional # Hits"}
 {"mod_id":"AlloyEffectOfSocketedAugments1","coe_base":"Warstaff","weight":0,"coe_text":"#% increased effect of Socketed Augment Items"}
 {"mod_id":"AlloyMaximumRunicWardWeapon1","coe_base":"Warstaff","weight":0,"coe_text":"+# to maximum Runic Ward"}
+{"mod_id":"ConvertedLocalAddedChaosDamageTwoHand3","coe_base":"Warstaff","weight":800,"coe_text":"Adds # to # Fire Damage"}
+{"mod_id":"ConvertedLocalAddedChaosDamageTwoHand8","coe_base":"Warstaff","weight":320,"coe_text":"Adds # to # Fire Damage"}
 {"mod_id":"CorruptionLocalAddedChaosDamageTwoHand1","coe_base":"Warstaff","weight":1,"coe_text":"Adds # to # Chaos damage"}
 {"mod_id":"CorruptionLocalAddedColdDamageTwoHand1","coe_base":"Warstaff","weight":1,"coe_text":"Adds # to # Cold Damage"}
 {"mod_id":"CorruptionLocalAddedFireDamageTwoHand1","coe_base":"Warstaff","weight":1,"coe_text":"Adds # to # Fire Damage"}
@@ -11940,51 +11419,20 @@
 {"mod_id":"LightRadiusAndAccuracy2","coe_base":"Warstaff","weight":1000,"coe_text":"#% increased Light Radius, +# to Accuracy Rating"}
 {"mod_id":"LightRadiusAndAccuracy3","coe_base":"Warstaff","weight":1000,"coe_text":"#% increased Light Radius, +# to Accuracy Rating"}
 {"mod_id":"LocalAddedColdDamageTwoHand1","coe_base":"Warstaff","weight":900,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand10","coe_base":"Warstaff","weight":90,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand2","coe_base":"Warstaff","weight":900,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand3","coe_base":"Warstaff","weight":900,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand4","coe_base":"Warstaff","weight":900,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand5","coe_base":"Warstaff","weight":900,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand6","coe_base":"Warstaff","weight":900,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand7","coe_base":"Warstaff","weight":540,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand8","coe_base":"Warstaff","weight":360,"coe_text":"Adds # to # Cold Damage"}
-{"mod_id":"LocalAddedColdDamageTwoHand9","coe_base":"Warstaff","weight":225,"coe_text":"Adds # to # Cold Damage"}
 {"mod_id":"LocalAddedFireDamageTwoHand1","coe_base":"Warstaff","weight":800,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand10","coe_base":"Warstaff","weight":80,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand2","coe_base":"Warstaff","weight":800,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand3","coe_base":"Warstaff","weight":800,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand4","coe_base":"Warstaff","weight":800,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand5","coe_base":"Warstaff","weight":800,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand6","coe_base":"Warstaff","weight":800,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand7","coe_base":"Warstaff","weight":480,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand8_","coe_base":"Warstaff","weight":320,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedFireDamageTwoHand9","coe_base":"Warstaff","weight":200,"coe_text":"Adds # to # Fire Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand10","coe_base":"Warstaff","weight":110,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand1_","coe_base":"Warstaff","weight":1100,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand2","coe_base":"Warstaff","weight":1100,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand3","coe_base":"Warstaff","weight":1100,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand4","coe_base":"Warstaff","weight":1100,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand5","coe_base":"Warstaff","weight":1100,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand6","coe_base":"Warstaff","weight":1100,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedLightningDamageTwoHand7","coe_base":"Warstaff","weight":660,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand8","coe_base":"Warstaff","weight":440,"coe_text":"Adds # to # Lightning Damage"}
-{"mod_id":"LocalAddedLightningDamageTwoHand9","coe_base":"Warstaff","weight":275,"coe_text":"Adds # to # Lightning Damage"}
 {"mod_id":"LocalAddedPhysicalDamageTwoHand1","coe_base":"Warstaff","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand2","coe_base":"Warstaff","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand3","coe_base":"Warstaff","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand4","coe_base":"Warstaff","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand5","coe_base":"Warstaff","weight":1000,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand6","coe_base":"Warstaff","weight":600,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand7","coe_base":"Warstaff","weight":400,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand8","coe_base":"Warstaff","weight":200,"coe_text":"Adds # to # Physical Damage"}
-{"mod_id":"LocalAddedPhysicalDamageTwoHand9","coe_base":"Warstaff","weight":100,"coe_text":"Adds # to # Physical Damage"}
 {"mod_id":"LocalCriticalMultiplier1","coe_base":"Warstaff","weight":1000,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier2","coe_base":"Warstaff","weight":1000,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier3","coe_base":"Warstaff","weight":1000,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier4","coe_base":"Warstaff","weight":500,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier5","coe_base":"Warstaff","weight":250,"coe_text":"+#% to Critical Damage Bonus"}
 {"mod_id":"LocalCriticalMultiplier6","coe_base":"Warstaff","weight":125,"coe_text":"+#% to Critical Damage Bonus"}
-{"mod_id":"LocalCriticalStrikeChance6","coe_base":"Warstaff","weight":125,"coe_text":"+#% to Critical Hit Chance"}
 {"mod_id":"LocalIncreasedAccuracy1","coe_base":"Warstaff","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAccuracy2","coe_base":"Warstaff","weight":800,"coe_text":"+# to Accuracy Rating"}
 {"mod_id":"LocalIncreasedAttackSpeed2","coe_base":"Warstaff","weight":1000,"coe_text":"#% increased Attack Speed"}

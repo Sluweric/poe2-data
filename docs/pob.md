@@ -1,5 +1,5 @@
 ---
-verified_patch: PoB-PoE2 0.25.0 (release 9a094f8, 2026-12-11), tree 1_0
+verified_patch: PoB-PoE2 0.25.0 (release 9a094f8, 2026-12-11; dev 63297b1 checked 2026-12-12), tree 1_0, repo data 1.0.0.2.4
 confidence: tools tested on Frostbolt, Lightning Arrow (with bow), Raise Zombie, a saved test build and a real level 94 character (value, swap, respec, --main, --config, weapon sets)
 sources: github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2 (dev), pob/*.lua, scripts/pob.py
 ---
@@ -140,7 +140,9 @@ login (PoB on his PC has it); a cloud session cannot fetch it on its own.
 - **Tree version follows PoB.** PoB has the 1.0 tree since 2026-12-11 (dev 93a87a3; release 0.25.0 "1.0 Updates",
   commit 9a094f8; `tree_version` 1_0 in the output; `bash pob/setup.sh` fetches it). PoB 0.25.0 still carries 0.5
   game data: no new 1.0 uniques or supports (for example Ako's Answer, Sin's Lament), quest rewards still list the
-  Interludes. For 1.0 skill and item changes, check `sources/patch-notes/1.0.0.md`.
+  Interludes. For 1.0 skill and item changes, check `sources/patch-notes/1.0.0.md`. Checked 2026-12-12 at dev
+  63297b1: still no 1.0 uniques (no Pledge of Absolution or Molten Tenet), though dev added some 1.0 mechanics
+  (Guard, Decay, Prospero's Coins). The repo's own gem and mod data is 1.0 since that day; PoB's is not.
 - **Zero is not useless.** A node or item that reads 0 can be: an attribute needed for a requirement, attack
   speed under a meta skill (Hollow Form, see `docs/known-gaps.md`), a weapon set 2 passive, mana sustain, curse
   or ailment protection, or a condition switched off in Configuration. Check those before suggesting a refund.

@@ -6,18 +6,13 @@
   ],
   "mods": {
    "suffix": {
-    "GlobalIncreaseFireSpellSkillGemLevelWeapon": {
-     "GlobalFireSpellGemsLevelTwoHandWeapon1": 2,
-     "GlobalFireSpellGemsLevelTwoHandWeapon2": 18,
-     "GlobalFireSpellGemsLevelTwoHandWeapon3": 36,
-     "GlobalFireSpellGemsLevelTwoHandWeapon4": 55,
-     "GlobalFireSpellGemsLevelTwoHandWeapon5": 81
+    "CurseEffectiveness": {
+     "CurseMagnitude1": 45,
+     "CurseMagnitude2": 75
     },
-    "GlobalIncreaseSpellSkillGemLevelWeapon": {
-     "GlobalSpellGemsLevelTwoHandWeapon1": 5,
-     "GlobalSpellGemsLevelTwoHandWeapon2": 25,
-     "GlobalSpellGemsLevelTwoHandWeapon3": 55,
-     "GlobalSpellGemsLevelTwoHandWeapon4": 78
+    "ElementalExposureEffect": {
+     "ExposureEffect1": 40,
+     "ExposureEffect2": 70
     },
     "IgniteChanceIncrease": {
      "IgniteChanceIncrease1": 15,
@@ -85,6 +80,14 @@
      "ManaRegenerationTwoHand5": 55,
      "ManaRegenerationTwoHand6": 79
     },
+    "MaximumElementalInfusion": {
+     "MaximumInfusions1": 65,
+     "MaximumInfusions2": 79
+    },
+    "SpellChanceToFireTwoAdditionalProjectiles": {
+     "SpellChanceForTwoAdditionalProjectiles1": 45,
+     "SpellChanceForTwoAdditionalProjectiles2": 78
+    },
     "SpellCriticalStrikeChance": {
      "SpellCriticalStrikeChanceTwoHand1": 11,
      "SpellCriticalStrikeChanceTwoHand2": 21,
@@ -127,15 +130,18 @@
      "SpellDamageGainedAsLightningTwoHand5": 60,
      "SpellDamageGainedAsLightningTwoHand6": 80
     },
-    "FireDamageWeaponPrefix": {
-     "FireDamagePrefixOnTwoHandWeapon1": 2,
-     "FireDamagePrefixOnTwoHandWeapon2___": 8,
-     "FireDamagePrefixOnTwoHandWeapon3": 16,
-     "FireDamagePrefixOnTwoHandWeapon4": 33,
-     "FireDamagePrefixOnTwoHandWeapon5": 46,
-     "FireDamagePrefixOnTwoHandWeapon6": 60,
-     "FireDamagePrefixOnTwoHandWeapon7": 70,
-     "FireDamagePrefixOnTwoHandWeapon8_": 81
+    "GlobalIncreaseFireSpellSkillGemLevelWeapon": {
+     "GlobalFireSpellGemsLevelTwoHandWeaponPrefix1": 2,
+     "GlobalFireSpellGemsLevelTwoHandWeaponPrefix2": 18,
+     "GlobalFireSpellGemsLevelTwoHandWeaponPrefix3": 36,
+     "GlobalFireSpellGemsLevelTwoHandWeaponPrefix4": 55,
+     "GlobalFireSpellGemsLevelTwoHandWeaponPrefix5": 78
+    },
+    "GlobalIncreaseSpellSkillGemLevelWeapon": {
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix1": 5,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix2": 33,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix3": 55,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix4": 78
     },
     "IncreasedMana": {
      "IncreasedManaTwoHandWeapon1": 1,
@@ -150,24 +156,24 @@
      "IncreasedManaTwoHandWeapon10": 65,
      "IncreasedManaTwoHandWeapon11": 70
     },
-    "WeaponSpellDamage": {
-     "SpellDamageOnTwoHandWeapon1": 1,
-     "SpellDamageOnTwoHandWeapon2": 8,
-     "SpellDamageOnTwoHandWeapon3": 16,
-     "SpellDamageOnTwoHandWeapon4": 33,
-     "SpellDamageOnTwoHandWeapon5": 46,
-     "SpellDamageOnTwoHandWeapon6": 60,
-     "SpellDamageOnTwoHandWeapon7": 70,
-     "SpellDamageOnTwoHandWeapon8": 80
+    "StaffMoreSpellDamage": {
+     "MoreSpellDamageOnTwoHandWeapon1": 1,
+     "MoreSpellDamageOnTwoHandWeapon2": 8,
+     "MoreSpellDamageOnTwoHandWeapon3": 16,
+     "MoreSpellDamageOnTwoHandWeapon4": 33,
+     "MoreSpellDamageOnTwoHandWeapon5": 46,
+     "MoreSpellDamageOnTwoHandWeapon6": 60,
+     "MoreSpellDamageOnTwoHandWeapon7": 70,
+     "MoreSpellDamageOnTwoHandWeapon8": 80
     },
-    "WeaponSpellDamageAndMana": {
-     "SpellDamageAndManaOnTwoHandWeapon1": 2,
-     "SpellDamageAndManaOnTwoHandWeapon2": 11,
-     "SpellDamageAndManaOnTwoHandWeapon3": 23,
-     "SpellDamageAndManaOnTwoHandWeapon4": 38,
-     "SpellDamageAndManaOnTwoHandWeapon5": 48,
-     "SpellDamageAndManaOnTwoHandWeapon6": 63,
-     "SpellDamageAndManaOnTwoHandWeapon7": 79
+    "StaffMoreSpellDamageManaHybrid": {
+     "MoreSpellDamageAndManaOnTwoHandWeapon1": 2,
+     "MoreSpellDamageAndManaOnTwoHandWeapon2": 11,
+     "MoreSpellDamageAndManaOnTwoHandWeapon3": 23,
+     "MoreSpellDamageAndManaOnTwoHandWeapon4": 38,
+     "MoreSpellDamageAndManaOnTwoHandWeapon5": 48,
+     "MoreSpellDamageAndManaOnTwoHandWeapon6": 63,
+     "MoreSpellDamageAndManaOnTwoHandWeapon7": 79
     }
    },
    "corrupted": {
@@ -223,25 +229,20 @@
   ],
   "mods": {
    "suffix": {
+    "CurseEffectiveness": {
+     "CurseMagnitude1": 45,
+     "CurseMagnitude2": 75
+    },
+    "ElementalExposureEffect": {
+     "ExposureEffect1": 40,
+     "ExposureEffect2": 70
+    },
     "FreezeDamageIncrease": {
      "FreezeDamageIncrease1": 15,
      "FreezeDamageIncrease2": 30,
      "FreezeDamageIncrease3": 45,
      "FreezeDamageIncrease4": 60,
      "FreezeDamageIncrease5": 75
-    },
-    "GlobalIncreaseColdSpellSkillGemLevelWeapon": {
-     "GlobalColdSpellGemsLevelTwoHandWeapon1": 2,
-     "GlobalColdSpellGemsLevelTwoHandWeapon2": 18,
-     "GlobalColdSpellGemsLevelTwoHandWeapon3": 36,
-     "GlobalColdSpellGemsLevelTwoHandWeapon4": 55,
-     "GlobalColdSpellGemsLevelTwoHandWeapon5": 81
-    },
-    "GlobalIncreaseSpellSkillGemLevelWeapon": {
-     "GlobalSpellGemsLevelTwoHandWeapon1": 5,
-     "GlobalSpellGemsLevelTwoHandWeapon2": 25,
-     "GlobalSpellGemsLevelTwoHandWeapon3": 55,
-     "GlobalSpellGemsLevelTwoHandWeapon4": 78
     },
     "IncreasedCastSpeed": {
      "IncreasedCastSpeedTwoHand1_": 1,
@@ -302,6 +303,14 @@
      "ManaRegenerationTwoHand5": 55,
      "ManaRegenerationTwoHand6": 79
     },
+    "MaximumElementalInfusion": {
+     "MaximumInfusions1": 65,
+     "MaximumInfusions2": 79
+    },
+    "SpellChanceToFireTwoAdditionalProjectiles": {
+     "SpellChanceForTwoAdditionalProjectiles1": 45,
+     "SpellChanceForTwoAdditionalProjectiles2": 78
+    },
     "SpellCriticalStrikeChance": {
      "SpellCriticalStrikeChanceTwoHand1": 11,
      "SpellCriticalStrikeChanceTwoHand2": 21,
@@ -320,16 +329,6 @@
     }
    },
    "prefix": {
-    "ColdDamageWeaponPrefix": {
-     "ColdDamagePrefixOnTwoHandWeapon1": 2,
-     "ColdDamagePrefixOnTwoHandWeapon2": 8,
-     "ColdDamagePrefixOnTwoHandWeapon3": 16,
-     "ColdDamagePrefixOnTwoHandWeapon4_": 33,
-     "ColdDamagePrefixOnTwoHandWeapon5_": 46,
-     "ColdDamagePrefixOnTwoHandWeapon6": 60,
-     "ColdDamagePrefixOnTwoHandWeapon7": 70,
-     "ColdDamagePrefixOnTwoHandWeapon8": 81
-    },
     "DamageGainedAsCold": {
      "SpellDamageGainedAsColdTwoHand1": 5,
      "SpellDamageGainedAsColdTwoHand2": 16,
@@ -354,6 +353,19 @@
      "SpellDamageGainedAsLightningTwoHand5": 60,
      "SpellDamageGainedAsLightningTwoHand6": 80
     },
+    "GlobalIncreaseColdSpellSkillGemLevelWeapon": {
+     "GlobalColdSpellGemsLevelTwoHandWeaponPrefix1": 2,
+     "GlobalColdSpellGemsLevelTwoHandWeaponPrefix2": 18,
+     "GlobalColdSpellGemsLevelTwoHandWeaponPrefix3": 36,
+     "GlobalColdSpellGemsLevelTwoHandWeaponPrefix4": 55,
+     "GlobalColdSpellGemsLevelTwoHandWeaponPrefix5": 78
+    },
+    "GlobalIncreaseSpellSkillGemLevelWeapon": {
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix1": 5,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix2": 33,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix3": 55,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix4": 78
+    },
     "IncreasedMana": {
      "IncreasedManaTwoHandWeapon1": 1,
      "IncreasedManaTwoHandWeapon2_": 6,
@@ -367,24 +379,24 @@
      "IncreasedManaTwoHandWeapon10": 65,
      "IncreasedManaTwoHandWeapon11": 70
     },
-    "WeaponSpellDamage": {
-     "SpellDamageOnTwoHandWeapon1": 1,
-     "SpellDamageOnTwoHandWeapon2": 8,
-     "SpellDamageOnTwoHandWeapon3": 16,
-     "SpellDamageOnTwoHandWeapon4": 33,
-     "SpellDamageOnTwoHandWeapon5": 46,
-     "SpellDamageOnTwoHandWeapon6": 60,
-     "SpellDamageOnTwoHandWeapon7": 70,
-     "SpellDamageOnTwoHandWeapon8": 80
+    "StaffMoreSpellDamage": {
+     "MoreSpellDamageOnTwoHandWeapon1": 1,
+     "MoreSpellDamageOnTwoHandWeapon2": 8,
+     "MoreSpellDamageOnTwoHandWeapon3": 16,
+     "MoreSpellDamageOnTwoHandWeapon4": 33,
+     "MoreSpellDamageOnTwoHandWeapon5": 46,
+     "MoreSpellDamageOnTwoHandWeapon6": 60,
+     "MoreSpellDamageOnTwoHandWeapon7": 70,
+     "MoreSpellDamageOnTwoHandWeapon8": 80
     },
-    "WeaponSpellDamageAndMana": {
-     "SpellDamageAndManaOnTwoHandWeapon1": 2,
-     "SpellDamageAndManaOnTwoHandWeapon2": 11,
-     "SpellDamageAndManaOnTwoHandWeapon3": 23,
-     "SpellDamageAndManaOnTwoHandWeapon4": 38,
-     "SpellDamageAndManaOnTwoHandWeapon5": 48,
-     "SpellDamageAndManaOnTwoHandWeapon6": 63,
-     "SpellDamageAndManaOnTwoHandWeapon7": 79
+    "StaffMoreSpellDamageManaHybrid": {
+     "MoreSpellDamageAndManaOnTwoHandWeapon1": 2,
+     "MoreSpellDamageAndManaOnTwoHandWeapon2": 11,
+     "MoreSpellDamageAndManaOnTwoHandWeapon3": 23,
+     "MoreSpellDamageAndManaOnTwoHandWeapon4": 38,
+     "MoreSpellDamageAndManaOnTwoHandWeapon5": 48,
+     "MoreSpellDamageAndManaOnTwoHandWeapon6": 63,
+     "MoreSpellDamageAndManaOnTwoHandWeapon7": 79
     }
    },
    "corrupted": {
@@ -440,18 +452,13 @@
   ],
   "mods": {
    "suffix": {
-    "GlobalIncreaseLightningSpellSkillGemLevelWeapon": {
-     "GlobalLightningSpellGemsLevelTwoHandWeapon1": 2,
-     "GlobalLightningSpellGemsLevelTwoHandWeapon2": 18,
-     "GlobalLightningSpellGemsLevelTwoHandWeapon3": 36,
-     "GlobalLightningSpellGemsLevelTwoHandWeapon4": 55,
-     "GlobalLightningSpellGemsLevelTwoHandWeapon5": 81
+    "CurseEffectiveness": {
+     "CurseMagnitude1": 45,
+     "CurseMagnitude2": 75
     },
-    "GlobalIncreaseSpellSkillGemLevelWeapon": {
-     "GlobalSpellGemsLevelTwoHandWeapon1": 5,
-     "GlobalSpellGemsLevelTwoHandWeapon2": 25,
-     "GlobalSpellGemsLevelTwoHandWeapon3": 55,
-     "GlobalSpellGemsLevelTwoHandWeapon4": 78
+    "ElementalExposureEffect": {
+     "ExposureEffect1": 40,
+     "ExposureEffect2": 70
     },
     "IncreasedCastSpeed": {
      "IncreasedCastSpeedTwoHand1_": 1,
@@ -512,12 +519,20 @@
      "ManaRegenerationTwoHand5": 55,
      "ManaRegenerationTwoHand6": 79
     },
+    "MaximumElementalInfusion": {
+     "MaximumInfusions1": 65,
+     "MaximumInfusions2": 79
+    },
     "ShockChanceIncrease": {
      "ShockChanceIncrease1": 15,
      "ShockChanceIncrease2": 30,
      "ShockChanceIncrease3": 45,
      "ShockChanceIncrease4": 60,
      "ShockChanceIncrease5": 75
+    },
+    "SpellChanceToFireTwoAdditionalProjectiles": {
+     "SpellChanceForTwoAdditionalProjectiles1": 45,
+     "SpellChanceForTwoAdditionalProjectiles2": 78
     },
     "SpellCriticalStrikeChance": {
      "SpellCriticalStrikeChanceTwoHand1": 11,
@@ -561,6 +576,19 @@
      "SpellDamageGainedAsLightningTwoHand5": 60,
      "SpellDamageGainedAsLightningTwoHand6": 80
     },
+    "GlobalIncreaseLightningSpellSkillGemLevelWeapon": {
+     "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix1": 2,
+     "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix2": 18,
+     "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix3": 36,
+     "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix4": 55,
+     "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix5": 78
+    },
+    "GlobalIncreaseSpellSkillGemLevelWeapon": {
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix1": 5,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix2": 33,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix3": 55,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix4": 78
+    },
     "IncreasedMana": {
      "IncreasedManaTwoHandWeapon1": 1,
      "IncreasedManaTwoHandWeapon2_": 6,
@@ -574,34 +602,235 @@
      "IncreasedManaTwoHandWeapon10": 65,
      "IncreasedManaTwoHandWeapon11": 70
     },
-    "LightningDamageWeaponPrefix": {
-     "LightningDamagePrefixOnTwoHandWeapon1": 2,
-     "LightningDamagePrefixOnTwoHandWeapon2": 8,
-     "LightningDamagePrefixOnTwoHandWeapon3": 16,
-     "LightningDamagePrefixOnTwoHandWeapon4": 33,
-     "LightningDamagePrefixOnTwoHandWeapon5": 46,
-     "LightningDamagePrefixOnTwoHandWeapon6": 60,
-     "LightningDamagePrefixOnTwoHandWeapon7": 70,
-     "LightningDamagePrefixOnTwoHandWeapon8": 81
+    "StaffMoreSpellDamage": {
+     "MoreSpellDamageOnTwoHandWeapon1": 1,
+     "MoreSpellDamageOnTwoHandWeapon2": 8,
+     "MoreSpellDamageOnTwoHandWeapon3": 16,
+     "MoreSpellDamageOnTwoHandWeapon4": 33,
+     "MoreSpellDamageOnTwoHandWeapon5": 46,
+     "MoreSpellDamageOnTwoHandWeapon6": 60,
+     "MoreSpellDamageOnTwoHandWeapon7": 70,
+     "MoreSpellDamageOnTwoHandWeapon8": 80
+    },
+    "StaffMoreSpellDamageManaHybrid": {
+     "MoreSpellDamageAndManaOnTwoHandWeapon1": 2,
+     "MoreSpellDamageAndManaOnTwoHandWeapon2": 11,
+     "MoreSpellDamageAndManaOnTwoHandWeapon3": 23,
+     "MoreSpellDamageAndManaOnTwoHandWeapon4": 38,
+     "MoreSpellDamageAndManaOnTwoHandWeapon5": 48,
+     "MoreSpellDamageAndManaOnTwoHandWeapon6": 63,
+     "MoreSpellDamageAndManaOnTwoHandWeapon7": 79
+    }
+   },
+   "corrupted": {
+    "FreezeDamageIncrease": {
+     "CorruptionFreezeDamageIncrease1": 1
+    },
+    "GlobalIncreaseChaosSpellSkillGemLevel": {
+     "CorruptionGlobalChaosSpellGemsLevel1": 1
+    },
+    "GlobalIncreaseColdSpellSkillGemLevel": {
+     "CorruptionGlobalColdSpellGemsLevel1": 1
+    },
+    "GlobalIncreaseFireSpellSkillGemLevel": {
+     "CorruptionGlobalFireSpellGemsLevel1": 1
+    },
+    "GlobalIncreaseLightningSpellSkillGemLevel": {
+     "CorruptionGlobalLightningSpellGemsLevel1": 1
+    },
+    "GlobalIncreasePhysicalSpellSkillGemLevel": {
+     "CorruptionGlobalPhysicalSpellGemsLevel1": 1
+    },
+    "IgniteChanceIncrease": {
+     "CorruptionIgniteChanceIncrease1": 1
+    },
+    "IncreasedCastSpeed": {
+     "CorruptionIncreasedCastSpeed1": 1
+    },
+    "LifeGainedFromEnemyDeath": {
+     "CorruptionLifeGainedFromEnemyDeath1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "ManaGainedFromEnemyDeath": {
+     "CorruptionManaGainedFromEnemyDeath1": 1
+    },
+    "ShockChanceIncrease": {
+     "CorruptionShockChanceIncrease1": 1
+    },
+    "SpellCriticalStrikeChance": {
+     "CorruptionSpellCriticalStrikeChance1": 1
     },
     "WeaponSpellDamage": {
-     "SpellDamageOnTwoHandWeapon1": 1,
-     "SpellDamageOnTwoHandWeapon2": 8,
-     "SpellDamageOnTwoHandWeapon3": 16,
-     "SpellDamageOnTwoHandWeapon4": 33,
-     "SpellDamageOnTwoHandWeapon5": 46,
-     "SpellDamageOnTwoHandWeapon6": 60,
-     "SpellDamageOnTwoHandWeapon7": 70,
-     "SpellDamageOnTwoHandWeapon8": 80
+     "CorruptionSpellDamageOnTwoHandWeapon1": 1
+    }
+   }
+  }
+ },
+ "no_fire_spell_mods,no_cold_spell_mods,no_lightning_spell_mods,no_chaos_spell_mods,physical_implicit_skill,staff,twohand,default": {
+  "bases": [
+   "Druidic Staff",
+   "Reaping Staff"
+  ],
+  "mods": {
+   "suffix": {
+    "AdditionalPowerChargeChance": {
+     "ChanceForAdditionalPower1": 50
     },
-    "WeaponSpellDamageAndMana": {
-     "SpellDamageAndManaOnTwoHandWeapon1": 2,
-     "SpellDamageAndManaOnTwoHandWeapon2": 11,
-     "SpellDamageAndManaOnTwoHandWeapon3": 23,
-     "SpellDamageAndManaOnTwoHandWeapon4": 38,
-     "SpellDamageAndManaOnTwoHandWeapon5": 48,
-     "SpellDamageAndManaOnTwoHandWeapon6": 63,
-     "SpellDamageAndManaOnTwoHandWeapon7": 79
+    "CurseEffectiveness": {
+     "CurseMagnitude1": 45,
+     "CurseMagnitude2": 75
+    },
+    "IncreasedCastSpeed": {
+     "IncreasedCastSpeedTwoHand1_": 1,
+     "IncreasedCastSpeedTwoHand2": 15,
+     "IncreasedCastSpeedTwoHand3": 30,
+     "IncreasedCastSpeedTwoHand4": 45,
+     "IncreasedCastSpeedTwoHand5": 60,
+     "IncreasedCastSpeedTwoHand6": 70,
+     "IncreasedCastSpeedTwoHand7": 80
+    },
+    "Intelligence": {
+     "Intelligence1": 1,
+     "Intelligence2": 11,
+     "Intelligence3": 22,
+     "Intelligence4": 33,
+     "Intelligence5": 44,
+     "Intelligence6": 55,
+     "Intelligence7": 66,
+     "Intelligence8": 74
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LightRadiusAndManaRegeneration": {
+     "LightRadiusAndManaRegeneration1": 8,
+     "LightRadiusAndManaRegeneration2": 15,
+     "LightRadiusAndManaRegeneration3": 30
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaRegeneration": {
+     "ManaRegenerationTwoHand1": 1,
+     "ManaRegenerationTwoHand2": 18,
+     "ManaRegenerationTwoHand3": 29,
+     "ManaRegenerationTwoHand4": 42,
+     "ManaRegenerationTwoHand5": 55,
+     "ManaRegenerationTwoHand6": 79
+    },
+    "SpellChanceToFireTwoAdditionalProjectiles": {
+     "SpellChanceForTwoAdditionalProjectiles1": 45,
+     "SpellChanceForTwoAdditionalProjectiles2": 78
+    },
+    "SpellCriticalStrikeChance": {
+     "SpellCriticalStrikeChanceTwoHand1": 11,
+     "SpellCriticalStrikeChanceTwoHand2": 21,
+     "SpellCriticalStrikeChanceTwoHand3": 28,
+     "SpellCriticalStrikeChanceTwoHand4": 41,
+     "SpellCriticalStrikeChanceTwoHand5": 59,
+     "SpellCriticalStrikeChanceTwoHand6": 76
+    },
+    "SpellCriticalStrikeMultiplier": {
+     "SpellCriticalStrikeMultiplierTwoHand1": 8,
+     "SpellCriticalStrikeMultiplierTwoHand2": 21,
+     "SpellCriticalStrikeMultiplierTwoHand3": 30,
+     "SpellCriticalStrikeMultiplierTwoHand4": 44,
+     "SpellCriticalStrikeMultiplierTwoHand5": 59,
+     "SpellCriticalStrikeMultiplierTwoHand6": 73
+    }
+   },
+   "prefix": {
+    "DamageGainedAsCold": {
+     "SpellDamageGainedAsColdTwoHand1": 5,
+     "SpellDamageGainedAsColdTwoHand2": 16,
+     "SpellDamageGainedAsColdTwoHand3": 33,
+     "SpellDamageGainedAsColdTwoHand4": 46,
+     "SpellDamageGainedAsColdTwoHand5": 60,
+     "SpellDamageGainedAsColdTwoHand6": 80
+    },
+    "DamageGainedAsFire": {
+     "SpellDamageGainedAsFireTwoHand1": 5,
+     "SpellDamageGainedAsFireTwoHand2": 16,
+     "SpellDamageGainedAsFireTwoHand3": 33,
+     "SpellDamageGainedAsFireTwoHand4": 46,
+     "SpellDamageGainedAsFireTwoHand5": 60,
+     "SpellDamageGainedAsFireTwoHand6": 80
+    },
+    "DamageGainedAsLightning": {
+     "SpellDamageGainedAsLightningTwoHand1": 5,
+     "SpellDamageGainedAsLightningTwoHand2": 16,
+     "SpellDamageGainedAsLightningTwoHand3": 33,
+     "SpellDamageGainedAsLightningTwoHand4": 46,
+     "SpellDamageGainedAsLightningTwoHand5": 60,
+     "SpellDamageGainedAsLightningTwoHand6": 80
+    },
+    "GlobalIncreasePhysicalSpellSkillGemLevelWeapon": {
+     "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix1": 2,
+     "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix2": 18,
+     "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix3": 36,
+     "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix4": 55,
+     "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix5": 78
+    },
+    "GlobalIncreaseSpellSkillGemLevelWeapon": {
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix1": 5,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix2": 33,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix3": 55,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix4": 78
+    },
+    "IncreasedMana": {
+     "IncreasedManaTwoHandWeapon1": 1,
+     "IncreasedManaTwoHandWeapon2_": 6,
+     "IncreasedManaTwoHandWeapon3_": 16,
+     "IncreasedManaTwoHandWeapon4": 25,
+     "IncreasedManaTwoHandWeapon5": 33,
+     "IncreasedManaTwoHandWeapon6": 38,
+     "IncreasedManaTwoHandWeapon7": 46,
+     "IncreasedManaTwoHandWeapon8_": 54,
+     "IncreasedManaTwoHandWeapon9": 60,
+     "IncreasedManaTwoHandWeapon10": 65,
+     "IncreasedManaTwoHandWeapon11": 70
+    },
+    "StaffMoreSpellDamage": {
+     "MoreSpellDamageOnTwoHandWeapon1": 1,
+     "MoreSpellDamageOnTwoHandWeapon2": 8,
+     "MoreSpellDamageOnTwoHandWeapon3": 16,
+     "MoreSpellDamageOnTwoHandWeapon4": 33,
+     "MoreSpellDamageOnTwoHandWeapon5": 46,
+     "MoreSpellDamageOnTwoHandWeapon6": 60,
+     "MoreSpellDamageOnTwoHandWeapon7": 70,
+     "MoreSpellDamageOnTwoHandWeapon8": 80
+    },
+    "StaffMoreSpellDamageManaHybrid": {
+     "MoreSpellDamageAndManaOnTwoHandWeapon1": 2,
+     "MoreSpellDamageAndManaOnTwoHandWeapon2": 11,
+     "MoreSpellDamageAndManaOnTwoHandWeapon3": 23,
+     "MoreSpellDamageAndManaOnTwoHandWeapon4": 38,
+     "MoreSpellDamageAndManaOnTwoHandWeapon5": 48,
+     "MoreSpellDamageAndManaOnTwoHandWeapon6": 63,
+     "MoreSpellDamageAndManaOnTwoHandWeapon7": 79
     }
    },
    "corrupted": {
@@ -659,60 +888,29 @@
    "Ravenous Staff",
    "Reflecting Staff",
    "Roaring Staff",
+   "Rotwood Oar",
    "Sanctified Staff",
-   "Spriggan Staff",
-   "[DNT] Cragbreaker Staff",
-   "[DNT] Driftwood Oar"
+   "[DNT-UNUSED] Unused Staff"
   ],
   "mods": {
    "suffix": {
+    "AdditionalPowerChargeChance": {
+     "ChanceForAdditionalPower1": 50
+    },
+    "CurseEffectiveness": {
+     "CurseMagnitude1": 45,
+     "CurseMagnitude2": 75
+    },
+    "ElementalExposureEffect": {
+     "ExposureEffect1": 40,
+     "ExposureEffect2": 70
+    },
     "FreezeDamageIncrease": {
      "FreezeDamageIncrease1": 15,
      "FreezeDamageIncrease2": 30,
      "FreezeDamageIncrease3": 45,
      "FreezeDamageIncrease4": 60,
      "FreezeDamageIncrease5": 75
-    },
-    "GlobalIncreaseChaosSpellSkillGemLevelWeapon": {
-     "GlobalChaosSpellGemsLevelTwoHandWeapon1": 2,
-     "GlobalChaosSpellGemsLevelTwoHandWeapon2": 18,
-     "GlobalChaosSpellGemsLevelTwoHandWeapon3": 36,
-     "GlobalChaosSpellGemsLevelTwoHandWeapon4": 55,
-     "GlobalChaosSpellGemsLevelTwoHandWeapon5": 81
-    },
-    "GlobalIncreaseColdSpellSkillGemLevelWeapon": {
-     "GlobalColdSpellGemsLevelTwoHandWeapon1": 2,
-     "GlobalColdSpellGemsLevelTwoHandWeapon2": 18,
-     "GlobalColdSpellGemsLevelTwoHandWeapon3": 36,
-     "GlobalColdSpellGemsLevelTwoHandWeapon4": 55,
-     "GlobalColdSpellGemsLevelTwoHandWeapon5": 81
-    },
-    "GlobalIncreaseFireSpellSkillGemLevelWeapon": {
-     "GlobalFireSpellGemsLevelTwoHandWeapon1": 2,
-     "GlobalFireSpellGemsLevelTwoHandWeapon2": 18,
-     "GlobalFireSpellGemsLevelTwoHandWeapon3": 36,
-     "GlobalFireSpellGemsLevelTwoHandWeapon4": 55,
-     "GlobalFireSpellGemsLevelTwoHandWeapon5": 81
-    },
-    "GlobalIncreaseLightningSpellSkillGemLevelWeapon": {
-     "GlobalLightningSpellGemsLevelTwoHandWeapon1": 2,
-     "GlobalLightningSpellGemsLevelTwoHandWeapon2": 18,
-     "GlobalLightningSpellGemsLevelTwoHandWeapon3": 36,
-     "GlobalLightningSpellGemsLevelTwoHandWeapon4": 55,
-     "GlobalLightningSpellGemsLevelTwoHandWeapon5": 81
-    },
-    "GlobalIncreasePhysicalSpellSkillGemLevelWeapon": {
-     "GlobalPhysicalSpellGemsLevelTwoHandWeapon1": 2,
-     "GlobalPhysicalSpellGemsLevelTwoHandWeapon2": 18,
-     "GlobalPhysicalSpellGemsLevelTwoHandWeapon3": 36,
-     "GlobalPhysicalSpellGemsLevelTwoHandWeapon4": 55,
-     "GlobalPhysicalSpellGemsLevelTwoHandWeapon5": 81
-    },
-    "GlobalIncreaseSpellSkillGemLevelWeapon": {
-     "GlobalSpellGemsLevelTwoHandWeapon1": 5,
-     "GlobalSpellGemsLevelTwoHandWeapon2": 25,
-     "GlobalSpellGemsLevelTwoHandWeapon3": 55,
-     "GlobalSpellGemsLevelTwoHandWeapon4": 78
     },
     "IgniteChanceIncrease": {
      "IgniteChanceIncrease1": 15,
@@ -729,6 +927,10 @@
      "IncreasedCastSpeedTwoHand5": 60,
      "IncreasedCastSpeedTwoHand6": 70,
      "IncreasedCastSpeedTwoHand7": 80
+    },
+    "IncreasedDecay": {
+     "DecayGain1": 45,
+     "DecayGain2": 75
     },
     "Intelligence": {
      "Intelligence1": 1,
@@ -780,12 +982,20 @@
      "ManaRegenerationTwoHand5": 55,
      "ManaRegenerationTwoHand6": 79
     },
+    "MaximumElementalInfusion": {
+     "MaximumInfusions1": 65,
+     "MaximumInfusions2": 79
+    },
     "ShockChanceIncrease": {
      "ShockChanceIncrease1": 15,
      "ShockChanceIncrease2": 30,
      "ShockChanceIncrease3": 45,
      "ShockChanceIncrease4": 60,
      "ShockChanceIncrease5": 75
+    },
+    "SpellChanceToFireTwoAdditionalProjectiles": {
+     "SpellChanceForTwoAdditionalProjectiles1": 45,
+     "SpellChanceForTwoAdditionalProjectiles2": 78
     },
     "SpellCriticalStrikeChance": {
      "SpellCriticalStrikeChanceTwoHand1": 11,
@@ -802,29 +1012,13 @@
      "SpellCriticalStrikeMultiplierTwoHand4": 44,
      "SpellCriticalStrikeMultiplierTwoHand5": 59,
      "SpellCriticalStrikeMultiplierTwoHand6": 73
+    },
+    "WitheredEffect": {
+     "WitherEffect1": 50,
+     "WitherEffect2": 78
     }
    },
    "prefix": {
-    "ChaosDamageWeaponPrefix": {
-     "ChaosDamagePrefixOnTwoHandWeapon1": 2,
-     "ChaosDamagePrefixOnTwoHandWeapon2": 8,
-     "ChaosDamagePrefixOnTwoHandWeapon3": 16,
-     "ChaosDamagePrefixOnTwoHandWeapon4": 33,
-     "ChaosDamagePrefixOnTwoHandWeapon5": 46,
-     "ChaosDamagePrefixOnTwoHandWeapon6": 60,
-     "ChaosDamagePrefixOnTwoHandWeapon7": 70,
-     "ChaosDamagePrefixOnTwoHandWeapon8": 81
-    },
-    "ColdDamageWeaponPrefix": {
-     "ColdDamagePrefixOnTwoHandWeapon1": 2,
-     "ColdDamagePrefixOnTwoHandWeapon2": 8,
-     "ColdDamagePrefixOnTwoHandWeapon3": 16,
-     "ColdDamagePrefixOnTwoHandWeapon4_": 33,
-     "ColdDamagePrefixOnTwoHandWeapon5_": 46,
-     "ColdDamagePrefixOnTwoHandWeapon6": 60,
-     "ColdDamagePrefixOnTwoHandWeapon7": 70,
-     "ColdDamagePrefixOnTwoHandWeapon8": 81
-    },
     "DamageGainedAsCold": {
      "SpellDamageGainedAsColdTwoHand1": 5,
      "SpellDamageGainedAsColdTwoHand2": 16,
@@ -849,15 +1043,46 @@
      "SpellDamageGainedAsLightningTwoHand5": 60,
      "SpellDamageGainedAsLightningTwoHand6": 80
     },
-    "FireDamageWeaponPrefix": {
-     "FireDamagePrefixOnTwoHandWeapon1": 2,
-     "FireDamagePrefixOnTwoHandWeapon2___": 8,
-     "FireDamagePrefixOnTwoHandWeapon3": 16,
-     "FireDamagePrefixOnTwoHandWeapon4": 33,
-     "FireDamagePrefixOnTwoHandWeapon5": 46,
-     "FireDamagePrefixOnTwoHandWeapon6": 60,
-     "FireDamagePrefixOnTwoHandWeapon7": 70,
-     "FireDamagePrefixOnTwoHandWeapon8_": 81
+    "GlobalIncreaseChaosSpellSkillGemLevelWeapon": {
+     "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix1": 2,
+     "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix2": 18,
+     "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix3": 36,
+     "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix4": 55,
+     "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix5": 78
+    },
+    "GlobalIncreaseColdSpellSkillGemLevelWeapon": {
+     "GlobalColdSpellGemsLevelTwoHandWeaponPrefix1": 2,
+     "GlobalColdSpellGemsLevelTwoHandWeaponPrefix2": 18,
+     "GlobalColdSpellGemsLevelTwoHandWeaponPrefix3": 36,
+     "GlobalColdSpellGemsLevelTwoHandWeaponPrefix4": 55,
+     "GlobalColdSpellGemsLevelTwoHandWeaponPrefix5": 78
+    },
+    "GlobalIncreaseFireSpellSkillGemLevelWeapon": {
+     "GlobalFireSpellGemsLevelTwoHandWeaponPrefix1": 2,
+     "GlobalFireSpellGemsLevelTwoHandWeaponPrefix2": 18,
+     "GlobalFireSpellGemsLevelTwoHandWeaponPrefix3": 36,
+     "GlobalFireSpellGemsLevelTwoHandWeaponPrefix4": 55,
+     "GlobalFireSpellGemsLevelTwoHandWeaponPrefix5": 78
+    },
+    "GlobalIncreaseLightningSpellSkillGemLevelWeapon": {
+     "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix1": 2,
+     "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix2": 18,
+     "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix3": 36,
+     "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix4": 55,
+     "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix5": 78
+    },
+    "GlobalIncreasePhysicalSpellSkillGemLevelWeapon": {
+     "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix1": 2,
+     "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix2": 18,
+     "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix3": 36,
+     "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix4": 55,
+     "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix5": 78
+    },
+    "GlobalIncreaseSpellSkillGemLevelWeapon": {
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix1": 5,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix2": 33,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix3": 55,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix4": 78
     },
     "IncreasedMana": {
      "IncreasedManaTwoHandWeapon1": 1,
@@ -872,44 +1097,24 @@
      "IncreasedManaTwoHandWeapon10": 65,
      "IncreasedManaTwoHandWeapon11": 70
     },
-    "LightningDamageWeaponPrefix": {
-     "LightningDamagePrefixOnTwoHandWeapon1": 2,
-     "LightningDamagePrefixOnTwoHandWeapon2": 8,
-     "LightningDamagePrefixOnTwoHandWeapon3": 16,
-     "LightningDamagePrefixOnTwoHandWeapon4": 33,
-     "LightningDamagePrefixOnTwoHandWeapon5": 46,
-     "LightningDamagePrefixOnTwoHandWeapon6": 60,
-     "LightningDamagePrefixOnTwoHandWeapon7": 70,
-     "LightningDamagePrefixOnTwoHandWeapon8": 81
+    "StaffMoreSpellDamage": {
+     "MoreSpellDamageOnTwoHandWeapon1": 1,
+     "MoreSpellDamageOnTwoHandWeapon2": 8,
+     "MoreSpellDamageOnTwoHandWeapon3": 16,
+     "MoreSpellDamageOnTwoHandWeapon4": 33,
+     "MoreSpellDamageOnTwoHandWeapon5": 46,
+     "MoreSpellDamageOnTwoHandWeapon6": 60,
+     "MoreSpellDamageOnTwoHandWeapon7": 70,
+     "MoreSpellDamageOnTwoHandWeapon8": 80
     },
-    "PhysicalSpellDamageWeaponPrefix": {
-     "PhysicalDamagePrefixOnTwoHandWeapon1": 2,
-     "PhysicalDamagePrefixOnTwoHandWeapon2": 8,
-     "PhysicalDamagePrefixOnTwoHandWeapon3": 16,
-     "PhysicalDamagePrefixOnTwoHandWeapon4": 33,
-     "PhysicalDamagePrefixOnTwoHandWeapon5": 46,
-     "PhysicalDamagePrefixOnTwoHandWeapon6": 60,
-     "PhysicalDamagePrefixOnTwoHandWeapon7": 70,
-     "PhysicalDamagePrefixOnTwoHandWeapon8": 81
-    },
-    "WeaponSpellDamage": {
-     "SpellDamageOnTwoHandWeapon1": 1,
-     "SpellDamageOnTwoHandWeapon2": 8,
-     "SpellDamageOnTwoHandWeapon3": 16,
-     "SpellDamageOnTwoHandWeapon4": 33,
-     "SpellDamageOnTwoHandWeapon5": 46,
-     "SpellDamageOnTwoHandWeapon6": 60,
-     "SpellDamageOnTwoHandWeapon7": 70,
-     "SpellDamageOnTwoHandWeapon8": 80
-    },
-    "WeaponSpellDamageAndMana": {
-     "SpellDamageAndManaOnTwoHandWeapon1": 2,
-     "SpellDamageAndManaOnTwoHandWeapon2": 11,
-     "SpellDamageAndManaOnTwoHandWeapon3": 23,
-     "SpellDamageAndManaOnTwoHandWeapon4": 38,
-     "SpellDamageAndManaOnTwoHandWeapon5": 48,
-     "SpellDamageAndManaOnTwoHandWeapon6": 63,
-     "SpellDamageAndManaOnTwoHandWeapon7": 79
+    "StaffMoreSpellDamageManaHybrid": {
+     "MoreSpellDamageAndManaOnTwoHandWeapon1": 2,
+     "MoreSpellDamageAndManaOnTwoHandWeapon2": 11,
+     "MoreSpellDamageAndManaOnTwoHandWeapon3": 23,
+     "MoreSpellDamageAndManaOnTwoHandWeapon4": 38,
+     "MoreSpellDamageAndManaOnTwoHandWeapon5": 48,
+     "MoreSpellDamageAndManaOnTwoHandWeapon6": 63,
+     "MoreSpellDamageAndManaOnTwoHandWeapon7": 79
     }
    },
    "corrupted": {
@@ -964,129 +1169,135 @@
   ],
   "mods": {
    "suffix": {
+    "CurseEffectiveness": {
+     "CurseMagnitude1": 45,
+     "CurseMagnitude2": 75
+    },
+    "IncreasedCastSpeed": {
+     "IncreasedCastSpeedTwoHand1_": 1,
+     "IncreasedCastSpeedTwoHand2": 15,
+     "IncreasedCastSpeedTwoHand3": 30,
+     "IncreasedCastSpeedTwoHand4": 45,
+     "IncreasedCastSpeedTwoHand5": 60,
+     "IncreasedCastSpeedTwoHand6": 70,
+     "IncreasedCastSpeedTwoHand7": 80
+    },
+    "IncreasedDecay": {
+     "DecayGain1": 45,
+     "DecayGain2": 75
+    },
+    "Intelligence": {
+     "Intelligence1": 1,
+     "Intelligence2": 11,
+     "Intelligence3": 22,
+     "Intelligence4": 33,
+     "Intelligence5": 44,
+     "Intelligence6": 55,
+     "Intelligence7": 66,
+     "Intelligence8": 74
+    },
+    "LifeGainedFromEnemyDeath": {
+     "LifeGainedFromEnemyDeath1": 1,
+     "LifeGainedFromEnemyDeath2": 11,
+     "LifeGainedFromEnemyDeath3": 22,
+     "LifeGainedFromEnemyDeath4": 33,
+     "LifeGainedFromEnemyDeath5": 44,
+     "LifeGainedFromEnemyDeath6": 55,
+     "LifeGainedFromEnemyDeath7": 66,
+     "LifeGainedFromEnemyDeath8": 77
+    },
+    "LightRadiusAndManaRegeneration": {
+     "LightRadiusAndManaRegeneration1": 8,
+     "LightRadiusAndManaRegeneration2": 15,
+     "LightRadiusAndManaRegeneration3": 30
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ManaGainedFromEnemyDeath": {
+     "ManaGainedFromEnemyDeath1": 1,
+     "ManaGainedFromEnemyDeath2": 12,
+     "ManaGainedFromEnemyDeath3": 23,
+     "ManaGainedFromEnemyDeath4": 34,
+     "ManaGainedFromEnemyDeath5": 45,
+     "ManaGainedFromEnemyDeath6": 56,
+     "ManaGainedFromEnemyDeath7": 67,
+     "ManaGainedFromEnemyDeath8": 78
+    },
+    "ManaRegeneration": {
+     "ManaRegenerationTwoHand1": 1,
+     "ManaRegenerationTwoHand2": 18,
+     "ManaRegenerationTwoHand3": 29,
+     "ManaRegenerationTwoHand4": 42,
+     "ManaRegenerationTwoHand5": 55,
+     "ManaRegenerationTwoHand6": 79
+    },
+    "SpellChanceToFireTwoAdditionalProjectiles": {
+     "SpellChanceForTwoAdditionalProjectiles1": 45,
+     "SpellChanceForTwoAdditionalProjectiles2": 78
+    },
+    "SpellCriticalStrikeChance": {
+     "SpellCriticalStrikeChanceTwoHand1": 11,
+     "SpellCriticalStrikeChanceTwoHand2": 21,
+     "SpellCriticalStrikeChanceTwoHand3": 28,
+     "SpellCriticalStrikeChanceTwoHand4": 41,
+     "SpellCriticalStrikeChanceTwoHand5": 59,
+     "SpellCriticalStrikeChanceTwoHand6": 76
+    },
+    "SpellCriticalStrikeMultiplier": {
+     "SpellCriticalStrikeMultiplierTwoHand1": 8,
+     "SpellCriticalStrikeMultiplierTwoHand2": 21,
+     "SpellCriticalStrikeMultiplierTwoHand3": 30,
+     "SpellCriticalStrikeMultiplierTwoHand4": 44,
+     "SpellCriticalStrikeMultiplierTwoHand5": 59,
+     "SpellCriticalStrikeMultiplierTwoHand6": 73
+    },
+    "WitheredEffect": {
+     "WitherEffect1": 50,
+     "WitherEffect2": 78
+    }
+   },
+   "prefix": {
+    "DamageGainedAsCold": {
+     "SpellDamageGainedAsColdTwoHand1": 5,
+     "SpellDamageGainedAsColdTwoHand2": 16,
+     "SpellDamageGainedAsColdTwoHand3": 33,
+     "SpellDamageGainedAsColdTwoHand4": 46,
+     "SpellDamageGainedAsColdTwoHand5": 60,
+     "SpellDamageGainedAsColdTwoHand6": 80
+    },
+    "DamageGainedAsFire": {
+     "SpellDamageGainedAsFireTwoHand1": 5,
+     "SpellDamageGainedAsFireTwoHand2": 16,
+     "SpellDamageGainedAsFireTwoHand3": 33,
+     "SpellDamageGainedAsFireTwoHand4": 46,
+     "SpellDamageGainedAsFireTwoHand5": 60,
+     "SpellDamageGainedAsFireTwoHand6": 80
+    },
+    "DamageGainedAsLightning": {
+     "SpellDamageGainedAsLightningTwoHand1": 5,
+     "SpellDamageGainedAsLightningTwoHand2": 16,
+     "SpellDamageGainedAsLightningTwoHand3": 33,
+     "SpellDamageGainedAsLightningTwoHand4": 46,
+     "SpellDamageGainedAsLightningTwoHand5": 60,
+     "SpellDamageGainedAsLightningTwoHand6": 80
+    },
     "GlobalIncreaseChaosSpellSkillGemLevelWeapon": {
-     "GlobalChaosSpellGemsLevelTwoHandWeapon1": 2,
-     "GlobalChaosSpellGemsLevelTwoHandWeapon2": 18,
-     "GlobalChaosSpellGemsLevelTwoHandWeapon3": 36,
-     "GlobalChaosSpellGemsLevelTwoHandWeapon4": 55,
-     "GlobalChaosSpellGemsLevelTwoHandWeapon5": 81
+     "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix1": 2,
+     "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix2": 18,
+     "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix3": 36,
+     "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix4": 55,
+     "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix5": 78
     },
     "GlobalIncreaseSpellSkillGemLevelWeapon": {
-     "GlobalSpellGemsLevelTwoHandWeapon1": 5,
-     "GlobalSpellGemsLevelTwoHandWeapon2": 25,
-     "GlobalSpellGemsLevelTwoHandWeapon3": 55,
-     "GlobalSpellGemsLevelTwoHandWeapon4": 78
-    },
-    "IncreasedCastSpeed": {
-     "IncreasedCastSpeedTwoHand1_": 1,
-     "IncreasedCastSpeedTwoHand2": 15,
-     "IncreasedCastSpeedTwoHand3": 30,
-     "IncreasedCastSpeedTwoHand4": 45,
-     "IncreasedCastSpeedTwoHand5": 60,
-     "IncreasedCastSpeedTwoHand6": 70,
-     "IncreasedCastSpeedTwoHand7": 80
-    },
-    "Intelligence": {
-     "Intelligence1": 1,
-     "Intelligence2": 11,
-     "Intelligence3": 22,
-     "Intelligence4": 33,
-     "Intelligence5": 44,
-     "Intelligence6": 55,
-     "Intelligence7": 66,
-     "Intelligence8": 74
-    },
-    "LifeGainedFromEnemyDeath": {
-     "LifeGainedFromEnemyDeath1": 1,
-     "LifeGainedFromEnemyDeath2": 11,
-     "LifeGainedFromEnemyDeath3": 22,
-     "LifeGainedFromEnemyDeath4": 33,
-     "LifeGainedFromEnemyDeath5": 44,
-     "LifeGainedFromEnemyDeath6": 55,
-     "LifeGainedFromEnemyDeath7": 66,
-     "LifeGainedFromEnemyDeath8": 77
-    },
-    "LightRadiusAndManaRegeneration": {
-     "LightRadiusAndManaRegeneration1": 8,
-     "LightRadiusAndManaRegeneration2": 15,
-     "LightRadiusAndManaRegeneration3": 30
-    },
-    "LocalAttributeRequirements": {
-     "ReducedLocalAttributeRequirements1": 24,
-     "ReducedLocalAttributeRequirements2": 32,
-     "ReducedLocalAttributeRequirements3": 40,
-     "ReducedLocalAttributeRequirements4": 52,
-     "ReducedLocalAttributeRequirements5": 60
-    },
-    "ManaGainedFromEnemyDeath": {
-     "ManaGainedFromEnemyDeath1": 1,
-     "ManaGainedFromEnemyDeath2": 12,
-     "ManaGainedFromEnemyDeath3": 23,
-     "ManaGainedFromEnemyDeath4": 34,
-     "ManaGainedFromEnemyDeath5": 45,
-     "ManaGainedFromEnemyDeath6": 56,
-     "ManaGainedFromEnemyDeath7": 67,
-     "ManaGainedFromEnemyDeath8": 78
-    },
-    "ManaRegeneration": {
-     "ManaRegenerationTwoHand1": 1,
-     "ManaRegenerationTwoHand2": 18,
-     "ManaRegenerationTwoHand3": 29,
-     "ManaRegenerationTwoHand4": 42,
-     "ManaRegenerationTwoHand5": 55,
-     "ManaRegenerationTwoHand6": 79
-    },
-    "SpellCriticalStrikeChance": {
-     "SpellCriticalStrikeChanceTwoHand1": 11,
-     "SpellCriticalStrikeChanceTwoHand2": 21,
-     "SpellCriticalStrikeChanceTwoHand3": 28,
-     "SpellCriticalStrikeChanceTwoHand4": 41,
-     "SpellCriticalStrikeChanceTwoHand5": 59,
-     "SpellCriticalStrikeChanceTwoHand6": 76
-    },
-    "SpellCriticalStrikeMultiplier": {
-     "SpellCriticalStrikeMultiplierTwoHand1": 8,
-     "SpellCriticalStrikeMultiplierTwoHand2": 21,
-     "SpellCriticalStrikeMultiplierTwoHand3": 30,
-     "SpellCriticalStrikeMultiplierTwoHand4": 44,
-     "SpellCriticalStrikeMultiplierTwoHand5": 59,
-     "SpellCriticalStrikeMultiplierTwoHand6": 73
-    }
-   },
-   "prefix": {
-    "ChaosDamageWeaponPrefix": {
-     "ChaosDamagePrefixOnTwoHandWeapon1": 2,
-     "ChaosDamagePrefixOnTwoHandWeapon2": 8,
-     "ChaosDamagePrefixOnTwoHandWeapon3": 16,
-     "ChaosDamagePrefixOnTwoHandWeapon4": 33,
-     "ChaosDamagePrefixOnTwoHandWeapon5": 46,
-     "ChaosDamagePrefixOnTwoHandWeapon6": 60,
-     "ChaosDamagePrefixOnTwoHandWeapon7": 70,
-     "ChaosDamagePrefixOnTwoHandWeapon8": 81
-    },
-    "DamageGainedAsCold": {
-     "SpellDamageGainedAsColdTwoHand1": 5,
-     "SpellDamageGainedAsColdTwoHand2": 16,
-     "SpellDamageGainedAsColdTwoHand3": 33,
-     "SpellDamageGainedAsColdTwoHand4": 46,
-     "SpellDamageGainedAsColdTwoHand5": 60,
-     "SpellDamageGainedAsColdTwoHand6": 80
-    },
-    "DamageGainedAsFire": {
-     "SpellDamageGainedAsFireTwoHand1": 5,
-     "SpellDamageGainedAsFireTwoHand2": 16,
-     "SpellDamageGainedAsFireTwoHand3": 33,
-     "SpellDamageGainedAsFireTwoHand4": 46,
-     "SpellDamageGainedAsFireTwoHand5": 60,
-     "SpellDamageGainedAsFireTwoHand6": 80
-    },
-    "DamageGainedAsLightning": {
-     "SpellDamageGainedAsLightningTwoHand1": 5,
-     "SpellDamageGainedAsLightningTwoHand2": 16,
-     "SpellDamageGainedAsLightningTwoHand3": 33,
-     "SpellDamageGainedAsLightningTwoHand4": 46,
-     "SpellDamageGainedAsLightningTwoHand5": 60,
-     "SpellDamageGainedAsLightningTwoHand6": 80
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix1": 5,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix2": 33,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix3": 55,
+     "GlobalSpellGemsLevelTwoHandWeaponPrefix4": 78
     },
     "IncreasedMana": {
      "IncreasedManaTwoHandWeapon1": 1,
@@ -1101,233 +1312,24 @@
      "IncreasedManaTwoHandWeapon10": 65,
      "IncreasedManaTwoHandWeapon11": 70
     },
-    "WeaponSpellDamage": {
-     "SpellDamageOnTwoHandWeapon1": 1,
-     "SpellDamageOnTwoHandWeapon2": 8,
-     "SpellDamageOnTwoHandWeapon3": 16,
-     "SpellDamageOnTwoHandWeapon4": 33,
-     "SpellDamageOnTwoHandWeapon5": 46,
-     "SpellDamageOnTwoHandWeapon6": 60,
-     "SpellDamageOnTwoHandWeapon7": 70,
-     "SpellDamageOnTwoHandWeapon8": 80
+    "StaffMoreSpellDamage": {
+     "MoreSpellDamageOnTwoHandWeapon1": 1,
+     "MoreSpellDamageOnTwoHandWeapon2": 8,
+     "MoreSpellDamageOnTwoHandWeapon3": 16,
+     "MoreSpellDamageOnTwoHandWeapon4": 33,
+     "MoreSpellDamageOnTwoHandWeapon5": 46,
+     "MoreSpellDamageOnTwoHandWeapon6": 60,
+     "MoreSpellDamageOnTwoHandWeapon7": 70,
+     "MoreSpellDamageOnTwoHandWeapon8": 80
     },
-    "WeaponSpellDamageAndMana": {
-     "SpellDamageAndManaOnTwoHandWeapon1": 2,
-     "SpellDamageAndManaOnTwoHandWeapon2": 11,
-     "SpellDamageAndManaOnTwoHandWeapon3": 23,
-     "SpellDamageAndManaOnTwoHandWeapon4": 38,
-     "SpellDamageAndManaOnTwoHandWeapon5": 48,
-     "SpellDamageAndManaOnTwoHandWeapon6": 63,
-     "SpellDamageAndManaOnTwoHandWeapon7": 79
-    }
-   },
-   "corrupted": {
-    "FreezeDamageIncrease": {
-     "CorruptionFreezeDamageIncrease1": 1
-    },
-    "GlobalIncreaseChaosSpellSkillGemLevel": {
-     "CorruptionGlobalChaosSpellGemsLevel1": 1
-    },
-    "GlobalIncreaseColdSpellSkillGemLevel": {
-     "CorruptionGlobalColdSpellGemsLevel1": 1
-    },
-    "GlobalIncreaseFireSpellSkillGemLevel": {
-     "CorruptionGlobalFireSpellGemsLevel1": 1
-    },
-    "GlobalIncreaseLightningSpellSkillGemLevel": {
-     "CorruptionGlobalLightningSpellGemsLevel1": 1
-    },
-    "GlobalIncreasePhysicalSpellSkillGemLevel": {
-     "CorruptionGlobalPhysicalSpellGemsLevel1": 1
-    },
-    "IgniteChanceIncrease": {
-     "CorruptionIgniteChanceIncrease1": 1
-    },
-    "IncreasedCastSpeed": {
-     "CorruptionIncreasedCastSpeed1": 1
-    },
-    "LifeGainedFromEnemyDeath": {
-     "CorruptionLifeGainedFromEnemyDeath1": 1
-    },
-    "LocalAttributeRequirements": {
-     "CorruptionReducedLocalAttributeRequirements1": 1
-    },
-    "ManaGainedFromEnemyDeath": {
-     "CorruptionManaGainedFromEnemyDeath1": 1
-    },
-    "ShockChanceIncrease": {
-     "CorruptionShockChanceIncrease1": 1
-    },
-    "SpellCriticalStrikeChance": {
-     "CorruptionSpellCriticalStrikeChance1": 1
-    },
-    "WeaponSpellDamage": {
-     "CorruptionSpellDamageOnTwoHandWeapon1": 1
-    }
-   }
-  }
- },
- "no_fire_spell_mods,no_cold_spell_mods,no_lightning_spell_mods,no_chaos_spell_mods,physical_implicit_skill,staff,twohand,default": {
-  "bases": [
-   "Reaping Staff"
-  ],
-  "mods": {
-   "suffix": {
-    "GlobalIncreasePhysicalSpellSkillGemLevelWeapon": {
-     "GlobalPhysicalSpellGemsLevelTwoHandWeapon1": 2,
-     "GlobalPhysicalSpellGemsLevelTwoHandWeapon2": 18,
-     "GlobalPhysicalSpellGemsLevelTwoHandWeapon3": 36,
-     "GlobalPhysicalSpellGemsLevelTwoHandWeapon4": 55,
-     "GlobalPhysicalSpellGemsLevelTwoHandWeapon5": 81
-    },
-    "GlobalIncreaseSpellSkillGemLevelWeapon": {
-     "GlobalSpellGemsLevelTwoHandWeapon1": 5,
-     "GlobalSpellGemsLevelTwoHandWeapon2": 25,
-     "GlobalSpellGemsLevelTwoHandWeapon3": 55,
-     "GlobalSpellGemsLevelTwoHandWeapon4": 78
-    },
-    "IncreasedCastSpeed": {
-     "IncreasedCastSpeedTwoHand1_": 1,
-     "IncreasedCastSpeedTwoHand2": 15,
-     "IncreasedCastSpeedTwoHand3": 30,
-     "IncreasedCastSpeedTwoHand4": 45,
-     "IncreasedCastSpeedTwoHand5": 60,
-     "IncreasedCastSpeedTwoHand6": 70,
-     "IncreasedCastSpeedTwoHand7": 80
-    },
-    "Intelligence": {
-     "Intelligence1": 1,
-     "Intelligence2": 11,
-     "Intelligence3": 22,
-     "Intelligence4": 33,
-     "Intelligence5": 44,
-     "Intelligence6": 55,
-     "Intelligence7": 66,
-     "Intelligence8": 74
-    },
-    "LifeGainedFromEnemyDeath": {
-     "LifeGainedFromEnemyDeath1": 1,
-     "LifeGainedFromEnemyDeath2": 11,
-     "LifeGainedFromEnemyDeath3": 22,
-     "LifeGainedFromEnemyDeath4": 33,
-     "LifeGainedFromEnemyDeath5": 44,
-     "LifeGainedFromEnemyDeath6": 55,
-     "LifeGainedFromEnemyDeath7": 66,
-     "LifeGainedFromEnemyDeath8": 77
-    },
-    "LightRadiusAndManaRegeneration": {
-     "LightRadiusAndManaRegeneration1": 8,
-     "LightRadiusAndManaRegeneration2": 15,
-     "LightRadiusAndManaRegeneration3": 30
-    },
-    "LocalAttributeRequirements": {
-     "ReducedLocalAttributeRequirements1": 24,
-     "ReducedLocalAttributeRequirements2": 32,
-     "ReducedLocalAttributeRequirements3": 40,
-     "ReducedLocalAttributeRequirements4": 52,
-     "ReducedLocalAttributeRequirements5": 60
-    },
-    "ManaGainedFromEnemyDeath": {
-     "ManaGainedFromEnemyDeath1": 1,
-     "ManaGainedFromEnemyDeath2": 12,
-     "ManaGainedFromEnemyDeath3": 23,
-     "ManaGainedFromEnemyDeath4": 34,
-     "ManaGainedFromEnemyDeath5": 45,
-     "ManaGainedFromEnemyDeath6": 56,
-     "ManaGainedFromEnemyDeath7": 67,
-     "ManaGainedFromEnemyDeath8": 78
-    },
-    "ManaRegeneration": {
-     "ManaRegenerationTwoHand1": 1,
-     "ManaRegenerationTwoHand2": 18,
-     "ManaRegenerationTwoHand3": 29,
-     "ManaRegenerationTwoHand4": 42,
-     "ManaRegenerationTwoHand5": 55,
-     "ManaRegenerationTwoHand6": 79
-    },
-    "SpellCriticalStrikeChance": {
-     "SpellCriticalStrikeChanceTwoHand1": 11,
-     "SpellCriticalStrikeChanceTwoHand2": 21,
-     "SpellCriticalStrikeChanceTwoHand3": 28,
-     "SpellCriticalStrikeChanceTwoHand4": 41,
-     "SpellCriticalStrikeChanceTwoHand5": 59,
-     "SpellCriticalStrikeChanceTwoHand6": 76
-    },
-    "SpellCriticalStrikeMultiplier": {
-     "SpellCriticalStrikeMultiplierTwoHand1": 8,
-     "SpellCriticalStrikeMultiplierTwoHand2": 21,
-     "SpellCriticalStrikeMultiplierTwoHand3": 30,
-     "SpellCriticalStrikeMultiplierTwoHand4": 44,
-     "SpellCriticalStrikeMultiplierTwoHand5": 59,
-     "SpellCriticalStrikeMultiplierTwoHand6": 73
-    }
-   },
-   "prefix": {
-    "DamageGainedAsCold": {
-     "SpellDamageGainedAsColdTwoHand1": 5,
-     "SpellDamageGainedAsColdTwoHand2": 16,
-     "SpellDamageGainedAsColdTwoHand3": 33,
-     "SpellDamageGainedAsColdTwoHand4": 46,
-     "SpellDamageGainedAsColdTwoHand5": 60,
-     "SpellDamageGainedAsColdTwoHand6": 80
-    },
-    "DamageGainedAsFire": {
-     "SpellDamageGainedAsFireTwoHand1": 5,
-     "SpellDamageGainedAsFireTwoHand2": 16,
-     "SpellDamageGainedAsFireTwoHand3": 33,
-     "SpellDamageGainedAsFireTwoHand4": 46,
-     "SpellDamageGainedAsFireTwoHand5": 60,
-     "SpellDamageGainedAsFireTwoHand6": 80
-    },
-    "DamageGainedAsLightning": {
-     "SpellDamageGainedAsLightningTwoHand1": 5,
-     "SpellDamageGainedAsLightningTwoHand2": 16,
-     "SpellDamageGainedAsLightningTwoHand3": 33,
-     "SpellDamageGainedAsLightningTwoHand4": 46,
-     "SpellDamageGainedAsLightningTwoHand5": 60,
-     "SpellDamageGainedAsLightningTwoHand6": 80
-    },
-    "IncreasedMana": {
-     "IncreasedManaTwoHandWeapon1": 1,
-     "IncreasedManaTwoHandWeapon2_": 6,
-     "IncreasedManaTwoHandWeapon3_": 16,
-     "IncreasedManaTwoHandWeapon4": 25,
-     "IncreasedManaTwoHandWeapon5": 33,
-     "IncreasedManaTwoHandWeapon6": 38,
-     "IncreasedManaTwoHandWeapon7": 46,
-     "IncreasedManaTwoHandWeapon8_": 54,
-     "IncreasedManaTwoHandWeapon9": 60,
-     "IncreasedManaTwoHandWeapon10": 65,
-     "IncreasedManaTwoHandWeapon11": 70
-    },
-    "PhysicalSpellDamageWeaponPrefix": {
-     "PhysicalDamagePrefixOnTwoHandWeapon1": 2,
-     "PhysicalDamagePrefixOnTwoHandWeapon2": 8,
-     "PhysicalDamagePrefixOnTwoHandWeapon3": 16,
-     "PhysicalDamagePrefixOnTwoHandWeapon4": 33,
-     "PhysicalDamagePrefixOnTwoHandWeapon5": 46,
-     "PhysicalDamagePrefixOnTwoHandWeapon6": 60,
-     "PhysicalDamagePrefixOnTwoHandWeapon7": 70,
-     "PhysicalDamagePrefixOnTwoHandWeapon8": 81
-    },
-    "WeaponSpellDamage": {
-     "SpellDamageOnTwoHandWeapon1": 1,
-     "SpellDamageOnTwoHandWeapon2": 8,
-     "SpellDamageOnTwoHandWeapon3": 16,
-     "SpellDamageOnTwoHandWeapon4": 33,
-     "SpellDamageOnTwoHandWeapon5": 46,
-     "SpellDamageOnTwoHandWeapon6": 60,
-     "SpellDamageOnTwoHandWeapon7": 70,
-     "SpellDamageOnTwoHandWeapon8": 80
-    },
-    "WeaponSpellDamageAndMana": {
-     "SpellDamageAndManaOnTwoHandWeapon1": 2,
-     "SpellDamageAndManaOnTwoHandWeapon2": 11,
-     "SpellDamageAndManaOnTwoHandWeapon3": 23,
-     "SpellDamageAndManaOnTwoHandWeapon4": 38,
-     "SpellDamageAndManaOnTwoHandWeapon5": 48,
-     "SpellDamageAndManaOnTwoHandWeapon6": 63,
-     "SpellDamageAndManaOnTwoHandWeapon7": 79
+    "StaffMoreSpellDamageManaHybrid": {
+     "MoreSpellDamageAndManaOnTwoHandWeapon1": 2,
+     "MoreSpellDamageAndManaOnTwoHandWeapon2": 11,
+     "MoreSpellDamageAndManaOnTwoHandWeapon3": 23,
+     "MoreSpellDamageAndManaOnTwoHandWeapon4": 38,
+     "MoreSpellDamageAndManaOnTwoHandWeapon5": 48,
+     "MoreSpellDamageAndManaOnTwoHandWeapon6": 63,
+     "MoreSpellDamageAndManaOnTwoHandWeapon7": 79
     }
    },
    "corrupted": {

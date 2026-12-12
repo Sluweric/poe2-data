@@ -6,18 +6,9 @@
   ],
   "mods": {
    "suffix": {
-    "GlobalIncreaseChaosSpellSkillGemLevelWeapon": {
-     "GlobalChaosSpellGemsLevelWeapon1": 2,
-     "GlobalChaosSpellGemsLevelWeapon2": 18,
-     "GlobalChaosSpellGemsLevelWeapon3": 36,
-     "GlobalChaosSpellGemsLevelWeapon4": 55,
-     "GlobalChaosSpellGemsLevelWeapon5": 81
-    },
-    "GlobalIncreaseSpellSkillGemLevelWeapon": {
-     "GlobalSpellGemsLevelWeapon1": 5,
-     "GlobalSpellGemsLevelWeapon2": 25,
-     "GlobalSpellGemsLevelWeapon3": 55,
-     "GlobalSpellGemsLevelWeapon4": 78
+    "CurseEffectiveness": {
+     "CurseMagnitude1": 45,
+     "CurseMagnitude2": 75
     },
     "IncreasedCastSpeed": {
      "IncreasedCastSpeed1": 1,
@@ -27,6 +18,10 @@
      "IncreasedCastSpeed5": 60,
      "IncreasedCastSpeed6": 70,
      "IncreasedCastSpeed7": 80
+    },
+    "IncreasedDecay": {
+     "DecayGain1": 45,
+     "DecayGain2": 75
     },
     "Intelligence": {
      "Intelligence1": 1,
@@ -78,6 +73,10 @@
      "ManaRegeneration5": 55,
      "ManaRegeneration6": 79
     },
+    "SpellChanceToFireTwoAdditionalProjectiles": {
+     "SpellChanceForTwoAdditionalProjectiles1": 45,
+     "SpellChanceForTwoAdditionalProjectiles2": 78
+    },
     "SpellCriticalStrikeChance": {
      "SpellCriticalStrikeChance1": 11,
      "SpellCriticalStrikeChance2": 21,
@@ -93,19 +92,13 @@
      "SpellCriticalStrikeMultiplier4": 44,
      "SpellCriticalStrikeMultiplier5": 59,
      "SpellCriticalStrikeMultiplier6": 73
+    },
+    "WitheredEffect": {
+     "WitherEffect1": 50,
+     "WitherEffect2": 78
     }
    },
    "prefix": {
-    "ChaosDamageWeaponPrefix": {
-     "ChaosDamagePrefixOnWeapon1": 2,
-     "ChaosDamagePrefixOnWeapon2": 8,
-     "ChaosDamagePrefixOnWeapon3": 16,
-     "ChaosDamagePrefixOnWeapon4": 33,
-     "ChaosDamagePrefixOnWeapon5": 46,
-     "ChaosDamagePrefixOnWeapon6": 60,
-     "ChaosDamagePrefixOnWeapon7": 70,
-     "ChaosDamagePrefixOnWeapon8": 81
-    },
     "DamageGainedAsCold": {
      "SpellDamageGainedAsCold1": 5,
      "SpellDamageGainedAsCold2": 16,
@@ -130,6 +123,17 @@
      "SpellDamageGainedAsLightning5": 60,
      "SpellDamageGainedAsLightning6": 80
     },
+    "GlobalIncreaseChaosSpellSkillGemLevelWeapon": {
+     "GlobalChaosSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalChaosSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalChaosSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalChaosSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreaseSpellSkillGemLevelWeapon": {
+     "GlobalSpellGemsLevelWeaponPrefix1": 5,
+     "GlobalSpellGemsLevelWeaponPrefix2": 35,
+     "GlobalSpellGemsLevelWeaponPrefix3": 60
+    },
     "IncreasedMana": {
      "IncreasedMana1": 1,
      "IncreasedMana2": 6,
@@ -143,24 +147,24 @@
      "IncreasedMana10": 65,
      "IncreasedMana11": 70
     },
-    "WeaponSpellDamage": {
-     "SpellDamageOnWeapon1": 1,
-     "SpellDamageOnWeapon2": 8,
-     "SpellDamageOnWeapon3": 16,
-     "SpellDamageOnWeapon4": 33,
-     "SpellDamageOnWeapon5": 46,
-     "SpellDamageOnWeapon6": 60,
-     "SpellDamageOnWeapon7": 70,
-     "SpellDamageOnWeapon8_": 80
+    "WandMoreSpellDamage": {
+     "MoreSpellDamageOnWeapon1": 1,
+     "MoreSpellDamageOnWeapon2": 8,
+     "MoreSpellDamageOnWeapon3": 16,
+     "MoreSpellDamageOnWeapon4": 33,
+     "MoreSpellDamageOnWeapon5": 46,
+     "MoreSpellDamageOnWeapon6": 60,
+     "MoreSpellDamageOnWeapon7": 70,
+     "MoreSpellDamageOnWeapon8": 80
     },
-    "WeaponSpellDamageAndMana": {
-     "SpellDamageAndManaOnWeapon1": 2,
-     "SpellDamageAndManaOnWeapon2": 11,
-     "SpellDamageAndManaOnWeapon3": 23,
-     "SpellDamageAndManaOnWeapon4": 38,
-     "SpellDamageAndManaOnWeapon5": 46,
-     "SpellDamageAndManaOnWeapon6": 60,
-     "SpellDamageAndManaOnWeapon7": 80
+    "WandMoreSpellDamageManaHybrid": {
+     "MoreSpellDamageAndManaOnWeapon1": 2,
+     "MoreSpellDamageAndManaOnWeapon2": 11,
+     "MoreSpellDamageAndManaOnWeapon3": 23,
+     "MoreSpellDamageAndManaOnWeapon4": 38,
+     "MoreSpellDamageAndManaOnWeapon5": 46,
+     "MoreSpellDamageAndManaOnWeapon6": 60,
+     "MoreSpellDamageAndManaOnWeapon7": 80
     }
    },
    "corrupted": {
@@ -216,18 +220,12 @@
   ],
   "mods": {
    "suffix": {
-    "GlobalIncreasePhysicalSpellSkillGemLevelWeapon": {
-     "GlobalPhysicalSpellGemsLevelWeapon1": 2,
-     "GlobalPhysicalSpellGemsLevelWeapon2": 18,
-     "GlobalPhysicalSpellGemsLevelWeapon3": 36,
-     "GlobalPhysicalSpellGemsLevelWeapon4": 55,
-     "GlobalPhysicalSpellGemsLevelWeapon5": 81
+    "AdditionalPowerChargeChance": {
+     "ChanceForAdditionalPower1": 50
     },
-    "GlobalIncreaseSpellSkillGemLevelWeapon": {
-     "GlobalSpellGemsLevelWeapon1": 5,
-     "GlobalSpellGemsLevelWeapon2": 25,
-     "GlobalSpellGemsLevelWeapon3": 55,
-     "GlobalSpellGemsLevelWeapon4": 78
+    "CurseEffectiveness": {
+     "CurseMagnitude1": 45,
+     "CurseMagnitude2": 75
     },
     "IncreasedCastSpeed": {
      "IncreasedCastSpeed1": 1,
@@ -288,6 +286,10 @@
      "ManaRegeneration5": 55,
      "ManaRegeneration6": 79
     },
+    "SpellChanceToFireTwoAdditionalProjectiles": {
+     "SpellChanceForTwoAdditionalProjectiles1": 45,
+     "SpellChanceForTwoAdditionalProjectiles2": 78
+    },
     "SpellCriticalStrikeChance": {
      "SpellCriticalStrikeChance1": 11,
      "SpellCriticalStrikeChance2": 21,
@@ -330,6 +332,17 @@
      "SpellDamageGainedAsLightning5": 60,
      "SpellDamageGainedAsLightning6": 80
     },
+    "GlobalIncreasePhysicalSpellSkillGemLevelWeapon": {
+     "GlobalPhysicalSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalPhysicalSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalPhysicalSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalPhysicalSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreaseSpellSkillGemLevelWeapon": {
+     "GlobalSpellGemsLevelWeaponPrefix1": 5,
+     "GlobalSpellGemsLevelWeaponPrefix2": 35,
+     "GlobalSpellGemsLevelWeaponPrefix3": 60
+    },
     "IncreasedMana": {
      "IncreasedMana1": 1,
      "IncreasedMana2": 6,
@@ -343,34 +356,24 @@
      "IncreasedMana10": 65,
      "IncreasedMana11": 70
     },
-    "PhysicalSpellDamageWeaponPrefix": {
-     "PhysicalDamagePrefixOnWeapon1": 2,
-     "PhysicalDamagePrefixOnWeapon2": 8,
-     "PhysicalDamagePrefixOnWeapon3": 16,
-     "PhysicalDamagePrefixOnWeapon4": 33,
-     "PhysicalDamagePrefixOnWeapon5": 46,
-     "PhysicalDamagePrefixOnWeapon6": 60,
-     "PhysicalDamagePrefixOnWeapon7": 70,
-     "PhysicalDamagePrefixOnWeapon8": 81
+    "WandMoreSpellDamage": {
+     "MoreSpellDamageOnWeapon1": 1,
+     "MoreSpellDamageOnWeapon2": 8,
+     "MoreSpellDamageOnWeapon3": 16,
+     "MoreSpellDamageOnWeapon4": 33,
+     "MoreSpellDamageOnWeapon5": 46,
+     "MoreSpellDamageOnWeapon6": 60,
+     "MoreSpellDamageOnWeapon7": 70,
+     "MoreSpellDamageOnWeapon8": 80
     },
-    "WeaponSpellDamage": {
-     "SpellDamageOnWeapon1": 1,
-     "SpellDamageOnWeapon2": 8,
-     "SpellDamageOnWeapon3": 16,
-     "SpellDamageOnWeapon4": 33,
-     "SpellDamageOnWeapon5": 46,
-     "SpellDamageOnWeapon6": 60,
-     "SpellDamageOnWeapon7": 70,
-     "SpellDamageOnWeapon8_": 80
-    },
-    "WeaponSpellDamageAndMana": {
-     "SpellDamageAndManaOnWeapon1": 2,
-     "SpellDamageAndManaOnWeapon2": 11,
-     "SpellDamageAndManaOnWeapon3": 23,
-     "SpellDamageAndManaOnWeapon4": 38,
-     "SpellDamageAndManaOnWeapon5": 46,
-     "SpellDamageAndManaOnWeapon6": 60,
-     "SpellDamageAndManaOnWeapon7": 80
+    "WandMoreSpellDamageManaHybrid": {
+     "MoreSpellDamageAndManaOnWeapon1": 2,
+     "MoreSpellDamageAndManaOnWeapon2": 11,
+     "MoreSpellDamageAndManaOnWeapon3": 23,
+     "MoreSpellDamageAndManaOnWeapon4": 38,
+     "MoreSpellDamageAndManaOnWeapon5": 46,
+     "MoreSpellDamageAndManaOnWeapon6": 60,
+     "MoreSpellDamageAndManaOnWeapon7": 80
     }
    },
    "corrupted": {
@@ -432,53 +435,23 @@
   ],
   "mods": {
    "suffix": {
+    "AdditionalPowerChargeChance": {
+     "ChanceForAdditionalPower1": 50
+    },
+    "CurseEffectiveness": {
+     "CurseMagnitude1": 45,
+     "CurseMagnitude2": 75
+    },
+    "ElementalExposureEffect": {
+     "ExposureEffect1": 40,
+     "ExposureEffect2": 70
+    },
     "FreezeDamageIncrease": {
      "FreezeDamageIncrease1": 15,
      "FreezeDamageIncrease2": 30,
      "FreezeDamageIncrease3": 45,
      "FreezeDamageIncrease4": 60,
      "FreezeDamageIncrease5": 75
-    },
-    "GlobalIncreaseChaosSpellSkillGemLevelWeapon": {
-     "GlobalChaosSpellGemsLevelWeapon1": 2,
-     "GlobalChaosSpellGemsLevelWeapon2": 18,
-     "GlobalChaosSpellGemsLevelWeapon3": 36,
-     "GlobalChaosSpellGemsLevelWeapon4": 55,
-     "GlobalChaosSpellGemsLevelWeapon5": 81
-    },
-    "GlobalIncreaseColdSpellSkillGemLevelWeapon": {
-     "GlobalColdSpellGemsLevelWeapon1": 2,
-     "GlobalColdSpellGemsLevelWeapon2": 18,
-     "GlobalColdSpellGemsLevelWeapon3": 36,
-     "GlobalColdSpellGemsLevelWeapon4": 55,
-     "GlobalColdSpellGemsLevelWeapon5": 81
-    },
-    "GlobalIncreaseFireSpellSkillGemLevelWeapon": {
-     "GlobalFireSpellGemsLevelWeapon1": 2,
-     "GlobalFireSpellGemsLevelWeapon2": 18,
-     "GlobalFireSpellGemsLevelWeapon3": 36,
-     "GlobalFireSpellGemsLevelWeapon4": 55,
-     "GlobalFireSpellGemsLevelWeapon5": 81
-    },
-    "GlobalIncreaseLightningSpellSkillGemLevelWeapon": {
-     "GlobalLightningSpellGemsLevelWeapon1": 2,
-     "GlobalLightningSpellGemsLevelWeapon2": 18,
-     "GlobalLightningSpellGemsLevelWeapon3": 36,
-     "GlobalLightningSpellGemsLevelWeapon4": 55,
-     "GlobalLightningSpellGemsLevelWeapon5": 81
-    },
-    "GlobalIncreasePhysicalSpellSkillGemLevelWeapon": {
-     "GlobalPhysicalSpellGemsLevelWeapon1": 2,
-     "GlobalPhysicalSpellGemsLevelWeapon2": 18,
-     "GlobalPhysicalSpellGemsLevelWeapon3": 36,
-     "GlobalPhysicalSpellGemsLevelWeapon4": 55,
-     "GlobalPhysicalSpellGemsLevelWeapon5": 81
-    },
-    "GlobalIncreaseSpellSkillGemLevelWeapon": {
-     "GlobalSpellGemsLevelWeapon1": 5,
-     "GlobalSpellGemsLevelWeapon2": 25,
-     "GlobalSpellGemsLevelWeapon3": 55,
-     "GlobalSpellGemsLevelWeapon4": 78
     },
     "IgniteChanceIncrease": {
      "IgniteChanceIncrease1": 15,
@@ -495,6 +468,10 @@
      "IncreasedCastSpeed5": 60,
      "IncreasedCastSpeed6": 70,
      "IncreasedCastSpeed7": 80
+    },
+    "IncreasedDecay": {
+     "DecayGain1": 45,
+     "DecayGain2": 75
     },
     "Intelligence": {
      "Intelligence1": 1,
@@ -546,12 +523,20 @@
      "ManaRegeneration5": 55,
      "ManaRegeneration6": 79
     },
+    "MaximumElementalInfusion": {
+     "MaximumInfusions1": 65,
+     "MaximumInfusions2": 79
+    },
     "ShockChanceIncrease": {
      "ShockChanceIncrease1": 15,
      "ShockChanceIncrease2": 30,
      "ShockChanceIncrease3": 45,
      "ShockChanceIncrease4": 60,
      "ShockChanceIncrease5": 75
+    },
+    "SpellChanceToFireTwoAdditionalProjectiles": {
+     "SpellChanceForTwoAdditionalProjectiles1": 45,
+     "SpellChanceForTwoAdditionalProjectiles2": 78
     },
     "SpellCriticalStrikeChance": {
      "SpellCriticalStrikeChance1": 11,
@@ -568,29 +553,13 @@
      "SpellCriticalStrikeMultiplier4": 44,
      "SpellCriticalStrikeMultiplier5": 59,
      "SpellCriticalStrikeMultiplier6": 73
+    },
+    "WitheredEffect": {
+     "WitherEffect1": 50,
+     "WitherEffect2": 78
     }
    },
    "prefix": {
-    "ChaosDamageWeaponPrefix": {
-     "ChaosDamagePrefixOnWeapon1": 2,
-     "ChaosDamagePrefixOnWeapon2": 8,
-     "ChaosDamagePrefixOnWeapon3": 16,
-     "ChaosDamagePrefixOnWeapon4": 33,
-     "ChaosDamagePrefixOnWeapon5": 46,
-     "ChaosDamagePrefixOnWeapon6": 60,
-     "ChaosDamagePrefixOnWeapon7": 70,
-     "ChaosDamagePrefixOnWeapon8": 81
-    },
-    "ColdDamageWeaponPrefix": {
-     "ColdDamagePrefixOnWeapon1": 2,
-     "ColdDamagePrefixOnWeapon2": 8,
-     "ColdDamagePrefixOnWeapon3_": 16,
-     "ColdDamagePrefixOnWeapon4": 33,
-     "ColdDamagePrefixOnWeapon5_": 46,
-     "ColdDamagePrefixOnWeapon6": 60,
-     "ColdDamagePrefixOnWeapon7": 70,
-     "ColdDamagePrefixOnWeapon8": 81
-    },
     "DamageGainedAsCold": {
      "SpellDamageGainedAsCold1": 5,
      "SpellDamageGainedAsCold2": 16,
@@ -615,15 +584,40 @@
      "SpellDamageGainedAsLightning5": 60,
      "SpellDamageGainedAsLightning6": 80
     },
-    "FireDamageWeaponPrefix": {
-     "FireDamagePrefixOnWeapon1": 2,
-     "FireDamagePrefixOnWeapon2": 8,
-     "FireDamagePrefixOnWeapon3": 16,
-     "FireDamagePrefixOnWeapon4": 33,
-     "FireDamagePrefixOnWeapon5_": 46,
-     "FireDamagePrefixOnWeapon6": 60,
-     "FireDamagePrefixOnWeapon7_": 70,
-     "FireDamagePrefixOnWeapon8_": 81
+    "GlobalIncreaseChaosSpellSkillGemLevelWeapon": {
+     "GlobalChaosSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalChaosSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalChaosSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalChaosSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreaseColdSpellSkillGemLevelWeapon": {
+     "GlobalColdSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalColdSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalColdSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalColdSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreaseFireSpellSkillGemLevelWeapon": {
+     "GlobalFireSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalFireSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalFireSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalFireSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreaseLightningSpellSkillGemLevelWeapon": {
+     "GlobalLightningSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalLightningSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalLightningSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalLightningSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreasePhysicalSpellSkillGemLevelWeapon": {
+     "GlobalPhysicalSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalPhysicalSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalPhysicalSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalPhysicalSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreaseSpellSkillGemLevelWeapon": {
+     "GlobalSpellGemsLevelWeaponPrefix1": 5,
+     "GlobalSpellGemsLevelWeaponPrefix2": 35,
+     "GlobalSpellGemsLevelWeaponPrefix3": 60
     },
     "IncreasedMana": {
      "IncreasedMana1": 1,
@@ -638,44 +632,24 @@
      "IncreasedMana10": 65,
      "IncreasedMana11": 70
     },
-    "LightningDamageWeaponPrefix": {
-     "LightningDamagePrefixOnWeapon1_": 2,
-     "LightningDamagePrefixOnWeapon2": 8,
-     "LightningDamagePrefixOnWeapon3": 16,
-     "LightningDamagePrefixOnWeapon4": 33,
-     "LightningDamagePrefixOnWeapon5": 46,
-     "LightningDamagePrefixOnWeapon6": 60,
-     "LightningDamagePrefixOnWeapon7": 70,
-     "LightningDamagePrefixOnWeapon8": 81
+    "WandMoreSpellDamage": {
+     "MoreSpellDamageOnWeapon1": 1,
+     "MoreSpellDamageOnWeapon2": 8,
+     "MoreSpellDamageOnWeapon3": 16,
+     "MoreSpellDamageOnWeapon4": 33,
+     "MoreSpellDamageOnWeapon5": 46,
+     "MoreSpellDamageOnWeapon6": 60,
+     "MoreSpellDamageOnWeapon7": 70,
+     "MoreSpellDamageOnWeapon8": 80
     },
-    "PhysicalSpellDamageWeaponPrefix": {
-     "PhysicalDamagePrefixOnWeapon1": 2,
-     "PhysicalDamagePrefixOnWeapon2": 8,
-     "PhysicalDamagePrefixOnWeapon3": 16,
-     "PhysicalDamagePrefixOnWeapon4": 33,
-     "PhysicalDamagePrefixOnWeapon5": 46,
-     "PhysicalDamagePrefixOnWeapon6": 60,
-     "PhysicalDamagePrefixOnWeapon7": 70,
-     "PhysicalDamagePrefixOnWeapon8": 81
-    },
-    "WeaponSpellDamage": {
-     "SpellDamageOnWeapon1": 1,
-     "SpellDamageOnWeapon2": 8,
-     "SpellDamageOnWeapon3": 16,
-     "SpellDamageOnWeapon4": 33,
-     "SpellDamageOnWeapon5": 46,
-     "SpellDamageOnWeapon6": 60,
-     "SpellDamageOnWeapon7": 70,
-     "SpellDamageOnWeapon8_": 80
-    },
-    "WeaponSpellDamageAndMana": {
-     "SpellDamageAndManaOnWeapon1": 2,
-     "SpellDamageAndManaOnWeapon2": 11,
-     "SpellDamageAndManaOnWeapon3": 23,
-     "SpellDamageAndManaOnWeapon4": 38,
-     "SpellDamageAndManaOnWeapon5": 46,
-     "SpellDamageAndManaOnWeapon6": 60,
-     "SpellDamageAndManaOnWeapon7": 80
+    "WandMoreSpellDamageManaHybrid": {
+     "MoreSpellDamageAndManaOnWeapon1": 2,
+     "MoreSpellDamageAndManaOnWeapon2": 11,
+     "MoreSpellDamageAndManaOnWeapon3": 23,
+     "MoreSpellDamageAndManaOnWeapon4": 38,
+     "MoreSpellDamageAndManaOnWeapon5": 46,
+     "MoreSpellDamageAndManaOnWeapon6": 60,
+     "MoreSpellDamageAndManaOnWeapon7": 80
     }
    },
    "corrupted": {
@@ -726,22 +700,18 @@
  },
  "no_cold_spell_mods,no_lightning_spell_mods,no_chaos_spell_mods,no_physical_spell_mods,fire_implicit_skill,wand,onehand,default": {
   "bases": [
+   "Searing Wand",
    "Volatile Wand"
   ],
   "mods": {
    "suffix": {
-    "GlobalIncreaseFireSpellSkillGemLevelWeapon": {
-     "GlobalFireSpellGemsLevelWeapon1": 2,
-     "GlobalFireSpellGemsLevelWeapon2": 18,
-     "GlobalFireSpellGemsLevelWeapon3": 36,
-     "GlobalFireSpellGemsLevelWeapon4": 55,
-     "GlobalFireSpellGemsLevelWeapon5": 81
+    "CurseEffectiveness": {
+     "CurseMagnitude1": 45,
+     "CurseMagnitude2": 75
     },
-    "GlobalIncreaseSpellSkillGemLevelWeapon": {
-     "GlobalSpellGemsLevelWeapon1": 5,
-     "GlobalSpellGemsLevelWeapon2": 25,
-     "GlobalSpellGemsLevelWeapon3": 55,
-     "GlobalSpellGemsLevelWeapon4": 78
+    "ElementalExposureEffect": {
+     "ExposureEffect1": 40,
+     "ExposureEffect2": 70
     },
     "IgniteChanceIncrease": {
      "IgniteChanceIncrease1": 15,
@@ -809,6 +779,14 @@
      "ManaRegeneration5": 55,
      "ManaRegeneration6": 79
     },
+    "MaximumElementalInfusion": {
+     "MaximumInfusions1": 65,
+     "MaximumInfusions2": 79
+    },
+    "SpellChanceToFireTwoAdditionalProjectiles": {
+     "SpellChanceForTwoAdditionalProjectiles1": 45,
+     "SpellChanceForTwoAdditionalProjectiles2": 78
+    },
     "SpellCriticalStrikeChance": {
      "SpellCriticalStrikeChance1": 11,
      "SpellCriticalStrikeChance2": 21,
@@ -851,15 +829,16 @@
      "SpellDamageGainedAsLightning5": 60,
      "SpellDamageGainedAsLightning6": 80
     },
-    "FireDamageWeaponPrefix": {
-     "FireDamagePrefixOnWeapon1": 2,
-     "FireDamagePrefixOnWeapon2": 8,
-     "FireDamagePrefixOnWeapon3": 16,
-     "FireDamagePrefixOnWeapon4": 33,
-     "FireDamagePrefixOnWeapon5_": 46,
-     "FireDamagePrefixOnWeapon6": 60,
-     "FireDamagePrefixOnWeapon7_": 70,
-     "FireDamagePrefixOnWeapon8_": 81
+    "GlobalIncreaseFireSpellSkillGemLevelWeapon": {
+     "GlobalFireSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalFireSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalFireSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalFireSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreaseSpellSkillGemLevelWeapon": {
+     "GlobalSpellGemsLevelWeaponPrefix1": 5,
+     "GlobalSpellGemsLevelWeaponPrefix2": 35,
+     "GlobalSpellGemsLevelWeaponPrefix3": 60
     },
     "IncreasedMana": {
      "IncreasedMana1": 1,
@@ -874,24 +853,24 @@
      "IncreasedMana10": 65,
      "IncreasedMana11": 70
     },
-    "WeaponSpellDamage": {
-     "SpellDamageOnWeapon1": 1,
-     "SpellDamageOnWeapon2": 8,
-     "SpellDamageOnWeapon3": 16,
-     "SpellDamageOnWeapon4": 33,
-     "SpellDamageOnWeapon5": 46,
-     "SpellDamageOnWeapon6": 60,
-     "SpellDamageOnWeapon7": 70,
-     "SpellDamageOnWeapon8_": 80
+    "WandMoreSpellDamage": {
+     "MoreSpellDamageOnWeapon1": 1,
+     "MoreSpellDamageOnWeapon2": 8,
+     "MoreSpellDamageOnWeapon3": 16,
+     "MoreSpellDamageOnWeapon4": 33,
+     "MoreSpellDamageOnWeapon5": 46,
+     "MoreSpellDamageOnWeapon6": 60,
+     "MoreSpellDamageOnWeapon7": 70,
+     "MoreSpellDamageOnWeapon8": 80
     },
-    "WeaponSpellDamageAndMana": {
-     "SpellDamageAndManaOnWeapon1": 2,
-     "SpellDamageAndManaOnWeapon2": 11,
-     "SpellDamageAndManaOnWeapon3": 23,
-     "SpellDamageAndManaOnWeapon4": 38,
-     "SpellDamageAndManaOnWeapon5": 46,
-     "SpellDamageAndManaOnWeapon6": 60,
-     "SpellDamageAndManaOnWeapon7": 80
+    "WandMoreSpellDamageManaHybrid": {
+     "MoreSpellDamageAndManaOnWeapon1": 2,
+     "MoreSpellDamageAndManaOnWeapon2": 11,
+     "MoreSpellDamageAndManaOnWeapon3": 23,
+     "MoreSpellDamageAndManaOnWeapon4": 38,
+     "MoreSpellDamageAndManaOnWeapon5": 46,
+     "MoreSpellDamageAndManaOnWeapon6": 60,
+     "MoreSpellDamageAndManaOnWeapon7": 80
     }
    },
    "corrupted": {
@@ -946,18 +925,13 @@
   ],
   "mods": {
    "suffix": {
-    "GlobalIncreaseLightningSpellSkillGemLevelWeapon": {
-     "GlobalLightningSpellGemsLevelWeapon1": 2,
-     "GlobalLightningSpellGemsLevelWeapon2": 18,
-     "GlobalLightningSpellGemsLevelWeapon3": 36,
-     "GlobalLightningSpellGemsLevelWeapon4": 55,
-     "GlobalLightningSpellGemsLevelWeapon5": 81
+    "CurseEffectiveness": {
+     "CurseMagnitude1": 45,
+     "CurseMagnitude2": 75
     },
-    "GlobalIncreaseSpellSkillGemLevelWeapon": {
-     "GlobalSpellGemsLevelWeapon1": 5,
-     "GlobalSpellGemsLevelWeapon2": 25,
-     "GlobalSpellGemsLevelWeapon3": 55,
-     "GlobalSpellGemsLevelWeapon4": 78
+    "ElementalExposureEffect": {
+     "ExposureEffect1": 40,
+     "ExposureEffect2": 70
     },
     "IncreasedCastSpeed": {
      "IncreasedCastSpeed1": 1,
@@ -1018,12 +992,20 @@
      "ManaRegeneration5": 55,
      "ManaRegeneration6": 79
     },
+    "MaximumElementalInfusion": {
+     "MaximumInfusions1": 65,
+     "MaximumInfusions2": 79
+    },
     "ShockChanceIncrease": {
      "ShockChanceIncrease1": 15,
      "ShockChanceIncrease2": 30,
      "ShockChanceIncrease3": 45,
      "ShockChanceIncrease4": 60,
      "ShockChanceIncrease5": 75
+    },
+    "SpellChanceToFireTwoAdditionalProjectiles": {
+     "SpellChanceForTwoAdditionalProjectiles1": 45,
+     "SpellChanceForTwoAdditionalProjectiles2": 78
     },
     "SpellCriticalStrikeChance": {
      "SpellCriticalStrikeChance1": 11,
@@ -1067,6 +1049,17 @@
      "SpellDamageGainedAsLightning5": 60,
      "SpellDamageGainedAsLightning6": 80
     },
+    "GlobalIncreaseLightningSpellSkillGemLevelWeapon": {
+     "GlobalLightningSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalLightningSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalLightningSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalLightningSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreaseSpellSkillGemLevelWeapon": {
+     "GlobalSpellGemsLevelWeaponPrefix1": 5,
+     "GlobalSpellGemsLevelWeaponPrefix2": 35,
+     "GlobalSpellGemsLevelWeaponPrefix3": 60
+    },
     "IncreasedMana": {
      "IncreasedMana1": 1,
      "IncreasedMana2": 6,
@@ -1080,34 +1073,24 @@
      "IncreasedMana10": 65,
      "IncreasedMana11": 70
     },
-    "LightningDamageWeaponPrefix": {
-     "LightningDamagePrefixOnWeapon1_": 2,
-     "LightningDamagePrefixOnWeapon2": 8,
-     "LightningDamagePrefixOnWeapon3": 16,
-     "LightningDamagePrefixOnWeapon4": 33,
-     "LightningDamagePrefixOnWeapon5": 46,
-     "LightningDamagePrefixOnWeapon6": 60,
-     "LightningDamagePrefixOnWeapon7": 70,
-     "LightningDamagePrefixOnWeapon8": 81
+    "WandMoreSpellDamage": {
+     "MoreSpellDamageOnWeapon1": 1,
+     "MoreSpellDamageOnWeapon2": 8,
+     "MoreSpellDamageOnWeapon3": 16,
+     "MoreSpellDamageOnWeapon4": 33,
+     "MoreSpellDamageOnWeapon5": 46,
+     "MoreSpellDamageOnWeapon6": 60,
+     "MoreSpellDamageOnWeapon7": 70,
+     "MoreSpellDamageOnWeapon8": 80
     },
-    "WeaponSpellDamage": {
-     "SpellDamageOnWeapon1": 1,
-     "SpellDamageOnWeapon2": 8,
-     "SpellDamageOnWeapon3": 16,
-     "SpellDamageOnWeapon4": 33,
-     "SpellDamageOnWeapon5": 46,
-     "SpellDamageOnWeapon6": 60,
-     "SpellDamageOnWeapon7": 70,
-     "SpellDamageOnWeapon8_": 80
-    },
-    "WeaponSpellDamageAndMana": {
-     "SpellDamageAndManaOnWeapon1": 2,
-     "SpellDamageAndManaOnWeapon2": 11,
-     "SpellDamageAndManaOnWeapon3": 23,
-     "SpellDamageAndManaOnWeapon4": 38,
-     "SpellDamageAndManaOnWeapon5": 46,
-     "SpellDamageAndManaOnWeapon6": 60,
-     "SpellDamageAndManaOnWeapon7": 80
+    "WandMoreSpellDamageManaHybrid": {
+     "MoreSpellDamageAndManaOnWeapon1": 2,
+     "MoreSpellDamageAndManaOnWeapon2": 11,
+     "MoreSpellDamageAndManaOnWeapon3": 23,
+     "MoreSpellDamageAndManaOnWeapon4": 38,
+     "MoreSpellDamageAndManaOnWeapon5": 46,
+     "MoreSpellDamageAndManaOnWeapon6": 60,
+     "MoreSpellDamageAndManaOnWeapon7": 80
     }
    },
    "corrupted": {
@@ -1162,25 +1145,20 @@
   ],
   "mods": {
    "suffix": {
+    "CurseEffectiveness": {
+     "CurseMagnitude1": 45,
+     "CurseMagnitude2": 75
+    },
+    "ElementalExposureEffect": {
+     "ExposureEffect1": 40,
+     "ExposureEffect2": 70
+    },
     "FreezeDamageIncrease": {
      "FreezeDamageIncrease1": 15,
      "FreezeDamageIncrease2": 30,
      "FreezeDamageIncrease3": 45,
      "FreezeDamageIncrease4": 60,
      "FreezeDamageIncrease5": 75
-    },
-    "GlobalIncreaseColdSpellSkillGemLevelWeapon": {
-     "GlobalColdSpellGemsLevelWeapon1": 2,
-     "GlobalColdSpellGemsLevelWeapon2": 18,
-     "GlobalColdSpellGemsLevelWeapon3": 36,
-     "GlobalColdSpellGemsLevelWeapon4": 55,
-     "GlobalColdSpellGemsLevelWeapon5": 81
-    },
-    "GlobalIncreaseSpellSkillGemLevelWeapon": {
-     "GlobalSpellGemsLevelWeapon1": 5,
-     "GlobalSpellGemsLevelWeapon2": 25,
-     "GlobalSpellGemsLevelWeapon3": 55,
-     "GlobalSpellGemsLevelWeapon4": 78
     },
     "IncreasedCastSpeed": {
      "IncreasedCastSpeed1": 1,
@@ -1241,6 +1219,14 @@
      "ManaRegeneration5": 55,
      "ManaRegeneration6": 79
     },
+    "MaximumElementalInfusion": {
+     "MaximumInfusions1": 65,
+     "MaximumInfusions2": 79
+    },
+    "SpellChanceToFireTwoAdditionalProjectiles": {
+     "SpellChanceForTwoAdditionalProjectiles1": 45,
+     "SpellChanceForTwoAdditionalProjectiles2": 78
+    },
     "SpellCriticalStrikeChance": {
      "SpellCriticalStrikeChance1": 11,
      "SpellCriticalStrikeChance2": 21,
@@ -1259,16 +1245,6 @@
     }
    },
    "prefix": {
-    "ColdDamageWeaponPrefix": {
-     "ColdDamagePrefixOnWeapon1": 2,
-     "ColdDamagePrefixOnWeapon2": 8,
-     "ColdDamagePrefixOnWeapon3_": 16,
-     "ColdDamagePrefixOnWeapon4": 33,
-     "ColdDamagePrefixOnWeapon5_": 46,
-     "ColdDamagePrefixOnWeapon6": 60,
-     "ColdDamagePrefixOnWeapon7": 70,
-     "ColdDamagePrefixOnWeapon8": 81
-    },
     "DamageGainedAsCold": {
      "SpellDamageGainedAsCold1": 5,
      "SpellDamageGainedAsCold2": 16,
@@ -1293,6 +1269,17 @@
      "SpellDamageGainedAsLightning5": 60,
      "SpellDamageGainedAsLightning6": 80
     },
+    "GlobalIncreaseColdSpellSkillGemLevelWeapon": {
+     "GlobalColdSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalColdSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalColdSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalColdSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreaseSpellSkillGemLevelWeapon": {
+     "GlobalSpellGemsLevelWeaponPrefix1": 5,
+     "GlobalSpellGemsLevelWeaponPrefix2": 35,
+     "GlobalSpellGemsLevelWeaponPrefix3": 60
+    },
     "IncreasedMana": {
      "IncreasedMana1": 1,
      "IncreasedMana2": 6,
@@ -1306,24 +1293,24 @@
      "IncreasedMana10": 65,
      "IncreasedMana11": 70
     },
-    "WeaponSpellDamage": {
-     "SpellDamageOnWeapon1": 1,
-     "SpellDamageOnWeapon2": 8,
-     "SpellDamageOnWeapon3": 16,
-     "SpellDamageOnWeapon4": 33,
-     "SpellDamageOnWeapon5": 46,
-     "SpellDamageOnWeapon6": 60,
-     "SpellDamageOnWeapon7": 70,
-     "SpellDamageOnWeapon8_": 80
+    "WandMoreSpellDamage": {
+     "MoreSpellDamageOnWeapon1": 1,
+     "MoreSpellDamageOnWeapon2": 8,
+     "MoreSpellDamageOnWeapon3": 16,
+     "MoreSpellDamageOnWeapon4": 33,
+     "MoreSpellDamageOnWeapon5": 46,
+     "MoreSpellDamageOnWeapon6": 60,
+     "MoreSpellDamageOnWeapon7": 70,
+     "MoreSpellDamageOnWeapon8": 80
     },
-    "WeaponSpellDamageAndMana": {
-     "SpellDamageAndManaOnWeapon1": 2,
-     "SpellDamageAndManaOnWeapon2": 11,
-     "SpellDamageAndManaOnWeapon3": 23,
-     "SpellDamageAndManaOnWeapon4": 38,
-     "SpellDamageAndManaOnWeapon5": 46,
-     "SpellDamageAndManaOnWeapon6": 60,
-     "SpellDamageAndManaOnWeapon7": 80
+    "WandMoreSpellDamageManaHybrid": {
+     "MoreSpellDamageAndManaOnWeapon1": 2,
+     "MoreSpellDamageAndManaOnWeapon2": 11,
+     "MoreSpellDamageAndManaOnWeapon3": 23,
+     "MoreSpellDamageAndManaOnWeapon4": 38,
+     "MoreSpellDamageAndManaOnWeapon5": 46,
+     "MoreSpellDamageAndManaOnWeapon6": 60,
+     "MoreSpellDamageAndManaOnWeapon7": 80
     }
    },
    "corrupted": {
@@ -1378,53 +1365,23 @@
   ],
   "mods": {
    "suffix": {
+    "AdditionalPowerChargeChance": {
+     "ChanceForAdditionalPower1": 50
+    },
+    "CurseEffectiveness": {
+     "CurseMagnitude1": 45,
+     "CurseMagnitude2": 75
+    },
+    "ElementalExposureEffect": {
+     "ExposureEffect1": 40,
+     "ExposureEffect2": 70
+    },
     "FreezeDamageIncrease": {
      "FreezeDamageIncrease1": 15,
      "FreezeDamageIncrease2": 30,
      "FreezeDamageIncrease3": 45,
      "FreezeDamageIncrease4": 60,
      "FreezeDamageIncrease5": 75
-    },
-    "GlobalIncreaseChaosSpellSkillGemLevelWeapon": {
-     "GlobalChaosSpellGemsLevelWeapon1": 2,
-     "GlobalChaosSpellGemsLevelWeapon2": 18,
-     "GlobalChaosSpellGemsLevelWeapon3": 36,
-     "GlobalChaosSpellGemsLevelWeapon4": 55,
-     "GlobalChaosSpellGemsLevelWeapon5": 81
-    },
-    "GlobalIncreaseColdSpellSkillGemLevelWeapon": {
-     "GlobalColdSpellGemsLevelWeapon1": 2,
-     "GlobalColdSpellGemsLevelWeapon2": 18,
-     "GlobalColdSpellGemsLevelWeapon3": 36,
-     "GlobalColdSpellGemsLevelWeapon4": 55,
-     "GlobalColdSpellGemsLevelWeapon5": 81
-    },
-    "GlobalIncreaseFireSpellSkillGemLevelWeapon": {
-     "GlobalFireSpellGemsLevelWeapon1": 2,
-     "GlobalFireSpellGemsLevelWeapon2": 18,
-     "GlobalFireSpellGemsLevelWeapon3": 36,
-     "GlobalFireSpellGemsLevelWeapon4": 55,
-     "GlobalFireSpellGemsLevelWeapon5": 81
-    },
-    "GlobalIncreaseLightningSpellSkillGemLevelWeapon": {
-     "GlobalLightningSpellGemsLevelWeapon1": 2,
-     "GlobalLightningSpellGemsLevelWeapon2": 18,
-     "GlobalLightningSpellGemsLevelWeapon3": 36,
-     "GlobalLightningSpellGemsLevelWeapon4": 55,
-     "GlobalLightningSpellGemsLevelWeapon5": 81
-    },
-    "GlobalIncreasePhysicalSpellSkillGemLevelWeapon": {
-     "GlobalPhysicalSpellGemsLevelWeapon1": 2,
-     "GlobalPhysicalSpellGemsLevelWeapon2": 18,
-     "GlobalPhysicalSpellGemsLevelWeapon3": 36,
-     "GlobalPhysicalSpellGemsLevelWeapon4": 55,
-     "GlobalPhysicalSpellGemsLevelWeapon5": 81
-    },
-    "GlobalIncreaseSpellSkillGemLevelWeapon": {
-     "GlobalSpellGemsLevelWeapon1": 5,
-     "GlobalSpellGemsLevelWeapon2": 25,
-     "GlobalSpellGemsLevelWeapon3": 55,
-     "GlobalSpellGemsLevelWeapon4": 78
     },
     "IgniteChanceIncrease": {
      "IgniteChanceIncrease1": 15,
@@ -1441,6 +1398,10 @@
      "IncreasedCastSpeed5": 60,
      "IncreasedCastSpeed6": 70,
      "IncreasedCastSpeed7": 80
+    },
+    "IncreasedDecay": {
+     "DecayGain1": 45,
+     "DecayGain2": 75
     },
     "Intelligence": {
      "Intelligence1": 1,
@@ -1492,12 +1453,20 @@
      "ManaRegeneration5": 55,
      "ManaRegeneration6": 79
     },
+    "MaximumElementalInfusion": {
+     "MaximumInfusions1": 65,
+     "MaximumInfusions2": 79
+    },
     "ShockChanceIncrease": {
      "ShockChanceIncrease1": 15,
      "ShockChanceIncrease2": 30,
      "ShockChanceIncrease3": 45,
      "ShockChanceIncrease4": 60,
      "ShockChanceIncrease5": 75
+    },
+    "SpellChanceToFireTwoAdditionalProjectiles": {
+     "SpellChanceForTwoAdditionalProjectiles1": 45,
+     "SpellChanceForTwoAdditionalProjectiles2": 78
     },
     "SpellCriticalStrikeChance": {
      "SpellCriticalStrikeChance1": 11,
@@ -1514,29 +1483,13 @@
      "SpellCriticalStrikeMultiplier4": 44,
      "SpellCriticalStrikeMultiplier5": 59,
      "SpellCriticalStrikeMultiplier6": 73
+    },
+    "WitheredEffect": {
+     "WitherEffect1": 50,
+     "WitherEffect2": 78
     }
    },
    "prefix": {
-    "ChaosDamageWeaponPrefix": {
-     "ChaosDamagePrefixOnWeapon1": 2,
-     "ChaosDamagePrefixOnWeapon2": 8,
-     "ChaosDamagePrefixOnWeapon3": 16,
-     "ChaosDamagePrefixOnWeapon4": 33,
-     "ChaosDamagePrefixOnWeapon5": 46,
-     "ChaosDamagePrefixOnWeapon6": 60,
-     "ChaosDamagePrefixOnWeapon7": 70,
-     "ChaosDamagePrefixOnWeapon8": 81
-    },
-    "ColdDamageWeaponPrefix": {
-     "ColdDamagePrefixOnWeapon1": 2,
-     "ColdDamagePrefixOnWeapon2": 8,
-     "ColdDamagePrefixOnWeapon3_": 16,
-     "ColdDamagePrefixOnWeapon4": 33,
-     "ColdDamagePrefixOnWeapon5_": 46,
-     "ColdDamagePrefixOnWeapon6": 60,
-     "ColdDamagePrefixOnWeapon7": 70,
-     "ColdDamagePrefixOnWeapon8": 81
-    },
     "DamageGainedAsCold": {
      "SpellDamageGainedAsCold1": 5,
      "SpellDamageGainedAsCold2": 16,
@@ -1561,15 +1514,40 @@
      "SpellDamageGainedAsLightning5": 60,
      "SpellDamageGainedAsLightning6": 80
     },
-    "FireDamageWeaponPrefix": {
-     "FireDamagePrefixOnWeapon1": 2,
-     "FireDamagePrefixOnWeapon2": 8,
-     "FireDamagePrefixOnWeapon3": 16,
-     "FireDamagePrefixOnWeapon4": 33,
-     "FireDamagePrefixOnWeapon5_": 46,
-     "FireDamagePrefixOnWeapon6": 60,
-     "FireDamagePrefixOnWeapon7_": 70,
-     "FireDamagePrefixOnWeapon8_": 81
+    "GlobalIncreaseChaosSpellSkillGemLevelWeapon": {
+     "GlobalChaosSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalChaosSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalChaosSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalChaosSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreaseColdSpellSkillGemLevelWeapon": {
+     "GlobalColdSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalColdSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalColdSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalColdSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreaseFireSpellSkillGemLevelWeapon": {
+     "GlobalFireSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalFireSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalFireSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalFireSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreaseLightningSpellSkillGemLevelWeapon": {
+     "GlobalLightningSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalLightningSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalLightningSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalLightningSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreasePhysicalSpellSkillGemLevelWeapon": {
+     "GlobalPhysicalSpellGemsLevelWeaponPrefix1": 2,
+     "GlobalPhysicalSpellGemsLevelWeaponPrefix2": 24,
+     "GlobalPhysicalSpellGemsLevelWeaponPrefix3": 48,
+     "GlobalPhysicalSpellGemsLevelWeaponPrefix4": 75
+    },
+    "GlobalIncreaseSpellSkillGemLevelWeapon": {
+     "GlobalSpellGemsLevelWeaponPrefix1": 5,
+     "GlobalSpellGemsLevelWeaponPrefix2": 35,
+     "GlobalSpellGemsLevelWeaponPrefix3": 60
     },
     "IncreasedMana": {
      "IncreasedMana1": 1,
@@ -1584,44 +1562,24 @@
      "IncreasedMana10": 65,
      "IncreasedMana11": 70
     },
-    "LightningDamageWeaponPrefix": {
-     "LightningDamagePrefixOnWeapon1_": 2,
-     "LightningDamagePrefixOnWeapon2": 8,
-     "LightningDamagePrefixOnWeapon3": 16,
-     "LightningDamagePrefixOnWeapon4": 33,
-     "LightningDamagePrefixOnWeapon5": 46,
-     "LightningDamagePrefixOnWeapon6": 60,
-     "LightningDamagePrefixOnWeapon7": 70,
-     "LightningDamagePrefixOnWeapon8": 81
+    "WandMoreSpellDamage": {
+     "MoreSpellDamageOnWeapon1": 1,
+     "MoreSpellDamageOnWeapon2": 8,
+     "MoreSpellDamageOnWeapon3": 16,
+     "MoreSpellDamageOnWeapon4": 33,
+     "MoreSpellDamageOnWeapon5": 46,
+     "MoreSpellDamageOnWeapon6": 60,
+     "MoreSpellDamageOnWeapon7": 70,
+     "MoreSpellDamageOnWeapon8": 80
     },
-    "PhysicalSpellDamageWeaponPrefix": {
-     "PhysicalDamagePrefixOnWeapon1": 2,
-     "PhysicalDamagePrefixOnWeapon2": 8,
-     "PhysicalDamagePrefixOnWeapon3": 16,
-     "PhysicalDamagePrefixOnWeapon4": 33,
-     "PhysicalDamagePrefixOnWeapon5": 46,
-     "PhysicalDamagePrefixOnWeapon6": 60,
-     "PhysicalDamagePrefixOnWeapon7": 70,
-     "PhysicalDamagePrefixOnWeapon8": 81
-    },
-    "WeaponSpellDamage": {
-     "SpellDamageOnWeapon1": 1,
-     "SpellDamageOnWeapon2": 8,
-     "SpellDamageOnWeapon3": 16,
-     "SpellDamageOnWeapon4": 33,
-     "SpellDamageOnWeapon5": 46,
-     "SpellDamageOnWeapon6": 60,
-     "SpellDamageOnWeapon7": 70,
-     "SpellDamageOnWeapon8_": 80
-    },
-    "WeaponSpellDamageAndMana": {
-     "SpellDamageAndManaOnWeapon1": 2,
-     "SpellDamageAndManaOnWeapon2": 11,
-     "SpellDamageAndManaOnWeapon3": 23,
-     "SpellDamageAndManaOnWeapon4": 38,
-     "SpellDamageAndManaOnWeapon5": 46,
-     "SpellDamageAndManaOnWeapon6": 60,
-     "SpellDamageAndManaOnWeapon7": 80
+    "WandMoreSpellDamageManaHybrid": {
+     "MoreSpellDamageAndManaOnWeapon1": 2,
+     "MoreSpellDamageAndManaOnWeapon2": 11,
+     "MoreSpellDamageAndManaOnWeapon3": 23,
+     "MoreSpellDamageAndManaOnWeapon4": 38,
+     "MoreSpellDamageAndManaOnWeapon5": 46,
+     "MoreSpellDamageAndManaOnWeapon6": 60,
+     "MoreSpellDamageAndManaOnWeapon7": 80
     }
    },
    "corrupted": {
