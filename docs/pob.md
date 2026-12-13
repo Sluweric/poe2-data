@@ -1,5 +1,5 @@
 ---
-verified_patch: PoB-PoE2 0.25.0 (release 9a094f8, 2026-12-11; dev 63297b1 checked 2026-12-12), tree 1_0, repo data 1.0.0.2.4
+verified_patch: PoB-PoE2 0.25.0 (release 9a094f8, 2026-12-11; dev 868135a checked 2026-12-13), tree 1_0, repo data 1.0.0.2.8
 confidence: tools tested on Frostbolt, Lightning Arrow (with bow), Raise Zombie, a saved test build and a real level 94 character (value, swap, respec, --main, --config, weapon sets)
 sources: github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2 (dev), pob/*.lua, scripts/pob.py
 ---

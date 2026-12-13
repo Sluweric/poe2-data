@@ -1,5 +1,5 @@
 ---
-verified_patch: 0.5.5 (Path of Building unique list) + 1.0.0 notes
+verified_patch: 0.5.5 (Path of Building unique list) + 1.0.0 notes and hotfixes 1-6
 confidence: mods from Path of Building data; acquisition from poe2wiki (pre-1.0)
 sources: data/uniques/uniques.jsonl, sources/wiki/unique-acquisition.txt, sources/wiki/uniques-not-in-pob.txt,
   indexes/uniques-changes-1.0.0.json
@@ -58,3 +58,9 @@ Addendum fetched 2026-12-11 (section "Updates for 11/12/26 (NZT)" at the end of 
 "Chaos Resistance of Enemies in your Presence is 0" (existing items unaffected); Sunsplinter now grants
 +2/+1/+1 to Fire/Cold/Lightning skills at random (was +3/+2/+1). Both are in `patch_changes`; so are Ako's Answer and
 Fairgraves' Curse, which the build missed before 2026-12-11 because GGG marked their lines "(NEW)".
+
+Hotfixes (summaries in `sources/patch-notes/1.0.0-hotfix-*.md`, not in `patch_changes`):
+- Hotfix 4 (2026-12-12): Fairgraves' Curse's Spectral Fire could Ignite; fixed.
+- Hotfix 5 (2026-12-12): Igniferis temporarily back to the pre-1.0 regeneration rule (1 Life for every 0.2 Life
+  Recovery per second, every 4 seconds) instead of the 1.0 notes' 4 Life for every 0.5; GGG says both values will
+  be corrected later. Read from mirrors, verify against the official post.

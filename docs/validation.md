@@ -1,6 +1,6 @@
 ---
-verified_patch: 1.0.0.2.4
-confidence: checks run on 2026-12-10 (0.5.5.10) and 2026-12-12 (1.0.0.2.4)
+verified_patch: 1.0.0.2.8
+confidence: checks run on 2026-12-10 (0.5.5.10) 2026-12-12 (1.0.0.2.4) and 2026-12-13 (1.0.0.2.8)
 sources: data/, sources/patch-notes/1.0.0.md, poe2db.tw, Craft of Exile
 ---
 # Validation log
@@ -27,6 +27,7 @@ Checks that the generated data matches independent sources. Re-run the spirit of
 | 1.0 ammo mana cost | High Velocity Rounds 7 at 1, 53 at 20 (addendum) | 7 / 53 | match |
 | 1.0 Galvanic Rounds damage | 30-190% at levels 1-20 (notes) | 30% at 1, 109% at 20 | **conflict**, logged in `known-gaps.md` |
 | 1.0 shield classes | Tower Shields, Crest Shields, Targes (notes) | `TowerShield` 59, `CrestShield` 45, `Targe` 47 bases | match (after a `build.py` fix) |
+| 1.0.0.2.8 rebuild (2026-12-13) | changelog `changelog/1.0.0.2.8.md` | mods, bases, currency, socketables, essences unchanged; Life T1 still +(225-250); gems: Decompose changed, Polar Sparks gained family/tier, Ember Fusillade and Spark (unique-granted) added; Galvanic Rounds unchanged, so its conflict stands | match, 1.0.0.2.4 checks still hold |
 | Support compatibility | Path of Building rule (CalcTools.lua) | Fork supports Fireball and Spark; projectile supports absent from melee | spot-checked |
 
 Not yet validated in game: tree path costs, support compatibility edge cases (types added by other supports).

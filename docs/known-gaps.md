@@ -1,5 +1,5 @@
 ---
-verified_patch: 1.0.0.2.4 data (uniques 0.5) + 1.0.0 notes and hotfixes
+verified_patch: 1.0.0.2.8 data (uniques 0.5) + 1.0.0 notes and hotfixes 1-6
 confidence: list of known unknowns; update whenever one is found or fixed
 sources: build review on 2026-12-10
 ---
@@ -7,12 +7,12 @@ sources: build review on 2026-12-10
 
 | Area | Gap | Workaround |
 | --- | --- | --- |
-| All data | Rebuilt 2026-12-12 from RePoE 1.0.0.2.4 (gems, mods, bases, currency, socketables) and the GGG 1.0 tree. Uniques still come from Path of Building's 0.5 data | Patch notes override uniques; rebuild when PoB ships 1.0 uniques |
-| Stat text templates | RePoE's 1.0.0.2.4 export has every stat translation with an empty English list (upstream bug, seen 2026-12-12). `scripts/fetch.py` fills them from the 0.5.5.10 export by stat id; about 900 stats new in 1.0 have no template, so lines using them get no stat id | Drop the fallback when RePoE ships English again (`manifest-*.json` `translation_fallback`) |
+| All data | Rebuilt 2026-12-13 from RePoE 1.0.0.2.8 (first 1.0 build 1.0.0.2.4 on 2026-12-12; 2.8 changed only Decompose, Polar Sparks and 2 unique-granted gems, no mods, bases or currency) (gems, mods, bases, currency, socketables) and the GGG 1.0 tree. Uniques still come from Path of Building's 0.5 data | Patch notes override uniques; rebuild when PoB ships 1.0 uniques |
+| Stat text templates | RePoE's 1.0.0.2.4 export has every stat translation with an empty English list (upstream bug, seen 2026-12-12; still empty in 1.0.0.2.8 on 2026-12-13). `scripts/fetch.py` fills them from the 0.5.5.10 export by stat id; about 900 stats new in 1.0 have no template, so lines using them get no stat id | Drop the fallback when RePoE ships English again (`manifest-*.json` `translation_fallback`) |
 | Gems missing from PoB | PoB's gem list (pob-data mirror) is still 0.5, so 57 actives and ~80 supports (Duelist, Shadow, new 1.0 supports) are kept from the game data only: `pob_listed: false`, no `tier`, `family` or `max_level` | Rebuild when PoB's gem data has 1.0 |
 | 1.0 numbers vs notes | Galvanic Rounds: notes say 30-190% Attack Damage at gem levels 1-20; the 1.0 game data says 30% at 1 and 109% at 20 (190% is near level 29). Data is from the live client, so probably right | Eric to decide; check the gem tooltip in game |
 | Duelist, Shadow | Skills and bases are in the data since the 1.0 rebuild (2026-12-12); new uniques are not (PoB 0.5 uniques). Ascendancy node text since the 1.0 tree export (2026-12-11) | `docs/classes/README.md`; patch notes sections "New Class" |
-| Master-at-Arms | Press release (2026-11-12): arrives "at a later date". 1.0 patch notes (2026-12-08): listed as a new ascendancy, no details | Check the ascendancy altar at launch (row 10 below) |
+| Master-at-Arms | Resolved 2026-12-13: playable. 1.0.0 Hotfix 4 (2026-12-12) fixed Master-at-Arms characters being unable to unallocate Manifold Master (`sources/patch-notes/1.0.0-hotfix-4.md`). Press release (2026-11-12) had said "at a later date" | Trial quest acts still open (row 10 below) |
 | Ascendancy nodes | Resolved 2026-12-11: the 1.0 tree export has the new and renamed nodes; removed ones are gone. Skills granted by new nodes are in the gem data since 2026-12-12 when the game lists them as gems | `docs/classes/README.md`; rebuild when RePoE has 1.0 |
 | Mod weights | Real weights are server-side. Craft of Exile estimates (data dated 2026-06-16) cover most single and hybrid mods on gear; a few tiers per base still lack a weight | `odds.py` lists unknown-weight tiers separately |
 | Passive points | 0.5 total 123 (99 levels + 24 quests); 1.0 quest total unknown after Interludes removal | Verify in game |
@@ -44,6 +44,7 @@ sources: build review on 2026-12-10
 | Synergy links | `data/synergy/links.jsonl` roles are derived from stat id words, PoB's reading and skill text; some roles are wrong, and some lines no rule explains (433 in the queue on 2026-12-11). Built from 1.0 ascendancy nodes since 2026-12-11; mechanic `infernal_flame` now matches nothing (its 0.5 nodes were reworked) | Quote the exact line before recommending; `synergy.py queue`; curate after the 1.0 export (`docs/synergy.md`) |
 | Armour Explosion 1.0 values | Patch notes conflict: "Support Gem Changes" says 75-365% Attack Damage at levels 1-20; GGG's addendum ("Updates for 11/12/26 (NZT)", fetched 2026-12-11) says 40-145% | Addendum is later, so docs use 40-145%; confirm in game or the 1.0 export |
 | PoB: Spirit over-reservation | PoB lets reservations exceed Spirit (test character: 150 of 100) and still applies every buff | Check `pob.py value` spirit lines and ask which buffs really run |
+| Hotfix 3-6 text | `sources/patch-notes/1.0.0-hotfix-3.md` to `-6.md` are summaries from mirrors (pathofexile.gg, poepatchnotes.com, poe2k.com, PoE Vault), not GGG's exact words: the official posts need JavaScript, and the 2026-12-13 run had no browser. Hotfix 6 comes from poe2k only (unverified); Hotfix 5's Igniferis numbers are mirror wording | Replace with the official text on a run with Claude in Chrome (posts 2591, 2895, 2941; Hotfix 6 post number unknown) |
 
 ## Verify after the 1.0 release (check daily until each is closed)
 
@@ -52,16 +53,16 @@ Record the answer and the source here, then fix the doc it belongs to.
 
 | # | Check | How | Fix in |
 | --- | --- | --- | --- |
-| 1 | Total passive points in 1.0 (quest rewards after the Interludes were removed) | PoB 1.0 `Data/QuestRewards.lua`, or poe2wiki "Passive skill" page after launch. 2026-12-11: PoB 0.25.0 still has the 0.5 list (Interludes, 12 rewards of 2), so not usable yet | `docs/mechanics/README.md` "Passive points", `docs/tree/README.md` |
+| 1 | Total passive points in 1.0 (quest rewards after the Interludes were removed) | PoB 1.0 `Data/QuestRewards.lua`, or poe2wiki "Passive skill" page after launch. 2026-12-11: PoB 0.25.0 still has the 0.5 list (Interludes, 12 rewards of 2), so not usable yet. 2026-12-13: PoB dev 868135a still lists the Interludes | `docs/mechanics/README.md` "Passive points", `docs/tree/README.md` |
 | 2 | Armour, evasion, deflect, ES formulas unchanged in 1.0 | `scripts/pob_check.py` exit 20, then compare `CalcDefence.lua` and `Data.lua` constants with the 0.5 values in the mechanics doc. 2026-12-11: PoB 0.24.0 to 0.25.0 changed no armour, evasion, deflect or ES formula code or constants (only leech and ES recharge plumbing), but PoB's game constants are still 0.5 data; keep open until PoB loads 1.0 data or the game confirms | `docs/mechanics/README.md` "Formulas" |
 | 3 | Glossary values that 1.0 changed (exposure -30%, ailment durations, Critical Weakness). **Closed 2026-12-12**: the 1.0 glossary (`data/keywords.jsonl`, RePoE 1.0.0.2.4) matches the mechanics 1.0 table: Exposure -30%, Ignite 5 s, Poison 4 s, Bleeding 30% and 8 s on monsters, Armour Break 15 s, Critical Weakness +1% per stack up to 10, Arcane Surge 8 s | `data/keywords.jsonl` | `docs/mechanics/README.md` 1.0 table |
-| 4 | 1.0 unique mods (69 new without data, 126 changed) | PoB 1.0 data, then rebuild. 2026-12-11: PoB 0.25.0 has no 1.0 uniques yet (Ako's Answer missing) | `data/uniques/` via rebuild |
+| 4 | 1.0 unique mods (69 new without data, 126 changed) | PoB 1.0 data, then rebuild. 2026-12-11: PoB 0.25.0 has no 1.0 uniques yet (Ako's Answer missing). 2026-12-13: PoB dev 868135a still none (Ako's Answer only in FlavourText.lua) | `data/uniques/` via rebuild |
 | 5 | Class-specific tree nodes still match. **Closed 2026-12-11**: GGG's 1.0 tree export carries them itself (`overridePairs`, 156 nodes); only 13 Abyssal Lich variants from PoB 0.5 are missing (Known gaps, "Tree class variants") | GGG 1.0 tree export | `docs/tree/README.md` (done) |
 | 6 | Character import of items and skills | First real API response through `scripts/pob.py import` | `docs/pob.md` |
 | 7 | Pinnacle bosses: 3 Atlas points (1.0 notes say "previously 6"; the pre-1.0 wiki already says 3) | In game, or the wiki after launch | `docs/endgame/README.md` "Atlas passive trees" |
 | 8 | Map revives with an unmodded waystone (wiki: 5 or 6) and the 1.0 core Atlas tree (75 points) | In game | `docs/endgame/README.md` |
 | 9 | Unique price types on poe.ninja for the 1.0 league (`scripts/prices.py` uniques file not empty). **Closed 2026-12-12**: `ninja-conquerors-of-wraeclast-uniques.jsonl` has 190 rows (exchange file 284) | First `prices.py` run after poe.ninja indexes the league | `docs/trading/README.md` |
-| 10 | Master-at-Arms playable at launch; which acts give the trial quests now the Interludes are gone. (Duelist 11/11/7 and Shadow 7/11/11 base attributes confirmed by the 1.0 game data, `characters.json`, 2026-12-12) | In game, or the 1.0 tree export | `docs/classes/README.md` |
+| 10 | ~~Master-at-Arms playable at launch~~ (**closed 2026-12-13**: yes, Hotfix 4 fixed a Master-at-Arms node bug); which acts give the trial quests now the Interludes are gone (open). (Duelist 11/11/7 and Shadow 7/11/11 base attributes confirmed by the 1.0 game data, `characters.json`, 2026-12-12) | In game, or the 1.0 tree export | `docs/classes/README.md` |
 | 11 | Synergy catalogue on 1.0 data, MVP pace (Eric, 2026-12-10: part of these checkups, no separate project). After each rebuild: `synergy.py build`, read the new `queue` lines; each day, curate a few combos (ascendancy notables first) into `sources/synergy/curated.jsonl` with a source, and re-check existing entries against new notes | `docs/synergy.md`; 1.0 notes, game text, wiki, build write-ups | `sources/synergy/curated.jsonl`, `sources/synergy/mechanics.json` |
 
 Decided (Eric, 2026-12-10): enemy defences stay generic, as Path of Building's default pinnacle boss (level 82,

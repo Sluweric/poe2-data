@@ -66,6 +66,7 @@
 {"type":"node","id":"46444","name":"Weapon Mastery: Determination","detail":"Master at Arms","line":"Intimidate enemies in your Presence on kill","mechanics":["intimidate"]}
 {"type":"node","id":"46444","name":"Weapon Mastery: Determination","detail":"Master at Arms","line":"Parried Debuff lasts for an additional +1 second","mechanics":["parry"]}
 {"type":"node","id":"46444","name":"Weapon Mastery: Determination","detail":"Master at Arms","line":"Your Strikes are Vampirically Boosted once every 6 seconds","mechanics":[]}
+{"type":"node","id":"8478","name":"Weapon Mastery: Malice","detail":"Master at Arms","line":"+5 to Maximum Darkness","mechanics":[]}
 {"type":"node","id":"8478","name":"Weapon Mastery: Malice","detail":"Master at Arms","line":"Ambushing Hits inflict Corrupted Blood equal to 30% of Damage","mechanics":[]}
 {"type":"node","id":"8478","name":"Weapon Mastery: Malice","detail":"Master at Arms","line":"Hits with Empowered Attacks Impale","mechanics":["empowered"]}
 {"type":"node","id":"32805","name":"Weapon Mastery: Ruin","detail":"Master at Arms","line":"Generate 1 Glory when you kill an enemy","mechanics":["glory"]}
@@ -93,6 +94,7 @@
 {"type":"node","id":"33979","name":"Conduit","detail":"keystone","line":"If you would gain a Charge, Allies in your Presence gain that Charge instead","mechanics":["charge"]}
 {"type":"node","id":"33255","name":"Emergency Aid","detail":"keystone","line":"Your Companions use your Life Flasks when reaching Low Life","mechanics":["companion","flask","low_life"]}
 {"type":"node","id":"16498","name":"Indomitable Will","detail":"keystone","line":"Modifiers which add a percentage of maximum Energy Shield to your Stun or Ailment Threshold add a percentage of maximum Mana to your Stun or Ailment Threshold instead","mechanics":[]}
+{"type":"node","id":"47569","name":"A Debt to Darkness","detail":"notable","line":"+5 to Maximum Darkness","mechanics":[]}
 {"type":"node","id":"47569","name":"A Debt to Darkness","detail":"notable","line":"20% increased Shade duration","mechanics":[]}
 {"type":"node","id":"12822","name":"Adaptable Assault","detail":"notable","line":"Projectiles have 25% chance to Fork if you've dealt a Melee Hit in the past eight seconds","mechanics":[]}
 {"type":"node","id":"27049","name":"Ancestral Boon","detail":"notable","line":"30% increased Mana Cost Efficiency of Skills used by Totems","mechanics":["totem"]}

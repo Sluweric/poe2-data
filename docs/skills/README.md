@@ -1,5 +1,5 @@
 ---
-verified_patch: 1.0.0.2.4 data + 1.0.0 patch notes
+verified_patch: 1.0.0.2.8 data + 1.0.0 patch notes and hotfixes 1-6
 confidence: data and compatibility logic from game files and Path of Building; gem rules marked where unverified
 sources: data/skills/*, indexes/support-compat.json, raw pob-src/Modules/CalcTools.lua
 ---
@@ -74,4 +74,7 @@ Meta gems (Cast on X, etc.) socket other skills; check the meta gem's own rules 
   53 at 20); Armour Explosion now 40-145% Attack Damage at levels 1-20. The main "Support Gem Changes" list
   still says 75-365%; the addendum is later, so it wins. The 1.0 data confirms the rename and the ammo costs
   (High Velocity Rounds 7 / 53 mana); the Armour Explosion numbers live in its triggered skill (not checked).
+- Hotfixes (summaries in `sources/patch-notes/1.0.0-hotfix-*.md`): Hotfix 3 (2026-12-12) fixed Earthquake
+  Aftershocks dealing no damage and Ravenous Swarm disabling itself. Hotfix 4 (2026-12-12): **Shroud temporarily
+  cannot kill enemies with Hits and cannot inflict damaging ailments** (until GGG changes it again).
 - Conflict, logged in `docs/known-gaps.md`: Galvanic Rounds notes say 30-190% at levels 1-20, the 1.0 data says 30-109%.

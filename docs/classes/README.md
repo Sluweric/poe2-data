@@ -1,5 +1,5 @@
 ---
-verified_patch: 1.0 tree export (GGG, fetched 2026-12-11) + 1.0.0 patch notes + pre-launch reveals (fetched 2026-12-10)
+verified_patch: 1.0 tree export (GGG, fetched 2026-12-11) + 1.0.0 patch notes and hotfixes 1-6 + pre-launch reveals (fetched 2026-12-10)
 confidence: class and ascendancy names official; node text for all ascendancies (incl. Knight, Master at Arms, Assassin, Infiltrator) from the 1.0 tree export; verify everything marked "verify" after launch
 sources: data/tree/classes.json, data/tree/nodes.jsonl, sources/patch-notes/1.0.0.md ("New Class", "Ascendancy Changes", "Bug Fixes — Ascendancy Classes"), GGG press release https://www.pathofexile.com/forum/view-thread/4013917 (2026-11-12), poe2wiki pages Ascendancy_class, Knight, Master-at-Arms, Assassin, Infiltrator, Ascension_trials, poe2db.tw/us/Knight
 ---
@@ -15,7 +15,7 @@ What exists at 1.0, what the repo's data already holds, and what changed. Tree a
 | 12 classes, start nodes, base attributes | Yes, all 12 (`data/tree/classes.json`) | Same 6 shared starts; Duelist and Shadow become playable | This doc, `docs/tree/README.md` |
 | 23 existing ascendancies, full node text | Yes (`data/tree/nodes.jsonl`, `ascendancy` field) | Many changed; some nodes removed or added (table below) | Patch notes "Ascendancy Changes" |
 | Abyssal Lich node variants | Yes (`class_variants` on Lich nodes, 13) | Umbral Souls bonuses changed | Patch notes "Abyssal Lich" |
-| Duelist and Shadow ascendancies | Only empty placeholder trees (`Duelist1-3`, `Shadow1-3`, 17 blank nodes each) | Knight, Assassin, Infiltrator at launch; Master-at-Arms unclear (below) | This doc; exact node text only after the 1.0 export |
+| Duelist and Shadow ascendancies | Only empty placeholder trees (`Duelist1-3`, `Shadow1-3`, 17 blank nodes each) | Knight, Assassin, Infiltrator and Master-at-Arms at launch (Master-at-Arms confirmed by Hotfix 4, below) | This doc; exact node text only after the 1.0 export |
 | Duelist and Shadow skills (~55) | Yes since 2026-12-12 (`data/skills/actives.jsonl`, `pob_listed: false` until PoB's gem list has them) | Names in patch notes "New Class" | `docs/skills/README.md` |
 | Ascension trials and points | Glossary only | No change mentioned in the 1.0 notes | "Ascension" below |
 
@@ -33,7 +33,7 @@ Each start position is shared by two classes; they differ only in ascendancies a
 | 54447 | Sorceress | 7 / 7 / 15 | Stormweaver, Chronomancer, Disciple of Varashta |
 | 54447 | Witch | 7 / 7 / 15 | Infernalist, Blood Mage, Lich (alternate: Abyssal Lich) |
 | 50986 | Mercenary | 11 / 11 / 7 | Tactician, Witchhunter, Gemling Legionnaire |
-| 50986 | **Duelist (new)** | 11 / 11 / 7 | **Knight**, **Master-at-Arms** (launch timing unclear) |
+| 50986 | **Duelist (new)** | 11 / 11 / 7 | **Knight**, **Master-at-Arms** (playable since launch, Hotfix 4) |
 | 44683 | Monk | 7 / 11 / 11 | Martial Artist, Invoker, Acolyte of Chayula |
 | 44683 | **Shadow (new)** | 7 / 11 / 11 | **Assassin**, **Infiltrator** |
 | 61525 | Druid | 11 / 7 / 11 | Oracle, Shaman (third slot unnamed in data) |
@@ -97,7 +97,10 @@ The Grand Heist (Maligaro's Perfection item, Izaro's Prototype totem or Cadigan'
 Sources disagree. The press release (2026-11-12) says the Master-at-Arms "will arrive at a later date". The 1.0
 patch notes (posted 2026-12-08) list "New Ascendancy: The Master at Arms" with no details. The 1.0 tree export
 (fetched 2026-12-11) has a full Master at Arms tree (37 nodes, 28 notables incl. choice options, Manifold Master
-grants 6 weapon set points), so it is likely playable; confirm at the ascendancy altar on launch day.
+grants 6 weapon set points), so it is likely playable.
+**Answered 2026-12-13: playable.** 1.0.0 Hotfix 4 (2026-12-12, `sources/patch-notes/1.0.0-hotfix-4.md`) fixed a bug where
+Master-at-Arms characters could not unallocate Manifold Master, which only happens if players have the ascendancy.
+The same hotfix fixed Titan's Hulking Form increasing the effect of Campaign Character Bonuses.
 
 ## 1.0 changes to existing ascendancies (summary)
 
