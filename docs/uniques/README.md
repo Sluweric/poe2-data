@@ -1,5 +1,5 @@
 ---
-verified_patch: 0.5.5 (Path of Building unique list) + 1.0.0 notes and hotfixes 1-6
+verified_patch: 0.5.5 (Path of Building unique list) + 1.0.0 notes and hotfixes 1-8
 confidence: mods from Path of Building data; acquisition from poe2wiki (pre-1.0)
 sources: data/uniques/uniques.jsonl, sources/wiki/unique-acquisition.txt, sources/wiki/uniques-not-in-pob.txt,
   indexes/uniques-changes-1.0.0.json
@@ -64,3 +64,4 @@ Hotfixes (summaries in `sources/patch-notes/1.0.0-hotfix-*.md`, not in `patch_ch
 - Hotfix 5 (2026-12-12): Igniferis temporarily back to the pre-1.0 regeneration rule (1 Life for every 0.2 Life
   Recovery per second, every 4 seconds) instead of the 1.0 notes' 4 Life for every 0.5; GGG says both values will
   be corrected later. Read from mirrors, verify against the official post.
+- Hotfix 8 (2026-12-13): fixed an instance crash when equipping Pale Sovereign's Demand (Unique Diamond). No stat change.

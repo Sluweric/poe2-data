@@ -1,5 +1,5 @@
 ---
-verified_patch: 1.0.0.2.8 data (uniques 0.5) + 1.0.0 notes and hotfixes 1-6
+verified_patch: 1.0.0.2.8 data (uniques 0.5) + 1.0.0 notes and hotfixes 1-8
 confidence: list of known unknowns; update whenever one is found or fixed
 sources: build review on 2026-12-10
 ---
@@ -44,7 +44,7 @@ sources: build review on 2026-12-10
 | Synergy links | `data/synergy/links.jsonl` roles are derived from stat id words, PoB's reading and skill text; some roles are wrong, and some lines no rule explains (433 in the queue on 2026-12-11). Built from 1.0 ascendancy nodes since 2026-12-11; mechanic `infernal_flame` now matches nothing (its 0.5 nodes were reworked) | Quote the exact line before recommending; `synergy.py queue`; curate after the 1.0 export (`docs/synergy.md`) |
 | Armour Explosion 1.0 values | Patch notes conflict: "Support Gem Changes" says 75-365% Attack Damage at levels 1-20; GGG's addendum ("Updates for 11/12/26 (NZT)", fetched 2026-12-11) says 40-145% | Addendum is later, so docs use 40-145%; confirm in game or the 1.0 export |
 | PoB: Spirit over-reservation | PoB lets reservations exceed Spirit (test character: 150 of 100) and still applies every buff | Check `pob.py value` spirit lines and ask which buffs really run |
-| Hotfix 3-6 text | `sources/patch-notes/1.0.0-hotfix-3.md` to `-6.md` are summaries from mirrors (pathofexile.gg, poepatchnotes.com, poe2k.com, PoE Vault), not GGG's exact words: the official posts need JavaScript, and the 2026-12-13 run had no browser. Hotfix 6 comes from poe2k only (unverified); Hotfix 5's Igniferis numbers are mirror wording | Replace with the official text on a run with Claude in Chrome (posts 2591, 2895, 2941; Hotfix 6 post number unknown) |
+| Hotfix 3-8 text | `sources/patch-notes/1.0.0-hotfix-3.md` to `-5.md` are summaries from mirrors (pathofexile.gg, poepatchnotes.com, poe2k.com, PoE Vault), not GGG's exact words: the official posts need JavaScript and the runs had no browser. Hotfix 5's Igniferis numbers are mirror wording. Hotfixes 6-8 (fetched 2026-12-14) are mirror text quoted line by line (patchbot.io, pathofexile.gg, poe2k.com agree), not yet checked against GGG's posts | Replace or confirm with the official text on a run with Claude in Chrome (posts 2591, 2895, 2941, 4349, 4505, 6360) |
 
 ## Verify after the 1.0 release (check daily until each is closed)
 
@@ -53,10 +53,10 @@ Record the answer and the source here, then fix the doc it belongs to.
 
 | # | Check | How | Fix in |
 | --- | --- | --- | --- |
-| 1 | Total passive points in 1.0 (quest rewards after the Interludes were removed) | PoB 1.0 `Data/QuestRewards.lua`, or poe2wiki "Passive skill" page after launch. 2026-12-11: PoB 0.25.0 still has the 0.5 list (Interludes, 12 rewards of 2), so not usable yet. 2026-12-13: PoB dev 868135a still lists the Interludes | `docs/mechanics/README.md` "Passive points", `docs/tree/README.md` |
+| 1 | Total passive points in 1.0 (quest rewards after the Interludes were removed) | PoB 1.0 `Data/QuestRewards.lua`, or poe2wiki "Passive skill" page after launch. 2026-12-11: PoB 0.25.0 still has the 0.5 list (Interludes, 12 rewards of 2), so not usable yet. 2026-12-13: PoB dev 868135a still lists the Interludes. 2026-12-14: dev 5fcafad still does | `docs/mechanics/README.md` "Passive points", `docs/tree/README.md` |
 | 2 | Armour, evasion, deflect, ES formulas unchanged in 1.0 | `scripts/pob_check.py` exit 20, then compare `CalcDefence.lua` and `Data.lua` constants with the 0.5 values in the mechanics doc. 2026-12-11: PoB 0.24.0 to 0.25.0 changed no armour, evasion, deflect or ES formula code or constants (only leech and ES recharge plumbing), but PoB's game constants are still 0.5 data; keep open until PoB loads 1.0 data or the game confirms | `docs/mechanics/README.md` "Formulas" |
 | 3 | Glossary values that 1.0 changed (exposure -30%, ailment durations, Critical Weakness). **Closed 2026-12-12**: the 1.0 glossary (`data/keywords.jsonl`, RePoE 1.0.0.2.4) matches the mechanics 1.0 table: Exposure -30%, Ignite 5 s, Poison 4 s, Bleeding 30% and 8 s on monsters, Armour Break 15 s, Critical Weakness +1% per stack up to 10, Arcane Surge 8 s | `data/keywords.jsonl` | `docs/mechanics/README.md` 1.0 table |
-| 4 | 1.0 unique mods (69 new without data, 126 changed) | PoB 1.0 data, then rebuild. 2026-12-11: PoB 0.25.0 has no 1.0 uniques yet (Ako's Answer missing). 2026-12-13: PoB dev 868135a still none (Ako's Answer only in FlavourText.lua) | `data/uniques/` via rebuild |
+| 4 | 1.0 unique mods (69 new without data, 126 changed) | PoB 1.0 data, then rebuild. 2026-12-11: PoB 0.25.0 has no 1.0 uniques yet (Ako's Answer missing). 2026-12-13: PoB dev 868135a still none (Ako's Answer only in FlavourText.lua). 2026-12-14: dev 5fcafad still none | `data/uniques/` via rebuild |
 | 5 | Class-specific tree nodes still match. **Closed 2026-12-11**: GGG's 1.0 tree export carries them itself (`overridePairs`, 156 nodes); only 13 Abyssal Lich variants from PoB 0.5 are missing (Known gaps, "Tree class variants") | GGG 1.0 tree export | `docs/tree/README.md` (done) |
 | 6 | Character import of items and skills | First real API response through `scripts/pob.py import` | `docs/pob.md` |
 | 7 | Pinnacle bosses: 3 Atlas points (1.0 notes say "previously 6"; the pre-1.0 wiki already says 3) | In game, or the wiki after launch | `docs/endgame/README.md` "Atlas passive trees" |

@@ -1,5 +1,5 @@
 ---
-verified_patch: 1.0 tree export (GGG, fetched 2026-12-11) + 1.0.0 patch notes and hotfixes 1-6 + pre-launch reveals (fetched 2026-12-10)
+verified_patch: 1.0 tree export (GGG, fetched 2026-12-11) + 1.0.0 patch notes and hotfixes 1-8 + pre-launch reveals (fetched 2026-12-10)
 confidence: class and ascendancy names official; node text for all ascendancies (incl. Knight, Master at Arms, Assassin, Infiltrator) from the 1.0 tree export; verify everything marked "verify" after launch
 sources: data/tree/classes.json, data/tree/nodes.jsonl, sources/patch-notes/1.0.0.md ("New Class", "Ascendancy Changes", "Bug Fixes — Ascendancy Classes"), GGG press release https://www.pathofexile.com/forum/view-thread/4013917 (2026-11-12), poe2wiki pages Ascendancy_class, Knight, Master-at-Arms, Assassin, Infiltrator, Ascension_trials, poe2db.tw/us/Knight
 ---
@@ -83,7 +83,8 @@ of the Molten One / fire, Tempest of the Snowy Peaks / cold, Conduit of the Stor
 its own follow-up notables), Manifold Master (a third weapon set with a Weapon Mastery bonus per set).
 
 **Assassin (Shadow).** Notables: Reaper's Touch, Soul Collector (Killstreak), Lethal Venom (Necrotic Poison),
-Prospero's Blade (Prospero's Coins from unique bosses), First Blood (Bloodstalker), Into the Shadows (Veil of Night or
+Prospero's Blade (Prospero's Coins from unique bosses; Hotfix 7, 2026-12-13, fixed some higher tier modifiers on
+Prospero's Coins that could not generate), First Blood (Bloodstalker), Into the Shadows (Veil of Night or
 Elusive Shade: deflection while in Stealth), Dark Fortune (Darkness as a barrier against physical damage), Marked for
 Death (Assassin's Mark).
 
