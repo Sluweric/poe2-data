@@ -1,5 +1,5 @@
 ---
-verified_patch: 0.5.5 (Path of Building unique list) + 1.0.0 notes
+verified_patch: 0.5.5 (Path of Building unique list) + 1.0.0 notes, hotfixes 1-9, 1.0.0b and the 1.0.0b hotfix
 confidence: mods from Path of Building data; acquisition from poe2wiki (pre-1.0)
 sources: data/uniques/uniques.jsonl, sources/wiki/unique-acquisition.txt, sources/wiki/uniques-not-in-pob.txt,
   indexes/uniques-changes-1.0.0.json
@@ -58,3 +58,17 @@ Addendum fetched 2026-12-11 (section "Updates for 11/12/26 (NZT)" at the end of 
 "Chaos Resistance of Enemies in your Presence is 0" (existing items unaffected); Sunsplinter now grants
 +2/+1/+1 to Fire/Cold/Lightning skills at random (was +3/+2/+1). Both are in `patch_changes`; so are Ako's Answer and
 Fairgraves' Curse, which the build missed before 2026-12-11 because GGG marked their lines "(NEW)".
+
+Hotfixes (summaries in `sources/patch-notes/1.0.0-hotfix-*.md`, not in `patch_changes`):
+- Hotfix 4 (2026-12-12): Fairgraves' Curse's Spectral Fire could Ignite; fixed.
+- Hotfix 5 (2026-12-12): Igniferis temporarily back to the pre-1.0 regeneration rule (1 Life for every 0.2 Life
+  Recovery per second, every 4 seconds) instead of the 1.0 notes' 4 Life for every 0.5; GGG says both values will
+  be corrected later. Read from mirrors, verify against the official post.
+- Hotfix 8 (2026-12-13): fixed an instance crash when equipping Pale Sovereign's Demand (Unique Diamond). No stat change.
+- 1.0.0b (2026-12-14, `sources/patch-notes/1.0.0b.md`, GGG's text via poe2db): Atsak's Sight (helmet) no longer
+  grants an unintended Skill; GGG will change its "Critical Hits Poison the enemy" line to "Ambushing Hits Poison the
+  enemy" in a future patch (not yet done). New 1.0 skills and Rhoa Mount can now roll on Prism of Belief (the
+  1.0.0.4 rebuild's variant list, from Path of Building 0.26.0, changed with it).
+- 1.0.0b Hotfix (2026-12-15, `sources/patch-notes/1.0.0b-hotfix-1.md`, mirror text): **The Mutable Star** (body armour)
+  granted a larger bonus to effective armour than intended; fixed (a nerf; GGG gave no number). Client crash with
+  Conduit of the Stormy Seas fixed.

@@ -333,7 +333,7 @@
 {"id":"FearIncarnate","term":"Fear Incarnate","definition":"Each Fear Incarnate grants 10% increased Culling Strike Threshold and lasts 10 seconds. This duration is refreshed when you gain another Fear Incarnate.\n\nYou can have up to a maximum of 20 Fear Incarnate."}
 {"id":"FearOverwhelming","term":"Fear Overwhelming","definition":"Each Fear Overwhelming grants 5% increased Area of Effect for Attack Skills and lasts 10 seconds. This duration is refreshed when you gain another Fear Overwhelming.\n\nYou can have up to a maximum of 20 Fear Overwhelming."}
 {"id":"Feral","term":"Feral","definition":"Shapeshifting Skills may be used with any Martial Melee Weapon\nCannot Dual Wield"}
-{"id":"FesteringWounds","term":"Festering Wounds","definition":"Poison has 2% more Effect on targets per Festering Wound they have. Targets can have up to 20 Festering Wounds, each of which lasts for 4 seconds by default."}
+{"id":"FesteringWounds","term":"Festering Wounds","definition":"Poison has 2% more Effect on targets per Festering Wound they have. Targets can have up to 20 Festering Wounds, each of which lasts for 8 seconds by default."}
 {"id":"FinalStrike","term":"Final Strike","definition":"Skills that meet this requirement use the term \"Final Strike\" to refer to the last strike of their sequence."}
 {"id":"Finality","term":"Finality","definition":"Finality is a Buff that grants 100% increased Critical Hit Chance with Final Strikes, and makes your Strike skills skip to their Final Strike if they have one.\n\nSkills cannot gain Combo while you have Finality."}
 {"id":"ConquerorsDamageFire","term":"Fire Damage","definition":"Deals 100% more Damage to Troops Vulnerable to Fire.\nDeals 50% less Damage to Troops Resistant to Fire"}

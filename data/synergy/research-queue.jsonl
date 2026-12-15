@@ -43,9 +43,7 @@
 {"type":"node","id":"52449","name":"Forged in Pain","detail":"Master at Arms","line":"Molten Eruptions grant Redblade-Forged on Hit","mechanics":[]}
 {"type":"node","id":"30726","name":"Formative Years","detail":"Master at Arms","line":"Select a clever trick learned in your youth","mechanics":[]}
 {"type":"node","id":"15479","name":"Heat Mirage","detail":"Master at Arms","line":"Consuming Redblade-Forged causes a Forged Mirage to Echo the Strike","mechanics":[]}
-{"type":"node","id":"49874","name":"Karui Artefacts","detail":"Master at Arms","line":"Attacks gain added Physical damage equal to 15% of their Life Cost","mechanics":[]}
 {"type":"node","id":"5252","name":"Lightning Strikes","detail":"Master at Arms","line":"Conduit of the Stormy Seas also Triggers Brinerot Arc when you use a Strike within the its radius","mechanics":[]}
-{"type":"node","id":"50042","name":"Manifold Master","detail":"Master at Arms","line":"Martial Weapons have 20% reduced Attribute Requirements","mechanics":[]}
 {"type":"node","id":"37","name":"Maraketh Artefacts","detail":"Master at Arms","line":"Hits from your Sand Disks inflict 1 Wind Blade","mechanics":[]}
 {"type":"node","id":"15234","name":"Molten Offering","detail":"Master at Arms","line":"Gain added Fire Attack damage equal to 30% of thrown weapon's Fire damage","mechanics":[]}
 {"type":"node","id":"38214","name":"Mountain's Favour","detail":"Master at Arms","line":"Gain added Cold Attack damage equal to 30% of thrown weapon's Cold damage","mechanics":[]}
@@ -53,7 +51,6 @@
 {"type":"node","id":"9029","name":"The Storm Lord","detail":"Master at Arms","line":"Targets you Electrocute are Shocked","mechanics":["electrocute","shock"]}
 {"type":"node","id":"34566","name":"Traditions of Combat","detail":"Master at Arms","line":"Choose a culture from which to learn and unlock passive benefits","mechanics":[]}
 {"type":"node","id":"62321","name":"Tsoatha's Blessing","detail":"Master at Arms","line":"Gain added Lightning Attack damage equal to 30% of thrown weapon's Lightning damage","mechanics":[]}
-{"type":"node","id":"1718","name":"Vaal Artefacts","detail":"Master at Arms","line":"Martial Weapons have 30% reduced Attribute Requirements","mechanics":[]}
 {"type":"node","id":"56149","name":"Warband: Fighting","detail":"Master at Arms","line":"Select a Warband to reveal new Passive Skills","mechanics":[]}
 {"type":"node","id":"65349","name":"Warband: Introduction","detail":"Master at Arms","line":"Select a Warband to reveal new Passive Skills","mechanics":[]}
 {"type":"node","id":"36093","name":"Warband: Mastery","detail":"Master at Arms","line":"Select a Warband to reveal new Passive Skills","mechanics":[]}
@@ -66,6 +63,7 @@
 {"type":"node","id":"46444","name":"Weapon Mastery: Determination","detail":"Master at Arms","line":"Intimidate enemies in your Presence on kill","mechanics":["intimidate"]}
 {"type":"node","id":"46444","name":"Weapon Mastery: Determination","detail":"Master at Arms","line":"Parried Debuff lasts for an additional +1 second","mechanics":["parry"]}
 {"type":"node","id":"46444","name":"Weapon Mastery: Determination","detail":"Master at Arms","line":"Your Strikes are Vampirically Boosted once every 6 seconds","mechanics":[]}
+{"type":"node","id":"8478","name":"Weapon Mastery: Malice","detail":"Master at Arms","line":"+5 to Maximum Darkness","mechanics":[]}
 {"type":"node","id":"8478","name":"Weapon Mastery: Malice","detail":"Master at Arms","line":"Ambushing Hits inflict Corrupted Blood equal to 30% of Damage","mechanics":[]}
 {"type":"node","id":"8478","name":"Weapon Mastery: Malice","detail":"Master at Arms","line":"Hits with Empowered Attacks Impale","mechanics":["empowered"]}
 {"type":"node","id":"32805","name":"Weapon Mastery: Ruin","detail":"Master at Arms","line":"Generate 1 Glory when you kill an enemy","mechanics":["glory"]}
@@ -93,6 +91,7 @@
 {"type":"node","id":"33979","name":"Conduit","detail":"keystone","line":"If you would gain a Charge, Allies in your Presence gain that Charge instead","mechanics":["charge"]}
 {"type":"node","id":"33255","name":"Emergency Aid","detail":"keystone","line":"Your Companions use your Life Flasks when reaching Low Life","mechanics":["companion","flask","low_life"]}
 {"type":"node","id":"16498","name":"Indomitable Will","detail":"keystone","line":"Modifiers which add a percentage of maximum Energy Shield to your Stun or Ailment Threshold add a percentage of maximum Mana to your Stun or Ailment Threshold instead","mechanics":[]}
+{"type":"node","id":"47569","name":"A Debt to Darkness","detail":"notable","line":"+5 to Maximum Darkness","mechanics":[]}
 {"type":"node","id":"47569","name":"A Debt to Darkness","detail":"notable","line":"20% increased Shade duration","mechanics":[]}
 {"type":"node","id":"12822","name":"Adaptable Assault","detail":"notable","line":"Projectiles have 25% chance to Fork if you've dealt a Melee Hit in the past eight seconds","mechanics":[]}
 {"type":"node","id":"27049","name":"Ancestral Boon","detail":"notable","line":"30% increased Mana Cost Efficiency of Skills used by Totems","mechanics":["totem"]}
