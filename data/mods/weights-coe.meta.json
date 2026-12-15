@@ -2,7 +2,7 @@
  "source": "https://www.craftofexile.com/?game=poe2 (json/poe2/main/poec_data.json)",
  "data_version_unix": 1781640702,
  "note": "Community-estimated weights. Use for odds, never as fact.",
- "tiers_total": 19332,
- "tiers_matched": 11699,
- "rows": 11491
+ "tiers_total": 19255,
+ "tiers_matched": 12222,
+ "rows": 12022
 }

@@ -44,7 +44,7 @@ def main():
             idx[(g, m["type"], m["required_level"], rng)].append(m["id"])
     rows, seen, total, matched = [], set(), 0, 0
     for cm in d["modifiers"]["seq"]:
-        groups = json.loads(cm["modgroups"]) if cm.get("modgroups") else []
+        groups = (json.loads(cm["modgroups"]) if cm.get("modgroups") else None) or []  # CoE sends "null" for some mods
         for bid, tiers in (d["tiers"].get(cm["id_modifier"]) or {}).items():
             for t in tiers:
                 total += 1

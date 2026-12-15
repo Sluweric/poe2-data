@@ -43,9 +43,7 @@
 {"type":"node","id":"52449","name":"Forged in Pain","detail":"Master at Arms","line":"Molten Eruptions grant Redblade-Forged on Hit","mechanics":[]}
 {"type":"node","id":"30726","name":"Formative Years","detail":"Master at Arms","line":"Select a clever trick learned in your youth","mechanics":[]}
 {"type":"node","id":"15479","name":"Heat Mirage","detail":"Master at Arms","line":"Consuming Redblade-Forged causes a Forged Mirage to Echo the Strike","mechanics":[]}
-{"type":"node","id":"49874","name":"Karui Artefacts","detail":"Master at Arms","line":"Attacks gain added Physical damage equal to 15% of their Life Cost","mechanics":[]}
 {"type":"node","id":"5252","name":"Lightning Strikes","detail":"Master at Arms","line":"Conduit of the Stormy Seas also Triggers Brinerot Arc when you use a Strike within the its radius","mechanics":[]}
-{"type":"node","id":"50042","name":"Manifold Master","detail":"Master at Arms","line":"Martial Weapons have 20% reduced Attribute Requirements","mechanics":[]}
 {"type":"node","id":"37","name":"Maraketh Artefacts","detail":"Master at Arms","line":"Hits from your Sand Disks inflict 1 Wind Blade","mechanics":[]}
 {"type":"node","id":"15234","name":"Molten Offering","detail":"Master at Arms","line":"Gain added Fire Attack damage equal to 30% of thrown weapon's Fire damage","mechanics":[]}
 {"type":"node","id":"38214","name":"Mountain's Favour","detail":"Master at Arms","line":"Gain added Cold Attack damage equal to 30% of thrown weapon's Cold damage","mechanics":[]}
@@ -53,7 +51,6 @@
 {"type":"node","id":"9029","name":"The Storm Lord","detail":"Master at Arms","line":"Targets you Electrocute are Shocked","mechanics":["electrocute","shock"]}
 {"type":"node","id":"34566","name":"Traditions of Combat","detail":"Master at Arms","line":"Choose a culture from which to learn and unlock passive benefits","mechanics":[]}
 {"type":"node","id":"62321","name":"Tsoatha's Blessing","detail":"Master at Arms","line":"Gain added Lightning Attack damage equal to 30% of thrown weapon's Lightning damage","mechanics":[]}
-{"type":"node","id":"1718","name":"Vaal Artefacts","detail":"Master at Arms","line":"Martial Weapons have 30% reduced Attribute Requirements","mechanics":[]}
 {"type":"node","id":"56149","name":"Warband: Fighting","detail":"Master at Arms","line":"Select a Warband to reveal new Passive Skills","mechanics":[]}
 {"type":"node","id":"65349","name":"Warband: Introduction","detail":"Master at Arms","line":"Select a Warband to reveal new Passive Skills","mechanics":[]}
 {"type":"node","id":"36093","name":"Warband: Mastery","detail":"Master at Arms","line":"Select a Warband to reveal new Passive Skills","mechanics":[]}

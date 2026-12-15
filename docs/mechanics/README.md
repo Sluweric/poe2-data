@@ -86,7 +86,7 @@ points equal to the quest points, and 8 ascendancy points [PoB `Data/QuestReward
 | Exposure | -30% to elemental resistances by default (was -20%) |
 | Critical Weakness | +1% total crit chance per stack, 8 s, max 10 stacks |
 | Armour Break | 15 s; Fully Broken Armour 25% increased physical damage taken; Sundered +25% more |
-| Impale | default limit 20 stacks; easier to apply |
+| Impale | default limit 20 stacks; easier to apply; Festering Wounds from extracting Impale on Poisoned enemies last 8 s (1.0.0b, was 4; `data/keywords.jsonl` `FesteringWounds`) |
 | Withered | 5% increased damage over time taken per stack, up to 10 |
 | Jagged Ground | 4 s base, slows enemies 40% |
 | Freeze / Pin consumption | normal/magic 1x, rare 2x, unique 3x |

@@ -1,5 +1,5 @@
 ---
-verified_patch: PoB-PoE2 0.25.0 (release 9a094f8, 2026-12-11; dev 5fcafad checked 2026-12-14), tree 1_0, repo data 1.0.0.2.8
+verified_patch: PoB-PoE2 0.26.0 (release, 2026-12-14; dev 3d6df1a checked 2026-12-15), tree 1_0, repo data 1.0.0.4
 confidence: tools tested on Frostbolt, Lightning Arrow (with bow), Raise Zombie, a saved test build and a real level 94 character (value, swap, respec, --main, --config, weapon sets)
 sources: github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2 (dev), pob/*.lua, scripts/pob.py
 ---
@@ -146,6 +146,9 @@ login (PoB on his PC has it); a cloud session cannot fetch it on its own.
   Checked 2026-12-14 at dev 5fcafad (2026-12-14): dev now updates several 1.0 gems, adds 1.0 Brutality, Knight and
   Master at Arms ascendancy wording and extra base attack time for some skills, but still no 1.0 uniques (Ako's
   Answer only in flavour text) and quest rewards still list the Interludes.
+  Checked 2026-12-15: release 0.26.0 (2026-12-14, dev 3d6df1a) ships those dev changes plus Guard, trap crafting and
+  1.0 trade categories; still no 1.0 uniques and still the Interlude quest rewards. Its parser now reads 24 more
+  stats (`data/stats.jsonl`, rebuild 1.0.0.4). Gems PoB does not list are unchanged (57 actives, 81 supports).
 - **Zero is not useless.** A node or item that reads 0 can be: an attribute needed for a requirement, attack
   speed under a meta skill (Hollow Form, see `docs/known-gaps.md`), a weapon set 2 passive, mana sustain, curse
   or ailment protection, or a condition switched off in Configuration. Check those before suggesting a refund.
