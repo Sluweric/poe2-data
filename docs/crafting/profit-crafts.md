@@ -206,7 +206,7 @@ Crystallisation omen forces the removal onto that side, so the outcome is fixed.
 | Gear with one good-tier fire, cold or lightning resistance | Void Flux | 44 | that resistance becomes chaos resistance |
 | Weapon with strong but mixed elemental damage | Breath of Aldur rune | 3 | all elemental damage becomes cold; uses a socket |
 
-Sale prices for these are not checked. Search the item before and after, and craft only when the gap is above the cost.
+Weapons with the Essence of Battle are priced in [big-crafts.md](big-crafts.md); the others are not checked. Search the item before and after, and craft only when the gap is above the cost.
 
 ## 5. Currency-only trades
 
@@ -253,10 +253,12 @@ Pick up here. Status: **good** = numbers work; **open** = needs prices or missin
 | Forged uniques with under 20 listings (Pragmatism, Abyssus, Perfidy, Snakebite, Trampletoe) | open | Large gaps, but too few copies to trust, or the plain copy costs over 2 divines |
 | Tabula Rasa forge | no | 1,078 ex of materials, 22 copies, price down 60% in a week |
 | Bone and lich omen finishes (section 3) | open | Odds done; need base and sale prices |
-| Perfect essence and alloy finishes (section 4) | open | Outcome fixed; need base and sale prices |
-| Swift Alloy on rings and gloves, Transcendent on caster weapons, Sovereign on jewellery | open | Cost 13 to 100 plus omen; need prices |
+| Perfect Essence of Battle: daggers good, two-hand swords and bows no; other finishes of section 4 open | open | Prices and recipes in `docs/crafting/big-crafts.md` |
+| Essence of Horror on melee gloves with +2 melee and attack speed | open | Largest gap found, 10 to 16 divines in; sales check still to do (`docs/crafting/big-crafts.md`) |
+| Swift Alloy on attack rings | good | 25 to 50 in, asks 270 to 714; slow seller (`docs/crafting/big-crafts.md`) |
+| Swift Alloy on gloves, Transcendent on caster weapons, Sovereign on jewellery | open | Cost 13 to 100 plus omen; need prices |
 | Bloodvial of Komaki on crossbows (1 in 3 for Ice Fragments), Rithva on rings (1 in 5 for reservation) | open | Odds are from one guide and assume equal weights |
-| Basic Forgemarks (1 to 8 ex) on rares with one junk mod | open | The mark rolls the full pool at any tier, so most results are poor. Once per item |
+| Basic Forgemarks (1 to 8 ex) on rares with one junk mod | no | They work only up to item level 64 (poe2db), and the mark rolls the full pool at any tier. Once per item |
 | Greater and Perfect Forgemarks (126 to 2,244) | no | Too expensive for one random mod |
 | Abyss jewels: Preserved Cranium, with or without Omen of Putrefaction | no | 89 to 98 ex per try for random choices; +2% attribute adds nothing to a Rage jewel's price |
 | Fragments (Ancient, Faded and Weathered Crisis Fragments, Breachlord Sac, Kulemak's Invitation) | no | Boss entry items at 1,078 to 2,286 ex, not crafting material |
