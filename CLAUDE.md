@@ -22,6 +22,7 @@ wherever they disagree. 23 uniques are still name-only. Each doc's "1.0" section
 | --- | --- | --- |
 | Crafting rules, currency, omens, methods | `docs/crafting/README.md` | `data/items/currency.jsonl`, `data/mods/`, `data/items/essences.jsonl`, `data/items/socketables.jsonl` |
 | Crafts to sell for profit, with everything already checked | `docs/crafting/profit-crafts.md` | `data/items/unique-forging.jsonl`, `data/market/` |
+| Find new profitable crafts (the process, about 30 minutes) | `docs/crafting/finding-crafts.md` (skill: `.claude/skills/find-crafts/SKILL.md`) | `sources/crafting/craft-scan.json`, `data/market/craft-scan.jsonl` |
 | Classes and ascendancies (incl. 1.0 Duelist, Shadow) | `docs/classes/README.md` | `data/tree/classes.json`, `data/tree/nodes.jsonl` (`ascendancy`) |
 | Passive tree | `docs/tree/README.md` | `data/tree/nodes.jsonl`, `graph.json`, `classes.json` |
 | Skills, supports, tags | `docs/skills/README.md` | `data/skills/*.jsonl` (per-level numbers: `gem_levels.jsonl`), `indexes/support-compat.json` |
@@ -59,6 +60,7 @@ python3 -I scripts/treemap.py "<code>" --to "<new code>" --png map.png  # draw w
 python3 -I scripts/odds.py "<base>" <ilvl> [--prefix|--suffix] [--min-level N] [--exclude G1,G2]
 python3 -I scripts/finish.py "<base>" <ilvl> prefix|suffix --want "<text>" --buy <ex>  # best way to fill the last open mod, break-even price
 python3 -I scripts/forging.py profit [--max-cost 40]        # unique upgrades at the Verisium Anvil, ranked by profit
+python3 -I scripts/craft_scan.py plan <sets>|rank <file>|gone <file>|list  # price many jewel crafts on the trade site at once
 python3 -I scripts/prices.py [auto|"<League>"]             # poe.ninja snapshot: exchange items and uniques
 python3 -I scripts/my_builds.py check|next <name>          # Eric's saved builds: recalculate, best next nodes
 python3 -I scripts/db.py sql "<SELECT ...>"                 # SQL over all data (tables: db.py tables; guide: docs/data-model.md)

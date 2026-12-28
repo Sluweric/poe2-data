@@ -91,7 +91,8 @@ Quirks found 2026-12-10:
 - Option-type stats (Mageblood's "Legacy of X" is `explicit.stat_264262054` with an `option` per legacy) return 0
   results as search filters. Search by name, fetch the cheapest online listings and filter their mods in the page.
 - Ten fetches in a row with 1.5 s gaps got an HTML page instead of JSON, and the tab then moved to a sign-in page.
-  Space fetches by 3 s or more and stop at about 50 items per question.
+  Space fetches by 3 s or more. On 2026-12-28 more than 100 searches and fetches with 3 s gaps ran without a check;
+  larger scans go through `scripts/craft-scan.js`, which paces itself.
 - Cheapest listings include bait: "1 exalted -> 1 divine" sits next to "1400 exalted -> 1 divine" on the exchange.
 
 Keep it to a few searches per question (the helper waits between search and fetch). The trade site

@@ -5,6 +5,8 @@ sources: scripts/forging.py, scripts/finish.py, scripts/trade.js, data/items/uni
 ---
 # Profit crafts: buy something half finished, finish it, sell it
 
+This page is the result list. How to find new ones: [finding-crafts.md](finding-crafts.md).
+
 Index of crafts that look profitable, and a list of everything already checked. Prices in exalted (ex) unless noted.
 Refresh before acting: `python3 -I scripts/prices.py`, then the searches and commands below.
 
@@ -29,7 +31,7 @@ Rules: only one crafted modifier per item, so skip jewels that already have one.
 you are replacing, fill it with an Exalted Orb first. Not corrupted. "Good prefix" below = increased Global Physical,
 Attack, Melee or Sword damage.
 
-**Start with A, pair Attack + Melee.** It is cheap, the result is fixed if the side rule holds, and copies disappeared from the site while we watched.
+**Eric made and sold some of these on 2026-12-28: "it works".** Start with A, pair Attack + Melee. It is cheap, the result is fixed if the side rule holds, and copies disappeared from the site while we watched.
 
 | # | Buy | Add | Total cost | Result, asking price | Sales check and notes |
 | --- | --- | --- | --- | --- | --- |
@@ -53,6 +55,22 @@ Swords"; "# Suffix Modifiers" minimum 2; not "Gain # Rage on Melee Hit". Add 2.4
 | Global Physical + Attack | 1 | 2 to 13 | 573 |
 | Global Physical + Melee | 0.5 to 1 | 11 to 14 | 792 |
 
+**Bow jewels: Emerald + Liquid Paranoia** (10 ex, adds attack speed as a suffix; scan of 2026-12-28 20:55 UTC, `data/market/craft-scan.jsonl`).
+Same method: two of the prefixes below, two junk suffixes, no attack speed yet, nothing crafted. Prices in ex.
+
+| Pair | Base (3rd cheapest) | Finished (5th cheapest) | Finished ones listed |
+| --- | --- | --- | --- |
+| Projectile + Rare and Unique | 1 | 215 | 363 |
+| Bows + Rare and Unique | 3 | 179 | 372 |
+| Projectile + Attack | 18 | 250 | 678 |
+| Bows + Elemental | 25 | 268 | 608 |
+| Bows + Attack | 54 | 340 | 555 |
+| Attack + Rare and Unique | 89 | 357 | 320 |
+| Attack + Elemental (large budget) | 179 | 805 | 302 |
+
+"Rare and Unique" = "#% increased Damage with Hits against Rare and Unique Enemies". Sales check after only 6 minutes: 3 of 20 gone
+for Bows + Elemental, 0 of 20 for five other pairs. Test one before buying more.
+
 At 25% under the cheapest asking price, B makes about 400 to 620 ex and C about 400 to 470. Cheap bases for B and C go
 fast: those at 3 to 4 chaos had been listed for minutes, and by the tenth the price was 20 chaos. Use the
 site's live search and stop buying above about 1 divine. The exit from a mistake in A is small, so do A two or three
@@ -73,7 +91,7 @@ Emotions and what they add (wiki list, prices 2026-12-28; P = prefix, S = suffix
 | Concentrated Suffering | 378 | +1 or +2 Maximum Rage P | Movement speed S | Area of effect P |
 | Concentrated Isolation | 1,213 | Maximum resistances S | same | same |
 
-Checked and rejected: finished Sapphire caster and dagger jewels sell for 2 ex to 1 chaos. Emerald with movement speed
+Checked and rejected: finished Sapphire caster jewels sell for 1 ex to 3 chaos. Emerald with movement speed
 (378 for the emotion) sells at 1 to 2 divine, too thin. Abyss jewels: a Preserved Cranium costs 89 and gives three
 random choices from a large pool; a +2% attribute suffix from it adds nothing to the price of a Rage jewel.
 
@@ -189,7 +207,10 @@ Pick up here. Status: **good** = numbers work; **open** = needs prices or missin
 | --- | --- | --- |
 | Rage Rubies with Liquid Despair (section 1, A to C) | good | Untested: whether the removal side is fixed; sales of B and C beyond half an hour |
 | Ruby and Emerald budget jewels (section 1, D to F) | good | Small margins; see notes there |
-| Sapphire caster and dagger jewels | no | Finished ones sell for 2 to 18 ex |
+| Bow Emeralds with Liquid Paranoia (section 1) | good | Large gaps, sales not confirmed yet |
+| Emerald with Attack Speed + Movement Speed, Sapphire with Elemental + Energy Shield + Liquid Fear | open | Two to three times the cost at asking prices; sales unchecked |
+| Sapphire caster jewels with Liquid Paranoia | no | Finished ones at 54 ex or less; Elemental + Energy Shield costs as much as it sells for |
+| Dagger Sapphires with Liquid Fear | open | Daggers + Energy Shield: about 100 ex profit on a 126 ex cost; other pairs less. Sales unchecked |
 | Breach catalysts for quality on amulets and rings | open | Not priced: 6 to 121 ex each, several needed per item |
 | Contempt jewels (+1 prefix allowed) with three good prefixes | open | Listed at 20 to 100 divine, five copies; needs many divines to try |
 | +1 all skills amulets with Omen of the Sovereign | no | About break-even with high variance |
