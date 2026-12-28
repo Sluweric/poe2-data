@@ -55,21 +55,38 @@ Swords"; "# Suffix Modifiers" minimum 2; not "Gain # Rage on Melee Hit". Add 2.4
 | Global Physical + Attack | 1 | 2 to 13 | 573 |
 | Global Physical + Melee | 0.5 to 1 | 11 to 14 | 792 |
 
-**Bow jewels: Emerald + Liquid Paranoia** (10 ex, adds attack speed as a suffix; scan of 2026-12-28 20:55 UTC, `data/market/craft-scan.jsonl`).
-Same method: two of the prefixes below, two junk suffixes, no attack speed yet, nothing crafted. Prices in ex.
+**Second scan, 2026-12-28 about 21:38 UTC, in ex** (`data/market/craft-scan.jsonl`, keys `melee-rage: ...`). "Max Rage" = +1 or
++2 Maximum Rage (rows B and C). The sales check was after only 5 to 7 minutes, so it says little.
 
-| Pair | Base (3rd cheapest) | Finished (5th cheapest) | Finished ones listed |
-| --- | --- | --- | --- |
-| Projectile + Rare and Unique | 1 | 215 | 363 |
-| Bows + Rare and Unique | 3 | 179 | 372 |
-| Projectile + Attack | 18 | 250 | 678 |
-| Bows + Elemental | 25 | 268 | 608 |
-| Bows + Attack | 54 | 340 | 555 |
-| Attack + Rare and Unique | 89 | 357 | 320 |
-| Attack + Elemental (large budget) | 179 | 805 | 302 |
+| Pair | Base (3rd cheapest) | Finished (3rd and 5th cheapest) | Finished ones listed | Gone |
+| --- | --- | --- | --- | --- |
+| Global Physical + Max Rage (cheapest way into B) | 179, first two 36 and 89 | 983, 1,071 | 197 | 0 of 20 |
+| Swords + Max Rage | 894, first two 268 and 357 | 1,428, 2,141 | 173 | 1 of 20 |
+| Swords + Melee | 179 | 626, 715 | 549 | 1 of 20 |
+| Attack + Melee | 36 | 358, 447 | 573 | 1 of 20 |
+| Swords + Global Physical | 12 | 375, 357 | 484 | 1 of 20 |
+| Swords + Attack | 89 | 358, 393 | 527 | 1 of 20 |
 
-"Rare and Unique" = "#% increased Damage with Hits against Rare and Unique Enemies". Sales check after only 6 minutes: 3 of 20 gone
-for Bows + Elemental, 0 of 20 for five other pairs. Test one before buying more.
+Melee + Max Rage (base 714 or more) and Attack + Max Rage (base 1,785) leave too little for the money at risk.
+
+**Bow jewels: Emerald + Liquid Paranoia** (10 ex, adds attack speed as a suffix; scan of 2026-12-28 20:55 UTC, sales check
+about 45 minutes later, `data/market/craft-scan.jsonl`). Same method: two of the prefixes below, two junk suffixes, no attack
+speed yet, nothing crafted. Prices in ex. Sorted by sales.
+
+| Pair | Base (3rd cheapest) | Finished (5th cheapest) | Finished ones listed | Gone in 45 min |
+| --- | --- | --- | --- | --- |
+| Bows + Projectile | 18 | 215 | 892 | 9 of 20 |
+| **Bows + Elemental** (best start) | 25 | 268 | 608 | 5 of 20 |
+| Attack + Elemental (large budget) | 179 to 268 | 714 to 805 | 302 | 5 of 20 |
+| Projectile + Attack | 18 | 250 | 678 | 4 of 20 |
+| Bows + Attack | 54 | 340 | 555 | 3 of 20 |
+| Attack + Rare and Unique | 89 | 357 | 320 | 3 of 20 |
+| Projectile + Elemental | 18 | 215 | 1,065 | 2 of 20 |
+| Projectile + Rare and Unique | 1 | 215 | 363 | 1 of 20 |
+| Bows + Rare and Unique | 3 | 179 | 372 | 0 of 20 |
+
+"Rare and Unique" = "#% increased Damage with Hits against Rare and Unique Enemies". Those bases are nearly free because the
+finished ones hardly sell. Gone can also mean taken down or repriced.
 
 At 25% under the cheapest asking price, B makes about 400 to 620 ex and C about 400 to 470. Cheap bases for B and C go
 fast: those at 3 to 4 chaos had been listed for minutes, and by the tenth the price was 20 chaos. Use the
@@ -207,10 +224,13 @@ Pick up here. Status: **good** = numbers work; **open** = needs prices or missin
 | --- | --- | --- |
 | Rage Rubies with Liquid Despair (section 1, A to C) | good | Untested: whether the removal side is fixed; sales of B and C beyond half an hour |
 | Ruby and Emerald budget jewels (section 1, D to F) | good | Small margins; see notes there |
-| Bow Emeralds with Liquid Paranoia (section 1) | good | Large gaps, sales not confirmed yet |
-| Emerald with Attack Speed + Movement Speed, Sapphire with Elemental + Energy Shield + Liquid Fear | open | Two to three times the cost at asking prices; sales unchecked |
+| Bow Emeralds with Liquid Paranoia (section 1) | good | Bows + Elemental, Bows + Projectile, Projectile + Attack and Attack + Elemental sell; pairs with Rare and Unique hardly do. Nobody here has made one yet |
+| Sapphire with Elemental + Energy Shield + Liquid Fear | open | Cost 268, sells about 536; 4 of 20 gone in 40 minutes. Needs over 250 ex per try |
+| Emerald with Attack Speed + Movement Speed + Diluted Liquid Greed | no | Cost 270, asks 714, but 1 of 20 gone in 38 minutes |
+| Critical-hit Rubies with Liquid Fear, six prefix pairs | no | The Fear costs 125; finished ones sell for 250 or less, so break-even at best |
+| Defence jewels: Emerald with Max Lightning Res + Movement Speed, Sapphire with Max Cold Res, Cast Speed or Mana before Life | no | Either 10 to 15 finished ones listed for days, or finished ones at 54 ex or less |
 | Sapphire caster jewels with Liquid Paranoia | no | Finished ones at 54 ex or less; Elemental + Energy Shield costs as much as it sells for |
-| Dagger Sapphires with Liquid Fear | open | Daggers + Energy Shield: about 100 ex profit on a 126 ex cost; other pairs less. Sales unchecked |
+| Dagger Sapphires with Liquid Fear | open | Daggers + Energy Shield: about 100 ex profit on a 126 ex cost, 2 of 20 gone in 42 minutes; other pairs less |
 | Breach catalysts for quality on amulets and rings | open | Not priced: 6 to 121 ex each, several needed per item |
 | Contempt jewels (+1 prefix allowed) with three good prefixes | open | Listed at 20 to 100 divine, five copies; needs many divines to try |
 | +1 all skills amulets with Omen of the Sovereign | no | About break-even with high variance |
