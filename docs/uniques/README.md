@@ -35,6 +35,9 @@ including 8 jewels/rings PoB generates at runtime such as Megalomaniac); 42 are 
 rebalanced (126 in this file), with the line number in the notes. Before using a unique's mods, check
 `patch_changes`.
 
+Since the 1.0.1.2.2 rebuild (2026-12-28) Path of Building ships 1.0 uniques: 521 records, 23 of them name-only. Counts
+and "0.5 data" remarks elsewhere on this page describe the state before that.
+
 ## How uniques are obtained
 
 1. **World drops** (`drop_restricted: false`): any area at or above the base's drop level. These can also be

@@ -11,7 +11,7 @@ sources: https://poe.ninja/poe2/economy, https://poe.ninja/docs/api, scripts/pri
 
 | File | Holds | Fields |
 | --- | --- | --- |
-| `ninja-<league>.jsonl` | Exchange items: Currency, Fragments, Runes, Essences, SoulCores, Idols, Expedition, Delirium, Breach, Ritual (omens), UncutGems, LineageSupportGems, Abyss | `category`, `name`, `divine_value`, `volume_divine`, `change_7d_pct` |
+| `ninja-<league>.jsonl` | Exchange items: Currency, Fragments, Runes, Essences, SoulCores, Idols, Expedition, Delirium, Breach, Ritual (omens), UncutGems, LineageSupportGems, Abyss, Verisium (alloys, crests, ores), Forgemarks (irons, hides, golds, Bloodvials) | `category`, `name`, `divine_value`, `volume_divine`, `change_7d_pct` |
 | `ninja-<league>-uniques.jsonl` | Unique items from public stash listings: UniqueWeapons, UniqueArmours, UniqueAccessories, UniqueJewels, UniqueFlasks, UniqueCharms, UniqueTablets, UniqueSanctumRelics | `category`, `name`, `base`, `corrupted`, `divine_value`, `listing_count`, `change_7d_pct` |
 
 Each has a `.meta.json` with the time and the chaos/exalted per divine rates. With no argument (or `auto`) the

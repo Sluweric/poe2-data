@@ -23,7 +23,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from common import write_jsonl, write_json  # noqa: E402
 
 EXCHANGE_TYPES = ["Currency", "Fragments", "Runes", "Essences", "SoulCores", "Idols", "Expedition", "Delirium",
-                  "Breach", "Ritual", "UncutGems", "LineageSupportGems", "Abyss"]
+                  "Breach", "Ritual", "UncutGems", "LineageSupportGems", "Abyss",
+                  "Verisium", "Forgemarks"]  # the last two found 2026-12-28: alloys, crests, Verisium; reforging hides, irons, golds, vials
 # Type names checked against the API on 2026-12-10 (others return 404).
 UNIQUE_TYPES = ["UniqueWeapons", "UniqueArmours", "UniqueAccessories", "UniqueJewels", "UniqueFlasks",
                 "UniqueCharms", "UniqueTablets", "UniqueSanctumRelics"]

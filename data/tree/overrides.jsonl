@@ -291,8 +291,6 @@
 {"id":"56618","node_id":"AscendancyRanger3Notable7_3","name":"Fulminating Concoction","stats":["Grants Skill: <underline>{Fulminating Concoction}"]}
 {"id":"58379","node_id":"AscendancyRanger3Notable7_4","name":"Acidic Concoction","stats":["Grants Skill: <underline>{Acidic Concoction}"]}
 {"id":"9710","node_id":"AscendancyRanger3Notable7_5","name":"Bleeding Concoction","stats":["Grants Skill: <underline>{Bleeding Concoction}"]}
-{"id":"12795","node_id":"AscendancyRanger3Notable8_1","name":"Path of the Sorceress","stats":["Can Allocate Passive Skills from the Sorceress's starting point","Grants 4 Passive Skill Points"]}
-{"id":"57253","node_id":"AscendancyRanger3Notable8_3","name":"Path of the Warrior","stats":["Can Allocate Passive Skills from the Warrior's starting point","Grants 4 Passive Skill Points"]}
 {"id":"60556","node_id":"AscendancyWitch1Notable8_1","name":"Surrender to Beidat","stats":["Grants Skill: <underline>{Covenant of Beidat}"]}
 {"id":"14424","node_id":"AscendancyWitch1Notable8_2","name":"Surrender to Ghorr","stats":["Grants Skill: <underline>{Covenant of Ghorr}"]}
 {"id":"10155","node_id":"AscendancyWitch1Notable8_3","name":"Surrender to K'Tash","stats":["Grants Skill: <underline>{Covenant of K'Tash}"]}
@@ -315,10 +313,25 @@
 {"id":"996","node_id":"AscendancyDuelist2Notable9b","name":"Crusade of Faith","stats":["Skills which require Glory generate 3 Glory every 2 seconds","15% more Damage while Surrounded","15% less Damage taken while a single Rare or Unique enemy is in your Presence"]}
 {"id":"176","node_id":"AscendancyShadow1Notable7a","name":"Veil of Night","stats":["Deflected Hits do not break Stealth","Grants Skill: <underline>{Into The Shadows}"]}
 {"id":"7897","node_id":"AscendancyShadow1Notable7b","name":"Elusive Shade","stats":["Deflect all Hits while in Stealth","Grants Skill: <underline>{Into The Shadows}"]}
-{"id":"53147","node_id":"AscendancyShadow2Notable3a","name":"Target: Cadigan's Forge","stats":["• +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour","• +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour","• Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation","Grants Skill: <underline>{Leylines}"]}
-{"id":"51605","node_id":"AscendancyShadow2Notable3b","name":"Target: Cadigan's Forge","stats":["• +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour","• +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour","• Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation","Grants Skill: <underline>{Remnants of Kalguur}"]}
-{"id":"9043","node_id":"AscendancyShadow2Notable3c","name":"Target: Cadigan's Forge","stats":["• +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour","• +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour","• Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation","Grants Skill: <underline>{Conductive Runes}"]}
-{"id":"53928","node_id":"AscendancyShadow2Notable3d","name":"Target: Cadigan's Forge","stats":["• +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour","• +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour","• Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation","Grants Skill: <underline>{Fragments Of The Past}"]}
+{"id":"53147","node_id":"AscendancyShadow2Notable3a","name":"Target: Cadigan's Forge","stats":["• +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour","• +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour","• Chosen Skill has 100% increased Runic Ward Cost Efficiency and no base Reservation","Grants Skill: <underline>{Leylines}"]}
+{"id":"51605","node_id":"AscendancyShadow2Notable3b","name":"Target: Cadigan's Forge","stats":["• +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour","• +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour","• Chosen Skill has 100% increased Runic Ward Cost Efficiency and no base Reservation","Grants Skill: <underline>{Remnants of Kalguur}"]}
+{"id":"9043","node_id":"AscendancyShadow2Notable3c","name":"Target: Cadigan's Forge","stats":["• +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour","• +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour","• Chosen Skill has 100% increased Runic Ward Cost Efficiency and no base Reservation","Grants Skill: <underline>{Conductive Runes}"]}
+{"id":"53928","node_id":"AscendancyShadow2Notable3d","name":"Target: Cadigan's Forge","stats":["• +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour","• +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour","• Chosen Skill has 100% increased Runic Ward Cost Efficiency and no base Reservation","Grants Skill: <underline>{Fragments Of The Past}"]}
 {"id":"15108","node_id":"AscendancyShadow2Notable4a","name":"Maligaro's Perfection","stats":["Grants Item: <underline>{Maligaro's Perfection}"]}
 {"id":"42117","node_id":"AscendancyShadow2Notable4b","name":"Izaro's Prototype","stats":["Grants Skill: <underline>{Izaro's Prototype}"]}
 {"id":"54955","node_id":"AscendancyShadow2Notable4c","name":"Cadigan's Masterwork","stats":["Grants Skill: <underline>{Cadigan's Masterwork}"]}
+{"id":"59392","node_id":"QuestFlagRewardPassiveMedallionSerpentActive____","name":"Kabala Clan Relic","stats":["+1 Charm Slot","30% increased Charm Charges gained"]}
+{"id":"53229","node_id":"QuestFlagRewardPassiveMedallionHyenaActive","name":"Sun Clan Relic","stats":["30% increased Charm Effect Duration","+1 Charm Slot"]}
+{"id":"51539","node_id":"QuestFlagRewardPassiveSnakeLadyPotionUsed1","name":"Venom Draught of Stone","stats":["25% increased Stun Threshold"]}
+{"id":"1322","node_id":"QuestFlagRewardPassiveSnakeLadyPotionUsed2","name":"Venom Draught of the Veil","stats":["30% increased Elemental Ailment Threshold"]}
+{"id":"23584","node_id":"QuestFlagRewardPassiveSnakeLadyPotionUsed3","name":"Venom Draught of Clarity","stats":["25% increased Mana Regeneration Rate"]}
+{"id":"27836","node_id":"QuestFlagRewardPassiveTattoo1Used","name":"Dexterity Tattoo of Tawhoa","stats":["+5 to Dexterity"]}
+{"id":"24890","node_id":"QuestFlagRewardPassiveTattoo1_2Used","name":"Lightning Tattoo of Tawhoa","stats":["+5% to Lightning Resistance"]}
+{"id":"29191","node_id":"QuestFlagRewardPassiveTattoo2Used","name":"Intelligence Tattoo of Tasalio","stats":["+5 to Intelligence"]}
+{"id":"37405","node_id":"QuestFlagRewardPassiveTattoo2_2Used","name":"Cold Tattoo of Tasalio","stats":["+5% to Cold Resistance"]}
+{"id":"28411","node_id":"QuestFlagRewardPassiveTattoo3Used","name":"Strength Tattoo of Ngamahu","stats":["+5 to Strength"]}
+{"id":"47471","node_id":"QuestFlagRewardPassiveTattoo3_2Used_","name":"Fire Tattoo of Ngamahu","stats":["+5% to Fire Resistance"]}
+{"id":"37114","node_id":"QuestFlagRewardPassiveJusticeScaleActive1_","name":"Goddess of Justice","stats":["30% increased Life Recovery from Flasks"]}
+{"id":"57480","node_id":"QuestFlagRewardPassiveJusticeScaleActive2","name":"Goddess of Justice","stats":["30% increased Mana Recovery from Flasks"]}
+{"id":"53541","node_id":"QuestFlagRewardPassiveAct4KaomTotemUsed","name":"Kaom's Lesson","stats":["30% increased Armour, Evasion and Energy Shield"]}
+{"id":"28333","node_id":"QuestFlagRewardPassiveAct4RakiataTotemUsed","name":"Rakiata's Lesson","stats":["+15% of Armour also applies to Elemental Damage","Gain Deflection Rating equal to 12% of Evasion Rating","12% faster start of Energy Shield Recharge"]}

@@ -23,6 +23,7 @@
 {"id":"SoulCoreSpecial29","name":"Atziri's Soul Core of Devotion","item_class":"SoulCore","effects":{"Helmet":["Corrupting will always result in change","1% increased Spirit for each Corrupted Item Equipped"]}}
 {"id":"SoulCoreSpecial32","name":"Atziri's Soul Core of Inoculation","item_class":"SoulCore","effects":{"Boots":["Corrupting will always result in change","+2% to Chaos Resistance for each Corrupted Item Equipped"]}}
 {"id":"SoulCoreSpecial30","name":"Atziri's Soul Core of Vitality","item_class":"SoulCore","effects":{"Body Armour":["Corrupting will always result in change","1% increased Maximum Life for each Corrupted Item Equipped"]}}
+{"id":"IdolBat","name":"Bat Idol","item_class":"SoulCore","effects":{"Boots":["Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage"],"Sceptre":["Minions Leech 8% of Physical Attack Damage as Life"]}}
 {"id":"TalismanBear","name":"Bear Idol","item_class":"SoulCore","effects":{"Helmet":["10% increased Area of Effect"],"Sceptre":["Allies in your Presence deal 12 to 18 added Attack Physical Damage"]}}
 {"id":"RuneConvertChaos","name":"Betrayal of Aldur","item_class":"SoulCore","effects":{"Martial Or Caster Weapon":["Transforms all Fire, Cold and Lightning modifiers on the item into equivalent Chaos modifiers"]}}
 {"id":"TalismanBoar","name":"Boar Idol","item_class":"SoulCore","effects":{"Gloves":["Gain 1 Rage on Melee Hit"],"Sceptre":["Allies in your Presence Regenerate 0.5% of your Maximum Life per second"]}}

@@ -7,7 +7,8 @@ sources: data/items/currency.jsonl, data/mods/, poe2wiki Crafting and Item pages
 
 Read this first, then [currency.md](currency.md) (what every orb and omen does) and
 [methods.md](methods.md) (which order to use them in). Special systems are in
-[special-systems.md](special-systems.md).
+[special-systems.md](special-systems.md). Crafts to make money with, and what was already checked:
+[profit-crafts.md](profit-crafts.md).
 
 ## The item model
 
@@ -73,9 +74,10 @@ From `sources/patch-notes/1.0.0.md`, section "Item Changes". The mod, base and c
   `ConquerorsReforge*` in `data/items/currency.jsonl`): a Forgemark replaces "a modifier of your choice" (weapon
   or quiver: Crimson / Sanguine / Sovereign Iron; armour or belt: Scarlet / Incurable / Undying Hide; amulet or
   ring: Vermilion / Auric / Eternal Gold, for Forgemark / Greater / Perfect; jewel: Raw Bloodstone); Crimson
-  Copper / Leather / Silver apply an Upgrading Forgemark (raise that mod's tier at the bench); Bloodvials of
+  Copper / Leather / Silver, renamed Sanguar Resin / Thread / Oil in 1.0.0c, apply an Upgrading Forgemark (raise that mod's tier at the bench); Bloodvials of
   Eldra (armour), Komaki (weapon), Rithva (amulet or ring) and Sevira (amulet or belt) apply a Bloodmark in place
-  of a suffix. Which mods a mark rolls is not in the data (`docs/known-gaps.md`).
+  of a suffix. Guides (27 Dec 2026) say a Forgemark rolls the item's normal pool and a Bloodmark a small own pool; an item
+  can be reforged once and must have no fractured mod. The game data does not state the odds (`docs/known-gaps.md`).
 - Shield classes in the data since 1.0: `TowerShield` (Str), `CrestShield` (Str/Int), `Targe` (Str/Dex,
   grants Parry); mod pools `Tower_Shields.json`, `Crest_Shields.json`, `Targes.json`.
 - The Reforging Bench is renamed Forgemaster's Bench. The Hooded One can turn skill and support gems back

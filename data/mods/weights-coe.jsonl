@@ -1132,7 +1132,6 @@
 {"mod_id":"SpellDamage1","coe_base":"Amulet","weight":1000,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"SpellDamage2","coe_base":"Amulet","weight":1000,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"SpellDamage3","coe_base":"Amulet","weight":1000,"coe_text":"#% increased Spell Damage"}
-{"mod_id":"SpellDamage4","coe_base":"Amulet","weight":1000,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"SpellDamage5","coe_base":"Amulet","weight":1000,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"SpellDamage6","coe_base":"Amulet","weight":1000,"coe_text":"#% increased Spell Damage"}
 {"mod_id":"Strength1","coe_base":"Amulet","weight":1000,"coe_text":"+# to Strength"}
@@ -8577,7 +8576,6 @@
 {"mod_id":"AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude","coe_base":"One Hand Sword","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict"}
 {"mod_id":"AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage","coe_base":"One Hand Sword","weight":1,"coe_text":"#% increased Damage if you have used a skill from Ready Stance Recently"}
 {"mod_id":"AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration","coe_base":"One Hand Sword","weight":1,"coe_text":"#% increased Duration of Damaging Ailments on Enemies"}
-{"mod_id":"AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction","coe_base":"One Hand Sword","weight":1,"coe_text":"#% increased Movement Speed Penalty while Readied"}
 {"mod_id":"AbyssModAllMacesKurgalSuffixCostEfficiencyOfAttackSkills","coe_base":"One Hand Sword","weight":1,"coe_text":"#% increased Cost Efficiency of Attacks"}
 {"mod_id":"AbyssModGenWeaponAmanamuPrefixFirePenetration","coe_base":"One Hand Sword","weight":1,"coe_text":"Hits with this Weapon Penetrate #% Fire Resistance"}
 {"mod_id":"AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency","coe_base":"One Hand Sword","weight":1,"coe_text":"#% increased Spirit Reservation Efficiency of Skills"}
@@ -11425,7 +11423,6 @@
 {"mod_id":"AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude","coe_base":"Two Hand Sword","weight":1,"coe_text":"#% increased Magnitude of Damaging Ailments you inflict"}
 {"mod_id":"AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage","coe_base":"Two Hand Sword","weight":1,"coe_text":"#% increased Damage if you have used a skill from Ready Stance Recently"}
 {"mod_id":"AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration","coe_base":"Two Hand Sword","weight":1,"coe_text":"#% increased Duration of Damaging Ailments on Enemies"}
-{"mod_id":"AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction","coe_base":"Two Hand Sword","weight":1,"coe_text":"#% increased Movement Speed Penalty while Readied"}
 {"mod_id":"AbyssModAllMacesKurgalSuffixCostEfficiencyOfAttackSkills","coe_base":"Two Hand Sword","weight":1,"coe_text":"#% increased Cost Efficiency of Attacks"}
 {"mod_id":"AbyssModGenWeaponAmanamuPrefixFirePenetration","coe_base":"Two Hand Sword","weight":1,"coe_text":"Hits with this Weapon Penetrate #% Fire Resistance"}
 {"mod_id":"AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency","coe_base":"Two Hand Sword","weight":1,"coe_text":"#% increased Spirit Reservation Efficiency of Skills"}

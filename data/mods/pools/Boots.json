@@ -10146,7 +10146,8 @@
  "str_armour,karui_basetype,runeforged,boots,armour,default": {
   "bases": [
    "Runeforged Reefsteel Greaves",
-   "Runeforged Tasalian Greaves"
+   "Runeforged Tasalian Greaves",
+   "Runemastered Reefsteel Greaves"
   ],
   "mods": {
    "suffix": {
@@ -11426,7 +11427,8 @@
    "Runeforged Leatherplate Boots",
    "Runeforged Serpentscale Boots",
    "Runeforged Studded Boots",
-   "Runemastered Cinched Boots"
+   "Runemastered Cinched Boots",
+   "Runemastered Featherweight Boots"
   ],
   "mods": {
    "suffix": {
@@ -14918,7 +14920,8 @@
  },
  "dex_int_armour,ezomyte_basetype,runeforged,boots,armour,default": {
   "bases": [
-   "Runeforged Frayed Shoes"
+   "Runeforged Frayed Shoes",
+   "Runemastered Frayed Shoes"
   ],
   "mods": {
    "suffix": {
@@ -16276,6 +16279,440 @@
     },
     "LightningResistance": {
      "CorruptionLightningResistance1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "MaximumLightningResistance": {
+     "CorruptionMaximumLightningResistance1": 1
+    },
+    "MovementVelocity": {
+     "CorruptionMovementVelocity1": 1
+    },
+    "SlowPotency": {
+     "CorruptionSlowPotency1": 1
+    }
+   }
+  }
+ },
+ "str_armour,oriath_basetype,runeforged,boots,armour,default": {
+  "bases": [
+   "Runemastered Monument Greaves"
+  ],
+  "mods": {
+   "suffix": {
+    "ArmourAppliesToElementalDamage": {
+     "ArmourAppliesToElementalDamage1": 1,
+     "ArmourAppliesToElementalDamage2": 16,
+     "ArmourAppliesToElementalDamage3": 36,
+     "ArmourAppliesToElementalDamage4": 48,
+     "ArmourAppliesToElementalDamage5": 66
+    },
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "ItemFoundRarityIncrease": {
+     "ItemFoundRarityIncrease1": 3,
+     "ItemFoundRarityIncrease2": 24,
+     "ItemFoundRarityIncrease3": 40
+    },
+    "LifeRegeneration": {
+     "LifeRegeneration1": 1,
+     "LifeRegeneration2": 5,
+     "LifeRegeneration3": 11,
+     "LifeRegeneration4": 17,
+     "LifeRegeneration5": 26,
+     "LifeRegeneration6": 35,
+     "LifeRegeneration7": 47,
+     "LifeRegeneration8_": 58
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ReducedChillDuration": {
+     "ReducedChillDuration1": 20,
+     "ReducedChillDuration2": 36,
+     "ReducedChillDuration3": 49,
+     "ReducedChillDuration4": 63,
+     "ReducedChillDuration5": 75
+    },
+    "ReducedFreezeDuration": {
+     "ReducedFreezeDuration1": 20,
+     "ReducedFreezeDuration2": 36,
+     "ReducedFreezeDuration3": 49,
+     "ReducedFreezeDuration4": 63,
+     "ReducedFreezeDuration5": 75
+    },
+    "ReducedShockDuration": {
+     "ReducedShockDuration1": 20,
+     "ReducedShockDuration2": 36,
+     "ReducedShockDuration3": 49,
+     "ReducedShockDuration4": 63,
+     "ReducedShockDuration5": 75
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    },
+    "StunThreshold": {
+     "StunThreshold1": 1,
+     "StunThreshold2": 8,
+     "StunThreshold3": 15,
+     "StunThreshold4": 22,
+     "StunThreshold5": 29,
+     "StunThreshold6": 36,
+     "StunThreshold7": 45,
+     "StunThreshold8": 54,
+     "StunThreshold9": 63,
+     "StunThreshold10": 72,
+     "StunThreshold11": 80
+    }
+   },
+   "prefix": {
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "LocalArmourAndStunThreshold": {
+     "LocalArmourAndStunThreshold1": 10,
+     "LocalArmourAndStunThreshold2": 19,
+     "LocalArmourAndStunThreshold3": 38,
+     "LocalArmourAndStunThreshold4": 48,
+     "LocalArmourAndStunThreshold5": 63,
+     "LocalArmourAndStunThreshold6": 74
+    },
+    "LocalPhysicalDamageReductionRating": {
+     "LocalIncreasedPhysicalDamageReductionRating1": 1,
+     "LocalIncreasedPhysicalDamageReductionRating2": 8,
+     "LocalIncreasedPhysicalDamageReductionRating3": 16,
+     "LocalIncreasedPhysicalDamageReductionRating4": 25,
+     "LocalIncreasedPhysicalDamageReductionRating5": 33,
+     "LocalIncreasedPhysicalDamageReductionRating6": 46,
+     "LocalIncreasedPhysicalDamageReductionRating7__": 54
+    },
+    "LocalPhysicalDamageReductionRatingPercent": {
+     "LocalIncreasedPhysicalDamageReductionRatingPercent1": 2,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent2": 16,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent3": 35,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent4": 46,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent5": 54,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent6": 60,
+     "LocalIncreasedPhysicalDamageReductionRatingPercent7": 65
+    },
+    "MovementVelocity": {
+     "MovementVelocity1": 1,
+     "MovementVelocity2": 16,
+     "MovementVelocity3": 33,
+     "MovementVelocity4": 46,
+     "MovementVelocity5": 65,
+     "MovementVelocity6": 82
+    }
+   },
+   "corrupted": {
+    "ColdResistance": {
+     "CorruptionColdResistance1": 1
+    },
+    "FireResistance": {
+     "CorruptionFireResistance1": 1
+    },
+    "FreezeThreshold": {
+     "CorruptionIncreasedFreezeThreshold1": 1
+    },
+    "IncreasedStunThreshold": {
+     "CorruptionIncreasedStunThreshold1": 1
+    },
+    "LightningResistance": {
+     "CorruptionLightningResistance1": 1
+    },
+    "LocalAttributeRequirements": {
+     "CorruptionReducedLocalAttributeRequirements1": 1
+    },
+    "LocalPhysicalDamageReductionRatingPercent": {
+     "CorruptionLocalIncreasedPhysicalDamageReductionRatingPercent1": 1
+    },
+    "MaximumLightningResistance": {
+     "CorruptionMaximumLightningResistance1": 1
+    },
+    "MovementVelocity": {
+     "CorruptionMovementVelocity1": 1
+    },
+    "SlowPotency": {
+     "CorruptionSlowPotency1": 1
+    }
+   }
+  }
+ },
+ "str_dex_armour,thebeast_basetype,runeforged,boots,armour,default": {
+  "bases": [
+   "Runemastered Bold Sabatons"
+  ],
+  "mods": {
+   "suffix": {
+    "ArmourAppliesToElementalDamage": {
+     "ArmourAppliesToElementalDamage1": 1,
+     "ArmourAppliesToElementalDamage2": 16,
+     "ArmourAppliesToElementalDamage3": 36,
+     "ArmourAppliesToElementalDamage4": 48,
+     "ArmourAppliesToElementalDamage5": 66
+    },
+    "ChaosResistance": {
+     "ChaosResist1": 16,
+     "ChaosResist2": 30,
+     "ChaosResist3": 44,
+     "ChaosResist4": 56,
+     "ChaosResist5": 68,
+     "ChaosResist6": 81
+    },
+    "ColdResistance": {
+     "ColdResist1": 1,
+     "ColdResist2": 14,
+     "ColdResist3": 26,
+     "ColdResist4": 38,
+     "ColdResist5": 50,
+     "ColdResist6": 60,
+     "ColdResist7": 71,
+     "ColdResist8": 82
+    },
+    "Dexterity": {
+     "Dexterity1": 1,
+     "Dexterity2": 11,
+     "Dexterity3": 22,
+     "Dexterity4": 33,
+     "Dexterity5": 44,
+     "Dexterity6": 55,
+     "Dexterity7": 66,
+     "Dexterity8": 74
+    },
+    "EvasionAppliesToDeflection": {
+     "EvasionGrantsDeflection1": 1,
+     "EvasionGrantsDeflection2": 16,
+     "EvasionGrantsDeflection3": 36,
+     "EvasionGrantsDeflection4": 48,
+     "EvasionGrantsDeflection5": 66
+    },
+    "FireResistance": {
+     "FireResist1": 1,
+     "FireResist2": 12,
+     "FireResist3": 24,
+     "FireResist4": 36,
+     "FireResist5": 48,
+     "FireResist6": 60,
+     "FireResist7": 71,
+     "FireResist8": 82
+    },
+    "ItemFoundRarityIncrease": {
+     "ItemFoundRarityIncrease1": 3,
+     "ItemFoundRarityIncrease2": 24,
+     "ItemFoundRarityIncrease3": 40
+    },
+    "LifeRegeneration": {
+     "LifeRegeneration1": 1,
+     "LifeRegeneration2": 5,
+     "LifeRegeneration3": 11,
+     "LifeRegeneration4": 17,
+     "LifeRegeneration5": 26,
+     "LifeRegeneration6": 35,
+     "LifeRegeneration7": 47,
+     "LifeRegeneration8_": 58
+    },
+    "LightningResistance": {
+     "LightningResist1": 1,
+     "LightningResist2": 13,
+     "LightningResist3": 25,
+     "LightningResist4": 37,
+     "LightningResist5": 49,
+     "LightningResist6": 60,
+     "LightningResist7": 71,
+     "LightningResist8": 82
+    },
+    "LocalAttributeRequirements": {
+     "ReducedLocalAttributeRequirements1": 24,
+     "ReducedLocalAttributeRequirements2": 32,
+     "ReducedLocalAttributeRequirements3": 40,
+     "ReducedLocalAttributeRequirements4": 52,
+     "ReducedLocalAttributeRequirements5": 60
+    },
+    "ReducedChillDuration": {
+     "ReducedChillDuration1": 20,
+     "ReducedChillDuration2": 36,
+     "ReducedChillDuration3": 49,
+     "ReducedChillDuration4": 63,
+     "ReducedChillDuration5": 75
+    },
+    "ReducedFreezeDuration": {
+     "ReducedFreezeDuration1": 20,
+     "ReducedFreezeDuration2": 36,
+     "ReducedFreezeDuration3": 49,
+     "ReducedFreezeDuration4": 63,
+     "ReducedFreezeDuration5": 75
+    },
+    "ReducedShockDuration": {
+     "ReducedShockDuration1": 20,
+     "ReducedShockDuration2": 36,
+     "ReducedShockDuration3": 49,
+     "ReducedShockDuration4": 63,
+     "ReducedShockDuration5": 75
+    },
+    "Strength": {
+     "Strength1": 1,
+     "Strength2": 11,
+     "Strength3": 22,
+     "Strength4": 33,
+     "Strength5": 44,
+     "Strength6": 55,
+     "Strength7": 66,
+     "Strength8": 74
+    },
+    "StunThreshold": {
+     "StunThreshold1": 1,
+     "StunThreshold2": 8,
+     "StunThreshold3": 15,
+     "StunThreshold4": 22,
+     "StunThreshold5": 29,
+     "StunThreshold6": 36,
+     "StunThreshold7": 45,
+     "StunThreshold8": 54,
+     "StunThreshold9": 63,
+     "StunThreshold10": 72,
+     "StunThreshold11": 80
+    }
+   },
+   "prefix": {
+    "IncreasedLife": {
+     "IncreasedLife1": 1,
+     "IncreasedLife2": 6,
+     "IncreasedLife3": 16,
+     "IncreasedLife4": 24,
+     "IncreasedLife5": 33,
+     "IncreasedLife6": 38,
+     "IncreasedLife7": 46,
+     "IncreasedLife8": 54,
+     "IncreasedLife9": 60
+    },
+    "IncreasedMana": {
+     "IncreasedMana1": 1,
+     "IncreasedMana2": 6,
+     "IncreasedMana3": 16,
+     "IncreasedMana4": 25,
+     "IncreasedMana5": 33,
+     "IncreasedMana6": 38,
+     "IncreasedMana7": 46,
+     "IncreasedMana8": 54,
+     "IncreasedMana9": 60
+    },
+    "LocalArmourAndEvasion": {
+     "LocalIncreasedArmourAndEvasion1": 2,
+     "LocalIncreasedArmourAndEvasion2": 16,
+     "LocalIncreasedArmourAndEvasion3": 33,
+     "LocalIncreasedArmourAndEvasion4": 46,
+     "LocalIncreasedArmourAndEvasion5": 54,
+     "LocalIncreasedArmourAndEvasion6": 60,
+     "LocalIncreasedArmourAndEvasion7": 65
+    },
+    "LocalArmourAndEvasionAndStunThreshold": {
+     "LocalArmourAndEvasionAndStunThreshold1": 10,
+     "LocalArmourAndEvasionAndStunThreshold2": 19,
+     "LocalArmourAndEvasionAndStunThreshold3": 38,
+     "LocalArmourAndEvasionAndStunThreshold4": 48,
+     "LocalArmourAndEvasionAndStunThreshold5": 63,
+     "LocalArmourAndEvasionAndStunThreshold6": 74
+    },
+    "LocalBaseArmourAndEvasionRating": {
+     "LocalBaseArmourAndEvasionRating1": 1,
+     "LocalBaseArmourAndEvasionRating2": 16,
+     "LocalBaseArmourAndEvasionRating3": 33,
+     "LocalBaseArmourAndEvasionRating4": 46
+    },
+    "MovementVelocity": {
+     "MovementVelocity1": 1,
+     "MovementVelocity2": 16,
+     "MovementVelocity3": 33,
+     "MovementVelocity4": 46,
+     "MovementVelocity5": 65,
+     "MovementVelocity6": 82
+    }
+   },
+   "corrupted": {
+    "ColdResistance": {
+     "CorruptionColdResistance1": 1
+    },
+    "FireResistance": {
+     "CorruptionFireResistance1": 1
+    },
+    "FreezeThreshold": {
+     "CorruptionIncreasedFreezeThreshold1": 1
+    },
+    "IncreasedStunThreshold": {
+     "CorruptionIncreasedStunThreshold1": 1
+    },
+    "LightningResistance": {
+     "CorruptionLightningResistance1": 1
+    },
+    "LocalArmourAndEvasion": {
+     "CorruptionLocalIncreasedArmourAndEvasion1": 1
     },
     "LocalAttributeRequirements": {
      "CorruptionReducedLocalAttributeRequirements1": 1

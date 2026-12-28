@@ -83,6 +83,10 @@
      "ManaRegeneration5": 55,
      "ManaRegeneration6": 79
     },
+    "MinionGainPuppetMasterOnCommand": {
+     "PuppetMasterChance1": 55,
+     "PuppetMasterChance2": 75
+    },
     "MinionLife": {
      "MinionLife1": 2,
      "MinionLife2": 16,
@@ -317,6 +321,10 @@
      "ManaRegeneration5": 55,
      "ManaRegeneration6": 79
     },
+    "MinionGainPuppetMasterOnCommand": {
+     "PuppetMasterChance1": 55,
+     "PuppetMasterChance2": 75
+    },
     "MinionLife": {
      "MinionLife1": 2,
      "MinionLife2": 16,
@@ -541,6 +549,10 @@
      "ManaRegeneration4": 42,
      "ManaRegeneration5": 55,
      "ManaRegeneration6": 79
+    },
+    "MinionGainPuppetMasterOnCommand": {
+     "PuppetMasterChance1": 55,
+     "PuppetMasterChance2": 75
     },
     "MinionLife": {
      "MinionLife1": 2,
@@ -768,6 +780,10 @@
      "ManaRegeneration5": 55,
      "ManaRegeneration6": 79
     },
+    "MinionGainPuppetMasterOnCommand": {
+     "PuppetMasterChance1": 55,
+     "PuppetMasterChance2": 75
+    },
     "MinionLife": {
      "MinionLife1": 2,
      "MinionLife2": 16,
@@ -993,6 +1009,10 @@
      "ManaRegeneration4": 42,
      "ManaRegeneration5": 55,
      "ManaRegeneration6": 79
+    },
+    "MinionGainPuppetMasterOnCommand": {
+     "PuppetMasterChance1": 55,
+     "PuppetMasterChance2": 75
     },
     "MinionLife": {
      "MinionLife1": 2,
