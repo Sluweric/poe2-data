@@ -577,18 +577,18 @@
 {"category":"UniqueArmours","id":"yriels-fostering-strider-vest","name":"Yriel's Fostering","base":"Strider Vest","corrupted":false,"divine_value":0.0029,"listing_count":2617,"change_7d_pct":-13.95}
 {"category":"UniqueArmours","id":"zerphis-serape-reckoner-jacket","name":"Zerphi's Serape","base":"Reckoner Jacket","corrupted":false,"divine_value":0.0286,"listing_count":3601,"change_7d_pct":-60.7}
 {"category":"UniqueArmours","id":"zerphis-serape-runemastered-reckoner-jacket","name":"Zerphi's Serape","base":"Runemastered Reckoner Jacket","corrupted":false,"divine_value":1.0,"listing_count":24,"change_7d_pct":-50}
-{"category":"UniqueCharms","id":"arakaalis-gift-antidote-charm","name":"Arakaali's Gift","base":"Antidote Charm","corrupted":false,"divine_value":0.00268,"listing_count":7301,"change_7d_pct":-20.24}
-{"category":"UniqueCharms","id":"beiras-anguish-dousing-charm","name":"Beira's Anguish","base":"Dousing Charm","corrupted":false,"divine_value":0.01338,"listing_count":6562,"change_7d_pct":-32.49}
-{"category":"UniqueCharms","id":"breath-of-the-mountains-sapphire-charm","name":"Breath of the Mountains","base":"Sapphire Charm","corrupted":false,"divine_value":0.00246,"listing_count":7051,"change_7d_pct":-26.79}
-{"category":"UniqueCharms","id":"for-utopia-stone-charm","name":"For Utopia","base":"Stone Charm","corrupted":false,"divine_value":0.7378,"listing_count":319,"change_7d_pct":57.17}
-{"category":"UniqueCharms","id":"forsaken-bangle-amethyst-charm","name":"Forsaken Bangle","base":"Amethyst Charm","corrupted":false,"divine_value":0.0434,"listing_count":2647,"change_7d_pct":-13.89}
-{"category":"UniqueCharms","id":"nascent-hope-thawing-charm","name":"Nascent Hope","base":"Thawing Charm","corrupted":false,"divine_value":0.1302,"listing_count":3091,"change_7d_pct":19.26}
-{"category":"UniqueCharms","id":"ngamahus-chosen-ruby-charm","name":"Ngamahu's Chosen","base":"Ruby Charm","corrupted":false,"divine_value":0.00535,"listing_count":4153,"change_7d_pct":-46.92}
-{"category":"UniqueCharms","id":"rite-of-passage-golden-charm","name":"Rite of Passage","base":"Golden Charm","corrupted":false,"divine_value":177.0,"listing_count":546,"change_7d_pct":5.36}
-{"category":"UniqueCharms","id":"sanguis-heroum-staunching-charm","name":"Sanguis Heroum","base":"Staunching Charm","corrupted":false,"divine_value":0.00803,"listing_count":5107,"change_7d_pct":-52.2}
-{"category":"UniqueCharms","id":"the-black-cat-grounding-charm","name":"The Black Cat","base":"Grounding Charm","corrupted":false,"divine_value":0.01071,"listing_count":1760,"change_7d_pct":-46.88}
-{"category":"UniqueCharms","id":"the-fall-of-the-axe-silver-charm","name":"The Fall of the Axe","base":"Silver Charm","corrupted":false,"divine_value":1.51,"listing_count":1104,"change_7d_pct":-47.97}
-{"category":"UniqueCharms","id":"valakos-roar-topaz-charm","name":"Valako's Roar","base":"Topaz Charm","corrupted":false,"divine_value":0.00246,"listing_count":9213,"change_7d_pct":-26.79}
+{"category":"UniqueCharms","id":"arakaalis-gift-antidote-charm","name":"Arakaali's Gift","base":"Antidote Charm","corrupted":false,"divine_value":0.0028,"listing_count":7056,"change_7d_pct":-16.67}
+{"category":"UniqueCharms","id":"beiras-anguish-dousing-charm","name":"Beira's Anguish","base":"Dousing Charm","corrupted":false,"divine_value":0.01401,"listing_count":6067,"change_7d_pct":-29.31}
+{"category":"UniqueCharms","id":"breath-of-the-mountains-sapphire-charm","name":"Breath of the Mountains","base":"Sapphire Charm","corrupted":false,"divine_value":0.00248,"listing_count":7096,"change_7d_pct":-26.19}
+{"category":"UniqueCharms","id":"for-utopia-stone-charm","name":"For Utopia","base":"Stone Charm","corrupted":false,"divine_value":0.7515,"listing_count":421,"change_7d_pct":60.09}
+{"category":"UniqueCharms","id":"forsaken-bangle-amethyst-charm","name":"Forsaken Bangle","base":"Amethyst Charm","corrupted":false,"divine_value":0.0501,"listing_count":2713,"change_7d_pct":-0.6}
+{"category":"UniqueCharms","id":"nascent-hope-thawing-charm","name":"Nascent Hope","base":"Thawing Charm","corrupted":false,"divine_value":0.1503,"listing_count":3433,"change_7d_pct":37.68}
+{"category":"UniqueCharms","id":"ngamahus-chosen-ruby-charm","name":"Ngamahu's Chosen","base":"Ruby Charm","corrupted":false,"divine_value":0.0056,"listing_count":4098,"change_7d_pct":-44.44}
+{"category":"UniqueCharms","id":"rite-of-passage-golden-charm","name":"Rite of Passage","base":"Golden Charm","corrupted":false,"divine_value":178.0,"listing_count":432,"change_7d_pct":5.95}
+{"category":"UniqueCharms","id":"sanguis-heroum-staunching-charm","name":"Sanguis Heroum","base":"Staunching Charm","corrupted":false,"divine_value":0.00841,"listing_count":5012,"change_7d_pct":-49.94}
+{"category":"UniqueCharms","id":"the-black-cat-grounding-charm","name":"The Black Cat","base":"Grounding Charm","corrupted":false,"divine_value":0.01093,"listing_count":1729,"change_7d_pct":-45.78}
+{"category":"UniqueCharms","id":"the-fall-of-the-axe-silver-charm","name":"The Fall of the Axe","base":"Silver Charm","corrupted":false,"divine_value":1.0,"listing_count":1660,"change_7d_pct":-65.65}
+{"category":"UniqueCharms","id":"valakos-roar-topaz-charm","name":"Valako's Roar","base":"Topaz Charm","corrupted":false,"divine_value":0.00248,"listing_count":9167,"change_7d_pct":-26.19}
 {"category":"UniqueFlasks","id":"blood-of-the-warrior-gargantuan-life-flask","name":"Blood of the Warrior","base":"Gargantuan Life Flask","corrupted":false,"divine_value":0.0056,"listing_count":7789,"change_7d_pct":66.67}
 {"category":"UniqueFlasks","id":"cradle-of-blood-anemic-flask","name":"Cradle of Blood","base":"Anemic Flask","corrupted":false,"divine_value":1.7,"listing_count":4337,"change_7d_pct":-14.89}
 {"category":"UniqueFlasks","id":"laviangas-spirits-gargantuan-mana-flask","name":"Lavianga's Spirits","base":"Gargantuan Mana Flask","corrupted":false,"divine_value":1.2,"listing_count":1594,"change_7d_pct":27.04}

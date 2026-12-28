@@ -5,6 +5,8 @@ sources: scripts/forging.py, scripts/finish.py, scripts/trade.js, data/items/uni
 ---
 # Profit crafts: buy something half finished, finish it, sell it
 
+This page is the result list. How to find new ones: [finding-crafts.md](finding-crafts.md).
+
 Index of crafts that look profitable, and a list of everything already checked. Prices in exalted (ex) unless noted.
 Refresh before acting: `python3 -I scripts/prices.py`, then the searches and commands below.
 
@@ -29,7 +31,7 @@ Rules: only one crafted modifier per item, so skip jewels that already have one.
 you are replacing, fill it with an Exalted Orb first. Not corrupted. "Good prefix" below = increased Global Physical,
 Attack, Melee or Sword damage.
 
-**Start with A.** It is cheap, the result is fixed if the side rule holds, and copies disappeared from the site while we watched.
+**Eric made and sold some of these on 2026-12-28: "it works".** Start with A, pair Attack + Melee. It is cheap, the result is fixed if the side rule holds, and copies disappeared from the site while we watched.
 
 | # | Buy | Add | Total cost | Result, asking price | Sales check and notes |
 | --- | --- | --- | --- | --- | --- |
@@ -39,6 +41,52 @@ Attack, Melee or Sword damage.
 | D | Ruby: two good prefixes, +1% maximum Fire Resistance, one junk suffix, 1 to 3 chaos | Liquid Despair (42) | 60 to 95 | 50%: 1 to 2 divine; 50%: result A | 49 finished ones listed, none of the ten cheapest gone in 20 minutes, some two days old |
 | E | Emerald: two of bow, projectile, attack or rare/unique damage, +1% maximum Lightning Resistance, one junk suffix, 10 ex to 1 chaos ([search](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA4VRS27DIBC9C-soMvhHsu8pIgsRM66osLFgaBNZvnuhdtW4ipUV8H7zxEzEo8TgyXkidkRtB3ImHtrg5NUAmQ8E7yNE7K0HJ40ihx9D1F-mX0oOCe60QXALoVWE4TYa3Wo8JoOgGaV1lbGSxtBVMXoIyh6XQwyhv4ITthM-dJ2-id4qH4M_pQmQ-vU6lmPz3KSAdXZrw4BPRC_7FJRzfipip78-_xrz_JTVVVXUewrGi5zRoqR8P6NkvGYZz8mm9mDx9ZdVnOY5y9L8Zm4e5EuMeHg_XFuJ8G7dfbPRD_gCk7bppNO45SIUFz1Hste-3Uu1zoURQW2snTR-9aKT6nmlSxMF3waFJeRoAgAA)) | Liquid Paranoia (10): attack speed, suffix | 20 to 30 | 50%: 1 divine ([search](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA4VRy26DMBD8F5-jyi_Ayb1fEaHIhU3lymBk1m0jxL9nnaQSSKDe7JnZmfF6YiNaTCM7TSwM6ELPTmyEJkX74YHNB4a3AQh77yBa37LDY4D05-mPsn2Gr84jxCfhWoLhd_CucfiWBy6CC1GVXBaCTDcVpRFKSa4rNtdZ8nJvQuqR_L-tT5Brdo46yvnfRC2MMUdNqXuJwqgjr8oyR24rpNFKCl0Is-9RSFNJblSuXS9aPV9wWdwXx8YifIZ4W-39C37A551HGx2uOYLoO2YiOzc2e64hxjQgtKvRq_XjaxajbbcrnWsS3AFmw5yoDgIAAA)); 50%: 3 to 9 chaos | Cheapest entry. The good result has 23 listings, none gone; of the other result 1 in 8 went |
 | F | Ruby: natural Rage on Melee Hit, one good and one junk prefix, two suffixes, 5 ex to 2 chaos | Concentrated Liquid Suffering (378): +1 or +2 Maximum Rage, prefix | 385 to 415 | 50%: 69 chaos to 4 divine = 1,235 to 1,430; 50%: 10 chaos | About +150 per try at 25% under asking. More risk than B for less profit |
+
+**Row A by pair of prefixes** (trade site, 2026-12-28 20:22 UTC, chaos; the pair decides the price). Filter: count group, minimum 2 of
+"#% increased Global Physical Damage", "#% increased Attack Damage", "#% increased Melee Damage", "#% increased Damage with
+Swords"; "# Suffix Modifiers" minimum 2; not "Gain # Rage on Melee Hit". Add 2.4 chaos for Liquid Despair.
+
+| Pair | Base | Finished, ten cheapest | Finished ones listed |
+| --- | --- | --- | --- |
+| Attack + Melee (best ratio) | 1 to 3 | 13 to 25, mostly 20+ | 556 |
+| Swords + Melee (best profit) | 7 to 10 | 37 to 40 | 551 |
+| Swords + Attack | 5 to 8 | 19 to 20 | 554 |
+| Swords + Global Physical | 0.6 to 1 | 12 to 25 | 464 |
+| Global Physical + Attack | 1 | 2 to 13 | 573 |
+| Global Physical + Melee | 0.5 to 1 | 11 to 14 | 792 |
+
+**Second scan, 2026-12-28 about 21:38 UTC, in ex** (`data/market/craft-scan.jsonl`, keys `melee-rage: ...`). "Max Rage" = +1 or
++2 Maximum Rage (rows B and C). The sales check was after only 5 to 7 minutes, so it says little.
+
+| Pair | Base (3rd cheapest) | Finished (3rd and 5th cheapest) | Finished ones listed | Gone |
+| --- | --- | --- | --- | --- |
+| Global Physical + Max Rage (cheapest way into B) | 179, first two 36 and 89 | 983, 1,071 | 197 | 0 of 20 |
+| Swords + Max Rage | 894, first two 268 and 357 | 1,428, 2,141 | 173 | 1 of 20 |
+| Swords + Melee | 179 | 626, 715 | 549 | 1 of 20 |
+| Attack + Melee | 36 | 358, 447 | 573 | 1 of 20 |
+| Swords + Global Physical | 12 | 375, 357 | 484 | 1 of 20 |
+| Swords + Attack | 89 | 358, 393 | 527 | 1 of 20 |
+
+Melee + Max Rage (base 714 or more) and Attack + Max Rage (base 1,785) leave too little for the money at risk.
+
+**Bow jewels: Emerald + Liquid Paranoia** (10 ex, adds attack speed as a suffix; scan of 2026-12-28 20:55 UTC, sales check
+about 45 minutes later, `data/market/craft-scan.jsonl`). Same method: two of the prefixes below, two junk suffixes, no attack
+speed yet, nothing crafted. Prices in ex. Sorted by sales.
+
+| Pair | Base (3rd cheapest) | Finished (5th cheapest) | Finished ones listed | Gone in 45 min |
+| --- | --- | --- | --- | --- |
+| Bows + Projectile | 18 | 215 | 892 | 9 of 20 |
+| **Bows + Elemental** (best start) | 25 | 268 | 608 | 5 of 20 |
+| Attack + Elemental (large budget) | 179 to 268 | 714 to 805 | 302 | 5 of 20 |
+| Projectile + Attack | 18 | 250 | 678 | 4 of 20 |
+| Bows + Attack | 54 | 340 | 555 | 3 of 20 |
+| Attack + Rare and Unique | 89 | 357 | 320 | 3 of 20 |
+| Projectile + Elemental | 18 | 215 | 1,065 | 2 of 20 |
+| Projectile + Rare and Unique | 1 | 215 | 363 | 1 of 20 |
+| Bows + Rare and Unique | 3 | 179 | 372 | 0 of 20 |
+
+"Rare and Unique" = "#% increased Damage with Hits against Rare and Unique Enemies". Those bases are nearly free because the
+finished ones hardly sell. Gone can also mean taken down or repriced.
 
 At 25% under the cheapest asking price, B makes about 400 to 620 ex and C about 400 to 470. Cheap bases for B and C go
 fast: those at 3 to 4 chaos had been listed for minutes, and by the tenth the price was 20 chaos. Use the
@@ -60,7 +108,7 @@ Emotions and what they add (wiki list, prices 2026-12-28; P = prefix, S = suffix
 | Concentrated Suffering | 378 | +1 or +2 Maximum Rage P | Movement speed S | Area of effect P |
 | Concentrated Isolation | 1,213 | Maximum resistances S | same | same |
 
-Checked and rejected: finished Sapphire caster and dagger jewels sell for 2 ex to 1 chaos. Emerald with movement speed
+Checked and rejected: finished Sapphire caster jewels sell for 1 ex to 3 chaos. Emerald with movement speed
 (378 for the emotion) sells at 1 to 2 divine, too thin. Abyss jewels: a Preserved Cranium costs 89 and gives three
 random choices from a large pool; a +2% attribute suffix from it adds nothing to the price of a Rage jewel.
 
@@ -84,9 +132,16 @@ forged). Listings and sales check from the trade site, 2026-12-28.
 | Tidebreaker (Pointed Maul) | 0.3% | 3 + 96 = 99 | 15 to 30 chaos, 293 listed | 1 of 10 in 16 min | Risky, few users |
 | Ironbound, Hrimnor's Hymn, Trenchtimbre | 0 to 0.6% | 7 to 18 | 5 to 20 chaos | 0 of 10 in 16 min, each | **No**, nobody wears them |
 
-Rules: the Anvil opens with the quest The Runeseeker (Act 4, Kingsmarch, Farrow). The item must not be corrupted. The
+Rules: the Anvil opens with Farrow's quest The Runeseeker (act disputed, see below). The item must not be corrupted. The
 Anvil shows the result, cost and level before you pay; check that the rolls you paid for stay. Forge before
 adding anything that corrupts. The step cannot be undone.
+
+**Steps, with Greentusk as the example.** Buy a plain, uncorrupted Greentusk (Sanctuary Sword, 7 to 9 ex). Buy 1,720 Verisium (32 ex)
+and one Uhtred's Crest of the Chalice (2 ex) on the Currency Exchange. Put the sword in the Anvil, check that the result reads
+Runeforged Sanctuary Sword, confirm, list it (12 to 14 chaos at 20:22 UTC). Only the base changes: 10-17 physical damage becomes
+57-95 (`data/items/bases.jsonl` `FourOneHandSword3`, `FourOneHandSwordVerisium3`), required level 10 becomes 50. The recipe
+was added in 1.0.1, so supply may still grow. Guides say corrupted, mirrored and sanctified items cannot be forged and that catalyst quality is lost.
+They disagree on when unique forging opens (Act 3 after Mystic Refuge, or Act 4 in Kingsmarch).
 
 `python3 -I scripts/forging.py profit` ranks all 311 recipes by poe.ninja prices (`--max-cost 40` for a small budget).
 It knows nothing about demand: check usage on poe.ninja (Builds, Items) before trusting a row. An earlier version of this page
@@ -160,6 +215,20 @@ Sale prices for these are not checked. Search the item before and after, and cra
 - Masterwork Rune (261) upgrades a Greater rune (1 to 5) to Perfect inside the item, against about 640 to buy a Perfect
   rune. Not a flip, but it saves over a divine when finishing an item.
 
+## Who buys it (demand rule of `finding-crafts.md`)
+
+Shares of the 248,336 characters of level 85 or higher, poe.ninja 2026-12-28 (`docs/meta/README.md`). A share shows that
+buyers exist, not that a sale is certain.
+
+| Craft | Build that wants it | Verdict |
+| --- | --- | --- |
+| Rage Rubies, rows A to C | Dual two-hand swords 15%: 94% physical, 63% use Berserk, 71% wear a rare jewel | **pass**, the strongest demand found |
+| Greentusk forge | Worn by 94% of the same group | **pass** |
+| Bow Emeralds with Elemental, Projectile or Attack | Bow / Quiver 11%: fire 85%, cold 70%, 86% wear a rare jewel | **pass** |
+| Bow Emeralds with Rare and Unique | Same group | fits, but 0 to 3 of 20 gone in 45 minutes: skip |
+| Dagger Sapphires with Fear (crit damage) | Dual daggers 9%, but only 56% crit and 71% chaos | narrow |
+| Elemental + Energy Shield Sapphires with Fear | No popular setup found that wants all three | not shown: do not make until one is found |
+
 ## Checked list
 
 Pick up here. Status: **good** = numbers work; **open** = needs prices or missing odds;
@@ -169,7 +238,13 @@ Pick up here. Status: **good** = numbers work; **open** = needs prices or missin
 | --- | --- | --- |
 | Rage Rubies with Liquid Despair (section 1, A to C) | good | Untested: whether the removal side is fixed; sales of B and C beyond half an hour |
 | Ruby and Emerald budget jewels (section 1, D to F) | good | Small margins; see notes there |
-| Sapphire caster and dagger jewels | no | Finished ones sell for 2 to 18 ex |
+| Bow Emeralds with Liquid Paranoia (section 1) | good | Bows + Elemental, Bows + Projectile, Projectile + Attack and Attack + Elemental sell; pairs with Rare and Unique hardly do. Nobody here has made one yet |
+| Sapphire with Elemental + Energy Shield + Liquid Fear | open | Cost 268, sells about 536; 4 of 20 gone in 40 minutes. Needs over 250 ex per try, and no popular build found for it yet |
+| Emerald with Attack Speed + Movement Speed + Diluted Liquid Greed | no | Cost 270, asks 714, but 1 of 20 gone in 38 minutes |
+| Critical-hit Rubies with Liquid Fear, six prefix pairs | no | The Fear costs 125; finished ones sell for 250 or less, so break-even at best |
+| Defence jewels: Emerald with Max Lightning Res + Movement Speed, Sapphire with Max Cold Res, Cast Speed or Mana before Life | no | Either 10 to 15 finished ones listed for days, or finished ones at 54 ex or less |
+| Sapphire caster jewels with Liquid Paranoia | no | Finished ones at 54 ex or less; Elemental + Energy Shield costs as much as it sells for |
+| Dagger Sapphires with Liquid Fear | open | Daggers + Energy Shield: about 100 ex profit on a 126 ex cost, 2 of 20 gone in 42 minutes; other pairs less |
 | Breach catalysts for quality on amulets and rings | open | Not priced: 6 to 121 ex each, several needed per item |
 | Contempt jewels (+1 prefix allowed) with three good prefixes | open | Listed at 20 to 100 divine, five copies; needs many divines to try |
 | +1 all skills amulets with Omen of the Sovereign | no | About break-even with high variance |
