@@ -215,6 +215,20 @@ Sale prices for these are not checked. Search the item before and after, and cra
 - Masterwork Rune (261) upgrades a Greater rune (1 to 5) to Perfect inside the item, against about 640 to buy a Perfect
   rune. Not a flip, but it saves over a divine when finishing an item.
 
+## Who buys it (demand rule of `finding-crafts.md`)
+
+Shares of the 248,336 characters of level 85 or higher, poe.ninja 2026-12-28 (`docs/meta/README.md`). A share shows that
+buyers exist, not that a sale is certain.
+
+| Craft | Build that wants it | Verdict |
+| --- | --- | --- |
+| Rage Rubies, rows A to C | Dual two-hand swords 15%: 94% physical, 63% use Berserk, 71% wear a rare jewel | **pass**, the strongest demand found |
+| Greentusk forge | Worn by 94% of the same group | **pass** |
+| Bow Emeralds with Elemental, Projectile or Attack | Bow / Quiver 11%: fire 85%, cold 70%, 86% wear a rare jewel | **pass** |
+| Bow Emeralds with Rare and Unique | Same group | fits, but 0 to 3 of 20 gone in 45 minutes: skip |
+| Dagger Sapphires with Fear (crit damage) | Dual daggers 9%, but only 56% crit and 71% chaos | narrow |
+| Elemental + Energy Shield Sapphires with Fear | No popular setup found that wants all three | not shown: do not make until one is found |
+
 ## Checked list
 
 Pick up here. Status: **good** = numbers work; **open** = needs prices or missing odds;
@@ -225,7 +239,7 @@ Pick up here. Status: **good** = numbers work; **open** = needs prices or missin
 | Rage Rubies with Liquid Despair (section 1, A to C) | good | Untested: whether the removal side is fixed; sales of B and C beyond half an hour |
 | Ruby and Emerald budget jewels (section 1, D to F) | good | Small margins; see notes there |
 | Bow Emeralds with Liquid Paranoia (section 1) | good | Bows + Elemental, Bows + Projectile, Projectile + Attack and Attack + Elemental sell; pairs with Rare and Unique hardly do. Nobody here has made one yet |
-| Sapphire with Elemental + Energy Shield + Liquid Fear | open | Cost 268, sells about 536; 4 of 20 gone in 40 minutes. Needs over 250 ex per try |
+| Sapphire with Elemental + Energy Shield + Liquid Fear | open | Cost 268, sells about 536; 4 of 20 gone in 40 minutes. Needs over 250 ex per try, and no popular build found for it yet |
 | Emerald with Attack Speed + Movement Speed + Diluted Liquid Greed | no | Cost 270, asks 714, but 1 of 20 gone in 38 minutes |
 | Critical-hit Rubies with Liquid Fear, six prefix pairs | no | The Fear costs 125; finished ones sell for 250 or less, so break-even at best |
 | Defence jewels: Emerald with Max Lightning Res + Movement Speed, Sapphire with Max Cold Res, Cast Speed or Mana before Life | no | Either 10 to 15 finished ones listed for days, or finished ones at 54 ex or less |

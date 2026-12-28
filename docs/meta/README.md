@@ -49,6 +49,16 @@ If the built-in browser is not available (Eric's computer offline), skip this an
 | Weapons | Dual two-hand swords 15%, Bow / Quiver 11%, Dual daggers 9%, Sceptre / Shield 7%, Staff 6% |
 | Traits | No Crit 89%, Physical 53% |
 
+**By weapon setup** (same day, filter "Weapon Configuration"; what the buyers of crafted items play):
+
+| Setup | Characters | Ascendancies | Damage and crit tags | Wears |
+| --- | --- | --- | --- | --- |
+| Dual two-hand swords | 36,852 (15%) | Master at Arms 93% | Physical 94%, Chaos 23%, Fire 21%; No Crit 99%. Berserk 63%, Rage III 81% | Greentusk 94%, rare two-hand sword 93%, rare amulet 89%, rare jewel 71%, rare body armour 50%, rare belt 50% |
+| Bow / Quiver | 26,881 (11%) | Deadeye 37%, Infiltrator 23%, Acolyte of Chayula 22% | Fire 85%, Cold 70%, Chaos 22%, Physical 22%, Lightning 16%; No Crit 97% | Rare helmet 93%, rare gloves 87%, rare jewel 86%, The Flame of Hope 84%, rare amulet 83%, rare bow 70% |
+| Dual daggers | 23,273 (9%) | Acolyte of Chayula 44%, Assassin 35%, Infiltrator 18% | Chaos 71%, Physical 41%, Cold 11%; No Crit 64%, Crit 56% | Rare dagger 99%, rare helmet 90%, rare amulet 84%, rare jewel 82%, rare body armour 70% |
+
+Tags overlap, so they add up to more than 100%.
+
 ### 2026-12-10: Runes of Aldur (0.5, ended), 124,118 characters
 
 Baseline from the last 0.5 league. 1.0 reworks many skills and ascendancies, so treat this as history.
