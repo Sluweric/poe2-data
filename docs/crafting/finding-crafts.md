@@ -23,7 +23,7 @@ Drop an idea as soon as one of the four fails. Most ideas fail at 1 or 4, so che
    `docs/meta/README.md` when the last snapshot is over a week old.
 3. **Scan jewels:** `python3 -I scripts/craft_scan.py plan <sets>` prints one call. In a Claude in Chrome tab on the trade
    site run the text of `scripts/craft-scan.js`, then that call. It works in the background, two searches per craft,
-   at most 25 crafts per run.
+   about 45 crafts in 10 minutes.
    Read `craftRows()` when `left` is 0, save it to a file, then `craft_scan.py rank <file>`.
 4. **Check sales:** 15 minutes or later, `await craftGone([...])` for the best five to eight keys (three per call, never while a scan runs), then
    `craft_scan.py gone <file>`. 2 or more of 20 gone in 15 to 30 minutes is good. 0 of 20 means slow: skip, or make one.
@@ -35,7 +35,8 @@ Drop an idea as soon as one of the four fails. Most ideas fail at 1 or 4, so che
    log below and move the craft up or down.
 
 **Limits.** Eric's own searches and the scan share the site's limits. On an answer 429 stop, tell Eric that his searches may be
-blocked too, and wait at least 30 minutes. Tell him before a scan starts, so he does not search heavily meanwhile.
+blocked too, and wait at least 30 minutes. Tell him when a scan starts and ends,
+so he does not search heavily meanwhile. Do not slow the scan down instead: he asked for full speed (2026-12-28).
 
 ## When to run it
 

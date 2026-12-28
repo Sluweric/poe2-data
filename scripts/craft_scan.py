@@ -37,8 +37,8 @@ def plan(names):
         crafts += math.comb(len(good), 2)
         sets.append([name, s["jewel"], s["finisher"], cfg["stats"][add], side, round(price[s["finisher"]], 1), good])
     print(f"prices from {meta['fetched_utc']}; {crafts} crafts", file=sys.stderr)
-    if crafts > 25:
-        print("More than 25 crafts: split it into two runs.", file=sys.stderr)
+    if crafts > 45:
+        print("More than 45 crafts: split it into two runs.", file=sys.stderr)
     print("craftScan(" + json.dumps({"league": meta["league"], "rates": rates, "sets": sets}, separators=(",", ":")) + ")")
 
 

@@ -4,9 +4,9 @@
 //   craftScan({league, rates, sets})  starts in the background and returns at once
 //   craftRows()                       progress and rows so far
 //   await craftGone(["key", ...])     15 minutes or later: how many of the 20 cheapest finished ones have left the site
-// Search first for the finished item; the base is only priced when the finished one is worth it. It slows
-// down once half of a site limit is used and stops on any odd answer. Do not run craftGone while a scan runs: together
-// they hit the limit on 2026-12-28 (answer 429).
+// Search first for the finished item; the base is only priced when the finished one is worth it. It runs
+// at full speed (Eric's choice), pauses only when one more request would hit a site limit, and stops on any odd answer.
+// Do not run craftGone, or search by hand a lot, while a scan runs: together they hit the limit on 2026-12-28 (429).
 (() => {
   const wait = ms => new Promise(r => setTimeout(r, ms));
   const S = window.craftState = { rows: [], ids: {}, left: 0, stop: null };
@@ -15,14 +15,13 @@
     const r = await fetch(url, body && { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
     if (!r.ok || !/json/.test(r.headers.get('content-type') || ''))
       throw new Error('site answered ' + r.status + ', stopped; wait at least ' + (r.headers.get('retry-after') || 1800) + ' s');
-    // Limits exist per address and per account, as "count:seconds:penalty". Eric's own searches count toward both, so
-    // never use more than half of any window.
+    // Limits exist per address and per account, as "count:seconds:penalty". Eric's own searches count toward both.
     for (const rule of (r.headers.get('x-rate-limit-rules') || 'Ip').split(',')) {
       const name = 'x-rate-limit-' + rule.trim().toLowerCase();
       const max = (r.headers.get(name) || '').split(','), now = (r.headers.get(name + '-state') || '').split(',');
       for (let i = 0; i < now.length; i++) {
         const [most, seconds] = (max[i] || '').split(':').map(Number);
-        if (+now[i].split(':')[0] > most / 2) await wait(Math.min(seconds, 60) * 1000);
+        if (+now[i].split(':')[0] >= most - 1) await wait(Math.min(seconds, 60) * 1000);
       }
     }
     return r.json();
@@ -62,7 +61,7 @@
         S.rows.push(row); S.left--;
       }
     })().catch(e => { S.stop = String(e.message || e); });
-    return jobs.length + ' crafts, up to about ' + Math.ceil(jobs.length * 20 / 60) + ' minutes';
+    return jobs.length + ' crafts, up to about ' + Math.ceil(jobs.length * 13 / 60) + ' minutes';
   };
   window.craftRows = () => JSON.stringify({ left: S.left, stop: S.stop, rows: S.rows });
   window.craftGone = async keys => {
