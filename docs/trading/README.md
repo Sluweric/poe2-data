@@ -11,7 +11,7 @@ sources: https://poe.ninja/poe2/economy, https://poe.ninja/docs/api, scripts/pri
 
 | File | Holds | Fields |
 | --- | --- | --- |
-| `ninja-<league>.jsonl` | Exchange items: Currency, Fragments, Runes, Essences, SoulCores, Idols, Expedition, Delirium, Breach, Ritual (omens), UncutGems, LineageSupportGems, Abyss | `category`, `name`, `divine_value`, `volume_divine`, `change_7d_pct` |
+| `ninja-<league>.jsonl` | Exchange items: Currency, Fragments, Runes, Essences, SoulCores, Idols, Expedition, Delirium, Breach, Ritual (omens), UncutGems, LineageSupportGems, Abyss, Verisium (alloys, crests, ores), Forgemarks (irons, hides, golds, Bloodvials) | `category`, `name`, `divine_value`, `volume_divine`, `change_7d_pct` |
 | `ninja-<league>-uniques.jsonl` | Unique items from public stash listings: UniqueWeapons, UniqueArmours, UniqueAccessories, UniqueJewels, UniqueFlasks, UniqueCharms, UniqueTablets, UniqueSanctumRelics | `category`, `name`, `base`, `corrupted`, `divine_value`, `listing_count`, `change_7d_pct` |
 
 Each has a `.meta.json` with the time and the chaos/exalted per divine rates. With no argument (or `auto`) the
@@ -70,6 +70,21 @@ currency trade on Standard.
 4. Test the real gain: paste the item text (`mods` from `tradeSearch`, with the base name on the second line)
    into an items file and run `python3 -I scripts/pob.py swap <build> <items file>` (`docs/pob.md`).
 5. Report: the search used, the listing count, the median and range, the PoB gain, and the time of the check.
+
+**Does it sell?** `await tradeWatch("name", league, query)` remembers the 20 cheapest listings;
+`await tradeGone("name")` 15 minutes or more later counts those the site marks `gone: true`. That covers sold and withdrawn items, so
+it is a hint. Use status `securable` (instant buyout), so sellers who log off do not look like sales. Do not compare two
+search results instead: a search returns only about 50 ids and equal prices at the end shuffle.
+
+**Found 2026-12-28:**
+
+- The `id` in a search answer holds the whole query: `.../trade2/search/poe2/<League>/<id>` opens the same search.
+- Instant buyout charges the buyer a gold fee (about 12,000 gold for a 1 chaos jewel).
+- `explicit.stat_<n>` filters also match crafted, fractured and desecrated copies of a modifier; `crafted.stat_<n>` only
+  crafted ones. Empty slots: `pseudo.pseudo_number_of_empty_prefix_mods` and `..._suffix_mods`.
+- Search limits per address that day: 8 in 10 s, 15 in 60 s, 60 in 5 min, 600 in 3 h (response header
+  `x-rate-limit-ip`). One page script call may run 45 s at most: about three searches with their waits.
+- Junk rare jewels are mass-listed at 1 divine. Look at the cheapest 10 to 20 with the wanted modifiers and at listing age.
 
 Quirks found 2026-12-10:
 

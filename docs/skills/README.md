@@ -1,5 +1,5 @@
 ---
-verified_patch: 1.0.0.2.4 data + 1.0.0 patch notes
+verified_patch: 1.0.0.4 data + 1.0.0 patch notes, hotfixes 1-9, 1.0.0b and the 1.0.0b hotfix
 confidence: data and compatibility logic from game files and Path of Building; gem rules marked where unverified
 sources: data/skills/*, indexes/support-compat.json, raw pob-src/Modules/CalcTools.lua
 ---
@@ -74,4 +74,21 @@ Meta gems (Cast on X, etc.) socket other skills; check the meta gem's own rules 
   53 at 20); Armour Explosion now 40-145% Attack Damage at levels 1-20. The main "Support Gem Changes" list
   still says 75-365%; the addendum is later, so it wins. The 1.0 data confirms the rename and the ammo costs
   (High Velocity Rounds 7 / 53 mana); the Armour Explosion numbers live in its triggered skill (not checked).
+- Hotfixes (summaries in `sources/patch-notes/1.0.0-hotfix-*.md`): Hotfix 3 (2026-12-12) fixed Earthquake
+  Aftershocks dealing no damage and Ravenous Swarm disabling itself. Hotfix 4 (2026-12-12): **Shroud temporarily
+  cannot kill enemies with Hits and cannot inflict damaging ailments** (until GGG changes it again).
+- 1.0.0b (2026-12-14, `sources/patch-notes/1.0.0b.md`, GGG's text via poe2db; Hotfix 9 the same day carried the
+  first two lines):
+  - **Returning Projectiles copied from Blazing Vortex or Tornado Shot Tornados now deal no damage**; GGG says a
+    later restart patch will adjust this again.
+  - **Forge Hammer's fissure aftershocks** used the initial hit's damage and skipped the aftershock damage penalty,
+    so they dealt "many times more damage than intended"; fixed (a large nerf in practice).
+  - Fragmentation Rounds could cause more Freeze consumption explosions than intended; fixed.
+  - Viper's Bite had no Mana cost; fixed (the 1.0.0.4 data now has a cost, `gem_levels.jsonl` `SkillGemVipersBite`).
+  - Break Posture Support was deleted when changing areas; Ravenous Swarm stopped attacking with +level of gems on the
+    weapon; Ready Stance benefits could be lost when using Parry right away. All fixed.
+  - Festering Wounds (from extracting Impale on Poisoned enemies) now last 8 seconds (was 4); the 1.0.0.4 glossary
+    agrees (`data/keywords.jsonl` `FesteringWounds`).
+- 1.0.0b Hotfix (2026-12-15, `sources/patch-notes/1.0.0b-hotfix-1.md`, mirror text): client crash fixes for
+  Eviscerate. No balance change to skills.
 - Conflict, logged in `docs/known-gaps.md`: Galvanic Rounds notes say 30-190% at levels 1-20, the 1.0 data says 30-109%.

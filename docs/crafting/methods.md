@@ -75,7 +75,7 @@ Annulment without an omen can hit your best mod. Lock key mods before risky step
 
 ## Jewels
 
-Rare jewels hold 2 prefixes + 2 suffixes. Use Liquid Emotions for guaranteed crafted mods, Refined catalysts for
+Rare jewels hold 2 prefixes + 2 suffixes. Use Liquid Emotions for guaranteed crafted mods (table and prices: `profit-crafts.md` section 1), Refined catalysts for
 quality, Preserved Cranium for desecration. 1.0 narrowed many jewel ranges and removed crit chance, bleed, blind,
 daze and weapon-specific speed mods from jewels.
 

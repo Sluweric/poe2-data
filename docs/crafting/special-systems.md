@@ -58,5 +58,5 @@ once per character. Atziri's Temple crafting rooms offer special crafts on corru
 | Salvage Bench | turns weapons/armour with quality or sockets into quality currency |
 | Forgemaster's Bench (was Reforging Bench) | three items of one base type in, one similar item out; upgrades Liquid Emotions and waystones by one tier, randomises essences and catalysts |
 | Well of Souls | reveals desecrated mods |
-| Verisium Anvil (Runeforging) | changes eligible bases to Runeforged variants |
+| Verisium Anvil (Runeforging) | changes eligible bases to Runeforged or Runemastered variants. Recipes for uniques: `data/items/unique-forging.jsonl` (poe2db), profit: `scripts/forging.py profit`, rules: [profit-crafts.md](profit-crafts.md) |
 | Hooded One (1.0) | reshapes skill/support gems into uncut gems of the same level for gold |

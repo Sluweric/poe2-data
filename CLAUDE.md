@@ -1,11 +1,10 @@
 # poe2-data: agent guide
 
 Local, versioned Path of Exile 2 game data plus short guidance docs, for planning builds and crafts.
-Current data: see `VERSION` (1.0.0.2.4 since 2026-12-12: RePoE's 1.0 export for gems, mods, bases, currency; GGG's 1.0
-tree export). Patch 1.0.0 released 2026-12-11; notes in `sources/patch-notes/` (1.0.0 plus hotfixes). Still pre-1.0:
-**uniques** (Path of Building's data, 0.5) and the English stat templates (RePoE's 1.0 export shipped them empty, so
-`scripts/fetch.py` fills them from 0.5.5.10). **For uniques, and for any stat line that has no stat id, the patch
-notes override the data** wherever they disagree. Each doc's "1.0" section lists the known differences.
+Current data: see `VERSION` (1.0.1.2.2 since 2026-12-28, game patch 1.0.1: RePoE's export for gems, mods, bases, currency;
+GGG's 1.0 tree export; Path of Building 0.28.1 for uniques). Patch notes up to 1.0.1 Hotfix 5 are in
+`sources/patch-notes/`. **For uniques, and for any stat line that has no stat id, the patch notes override the data**
+wherever they disagree. 23 uniques are still name-only. Each doc's "1.0" section lists the known differences.
 
 ## Rules
 
@@ -22,6 +21,7 @@ notes override the data** wherever they disagree. Each doc's "1.0" section lists
 | Topic | Start here | Data |
 | --- | --- | --- |
 | Crafting rules, currency, omens, methods | `docs/crafting/README.md` | `data/items/currency.jsonl`, `data/mods/`, `data/items/essences.jsonl`, `data/items/socketables.jsonl` |
+| Crafts to sell for profit, with everything already checked | `docs/crafting/profit-crafts.md` | `data/items/unique-forging.jsonl`, `data/market/` |
 | Classes and ascendancies (incl. 1.0 Duelist, Shadow) | `docs/classes/README.md` | `data/tree/classes.json`, `data/tree/nodes.jsonl` (`ascendancy`) |
 | Passive tree | `docs/tree/README.md` | `data/tree/nodes.jsonl`, `graph.json`, `classes.json` |
 | Skills, supports, tags | `docs/skills/README.md` | `data/skills/*.jsonl` (per-level numbers: `gem_levels.jsonl`), `indexes/support-compat.json` |
@@ -57,6 +57,8 @@ python3 -I scripts/pob.py value|swap|respec "<code>" ...    # worth of each pass
 python3 -I scripts/pob.py weights|supports|uniques "<code>"  # what scales the main skill / best supports / drop-in uniques
 python3 -I scripts/treemap.py "<code>" --to "<new code>" --png map.png  # draw what to refund and take
 python3 -I scripts/odds.py "<base>" <ilvl> [--prefix|--suffix] [--min-level N] [--exclude G1,G2]
+python3 -I scripts/finish.py "<base>" <ilvl> prefix|suffix --want "<text>" --buy <ex>  # best way to fill the last open mod, break-even price
+python3 -I scripts/forging.py profit [--max-cost 40]        # unique upgrades at the Verisium Anvil, ranked by profit
 python3 -I scripts/prices.py [auto|"<League>"]             # poe.ninja snapshot: exchange items and uniques
 python3 -I scripts/my_builds.py check|next <name>          # Eric's saved builds: recalculate, best next nodes
 python3 -I scripts/db.py sql "<SELECT ...>"                 # SQL over all data (tables: db.py tables; guide: docs/data-model.md)

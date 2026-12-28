@@ -89,6 +89,11 @@ the Reliquary Vault (northeast of the start) where reliquary keys (`The Arbiter'
   (treasury rooms drop a new reforging material that adds locked fractured mods), commanders you can send
   with troops and waystones to clear maps for you in real time, and a global faction war over 100+ castles
   whose holders get item rarity and special maps. Details beyond the notes are unknown until launch.
+  Fixes since launch: 1.0.0b (2026-12-14, `sources/patch-notes/1.0.0b.md`) fixed seven Conquerors bugs (troops stuck in
+  catapults, the troops slider, re-entering battle portals, Rare Monsters at the end of missions not dropping a key
+  when their corpses were destroyed, Crimson Amulets from the Forged in Blood encounter dropping only as normal
+  rarity, Varric's Act 3 missions). The 1.0.0b Hotfix (2026-12-15, mirror text) lets you **reattempt a Conquerors
+  battle in Endgame Maps by respawning**; before, dying ended the mission.
 
 ## Gaps
 

@@ -1,10 +1,10 @@
 {
  "league": "Conquerors of Wraeclast",
- "fetched_utc": "2026-12-12T06:43:35Z",
+ "fetched_utc": "2026-12-28T19:42:43Z",
  "rates_per_divine": {
-  "divine": 0.02566,
-  "chaos": 0.4498
+  "exalted": 356.9,
+  "chaos": 19.96
  },
  "source": "https://poe.ninja/poe2/economy",
- "rows": 284
+ "rows": 695
 }
