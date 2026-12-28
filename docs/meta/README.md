@@ -1,5 +1,5 @@
 ---
-verified_patch: 0.5 (Runes of Aldur end-of-league baseline, read 2026-12-10)
+verified_patch: 1.0.1 (Conquerors of Wraeclast, read 2026-12-28); 0.5 baseline kept below
 confidence: ladder popularity from poe.ninja; popularity is not power. Numbers are poe.ninja's, rounded as shown there
 sources: https://poe.ninja/poe2/builds, https://poe.ninja/docs/api
 ---
@@ -37,7 +37,19 @@ If the built-in browser is not available (Eric's computer offline), skip this an
 
 ## Snapshots
 
-### 2026-12-10: Runes of Aldur (0.5, ended), 124,118 characters, latest snapshot
+### 2026-12-28: Conquerors of Wraeclast (1.0), 248,336 characters of level 85 or higher
+
+| Section | Top entries (share of characters) |
+| --- | --- |
+| Ascendancies | Master at Arms 23%, Acolyte of Chayula 11%, Knight 8%, Infiltrator 7%, Infernalist 6%, Ritualist 6%, Assassin 5%, Deadeye 5%, Gemling Legionnaire 4%, Titan 4% |
+| Main skills | Engage 27%, Eviscerate 22%, Sandblast 21%, Herald of Ice 16% |
+| Spirit skills and supports | Berserk 25%, Rage III 38% |
+| Items | Rare Ring 97%, Rare Amulet 76%, Rare Jewel 75%, Heart of the Well 50%, Pale Sovereign's Demand 36%, Nascent Hope 36%, Greentusk 29%, Constricting Command 10%, Pragmatism 10%, Chernobog's Pillar 8% |
+| Anoints | Bestial Rage 7%, Honed Blade 6%, Gigantic Following 5%, Zarokh's Gift 5%, Fervour 4% |
+| Weapons | Dual two-hand swords 15%, Bow / Quiver 11%, Dual daggers 9%, Sceptre / Shield 7%, Staff 6% |
+| Traits | No Crit 89%, Physical 53% |
+
+### 2026-12-10: Runes of Aldur (0.5, ended), 124,118 characters
 
 Baseline from the last 0.5 league. 1.0 reworks many skills and ascendancies, so treat this as history.
 
