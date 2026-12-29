@@ -15,7 +15,7 @@ Profits in chaos at asking prices: 1 divine = 17.5 chaos = 357 exalted. Nobody h
 | Craft | Cost | Result asks | Odds | Profit |
 | --- | --- | --- | --- | --- |
 | **A. Two-hand sword, two essences, 500+ DPS** | 55 to 65 | 175 (587 DPS), then 350 | fixed | about +80 to +110 |
-| **A2. The same at 600+ DPS** | 135 | 717, then 1,224 | fixed | about +350 to +550, but only one fitting base was listed |
+| **A2. The same at 600+ DPS** | 135 | 717 (642 DPS), then 1,224; 574 to 587 DPS ask 175 to 402 | fixed | about +215 to +465 if a 603 DPS sword brings 350 to 600 (a guess); about +40 at the cheapest 587 DPS price. Only one fitting base was listed |
 | **B. Dagger, two essences, 350+ DPS** | 90 | 227 (364 DPS), then 367 | fixed | about +130 |
 | **C. +4 melee amulet, sanctified to +5** | 238 a try | +5: 1,750; +4: 245; +2: 17 | 13% / 73% / 14% | about +145 on average, but most tries lose 30 |
 
