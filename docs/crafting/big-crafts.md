@@ -20,6 +20,14 @@ instant buyout, not corrupted, cheapest listings first. Each must pass the deman
 
 Order: ring, boots, dagger. Gloves only with money that can sit for days.
 
+**Profit in chaos** (Eric wants profits in chaos; 1 divine = 17.5 chaos, 1 chaos = about 20 ex), at the cheapest asking price:
+
+| Craft | You pay | Good result | Bad result | Average profit |
+| --- | --- | --- | --- | --- |
+| 1. Ring | 2 to 6 | 67%: sells 52, profit 46 to 50 | 33%: sells 17, profit 11 to 15 | +35 to 39 |
+| 2. Boots | 2 to 6 | 33%: sells 35, profit 29 to 33 | 67%: sells 6, profit 0 to 4 | +10 to 14 |
+| 3. Dagger, 350+ DPS | 12 to 20 | always: sells 25 to 35 | none | +5 to 23 |
+
 ## The rule behind all of them
 
 - An essence or alloy removes one random modifier, then adds its own (`CurrencyVerisiumAlloy5` Swift, `CurrencyVerisiumAlloy8` Mystic,
