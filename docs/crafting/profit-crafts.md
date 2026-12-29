@@ -120,6 +120,10 @@ times before B.
 - **Potent Melancholy** adds Debilitate (Ruby), Elemental Exposure (Sapphire) or Blind (Emerald) on Hit. Each works only
   with the other two jewel colours socketed, so buyers need all three. The Sapphires sell for 3 to 10: not worth it.
 - After 5 to 14 minutes almost nothing had gone, which is too early to judge jewels of 1 divine and more.
+- **After 75 minutes** (12:44 UTC; a small sample, 4 or 5 listings per craft matched by price and age; gone can also mean repriced):
+  Ambush + Attack 2 of 5, Ambush + Rare and Unique 2 of 5: make a few, list just under the cheapest group. Ruby Attack + Elemental
+  0 of 5, with a dozen or more at 52 to 70: one at most. Emerald Attack + Elemental 0 or 1 of 4, and eleven copies were newly listed at
+  17 chaos: skip. Time-Lost Rage Rubies 0 of 4 (Attack) and 1 or 2 of 5 (Physical).
 
 Emotions and what they add (wiki list, prices 2026-12-28; P = prefix, S = suffix):
 
@@ -277,7 +281,8 @@ Pick up here. Status: **good** = numbers work; **open** = needs prices or missin
 | Ruby and Emerald budget jewels (section 1, D to F) | good | Small margins; see notes there |
 | Bow Emeralds with Liquid Paranoia (section 1) | good | Bows + Elemental, Bows + Projectile, Projectile + Attack and Attack + Elemental sell; pairs with Rare and Unique hardly do. Nobody here has made one yet |
 | Ferocity jewels | no | Two possible results, about 50/50: break-even at 8 divine for the best pair, a loss for the rest |
-| Potent Melancholy Attack + Elemental jewels, Ambush Emeralds (table of 2026-12-29) | open | Good on paper; need sales after one to two days, or one made |
+| Ambush Emeralds with Paranoia | good | Under 1 chaos in, 10 to 15 asked, 2 of 5 gone in 75 minutes. Nobody here has made one yet |
+| Potent Melancholy Attack + Elemental jewels | open | Slow: 0 of 5 Rubies gone in 75 minutes; the Emerald fell to 17 chaos |
 | Time-Lost Rubies with Ancient Despair (Rage) | open | 2 to 5 chaos in, 9 to 20 divine asked, but no buyer found yet |
 | Time-Lost Sapphires (crit), Time-Lost Emeralds (bow), exposure Sapphires | no | Finished ones cheap (3 to 20 chaos) or listed for days |
 | Sapphire with Elemental + Energy Shield + Liquid Fear | open | Cost 268, sells about 536; 4 of 20 gone in 40 minutes. Needs over 250 ex per try, and no popular build found for it yet |
