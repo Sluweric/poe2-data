@@ -48,6 +48,8 @@ Configuration" and read items, damage types and crit.
    `craft_scan.py gone <file>`. 2 or more of 20 gone in 15 to 30 minutes is good. 0 of 20 means slow: skip a cheap craft, or make one. A big craft gets the one and two day check.
 5. **Uniques:** `python3 -I scripts/forging.py profit`, then keep only uniques that at least 5% of characters wear.
    Check those with `tradeWatch` and `tradeGone` (`scripts/trade.js`).
+   **Sold or taken down?** A gone listing still returns the item name and the old price. Search the same item type again (status `any`): the same name with another
+   seller at a higher price proves that somebody bought it. The same seller means it was only relisted.
 6. **Report** at most three crafts: the build that wants it and its share, what to buy (exact filter), what to add, cost, list price, sales check. Put the rest
    in the checked list of `profit-crafts.md`, rejected ones too.
 7. **Eric makes one of each** and says what sold and for how much. Real sales beat every number above: write them in the

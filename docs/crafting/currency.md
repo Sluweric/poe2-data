@@ -56,7 +56,7 @@ How it works is in [special-systems.md](special-systems.md#desecration).
 | --- | --- | --- |
 | Sinistral / Dextral Exaltation | Exalted Orb | adds only a prefix / only a suffix |
 | Greater Exaltation | Exalted Orb | adds two mods |
-| Catalysing Exaltation | Exalted Orb | consumes catalyst quality to raise the chance of that mod type |
+| Catalysing Exaltation | Exalted Orb | consumes catalyst quality to raise the chance of that mod type: weight x5 at 20% quality, x7.5 at 40% (poe2wiki, tested in 0.4) |
 | Sinistral / Dextral Erasure | Chaos Orb | removes only a prefix / only a suffix |
 | Whittling | Chaos Orb | removes the lowest-level mod |
 | Sinistral / Dextral Annulment | Orb of Annulment | removes only a prefix / only a suffix |
@@ -64,7 +64,7 @@ How it works is in [special-systems.md](special-systems.md#desecration).
 | Sinistral / Dextral Necromancy | Desecration | adds only a prefix / only a suffix |
 | Abyssal Echoes | Revealing | reroll the three offered options once |
 | the Liege / the Sovereign / the Blackblooded | Weapon or jewellery desecration | guarantees an Amanamu / Ulaman / Kurgal mod |
-| Putrefaction | Desecration | replaces all mods with up to 6 unrevealed mods and corrupts the item |
+| Putrefaction | Desecration | replaces all mods with up to 6 unrevealed mods and corrupts the item; never lich mods, ignores the minimum level of Ancient bones (poe2wiki) |
 | Sinistral / Dextral Crystallisation | Perfect or Corrupted Essence (and Alloys) | removes only a prefix / only a suffix |
 | Sanctification | Divine Orb on a Rare | Sanctifies the item: values multiplied by 0.78-1.22, then mostly locked |
 | the Blessed | Divine Orb | rerolls only implicit mods |

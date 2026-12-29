@@ -202,11 +202,11 @@ Crystallisation omen forces the removal onto that side, so the outcome is fixed.
 | --- | --- | --- | --- |
 | Staff or wand, one junk prefix, good suffixes, no spell level mod | Perfect Essence of Sorcery + Sinistral Crystallisation | 64 | +3 (staff) or +2 (wand) to all spell skills |
 | Two-hand weapon, three strong prefixes, one junk suffix | Perfect Essence of Battle + Dextral Crystallisation | 137 | +3 to all attack skills (+2 one-hand) |
-| Boots, one junk suffix | Mystic Alloy + Dextral Crystallisation | 119 | +10-15 Spirit |
+| Boots, three suffixes with at least one junk | Mystic Alloy (no omen) | 16 | +10-15 Spirit; prices in [big-crafts.md](big-crafts.md) |
 | Gear with one good-tier fire, cold or lightning resistance | Void Flux | 44 | that resistance becomes chaos resistance |
 | Weapon with strong but mixed elemental damage | Breath of Aldur rune | 3 | all elemental damage becomes cold; uses a socket |
 
-Sale prices for these are not checked. Search the item before and after, and craft only when the gap is above the cost.
+Weapons with the Essence of Battle are priced in [big-crafts.md](big-crafts.md); the others are not checked. Search the item before and after, and craft only when the gap is above the cost.
 
 ## 5. Currency-only trades
 
@@ -245,7 +245,7 @@ Pick up here. Status: **good** = numbers work; **open** = needs prices or missin
 | Defence jewels: Emerald with Max Lightning Res + Movement Speed, Sapphire with Max Cold Res, Cast Speed or Mana before Life | no | Either 10 to 15 finished ones listed for days, or finished ones at 54 ex or less |
 | Sapphire caster jewels with Liquid Paranoia | no | Finished ones at 54 ex or less; Elemental + Energy Shield costs as much as it sells for |
 | Dagger Sapphires with Liquid Fear | open | Daggers + Energy Shield: about 100 ex profit on a 126 ex cost, 2 of 20 gone in 42 minutes; other pairs less |
-| Breach catalysts for quality on amulets and rings | open | Not priced: 6 to 121 ex each, several needed per item |
+| Breach catalysts for quality on amulets and rings | no | +4 amulets sell for less than the +3 base plus 34 catalysts (`docs/crafting/big-crafts.md`) |
 | Contempt jewels (+1 prefix allowed) with three good prefixes | open | Listed at 20 to 100 divine, five copies; needs many divines to try |
 | +1 all skills amulets with Omen of the Sovereign | no | About break-even with high variance |
 | Forging uniques, 300 of 311 recipes priced | good | Only those in the section 2 table marked yes |
@@ -253,10 +253,16 @@ Pick up here. Status: **good** = numbers work; **open** = needs prices or missin
 | Forged uniques with under 20 listings (Pragmatism, Abyssus, Perfidy, Snakebite, Trampletoe) | open | Large gaps, but too few copies to trust, or the plain copy costs over 2 divines |
 | Tabula Rasa forge | no | 1,078 ex of materials, 22 copies, price down 60% in a week |
 | Bone and lich omen finishes (section 3) | open | Odds done; need base and sale prices |
-| Perfect essence and alloy finishes (section 4) | open | Outcome fixed; need base and sale prices |
-| Swift Alloy on rings and gloves, Transcendent on caster weapons, Sovereign on jewellery | open | Cost 13 to 100 plus omen; need prices |
+| Two essences on one weapon (Astrid's Creativity): Abrasion + Battle | good (swords) | Sword 500+ DPS 65 to 85 chaos in, asks 350 and up; 5 of 20 gone in 2.6 hours, two proven bought (175 and 875). Daggers under 400 DPS did not sell (`docs/crafting/big-crafts.md`) |
+| Sanctify a +4 melee amulet to +5 | good | 238 chaos a try, 13% hit at about 1,700: positive on average, needs a bankroll; +5 ones sell, 6 of 20 gone in 2.6 hours (`docs/crafting/big-crafts.md`) |
+| Putrefaction gamble, Greater Forgemarks on swords, making +4 amulets, fracturing +3 amulets | no | Break-even or loss (`docs/crafting/big-crafts.md`, rejected list) |
+| Perfect Essence of Battle: daggers good, two-hand swords and bows no; other finishes of section 4 open | open | Prices and recipes in `docs/crafting/big-crafts.md` |
+| Essence of Horror on melee gloves with +2 melee and attack speed | open | Still pays on paper, but 2 of 20 gone in 12 hours and 15 divines or more in: slow (`docs/crafting/big-crafts.md`) |
+| Swift Alloy on attack rings | good | With a resistance: 40 to 115 in, asks 1,071 (67%) or 357 (33%); 6 of 20 gone in 12 hours (`docs/crafting/big-crafts.md`) |
+| Mystic Alloy on boots (Spirit) | good | 40 to 120 in, asks 714 and up (33%) or 122 to 357 (67%) (`docs/crafting/big-crafts.md`) |
+| Swift Alloy on gloves, Transcendent on caster weapons, Sovereign on jewellery | open | Cost 13 to 100 plus omen; need prices |
 | Bloodvial of Komaki on crossbows (1 in 3 for Ice Fragments), Rithva on rings (1 in 5 for reservation) | open | Odds are from one guide and assume equal weights |
-| Basic Forgemarks (1 to 8 ex) on rares with one junk mod | open | The mark rolls the full pool at any tier, so most results are poor. Once per item |
+| Basic Forgemarks (1 to 8 ex) on rares with one junk mod | no | They work only up to item level 64 (poe2db), and the mark rolls the full pool at any tier. Once per item |
 | Greater and Perfect Forgemarks (126 to 2,244) | no | Too expensive for one random mod |
 | Abyss jewels: Preserved Cranium, with or without Omen of Putrefaction | no | 89 to 98 ex per try for random choices; +2% attribute adds nothing to a Rage jewel's price |
 | Fragments (Ancient, Faded and Weathered Crisis Fragments, Breachlord Sac, Kulemak's Invitation) | no | Boss entry items at 1,078 to 2,286 ex, not crafting material |
