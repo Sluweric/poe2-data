@@ -1,36 +1,86 @@
 ---
-verified_patch: 1.0.1 (data 1.0.1.2.2, prices of 2026-12-28 21:50 to 22:15 UTC, 1 divine = 357 exalted = 20 chaos)
-confidence: recipes from game text and one guide that uses the same omen step; weights are Craft of Exile estimates; every price is an asking price; nobody here has made one yet
-sources: data/items/currency.jsonl, data/items/essences.jsonl, data/mods/mods.jsonl, scripts/odds.py, data/market/, poe.ninja builds, pathofexile.com/trade2, guides listed at the end
+verified_patch: 1.0.1 (data 1.0.1.2.2, prices of 2026-12-29 10:15 to 11:00 UTC unless marked, 1 divine = 357 exalted, 1 chaos = 20 exalted)
+confidence: removal rules confirmed by three guides and the game text; every price is an asking price; sales of rings, daggers and gloves checked after 12 hours; nobody here has made one yet
+sources: data/items/currency.jsonl, data/items/essences.jsonl, data/keywords.jsonl, data/mods/mods.jsonl, scripts/odds.py, data/market/, poe.ninja builds, poe2db.tw alloy pages, pathofexile.com/trade2, guides listed at the end
 ---
-# Big crafts for popular builds
+# Crafts for popular builds with a guaranteed last step
 
-Bigger, riskier crafts than `profit-crafts.md`. Each one ends with a **guaranteed** modifier, so the only gamble is which
-old modifier it replaces. Prices in exalted (ex), instant buyout, not corrupted, cheapest listings first. Each craft must
-pass the demand rule in `finding-crafts.md`, including its one and two day sales check, which is **still to do** for all three.
+Each craft ends with a **guaranteed** modifier, so the only gamble is which old modifier it replaces. Prices in exalted (ex),
+instant buyout, not corrupted, cheapest listings first. Each must pass the demand rule in `finding-crafts.md`.
 
 ## Shortlist
 
-| Craft | Build that wants it | You pay | Finished ones ask | Outcome |
-| --- | --- | --- | --- | --- |
-| 1. Melee gloves + Essence of Horror | Master at Arms 23% of characters, 96% of them wear rare gloves | 3,700 to 5,850 | 6,426, then 10,710 to 17,136 | fixed, with the right base |
-| 2. Physical dagger + Perfect Essence of Battle | Dual daggers 9%, 99% wear a rare dagger, 41% deal physical | about 750 | 2,142 to 2,856 | fixed or 67% |
-| 3. Attack ring + Swift Alloy | Attack builds: dual two-hand swords 15%, bows 11%; 97% of all characters wear a rare ring | 25 to 50 | 270 to 714 | fixed |
+| Craft | Build that wants it | You pay | Finished ones ask | Outcome | Sold? |
+| --- | --- | --- | --- | --- | --- |
+| **1. Attack ring + Swift Alloy**, keeping a resistance | Attack builds: dual two-hand swords 15%, bows 11%; 97% of characters wear a rare ring | 40 to 115 | 1,071, then 1,785 four times; without the resistance 357 to 714 | 67% / 33%, both pay | 6 of 20 attack-speed rings (102 to 1,428) gone in 12 h |
+| **2. Boots + Mystic Alloy** (Spirit) | Any build with Spirit skills; 83% wear rare boots, Master at Arms 95% | 40 to 120 | 714, then 1,071 to 1,785 with two resistances; 122 to 357 with one | 33% / 67%, both pay | not checked yet |
+| **3. Dagger + Perfect Essence of Battle** (+2 attack skills) | Dual daggers 9%, 99% wear a rare dagger, 41% deal physical | 245 to 400 | 510 / 694 / 714 (350+ DPS) | fixed with three junk suffixes | 11 of 20 daggers with 400+ DPS and +2 gone in 12 h |
+| 4. Dagger + Perfect Essence of Abrasion | the same | about 850 | 2,499 / 2,856 / 3,570, only 64 listed | fixed with junk suffixes | not known |
+| 5. Melee gloves + Essence of Horror | Master at Arms 23%, 96% wear rare gloves | 5,900 to 6,700 | 10,710 twice, then 13,566 and up | fixed, minus one random prefix | 2 of 20 gone in 12 h: slow |
 
-Order: make **one** ring first. It costs next to nothing and proves the side rule below. Then a dagger, then gloves.
+Order: ring, boots, dagger. Gloves only with money that can sit for days.
 
-## The rule behind all three
+## The rule behind all of them
 
-- An essence or alloy removes one random modifier, then adds its own (`CurrencyPerfectEssenceAttack`,
-  `CurrencyCorruptedEssenceHorror`, `CurrencyVerisiumAlloy5`). All three used here add a **suffix**.
-- **Suffixes full (3):** a suffix has to go. Three junk suffixes means nothing useful can be lost, and no omen is needed.
-- **A suffix open:** use Omen of Sinistral Crystallisation. It removes only a prefix, and the new modifier goes into the open
-  suffix. Good suffixes are safe.
-- **Fractured modifiers cannot be removed.** A fractured junk suffix is a trap: the essence then has to take one of the good
-  ones. Exclude fractured items, unless the fractured modifier is the good one.
-- **One crafted modifier per item.** Exclude items that already have one (trade filter "# Crafted Modifiers", as a "not" group).
+- An essence or alloy removes one random modifier, then adds its own (`CurrencyVerisiumAlloy5` Swift, `CurrencyVerisiumAlloy8` Mystic,
+  `CurrencyPerfectEssenceAttack`, `CurrencyCorruptedEssenceHorror`).
+- **Side full (3):** the removal comes from the side the new modifier goes to. Three guides say so (listed below). So three junk suffixes
+  means nothing useful can be lost, and no omen is needed.
+- **Side open:** any modifier can go. The Crystallisation omens decide: Sinistral removes only a prefix, Dextral only a suffix.
+- **Fractured modifiers cannot be removed.** A fractured junk suffix is a trap, a fractured good one is a safety net.
+- **One crafted modifier per item** (`data/keywords.jsonl` `Crafted`). Astrid's Creativity (about 800 ex) allows a second one: finished daggers with two
+  crafted modifiers are not a fair comparison. Exclude bases that have one (trade filter "# Crafted Modifiers" in a "not" group).
 
-## 1. Melee gloves with Essence of Horror
+## 1. Attack ring with Swift Alloy
+
+Adds 7 to 9% attack speed (suffix), which rings cannot roll naturally. Cost 11 ex.
+
+- **Buy (best):** [three flat attack damage modifiers, two of them high, one resistance of 30%+, three suffixes, nothing crafted or fractured](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA5VU246CMBD9lz4b0wtt1V_ZEFJLa5ogJb0Yjem_b9HEhYWu7hMwM-dGGe7ABxGiB4c7sEMwtgcH4JWMThw7BdLm0c_trzsIt0HlruhbsAHadEG5Z8O0uTx4FVu7fV6aPp6PyjVWNz5qba7N2bY-wy6ii2oUO5usRFKq0-bFLG3sw8rQipq6Dp2RJmxHew2BBNM9ZLsdGOlWJhDlBBHIWVWaqCDjkOEKFycQp1VVUUoZ-MA2_pft32jE0_skC8kiaBJuAcJFpZ-8CxD75OTQB6-AcExHX3x57rCYBmMIMd-vpCmDEOOIcEYKStM0vQ1rX_icj-0QIRhmupdgaQWkEzqodn0HUHqL107IEN0fDHWqJ4afQZrJ8-RWiqBO1t1mGy-kVN7n6taZ_jSuvRPOhPlQLuU_QrabZb0s0Vvn4pDTzqBadP6BTekbQ97bTXIEAAA):
+  25 / 41 / 82 / 102 / 102 (2,301 listed). "High" = average of 17 physical, 27 fire, 22 cold or 26 lightning.
+- **67%:** the resistance stays. [Those](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA5WT22rDMAyG30XXofjstK8yQvEctxiyJPgwVoLffU4LW7LUNLuzJX369dtoAh9UiB5OEwxjsEMPJ_BGR6feOwOpuudz-m2CcBtNzqq-hQoutgvGPRK2zWHzNXZW23CYgbOoMaUEMQmpSdUPq4fYh0x_qi6aWfPDZkGaXvajiBJ-RKKuYW73pAJzSTFFUrBSBUNCIkEYKVZgyRljnHOxZ2zyr7H_0lim1042kkVoYW4DkaLSr98NJNKOJ8A7noBKwue55PbfUdENIQgReXzipgxhITGVghaUmtQshn0YOy_ui6NWwVwHd1tthdLaeJ-jB2f767waTjkb1kU5lLcmT5h1vS61H5yLYzDtCr2ozt_ZlL4BOrQIp5YDAAA) ask 1,071 / 1,785 / 1,785 / 1,785 / 1,785 / 2,142 (690 listed).
+- **33%:** the resistance goes. Rings without it ask 357 three times, then 714 (1,806 listed).
+- **Average if sold at the cheapest price:** about 830 for 40 to 115 in. The cheapest bases have one weak damage modifier, and so do the
+  cheapest finished rings, so compare with rings that look like yours.
+- **No resistance to protect:** three junk suffixes, base 10 to 54 (28 December), result 357. No risk.
+- Fire and cold for bows (85% and 70% of them use it), physical for two-hand swords (94%).
+
+## 2. Boots with Mystic Alloy
+
+Adds +10 to 15 Spirit (suffix, `AlloySpiritOnBoots1`), which boots cannot roll naturally. Cost 16 ex.
+
+- **Buy (best):** [35% movement speed, 80+ life, two resistances of 30%+, third suffix junk, nothing crafted or fractured](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA5VS0Y6DIBD8F55Ng6D17K9cjEGEC4mKWaBpY_j3W-slp1GvuSdgd2dmZ9mJOC98cOQ2ETt6YwdyI07JAKLpFInJK4_pz4n456gwK4aWJESbzitYEqbFsHqMnZHGX2ZAzVhOc86LvMDau-iCmhV6g_Q8jzE5BHFWljwraMZ3oA_6CxqdCq29LEc9hL5RUFtdu6C1edS9bd1eNMZqJvjxIG0Y_K6Ixbe-0BLLWcayA1_0zFfGGKWsKFn2D1B6LVJeXPmJ0trNYP3Rj5zNSYLQXrXHg0rfz1mDkD7AHwxVrFb9LH3Wq_fqKoVXXxaemwUU0NsAl8ZaXD38FBBg_LYEQ7ie2CyKOnlGbgHCiF43UC0698LG-A3VtasR_wIAAA):
+  20 / 41 / 41 / 61 / 82 / 102 (4,472 listed). Junk = stun threshold, attribute, regeneration, reduced freeze.
+- **33%:** the junk goes. [Two resistances and Spirit](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA5VRy47DIBD7F85VRQYITX9lFVWUkBUSDRGPaquIf99J00OybQ57g7E99sgTiUmlHMl5In5M1g_kTKLROairM6QcnjjCXxNJj9EgqoaOHEhvXTJhAWyHYx1Un0x3nPkX1pwq4FTKGle8COZndFbbtDAABBWMSSFx2V25bOYIN4v-TJQdEYOmYVxSzt5EJ1pKO8teKbXPQ3pjQfmQ_I8HkyCAA_8QjO4F4wCUgmyA_0NU1bJismY7Tm1pV2GXwy6r_-qpVTLfPjw2Lapw8zkcr95jf3h3UMGmLQVH2DHmQ9eo95b7EPKI1W6kvXLxqS3lF74TjThEAgAA): 714 / 1,071 / 1,071 / 1,428 / 1,785 (45 listed, 8 to 47 hours old).
+- **67%:** one resistance goes. One resistance and Spirit still asks 122 / 245 / 306 / 306 / 326 (360 listed).
+- **Average if sold at the cheapest price:** about 320 for 36 to 118 in.
+- **No-risk version:** [one resistance that is fractured, two junk suffixes](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA5VS246DIBD9F55No4Bl7a9sGoJcNiQqZoBNG8O_L9Ymq6s-7BMwM-ecOcNMyAcRoke3CbkxWDegG_JaRhBtp1EqXvmc_pxQeI46Z8WgUIGM7YKGJWFVDuvH2Flpw2UGcIzrsiaE1SzXfosu6lmht5me1CkVhyCCm4ZQVlKyA32Uv6DR66jcZTn4EPtWA3eG-2iMffDeKb8XTek-E7w9SBeHsCuq0oEvA0KGCFq9eyQM15hiemBs1eMfFMW4LDFrMP0PqrqyirArOdFaGxpcOPqUs1FJECZodTyraqa-r9gWFb56r65SBP3l4LnZIAG9i3Bpncu7k6cKAmzYluRQ3q_sPYt6eUbuAOKYO91Ajej8C5vSD9F2cJzAAgAA): 20 to 50, always gives the 122 to 306 pair of boots.
+- **Better odds:** one of the two resistances fractured makes it 50%, but those bases ask 204 and up.
+- With 30% movement speed instead of 35% the one-resistance result asks about the same, 102 to 306.
+- **Do not use Sinistral Crystallisation here:** it would remove movement speed or life.
+
+## 3. Physical dagger with Perfect Essence of Battle
+
+Adds +2 to Level of all Attack Skills (suffix, `EssenceAttackSkillLevel1H1`). Cost 39 ex.
+
+- **Buy:** [350+ physical DPS, three suffixes, no +level, nothing crafted or fractured](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA4VR0W6EIBD8F56N0XoXe_crjSEcLIZEgS5LexfDvxdr09NEW16AnZ3Z2czEAgmKgV0n5jwZZ9mVBZARxW0AlopvPMNvE6OHh4wKq1jBtBkIcAGMymUfICpXLhe3cbwBcqd5iFqbOx-dCpn2IYYI87DR5ElNSl0qfpWtoz1luPvBSEPlbIU3VXOuT1XTtmym7nRc6tf2dHl5wkfWJApNoPa91elfvkYhKeIfCl3qVgsti_LVf_WUgqB3-Ngk8QnCO1sq0feAcxoo0NC2J5dyUNltnhrkkbpDjD4vu6FqMYQfLrxH40ewdCDglQ_P3M5Vms8X88etST4CAAA): 204 / 306 / 326 / 408 (484 listed). Take one whose
+  suffixes are all junk. Example seen: Honed Dagger, 360 DPS, junk = attribute requirements, mana leech, mana on kill, for 204.
+- **Result:** [350+ DPS with +2](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VQ0WrDMAz8Fz-HkC4rhf7KKEa1lWCwY0-Wt5bgf5_SlJIw6hfZOt3pzrPKDFyyOs8qJnZxUmeV0RSCq0dVmwcu8Nes-J5QUJisatTgPCOtgLPSxlvyzjhuF4Luu_54-Oz600lmf8AXXDYEJ_IftTZPTspYbGzXoqcSrkg6DtoQDIxWh2jzP_6hUQFuUmu91MvGyepQb96bqwHGMdJ9F_QXIcWptTCOSEtYAnK8n5GW_IN4lu3ZvFOPRCWJ5R11AJ-fXPwuLgWc-I1Asim_EvbHri7nDzR8yGCdAQAA): 510 / 694 / 714 (2,472 listed).
+- **With attack speed among the suffixes:** 67% to keep it. Losing it drops the DPS by its share, so skip it unless the base is cheap.
+- **400+ DPS no longer pays:** the cheap bases of 28 December (714) are gone, the next ask 2,142; finished ones ask 1,071 to 2,499.
+
+## 4. Physical dagger with Perfect Essence of Abrasion
+
+Adds "Gain 15 to 20% of Damage as Extra Physical Damage" (**prefix**). Cost 4 ex plus Omen of Dextral Crystallisation (136).
+
+- **Buy:** [350+ physical DPS, an open prefix, nothing crafted](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA5VQ0W7DIAz8F56jqF02TemvTBWiwYmQAnjGdI0i_n3OUlXJQx7GC9jH3fk8q8SGc1KXWUVkF4O6qARdJnMbQZXqDxf4a1Y8IQhqglWV6t3IQCvgrLQxQbaxXi8dsr8B6dhr8MiTRoLePbSPNgn5bsYMi6V34ncu5Vqql36I_B_9jkzPYA-lqycfHji6znG9BNLvp3P71ny2TavE_LrxW-fQm3rz7AzDEGnaresHDMZQWzMMQMvKyJDj_R9pyTZlGpkrdUfqkSijhNlRezOmJxe-s0MPgQ8E0GJ6ZW8-TmU5v87DN7DjAQAA): 714 / 714 / 1,071 (95 listed), with only junk suffixes.
+- **How:** Dextral Crystallisation removes a junk suffix, the essence fills the open prefix. The result is fixed.
+- **Result:** [the same with one crafted modifier](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VP24qDMBD9l3kWadcti_2VUsLUjBIwl50k7RbJv3dcpehD8zLJnEvOmSAmTDnCeQIfkvEOzhCpy4y3kaBU_7jAlwnSM5Cg6DRU0JsxES-A0bLuGPtEup756vtwbL-an7ZpxWIlhEhZ-3oZymV7I1a-V6tQWa-jGN9xzDTHsUayHCuw-CezlGu5br5d4qjNe3PtMNHg-blr9SAM3tUah4F4bsbIJu05spLSRUBrYvfJ3TPnIJF30h7HuGrpN5tgyaUPBkGH-G7YnA5lPi_TpYG4igEAAA): 2,499 / 2,499 / 2,856 / 3,570 (64 listed, 0 to 73 hours old). Few copies and no sales data: make one at most.
+
+## 5. Melee gloves with Essence of Horror
+
+**29 December:** bases went up to 5,355 / 5,712 / 7,140 (68 listed), Horror to 461. Finished ones ask 10,710 / 10,710 / 13,566. After 12 hours the
+cheapest (6,426) and one more were gone, and several sellers had cut prices. It can still pay, but slowly, and with 15 divines or more tied up.
+The prices below are from 28 December.
 
 Target: +2 to Level of all Melee Skills, 11% or more attack speed, and Horror (60% increased effect of Socketed Augment Items,
 `EssenceLocalRuneAndSoulCoreEffect1`). Two of the strongest Master at Arms characters checked wear this. Attack speed
@@ -49,7 +99,7 @@ In B and C all suffixes are full, so by the rule above a suffix goes anyway. The
 test has shown that no prefix is touched.
 
 **Test route A first for about 85 ex:** take a cheap ring with a junk prefix and an open suffix, activate Sinistral
-Crystallisation (62), use a Swift Alloy (13). If a prefix disappears and the attack speed lands in the open suffix, it works for Horror too.
+Crystallisation (72), use a Swift Alloy (11). If a prefix disappears and the attack speed lands in the open suffix, it works for Horror too.
 
 **After Horror (route A).** The lost prefix leaves an open slot. Use a Preserved Rib (6 ex) and pick one of its three choices:
 
@@ -72,62 +122,44 @@ This needs an item without a desecrated modifier. A Greater Exalted Orb instead 
   only for a pair with two flat modifiers, and skip C.**
 - No base under about 5,400 for route A: wait. The buying price is the profit.
 
-**Cheap lottery.** Gloves with +2 melee, two flat damage and an open suffix cost 90 to 180. A Preserved Rib on the open
-suffix offers 11%+ attack speed in about 3% of tries. That is about 3,400 ex per hit, the price of a ready base, so it only makes sense as
-a gamble with small stakes.
-
-## 2. Physical dagger with Perfect Essence of Battle
-
-Adds +2 to Level of all Attack Skills (`EssenceAttackSkillLevel1H1`) for 34 ex.
-
-- **Buy:** [400+ physical DPS, three suffixes, no +level, nothing crafted, nothing fractured](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA4VR0W6EIBD8F56N0Wpj736luRAOFkOiQJflehfDvxdrc9VEW16AnZ3ZmezEAgmKgZ0n5jwZZ9mZBZARxXUAlopvPMPvE6OHh4wKq1jBtBkIcAGMymUfICpXLhe3cbwCcqd5iFqbOx-dCpl2E0OEedho8qQmpUsqnsrW0Z4y3P1gpKFytsKbqnmt26rpOjZTdzpO9VvXnl5-4SNrEoUmUPve6vQvX6OQFPEPhUu6rAItQfnqv3pKQdA7fGw28QnCO1sq0feA8zZQoKFtTy7lRWW3eWqQR-oOMfocdkPVYgg_XPiIxo9g6UDAKx-eydqqSvP5Ak3hUBE-AgAA): 714 / 714 / 1,785 / 2,142
-  (135 listed). Physical DPS includes attack speed.
-- **Best base:** three junk suffixes. One Honed Dagger (407, junk: life on kill, +1 Shade, Shade duration) asked 714. The
-  outcome is fixed. The next one without attack speed asked 5,355, so this is a one-off to watch for.
-- **Next best:** attack speed and two junk suffixes: 67% to keep the speed. Losing it takes a 424 dagger to about 360.
-- **Result:** [400+ with +2](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP3QqDMAyF3yXXMtzcEHyVIZLZKIFquzbdD9J3X51j6IW9SnNyvpxM4AUleKgmMFbYjFCBpzY4vGmCmH31JF8nkLelpOKoIIOOtZBbBFapTS-ruWU5zIamyIvL8ZwXZZlmH6gDzRsGTvhTjHWsV4SF3Kz-q7JFod649ybgk9Ca8aCw78nNIR06lu1MaqX8MYkD-3aPbpwLVkhtrB1q__PSPbAdaJQdgFXW_y8753mc3wdp1LrKVQEAAA) asks 2,142 five times, then 2,499 / 2,856 (1,909 listed); 440+ asks 3,213 and up.
-- **On a miss:** 340+ with +2 asks 270 to 714, so about 750 in and 350 back. Average with attack speed: about +770.
-- **Do not pay more than about 1,200** for a base with attack speed or 1,700 for a fixed one.
-
-## 3. Attack ring with Swift Alloy
-
-Adds 7 to 9% attack speed, which rings cannot roll naturally, for 13 ex.
-
-- **Buy:** [three flat attack damage modifiers, two of them high, three suffixes, nothing crafted or fractured](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA5WT3YqDMBCF3yXXIjF_un2VRSSNSQmokfwsLZJ331gvVlEre2XMzHfmnMBMwHnugwO3CZjRazOAG3BSBMvvnQQxe9dT-XsC_jXKVBUmDB5k4Id3Qc5crxOEUqvSnZd2adZtapXPsdNC-3wWaTDEiH5BVlU7uihjzA6hgpa4wLBkZD_yFCKQlZAhgg4gdDqppIQQSinbQyzGesY-PgH-1xNc570Od51kY5sPLTiwODoZWpMvn2YI_V3axqjGBaX0s-lN6w6ybpQH44-Ut7ZYVWCMICn_fJ-NFpYrL9vj2UW85JXlwgf7QaGO9crwEqRZ_a-Ognv5MPa12REuhHQu3eZWD495USy32m-b0lXaoWQ3jXXiTN5YG8aUdoMq3rk3G-Mv49GM66QDAAA): 10 / 18 / 18 / 36 / 54
-  (4,546 listed). "High" = average of 17 physical, 27 fire, 22 cold or 26 lightning.
-- **Which damage:** fire and cold for bows (85% and 70% of them use it), physical for two-hand swords (94%).
-- **Which suffixes:** all three junk (cast speed, mana regeneration, light radius), or one resistance and two junk for a 67% chance at more.
-- **Result:** [the same ring with attack speed](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA5WS3WrDMAyF30XXofjfWV9llOI5bjF4SbCdshL87lVa6JJlodudraNPRxIaIWWThwT7Ebo--66FPSRnh2g-goNS3XWU30fI196hatoGKjj5kF18CL7BsPvqg7c-7ybgqGrKOSNCQzmU6snabmgz0hcTBjd5fno05OVlPU44k29E1TVM5X7JoFJzyolWYitDEKWJYoJtZlAthRBSSvWXttm_2v5JU11eT7Ky3IRmw60gtun0Pe8KUgVXcJhN-NjGcfafPa3J7tzF6-KOjLUuJYzuom_P0zFFE31eJmEI7ww7RN9kt8p3MQ59ds0CPZmQ7mwpN9MeF2LIAgAA) asks 270 / 357 / 357 / 357 / 714 (1,789 listed).
-- **On a miss:** no miss with three junk suffixes. With a resistance lost, it is the plain result.
-- Three high flat modifiers: the base already asks 2,142 and the finished ring 2,856. Skip.
 
 ## Checked and rejected
 
 | Idea | Why not |
 | --- | --- |
-| Two-hand sword + Perfect Essence of Battle (+3) | 600+ DPS bases with three usable suffixes ask 714 / 1,428 / 1,428, finished ones only 1,071 to 1,428. At 640+ the base asks 5,355, a finished 650+ asks 2,142. The cheap ones are cheap because their suffixes are fractured. **Buying a finished one is the better deal** |
-| Physical bow + the same essence (+2) | 450+ DPS: base 1,071, finished 1,071. 500+: base 7,140, finished 3,570 |
-| Bone on a finished +3 sword with an open prefix | A 500 DPS Greatsword reaches 600 in about 7% and 650 in 1 to 2%; only 23 such swords are listed, mostly 1,785 and up |
-| Two-hand sword or bow from a magic base | T3 increased physical reaches 600 (sword) in 10% and 450 (bow) in 1% of simulated tries, at 350 ex per sword try |
-| +3 melee amulet with Spirit | +3 melee is 0.1 to 0.3% per slam, 40+ Spirit 1.3 to 2.5%. Buy it |
-| Boots with Essence of Horror | Finished ones ask 54 to 357, below the 428 for the essence |
-| Belts with Bloodvial of Sevira (ring bonus) | Finished ones ask 36 to 90; the vial costs 90 for a 1 in 8 |
-| Ruby with increased effect of prefixes and Maximum Rage | Potent Liquid Ferocity is 1,117; the result asks 180 to 1,785 |
-| Rithva ring for reservation efficiency | 1 in 5 (equal weights assumed) at 22 ex; plain ones ask 54 to 180. A small gamble, not a big craft |
+| Two-hand sword + Perfect Essence of Battle (+3) | 600+ DPS bases with three usable suffixes ask 714 / 1,428, finished ones 1,071 to 1,428. At 640+ the base asks 5,355, a finished 650+ asks 2,142 |
+| Two-hand sword + Perfect Essence of Abrasion | Base with an open prefix 714 and up, finished ones from 306 |
+| Physical bow + Perfect Essence of Battle (+2) | 450+ DPS: base 1,071, finished 1,071 |
+| Bone on a finished +3 sword with an open prefix | 600 DPS in about 7%, 650 in 1 to 2% of tries |
+| Two-hand sword or bow from a magic base | T3 increased physical reaches 600 (sword) in 10% and 450 (bow) in 1% of simulated tries |
+| +3 melee amulet, with Spirit or with +20% maximum quality (Essence of the Breach) | +3 melee is 0.1 to 0.3% per slam; for the quality, the base asks 714 and the finished one 357 to 714 |
+| Gloves + Prismatic Alloy (elemental penetration) | Base 1 ex, result 204 to 714, but only 32 listed and most for days: hardly anyone buys it |
+| Melee gloves + Mystic Alloy (area for attacks) | Same expensive base as Horror, finished ones ask 2,856 and up |
+| Body armour + Perfect Essence of the Body | Finished ones with 400+ Energy Shield ask 2 to 20 |
+| Quiver + Essence of Hysteria | Finished ones ask 5 to 20, the essence costs 239. Mystic Alloy on quivers and Sorcery on staves: no finished ones listed with the filters used |
+| Dagger + Prismatic Alloy (ailment magnitude) | 22 listed from 7,140, too few to judge |
+| Boots with Essence of Horror | Finished ones ask 54 to 357, below the essence |
+| Belts with Bloodvial of Sevira, Ruby with Potent Liquid Ferocity, Rithva rings | Vial or emotion costs more than the average result (28 December) |
 
 Sword odds use two-hand mace weights, since Craft of Exile has none for swords.
 
 ## Sales check
 
-Of the 20 cheapest finished listings, none was gone after 17 minutes (gloves), 14 (daggers) and 12 (rings). That says
-nothing yet about items at this price. Listing ages are 0 to 32 hours for the ten cheapest gloves. Two of 20 swords with 650+ DPS and +3 went
-within 6 minutes, so expensive Master at Arms gear does move.
+Listings of 28 December (20 cheapest of each) looked up again after about 12 hours. "Gone" can also mean taken down.
 
-Do the one and two day check before spending on gloves: the listings are remembered in Eric's Chrome, in the trade site's own storage, as
-`bigCraftWatch` (name, time and listing ids). Fetch the ids as `tradeGone` does and count `gone`. None gone in two days = do not make it.
+| Item | Gone | Asking prices of the gone ones |
+| --- | --- | --- |
+| Daggers, 400+ DPS, +2 attack skills | 11 of 20 | 1,071, 1,428, 2,142 three times, 2,499, 2,856 five times |
+| Rings with attack speed | 6 of 20 | 102, 306, 1,071 twice, 1,428 twice |
+| Gloves with Horror, +2 melee, attack speed | 2 of 20 | 6,426 and 12,852 |
+
+Boots with Spirit, rings with a resistance and daggers from today are remembered in Eric's Chrome (trade site storage, `bigCraftWatch2`:
+name, time and listing ids), not checked yet. Fetch the ids as `tradeGone` does and count `gone`.
 
 ## Guides and pages used
 
-- Mobalytics, "cast speed blood mage gloves" (December 2025), step 5.2: Sinistral Crystallisation to place Horror in an open suffix
-- https://poe2crafting.com/guides/poe2-reforging-bench-forgemarks (Bloodvial pools)
-- poe2db.tw pages for the forgemarks (item level limits) and poe.ninja builds, level 85+, 2026-12-28
+- https://mobalytics.gg/poe-2/guides/essences (a full side "will be forced to remove" a modifier of that side)
+- https://conquestcapped.com/guides/path-of-exile-2/weapon-crafting/ (the same rule, and Crystallisation omens for Battle)
+- https://mobalytics.gg/poe-2/guides/cast-speed-blood-mage-gloves-craft (Sinistral Crystallisation removes a prefix and Horror is added)
+- https://poe2db.tw/us/Mystic_Alloy and /Swift_Alloy (what each alloy adds, prefix or suffix)
+- https://poe2crafting.com/guides/poe2-reforging-bench-forgemarks (Bloodvial pools); poe.ninja builds, level 85+, 2026-12-28

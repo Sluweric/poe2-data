@@ -202,7 +202,7 @@ Crystallisation omen forces the removal onto that side, so the outcome is fixed.
 | --- | --- | --- | --- |
 | Staff or wand, one junk prefix, good suffixes, no spell level mod | Perfect Essence of Sorcery + Sinistral Crystallisation | 64 | +3 (staff) or +2 (wand) to all spell skills |
 | Two-hand weapon, three strong prefixes, one junk suffix | Perfect Essence of Battle + Dextral Crystallisation | 137 | +3 to all attack skills (+2 one-hand) |
-| Boots, one junk suffix | Mystic Alloy + Dextral Crystallisation | 119 | +10-15 Spirit |
+| Boots, three suffixes with at least one junk | Mystic Alloy (no omen) | 16 | +10-15 Spirit; prices in [big-crafts.md](big-crafts.md) |
 | Gear with one good-tier fire, cold or lightning resistance | Void Flux | 44 | that resistance becomes chaos resistance |
 | Weapon with strong but mixed elemental damage | Breath of Aldur rune | 3 | all elemental damage becomes cold; uses a socket |
 
@@ -254,8 +254,9 @@ Pick up here. Status: **good** = numbers work; **open** = needs prices or missin
 | Tabula Rasa forge | no | 1,078 ex of materials, 22 copies, price down 60% in a week |
 | Bone and lich omen finishes (section 3) | open | Odds done; need base and sale prices |
 | Perfect Essence of Battle: daggers good, two-hand swords and bows no; other finishes of section 4 open | open | Prices and recipes in `docs/crafting/big-crafts.md` |
-| Essence of Horror on melee gloves with +2 melee and attack speed | open | Largest gap found, 10 to 16 divines in; sales check still to do (`docs/crafting/big-crafts.md`) |
-| Swift Alloy on attack rings | good | 25 to 50 in, asks 270 to 714; slow seller (`docs/crafting/big-crafts.md`) |
+| Essence of Horror on melee gloves with +2 melee and attack speed | open | Still pays on paper, but 2 of 20 gone in 12 hours and 15 divines or more in: slow (`docs/crafting/big-crafts.md`) |
+| Swift Alloy on attack rings | good | With a resistance: 40 to 115 in, asks 1,071 (67%) or 357 (33%); 6 of 20 gone in 12 hours (`docs/crafting/big-crafts.md`) |
+| Mystic Alloy on boots (Spirit) | good | 40 to 120 in, asks 714 and up (33%) or 122 to 357 (67%) (`docs/crafting/big-crafts.md`) |
 | Swift Alloy on gloves, Transcendent on caster weapons, Sovereign on jewellery | open | Cost 13 to 100 plus omen; need prices |
 | Bloodvial of Komaki on crossbows (1 in 3 for Ice Fragments), Rithva on rings (1 in 5 for reservation) | open | Odds are from one guide and assume equal weights |
 | Basic Forgemarks (1 to 8 ex) on rares with one junk mod | no | They work only up to item level 64 (poe2db), and the mark rolls the full pool at any tier. Once per item |
