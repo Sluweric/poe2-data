@@ -1,18 +1,27 @@
 {
- "about": "Input for scripts/craft_scan.py. Each set is one kind of build. A craft is: a rare jewel with two of 'good' (all on one side) and a full other side, plus a Liquid Emotion whose modifier lands on that other side, so the result is fixed. Stat ids are the trade site's own (explicit.stat_<id>). Emotion results: poe2db, 2026-12-28.",
+ "about": "Input for scripts/craft_scan.py. Each set is one kind of build. A craft is: a rare jewel with two of 'good' (all on one side) and a full other side, plus a Liquid Emotion whose modifier lands on that other side, so the result is fixed. Stat ids are the trade site's own (explicit.stat_<id>). Emotion results: poe2db, 2026-12-28 and 29.",
  "stats": {
   "Swords": 83050999, "Global Physical": 1310194496, "Attack": 2843214518, "Melee": 1002362373, "Max Rage": 1181501418,
-  "Rage on Melee Hit": 2709367754, "Empowered Attacks": 1569101201, "Area of Effect": 280731498, "Max Fire Res": 4095671657,
-  "Mana Cost as Life": 2480498143, "Crit Damage Bonus": 3556824919, "Bleeding Magnitude": 3166958180,
-  "Bows": 4188894176, "Projectile": 1839076647, "Rare and Unique": 1852872083, "Elemental": 3141070085, "Lightning": 2231156303,
-  "Lightning Pen": 818778753, "Quiver Bonus": 1200678966, "Parry": 1569159338, "Crossbows": 427684353, "Spears": 2696027455,
-  "Ailment Magnitude": 1303248024, "Poison Magnitude": 2487305362, "Impale Magnitude": 859094198, "Quarterstaves": 4045894391,
-  "Attack Speed": 681332047, "Movement Speed": 2250533757, "Cooldown Recovery": 1004011302, "Max Lightning Res": 1011760251,
-  "Spell": 2974417149, "Energy Shield": 2482852589, "Chaos": 736967255, "Daggers": 3586984690, "Trap": 2941585404,
-  "Cold": 3291658075, "Cold Pen": 3417711605, "Withered Magnitude": 3973629633, "Minion Damage": 1589917703, "Minion Life": 770672621,
-  "Triggered Spells": 3067892458, "ES Recharge": 1782086450, "Curse Magnitude": 2353576063,
-  "Cast Speed": 2891184298, "Skill Duration": 3377888098, "Max Cold Res": 3676141501, "Mana before Life": 458438597,
-  "Minion Attack and Cast Speed": 3091578504, "Life on Kill": 2023107756
+  "Rage on Melee Hit": 2709367754, "Empowered Attacks": 1569101201, "Area of Effect": 280731498,
+  "Max Fire Res": 4095671657, "Mana Cost as Life": 2480498143, "Crit Damage Bonus": 3556824919,
+  "Bleeding Magnitude": 3166958180, "Bows": 4188894176, "Projectile": 1839076647, "Rare and Unique": 1852872083,
+  "Elemental": 3141070085, "Lightning": 2231156303, "Lightning Pen": 818778753, "Quiver Bonus": 1200678966,
+  "Parry": 1569159338, "Crossbows": 427684353, "Spears": 2696027455, "Ailment Magnitude": 1303248024,
+  "Poison Magnitude": 2487305362, "Impale Magnitude": 859094198, "Quarterstaves": 4045894391, "Attack Speed": 681332047,
+  "Movement Speed": 2250533757, "Cooldown Recovery": 1004011302, "Max Lightning Res": 1011760251, "Spell": 2974417149,
+  "Energy Shield": 2482852589, "Chaos": 736967255, "Daggers": 3586984690, "Trap": 2941585404, "Cold": 3291658075,
+  "Cold Pen": 3417711605, "Withered Magnitude": 3973629633, "Minion Damage": 1589917703, "Minion Life": 770672621,
+  "Triggered Spells": 3067892458, "ES Recharge": 1782086450, "Curse Magnitude": 2353576063, "Cast Speed": 2891184298,
+  "Skill Duration": 3377888098, "Max Cold Res": 3676141501, "Mana before Life": 458438597,
+  "Minion Attack and Cast Speed": 3091578504, "Life on Kill": 2023107756, "Ambush": 4245807640,
+  "Blind on Hit": 3587953142, "Exposure on Hit": 2951965588, "Debilitate on Hit": 541021467,
+  "Effect of Prefixes": 1443502073, "Effect of Suffixes": 2475221757, "Mana on Kill": 1030153674,
+  "Small: Swords": 1417549986, "Small: Attack": 1426522529, "Small: Melee": 1337740333,
+  "Small: Global Physical": 1417267954, "Small: Bows": 945774314, "Small: Projectile": 455816363,
+  "Small: Elemental": 3222402650, "Small: Spell": 1137305356, "Small: Energy Shield": 3665922113,
+  "Small: Chaos": 1309799717, "Small: Daggers": 1441232665, "Small: Ambush": 1202697865,
+  "Notable: Rage on Melee Hit": 2969557004, "Notable: Max Rage": 1846980580, "Notable: Attack Speed": 2822644689,
+  "Notable: Cast Speed": 1022759479, "Notable: Crit Damage Bonus": 2359002191
  },
  "finishers": {
   "Liquid Despair": {"Ruby": ["Rage on Melee Hit", "suffix"], "Sapphire": ["Skill Duration", "suffix"], "Emerald": ["Ailment Magnitude", "prefix"]},
@@ -22,7 +31,12 @@
   "Diluted Liquid Ire": {"Sapphire": ["Energy Shield", "prefix"]},
   "Concentrated Liquid Fear": {"Ruby": ["Crit Damage Bonus", "suffix"], "Sapphire": ["Crit Damage Bonus", "suffix"], "Emerald": ["Crit Damage Bonus", "suffix"]},
   "Concentrated Liquid Suffering": {"Ruby": ["Max Rage", "prefix"], "Sapphire": ["Area of Effect", "prefix"], "Emerald": ["Movement Speed", "suffix"]},
-  "Concentrated Liquid Isolation": {"Ruby": ["Max Fire Res", "suffix"], "Sapphire": ["Max Cold Res", "suffix"], "Emerald": ["Max Lightning Res", "suffix"]}
+  "Concentrated Liquid Isolation": {"Ruby": ["Max Fire Res", "suffix"], "Sapphire": ["Max Cold Res", "suffix"], "Emerald": ["Max Lightning Res", "suffix"]},
+  "Potent Liquid Melancholy": {"Ruby": ["Debilitate on Hit", "suffix"], "Sapphire": ["Exposure on Hit", "suffix"], "Emerald": ["Blind on Hit", "suffix"]},
+  "Potent Liquid Ferocity": {"Ruby": ["Effect of Prefixes", "suffix"], "Sapphire": ["Effect of Prefixes", "suffix"], "Emerald": ["Effect of Prefixes", "suffix"], "Diamond": ["Effect of Prefixes", "suffix"]},
+  "Ancient Liquid Despair": {"Time-Lost Ruby": ["Notable: Rage on Melee Hit", "suffix"]},
+  "Ancient Liquid Paranoia": {"Time-Lost Emerald": ["Notable: Attack Speed", "suffix"], "Time-Lost Sapphire": ["Notable: Cast Speed", "suffix"]},
+  "Ancient Concentrated Liquid Fear": {"Time-Lost Ruby": ["Notable: Crit Damage Bonus", "suffix"], "Time-Lost Sapphire": ["Notable: Crit Damage Bonus", "suffix"], "Time-Lost Emerald": ["Notable: Crit Damage Bonus", "suffix"]}
  },
  "sets": {
   "melee-rage": {"jewel": "Ruby", "finisher": "Liquid Despair", "good": ["Swords", "Global Physical", "Attack", "Melee", "Max Rage"], "why": "Master at Arms, two-hand swords, Berserk"},
@@ -35,6 +49,15 @@
   "area-caster": {"jewel": "Sapphire", "finisher": "Liquid Paranoia", "good": ["Area of Effect", "Spell", "Trap"], "why": "caster area; finished ones sold for 10 ex or less on 2026-12-28"},
   "defence-ruby": {"jewel": "Ruby", "finisher": "Liquid Paranoia", "good": ["Rage on Melee Hit", "Max Fire Res", "Crit Damage Bonus"], "why": "two good suffixes, add a damage prefix"},
   "defence-emerald": {"jewel": "Emerald", "finisher": "Diluted Liquid Greed", "good": ["Attack Speed", "Max Lightning Res", "Movement Speed"], "why": "two good suffixes, add a damage prefix"},
-  "defence-sapphire": {"jewel": "Sapphire", "finisher": "Diluted Liquid Ire", "good": ["Cast Speed", "Max Cold Res", "Mana before Life"], "why": "two good suffixes, add energy shield"}
+  "defence-sapphire": {"jewel": "Sapphire", "finisher": "Diluted Liquid Ire", "good": ["Cast Speed", "Max Cold Res", "Mana before Life"], "why": "two good suffixes, add energy shield"},
+  "ambush-speed": {"jewel": "Emerald", "finisher": "Liquid Paranoia", "good": ["Ambush", "Attack", "Rare and Unique"], "why": "dual daggers 9%: top characters wear ambush jewels with attack speed"},
+  "trio-emerald": {"jewel": "Emerald", "finisher": "Potent Liquid Melancholy", "good": ["Ambush", "Attack", "Rare and Unique", "Elemental"], "why": "blind/exposure/debilitate trio, seen on top dual dagger and staff characters"},
+  "trio-ruby": {"jewel": "Ruby", "finisher": "Potent Liquid Melancholy", "good": ["Attack", "Melee", "Global Physical", "Elemental"], "why": "same trio"},
+  "trio-sapphire": {"jewel": "Sapphire", "finisher": "Potent Liquid Melancholy", "good": ["Elemental", "Daggers", "Cold", "Spell", "Energy Shield"], "why": "same trio; exposure for elemental bows, staffs and daggers"},
+  "timelost-rage": {"jewel": "Time-Lost Ruby", "finisher": "Ancient Liquid Despair", "good": ["Small: Swords", "Small: Attack", "Small: Melee", "Small: Global Physical", "Notable: Max Rage"], "why": "dual two-hand swords 15%, Berserk"},
+  "timelost-bow": {"jewel": "Time-Lost Emerald", "finisher": "Ancient Liquid Paranoia", "good": ["Small: Bows", "Small: Projectile", "Small: Attack", "Small: Elemental"], "why": "bow and quiver 11%"},
+  "timelost-crit": {"jewel": "Time-Lost Sapphire", "finisher": "Ancient Concentrated Liquid Fear", "good": ["Small: Spell", "Small: Elemental", "Small: Energy Shield", "Small: Chaos"], "why": "staff casters 6%, daggers 9%"},
+  "ferocity-sword": {"jewel": "Ruby", "finisher": "Potent Liquid Ferocity", "good": ["Swords", "Melee", "Attack", "Global Physical"], "chance": 0.5, "why": "dual two-hand swords 15%; prefixes 40-60% stronger; about half the tries hit a good prefix instead"},
+  "ferocity-bow": {"jewel": "Emerald", "finisher": "Potent Liquid Ferocity", "good": ["Bows", "Projectile", "Elemental", "Attack"], "chance": 0.5, "why": "bow and quiver 11%; prefixes 40-60% stronger; about half the tries hit a good prefix instead"}
  }
 }

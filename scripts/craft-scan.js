@@ -9,8 +9,9 @@
 // Do not run craftGone, or search by hand a lot, while a scan runs: together they hit the limit on 2026-12-28 (429).
 (() => {
   const wait = ms => new Promise(r => setTimeout(r, ms));
-  const S = window.craftState = { rows: [], ids: {}, left: 0, stop: null };
+  const S = window.craftState = { rows: [], ids: (window.craftState || {}).ids || {}, left: 0, stop: null };
   const x = id => ({ id: 'explicit.stat_' + id }), made = id => ({ id: 'crafted.stat_' + id });
+  const some = kind => ({ id: 'pseudo.pseudo_number_of_' + kind + '_mods', value: { min: 1 } });
   const ask = async (url, body) => {
     const r = await fetch(url, body && { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
     if (!r.ok || !/json/.test(r.headers.get('content-type') || ''))
@@ -44,18 +45,19 @@
     const jobs = sets.flatMap(([name, type, finisher, add, side, cost, good]) => {
       const g = Object.entries(good);
       return g.flatMap(([an, a], i) => g.slice(i + 1).map(([bn, b]) => [`${name}: ${an} + ${bn} | ${type} | ${finisher}`,
-        type, add, side, cost, a, b, g.map(e => e[1]).filter(v => v !== a && v !== b)]));
+        type, add, side, cost, a, b]));
     });
     S.stop = null; S.left = jobs.length;
     (async () => {
-      for (const [key, type, add, side, cost, a, b, others] of jobs) {
-        const done = await price(league, rates, query(type, [{ type: 'and', filters: [x(add), x(a), x(b)] }]));
+      for (const [key, type, add, side, cost, a, b] of jobs) {
+        const done = await price(league, rates, query(type, [{ type: 'and', filters: [x(a), x(b)] },
+          { type: 'count', value: { min: 1 }, filters: [x(add), made(add)] }]));
         const row = { key, cost, sold: done.total, sell: done.ex, age: done.age };
         S.ids[key] = { time: Date.now(), ids: done.ids.slice(0, 20) };
         if ((done.ex[2] || 0) > cost + 30) {
           const base = await price(league, rates, query(type, [
             { type: 'and', filters: [x(a), x(b), { id: 'pseudo.pseudo_number_of_' + side + '_mods', value: { min: 2 } }] },
-            { type: 'not', filters: [x(add), ...[a, b, ...others].map(made)] }]));
+            { type: 'not', filters: [x(add), some('crafted'), some('fractured')] }]));
           row.bases = base.total; row.buy = base.ex;
         }
         S.rows.push(row); S.left--;
@@ -63,7 +65,10 @@
     })().catch(e => { S.stop = String(e.message || e); });
     return jobs.length + ' crafts, up to about ' + Math.ceil(jobs.length * 13 / 60) + ' minutes';
   };
-  window.craftRows = () => JSON.stringify({ left: S.left, stop: S.stop, rows: S.rows });
+  // One line per craft, in pieces under 1,000 characters: the browser tool cuts longer strings.
+  window.craftRows = (from = 0) => S.rows.slice(from).map(r => [r.key, r.cost, r.sold, r.sell, r.age, r.bases || '', r.buy || ''].join('~'))
+    .reduce((out, line) => (out.at(-1).length + line.length > 900 ? out.push(line) : out[out.length - 1] += '\n' + line, out),
+      ['left ' + S.left + (S.stop ? ', stopped: ' + S.stop : '')]);
   window.craftGone = async keys => {
     const out = {};
     for (const k of keys) {

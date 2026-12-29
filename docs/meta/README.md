@@ -56,6 +56,8 @@ If the built-in browser is not available (Eric's computer offline), skip this an
 | Dual two-hand swords | 36,852 (15%) | Master at Arms 93% | Physical 94%, Chaos 23%, Fire 21%; No Crit 99%. Berserk 63%, Rage III 81% | Greentusk 94%, rare two-hand sword 93%, rare amulet 89%, rare jewel 71%, rare body armour 50%, rare belt 50% |
 | Bow / Quiver | 26,881 (11%) | Deadeye 37%, Infiltrator 23%, Acolyte of Chayula 22% | Fire 85%, Cold 70%, Chaos 22%, Physical 22%, Lightning 16%; No Crit 97% | Rare helmet 93%, rare gloves 87%, rare jewel 86%, The Flame of Hope 84%, rare amulet 83%, rare bow 70% |
 | Dual daggers | 23,273 (9%) | Acolyte of Chayula 44%, Assassin 35%, Infiltrator 18% | Chaos 71%, Physical 41%, Cold 11%; No Crit 64%, Crit 56% | Rare dagger 99%, rare helmet 90%, rare amulet 84%, rare jewel 82%, rare body armour 70% |
+| Sceptre / Shield (read 2026-12-29) | 17,946 (7%) | Knight 62% | Physical 87%. Rage III 64% | Rare jewel 62% |
+| Staff (read 2026-12-29) | 15,508 (6%) | Stormweaver 28%, Blood Mage 19%, Infernalist 14%, Lich 14% | not read | Rare jewel 78% |
 
 Tags overlap, so they add up to more than 100%.
 
