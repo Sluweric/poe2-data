@@ -66,12 +66,14 @@ def save(rows):
 
 def show(rows):
     table, chaos = [], prices()[1]["chaos"]
+    sets = json.load(open(CONFIG, encoding="utf-8"))["sets"]
     for r in rows:
         buy, sell = at(r.get("buy"), 1), at(r.get("sell"), 2)
         if not buy or not sell:
             continue
         cost = buy + r["cost"]
-        table.append(((sell * 0.9 - cost) / chaos, cost / chaos, sell / chaos, r))
+        chance = sets.get(r["name"].split(":")[0], {}).get("chance", 1)  # two-sided emotions hit about half the time
+        table.append(((sell * 0.9 * chance - cost) / chaos, cost / chaos, sell / chaos, r))
     print(f"{'profit':>6} {'return':>6} {'cost':>5} {'sell':>5} {'listed':>6} {'age h':>6}  gone      craft   (chaos)")
     for profit, cost, sell, r in sorted(table, key=lambda t: -t[0] / t[1]):
         g = r.get("gone")

@@ -87,3 +87,4 @@ Crystallisation omen (`profit-crafts.md` sections 3 and 4, not priced yet).
 | Date | Craft | Result |
 | --- | --- | --- |
 | 2026-12-28 | Rage Rubies with Liquid Despair | Eric sold a few and recouped the costs: "it works", later "working quite well". 2026-12-29: "is great and still works" |
+| 2026-12-29 | Ruby with Potent Liquid Ferocity | Lost 66 chaos: the emotion can also add "Effect of Suffixes" and take a good prefix. Before recommending a finisher, read **all** its results for that item, both sides |

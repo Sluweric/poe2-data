@@ -57,7 +57,7 @@
   "timelost-rage": {"jewel": "Time-Lost Ruby", "finisher": "Ancient Liquid Despair", "good": ["Small: Swords", "Small: Attack", "Small: Melee", "Small: Global Physical", "Notable: Max Rage"], "why": "dual two-hand swords 15%, Berserk"},
   "timelost-bow": {"jewel": "Time-Lost Emerald", "finisher": "Ancient Liquid Paranoia", "good": ["Small: Bows", "Small: Projectile", "Small: Attack", "Small: Elemental"], "why": "bow and quiver 11%"},
   "timelost-crit": {"jewel": "Time-Lost Sapphire", "finisher": "Ancient Concentrated Liquid Fear", "good": ["Small: Spell", "Small: Elemental", "Small: Energy Shield", "Small: Chaos"], "why": "staff casters 6%, daggers 9%"},
-  "ferocity-sword": {"jewel": "Ruby", "finisher": "Potent Liquid Ferocity", "good": ["Swords", "Melee", "Attack", "Global Physical"], "why": "dual two-hand swords 15%; prefixes 40-60% stronger"},
-  "ferocity-bow": {"jewel": "Emerald", "finisher": "Potent Liquid Ferocity", "good": ["Bows", "Projectile", "Elemental", "Attack"], "why": "bow and quiver 11%; prefixes 40-60% stronger"}
+  "ferocity-sword": {"jewel": "Ruby", "finisher": "Potent Liquid Ferocity", "good": ["Swords", "Melee", "Attack", "Global Physical"], "chance": 0.5, "why": "dual two-hand swords 15%; prefixes 40-60% stronger; about half the tries hit a good prefix instead"},
+  "ferocity-bow": {"jewel": "Emerald", "finisher": "Potent Liquid Ferocity", "good": ["Bows", "Projectile", "Elemental", "Attack"], "chance": 0.5, "why": "bow and quiver 11%; prefixes 40-60% stronger; about half the tries hit a good prefix instead"}
  }
 }

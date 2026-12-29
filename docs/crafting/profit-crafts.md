@@ -99,7 +99,7 @@ times before B.
 
 | Buy (two prefixes, two junk suffixes) | Add | Total in | Finished lists for | Who wears it (poe.ninja, top characters opened) |
 | --- | --- | --- | --- | --- |
-| Ruby, Swords + Melee | Potent Ferocity (59) | 66 | 208 to 226 | Sword builds: 4 of 9 wear a Ferocity jewel |
+| **Gamble**, see below: Ruby, Swords + Melee | Potent Ferocity (59) | 66 | 208 to 226 if it hits | Sword builds: 4 of 9 wear a Ferocity jewel |
 | Ruby, Swords + Global Physical | Potent Ferocity | 60 | 122 to 174 | same |
 | Ruby, Melee + Attack, or Swords + Attack, or Attack + Global Physical | Potent Ferocity | about 62 | about 174 | same |
 | Emerald, Bows + Elemental | Potent Ferocity | 61 | 190 to 280 | none of 7 bow characters: skip until one is seen |
@@ -110,7 +110,13 @@ times before B.
 | Emerald, Ambush + Rare and Unique | Paranoia | under 1 | 12 to 16 | same. 0 of 20 gone |
 | Time-Lost Ruby, small passives Swords + Attack or Swords + Global Physical | Ancient Despair (1.1) | 2 to 5 | 9 to 20 divine | **none of 9** sword characters: a cheap gamble, not a plan |
 
-- **Ferocity** adds "(40-60)% increased Effect of Prefixes" as a suffix. The price follows that roll only loosely; the pair decides.
+- **Ferocity is not a fixed result.** On every jewel it adds either "(40-60)% increased Effect of Prefixes" as a suffix (good) or
+  "Effect of Suffixes" as a prefix, which takes one of the two good prefixes (`data/mods/mods.jsonl` `CraftedJewelPrefixEffect`,
+  `CraftedJewelSuffixEffect`; poe2db). One guide calls it 50/50. Eric lost 66 chaos to the bad result on 2026-12-29. Bad ones list
+  at 1 to 5 chaos. At 50/50 and 10% under asking, Swords + Melee breaks even at a sale of about 8 divine, which is the cheapest
+  listing; the pairs that cost about 60 and list at 122 to 174 lose or barely break even. No omen names emotions. Reported but not
+  confirmed: a side with three modifiers is locked, so three prefixes would force the good result; no uncrafted Ruby with three was listed.
+- **Potent Contempt** has the same two results. All other emotions in the table below have one result per jewel colour (poe2db, wiki).
 - **Potent Melancholy** adds Debilitate (Ruby), Elemental Exposure (Sapphire) or Blind (Emerald) on Hit. Each works only
   with the other two jewel colours socketed, so buyers need all three. The Sapphires sell for 3 to 10: not worth it.
 - After 5 to 14 minutes almost nothing had gone, which is too early to judge jewels of 1 divine and more.
@@ -253,7 +259,7 @@ buyers exist, not that a sale is certain.
 | Greentusk forge | Worn by 94% of the same group | **pass** |
 | Bow Emeralds with Elemental, Projectile or Attack | Bow / Quiver 11%: fire 85%, cold 70%, 86% wear a rare jewel | **pass** |
 | Bow Emeralds with Rare and Unique | Same group | fits, but 0 to 3 of 20 gone in 45 minutes: skip |
-| Ferocity Rubies with sword or melee damage | Dual two-hand swords 15%: 4 of the 9 top characters opened wear one | **pass** |
+| Ferocity Rubies with sword or melee damage | Dual two-hand swords 15%: 4 of the 9 top characters opened wear one | demand passes, but the craft is a coin flip |
 | Attack + Elemental jewels with Potent Melancholy | Bow / Quiver 11%: 2 of 7 opened wear one | **pass**, but buyers need all three colours |
 | Ambush Emeralds with Paranoia | Dual daggers 9%: 1 of about 8 opened wears one | narrow |
 | Time-Lost Rage Rubies | Dual two-hand swords 15%: 0 of 9 opened | not shown |
@@ -270,7 +276,8 @@ Pick up here. Status: **good** = numbers work; **open** = needs prices or missin
 | Rage Rubies with Liquid Despair (section 1, A to C) | good | Untested: whether the removal side is fixed; sales of B and C beyond half an hour |
 | Ruby and Emerald budget jewels (section 1, D to F) | good | Small margins; see notes there |
 | Bow Emeralds with Liquid Paranoia (section 1) | good | Bows + Elemental, Bows + Projectile, Projectile + Attack and Attack + Elemental sell; pairs with Rare and Unique hardly do. Nobody here has made one yet |
-| Ferocity Rubies, Potent Melancholy Attack + Elemental jewels, Ambush Emeralds (table of 2026-12-29) | open | Good on paper; need sales after one to two days, or one made |
+| Ferocity jewels | no | Two possible results, about 50/50: break-even at 8 divine for the best pair, a loss for the rest |
+| Potent Melancholy Attack + Elemental jewels, Ambush Emeralds (table of 2026-12-29) | open | Good on paper; need sales after one to two days, or one made |
 | Time-Lost Rubies with Ancient Despair (Rage) | open | 2 to 5 chaos in, 9 to 20 divine asked, but no buyer found yet |
 | Time-Lost Sapphires (crit), Time-Lost Emeralds (bow), exposure Sapphires | no | Finished ones cheap (3 to 20 chaos) or listed for days |
 | Sapphire with Elemental + Energy Shield + Liquid Fear | open | Cost 268, sells about 536; 4 of 20 gone in 40 minutes. Needs over 250 ex per try, and no popular build found for it yet |
