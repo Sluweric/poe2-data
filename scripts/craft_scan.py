@@ -3,13 +3,14 @@
 
   craft_scan.py sets                       the sets in sources/crafting/craft-scan.json
   craft_scan.py plan <set> [<set> ...]     prints the craftScan(...) call for the browser (scripts/craft-scan.js)
-  craft_scan.py rank <file.json|->         reads craftRows() output, ranks it, saves it to data/market/craft-scan.jsonl
+  craft_scan.py rank <file|->              reads craftRows() lines (ex), ranks it, saves it to data/market/craft-scan.jsonl
   craft_scan.py gone <file.json|->         adds craftGone() output to the saved rows
   craft_scan.py list                       ranks the saved rows again
+  craft_scan.py links "<craft name>"       trade site links for buying the base and for comparing finished ones
 
 Buy price = 3rd cheapest base, sell price = 5th cheapest finished item minus 10%: the very cheapest are bait or gone.
 """
-import datetime, json, math, os, sys
+import base64, datetime, gzip, json, math, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, "sources", "crafting", "craft-scan.json")
@@ -64,25 +65,56 @@ def save(rows):
 
 
 def show(rows):
-    table = []
+    table, chaos = [], prices()[1]["chaos"]
     for r in rows:
         buy, sell = at(r.get("buy"), 1), at(r.get("sell"), 2)
         if not buy or not sell:
             continue
         cost = buy + r["cost"]
-        table.append((sell * 0.9 - cost, cost, sell, r))
-    print(f"{'profit':>6} {'return':>6} {'cost':>5} {'sell':>5} {'listed':>6} {'age h':>6}  gone      craft   (exalted)")
+        table.append(((sell * 0.9 - cost) / chaos, cost / chaos, sell / chaos, r))
+    print(f"{'profit':>6} {'return':>6} {'cost':>5} {'sell':>5} {'listed':>6} {'age h':>6}  gone      craft   (chaos)")
     for profit, cost, sell, r in sorted(table, key=lambda t: -t[0] / t[1]):
         g = r.get("gone")
         gone = f"{g['gone']}/{g['of']} {g['minutes']}m" if g else "?"
-        print(f"{profit:6.0f} {profit / cost:5.1f}x {cost:5.0f} {sell:5.0f} {r['sold']:6} {at(r['age'], 2):6}  {gone:9} {r['name']}")
+        print(f"{profit:6.1f} {profit / cost:5.1f}x {cost:5.1f} {sell:5.1f} {r['sold']:6} {at(r['age'], 2):6}  {gone:9} {r['name']}")
     dead = [r["name"] for r in rows if not r.get("buy")]
     if dead:
         print("Finished item too cheap, base not priced: " + "; ".join(dead))
 
 
+def links(name):
+    """Two trade site links. The site keeps the whole search, gzipped, in the address."""
+    cfg = json.load(open(CONFIG, encoding="utf-8"))
+    pair, jewel, finisher = name.split(" | ")
+    good = [cfg["stats"][g] for g in pair[pair.index(": ") + 2:].split(" + ")]
+    add, side = cfg["finishers"][finisher][jewel]
+    has = lambda i, kind="explicit": {"id": f"{kind}.stat_{i}"}
+    count = lambda what, n: {"id": f"pseudo.pseudo_number_of_{what}_mods", "value": {"min": n}}
+    both, add = [has(g) for g in good], cfg["stats"][add]
+    buy = [{"type": "and", "filters": both + [count(side, 2)]},
+           {"type": "not", "filters": [has(add), count("crafted", 1), count("fractured", 1)]}]
+    sell = [{"type": "and", "filters": both},
+            {"type": "count", "value": {"min": 1}, "filters": [has(add), has(add, "crafted")]}]
+    for label, stats in (("buy", buy), ("sell", sell)):
+        q = {"status": {"option": "securable"}, "type": jewel, "stats": stats, "filters": {
+            "type_filters": {"filters": {"rarity": {"option": "rare"}}},
+            "misc_filters": {"filters": {"corrupted": {"option": "false"}}}}}
+        code = base64.urlsafe_b64encode(gzip.compress(json.dumps(q, separators=(",", ":")).encode(), mtime=0))
+        league = prices()[0]["league"].replace(" ", "%20")
+        print(f"{label}: https://www.pathofexile.com/trade2/search/poe2/{league}/{code.decode().rstrip('=')}")
+
+
 def read(path):
-    data = json.loads(sys.stdin.read() if path == "-" else open(path, encoding="utf-8").read())
+    text = sys.stdin.read() if path == "-" else open(path, encoding="utf-8").read()
+    if "~" in text:  # craftRows() lines: key~cost~sold~sell,..~age,..~bases~buy,..
+        nums = lambda s: [float(v) if "." in v else int(v) for v in s.split(",") if v]
+        rows = []
+        for line in filter(lambda l: "~" in l, text.splitlines()):
+            key, cost, sold, sell, age, bases, buy = line.strip().split("~")
+            row = {"key": key, "cost": float(cost), "sold": int(sold), "sell": nums(sell), "age": nums(age)}
+            rows.append({**row, "bases": int(bases), "buy": nums(buy)} if buy else row)
+        return {"rows": rows}
+    data = json.loads(text)
     return json.loads(data) if isinstance(data, str) else data
 
 
@@ -110,6 +142,8 @@ def main():
             saved[key]["gone"] = g
         save(saved)
         show([saved[k] for k in found])
+    elif cmd == "links" and args:
+        links(args[0])
     elif cmd == "list":
         show(load().values())
     else:

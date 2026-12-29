@@ -46,6 +46,10 @@ Configuration" and read items, damage types and crit.
    Read `craftRows()` when `left` is 0, save it to a file, then `craft_scan.py rank <file>`.
 4. **Check sales:** 15 minutes or later, `await craftGone([...])` for the best five to eight keys (three per call, never while a scan runs), then
    `craft_scan.py gone <file>`. 2 or more of 20 gone in 15 to 30 minutes is good. 0 of 20 means slow: skip a cheap craft, or make one. A big craft gets the one and two day check.
+   Then look at a few finished ones on the site: does the price come from what the craft adds, or from another good modifier?
+   `craft_scan.py links "<craft name>"` prints the search for buying and the one for comparing.
+   **Proof that the build wears it:** open 7 to 10 top characters of the setup on poe.ninja and read their jewels. The page's
+   React props of each item hold `explicitMods` and `craftedMods`. Keep names out of the notes, only count.
 5. **Uniques:** `python3 -I scripts/forging.py profit`, then keep only uniques that at least 5% of characters wear.
    Check those with `tradeWatch` and `tradeGone` (`scripts/trade.js`).
 6. **Report** at most three crafts: the build that wants it and its share, what to buy (exact filter), what to add, cost, list price, sales check. Put the rest
@@ -64,6 +68,7 @@ craft, so recheck a craft before a big batch: scan only its set. Never in a sche
 
 ## Reading the ranking
 
+- Everything is in chaos (Eric, 2026-12-29: "convert profit to chaos, its easier to calculate").
 - Profit = 5th cheapest finished item minus 10%, minus the 3rd cheapest base, minus the material.
 - Rank by **return** (profit divided by cost) on a small budget, by profit when time or gold is the limit. Each instant buyout
   costs gold (about 7,000 to 14,000 seen), so very small profits are not worth it.
@@ -81,4 +86,4 @@ Crystallisation omen (`profit-crafts.md` sections 3 and 4, not priced yet).
 
 | Date | Craft | Result |
 | --- | --- | --- |
-| 2026-12-28 | Rage Rubies with Liquid Despair | Eric sold a few and recouped the costs: "it works", later "working quite well" |
+| 2026-12-28 | Rage Rubies with Liquid Despair | Eric sold a few and recouped the costs: "it works", later "working quite well". 2026-12-29: "is great and still works" |
