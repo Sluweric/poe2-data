@@ -253,8 +253,8 @@ Pick up here. Status: **good** = numbers work; **open** = needs prices or missin
 | Forged uniques with under 20 listings (Pragmatism, Abyssus, Perfidy, Snakebite, Trampletoe) | open | Large gaps, but too few copies to trust, or the plain copy costs over 2 divines |
 | Tabula Rasa forge | no | 1,078 ex of materials, 22 copies, price down 60% in a week |
 | Bone and lich omen finishes (section 3) | open | Odds done; need base and sale prices |
-| Two essences on one weapon (Astrid's Creativity): Abrasion + Battle | good | Sword 500+ DPS 55 to 65 chaos in, asks 175 and up; dagger 350+ 90 in, asks 227 and up; no sales check yet (`docs/crafting/big-crafts.md`) |
-| Sanctify a +4 melee amulet to +5 | open | 238 chaos a try, 13% hit at 1,750: positive on average, needs a bankroll (`docs/crafting/big-crafts.md`) |
+| Two essences on one weapon (Astrid's Creativity): Abrasion + Battle | good (swords) | Sword 500+ DPS 65 to 85 chaos in, asks 350 and up; 5 of 20 gone in 2.6 hours, two proven bought (175 and 875). Daggers under 400 DPS did not sell (`docs/crafting/big-crafts.md`) |
+| Sanctify a +4 melee amulet to +5 | good | 238 chaos a try, 13% hit at about 1,700: positive on average, needs a bankroll; +5 ones sell, 6 of 20 gone in 2.6 hours (`docs/crafting/big-crafts.md`) |
 | Putrefaction gamble, Greater Forgemarks on swords, making +4 amulets, fracturing +3 amulets | no | Break-even or loss (`docs/crafting/big-crafts.md`, rejected list) |
 | Perfect Essence of Battle: daggers good, two-hand swords and bows no; other finishes of section 4 open | open | Prices and recipes in `docs/crafting/big-crafts.md` |
 | Essence of Horror on melee gloves with +2 melee and attack speed | open | Still pays on paper, but 2 of 20 gone in 12 hours and 15 divines or more in: slow (`docs/crafting/big-crafts.md`) |

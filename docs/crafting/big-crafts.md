@@ -1,6 +1,6 @@
 ---
 verified_patch: 1.0.1 (data 1.0.1.2.2, prices of 2026-12-29 10:15 to 11:46 UTC unless marked, 1 divine = 357 exalted, 1 chaos = 20 exalted)
-confidence: removal rules confirmed by three guides and the game text; every price is an asking price; sales of rings, daggers and gloves checked after 12 hours; nobody here has made one yet
+confidence: removal rules confirmed by three guides and the game text; every price is an asking price; sales checked on 28 and 29 December (see "Sales check"); nobody here has made one yet
 sources: data/items/currency.jsonl, data/items/essences.jsonl, data/keywords.jsonl, data/mods/mods.jsonl, scripts/odds.py, data/market/, poe.ninja builds, poe2db.tw alloy pages, pathofexile.com/trade2, guides listed at the end
 ---
 # Crafts for popular builds with a guaranteed last step
@@ -10,13 +10,13 @@ instant buyout, not corrupted, cheapest listings first. Each must pass the deman
 
 ## Bigger crafts, several steps (29 December, 11:45 UTC)
 
-Profits in chaos at asking prices: 1 divine = 17.5 chaos = 357 exalted. Nobody here has made one yet.
+Profits in chaos at asking prices: 1 divine = 17.5 chaos = 357 exalted. Nobody here has made one yet. **Swords (A) and +5 amulets (C) sell, daggers under 400 DPS (B) hardly do**: see "Sales check".
 
 | Craft | Cost | Result asks | Odds | Profit |
 | --- | --- | --- | --- | --- |
-| **A. Two-hand sword, two essences, 500+ DPS** | 55 to 65 | 175 (587 DPS), then 350 | fixed | about +80 to +110 |
-| **A2. The same at 600+ DPS** | 135 | 717 (642 DPS), then 1,224; 574 to 587 DPS ask 175 to 402 | fixed | about +215 to +465 if a 603 DPS sword brings 350 to 600 (a guess); about +40 at the cheapest 587 DPS price. Only one fitting base was listed |
-| **B. Dagger, two essences, 350+ DPS** | 90 | 227 (364 DPS), then 367 | fixed | about +130 |
+| **A. Two-hand sword, two essences, 500+ DPS** | 65 to 85 | 350 (541 and 587 DPS), then 385 | fixed | about +90 at the lowest price that sold (175), about +240 just under today's asks |
+| **A2. The same at 600+ DPS** | 135 | 717 (642 DPS), then 1,224; 574 to 587 DPS ask 175 to 402 | fixed | about +215 if a 604 DPS sword brings 350, the cheapest 587 DPS ask at 14:25; about +390 at 525 (a guess); +40 at 175, which a 587 DPS one sold for |
+| **B. Dagger, two essences, 350+ DPS** | 90 | 227 (364 DPS), then 367 | fixed | about +130 on paper, but these hardly sell |
 | **C. +4 melee amulet, sanctified to +5** | 238 a try | +5: 1,750; +4: 245; +2: 17 | 13% / 73% / 14% | about +145 on average, but most tries lose 30 |
 
 ### A and B. Two essences on one weapon
@@ -58,6 +58,16 @@ Bases seen at 11:46 UTC, DPS after Astrid in brackets:
 | Balanced Longsword 647, two junk suffixes fractured, third = Buried Blade limit | 87.5 c | A2 (603) |
 | Honed Dagger 374, junk = accuracy and light, intelligence, stun | 35 c | empty socket, stays 374 |
 
+**Bases again at 14:25 UTC.** Runes give 36% together, so Astrid costs about 6.5% DPS.
+
+| Base | Price | Note |
+| --- | --- | --- |
+| **Dusk Stinger, Greatsword 579**, suffixes Flesh Chunks (fractured), +28 strength, mana on kill | 35 c | best: 541 after Astrid, 83 c in total; 538 to 545 DPS ask 350 to 525 |
+| Honour Fang, Balanced Longsword 647 (above) | 87.5 c | still listed: 604 after Astrid, 135 c in total |
+| Kraken Fang, Balanced Longsword 606 | 52.5 c | **trap:** two suffixes are fractured, so the essence removes the 15% attack speed: about 493 DPS |
+
+Always check which suffixes are fractured: the essence can only take the others. If the only free one is attack speed, skip the base.
+
 Finished: [swords 500+](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAC_3VP0YrCQAz8lzyLrLdKqb9yiMRuKgttdy-btUjZfzdVkRbOPCWZyUxmgiQoOcFxghDFhwGOkKjJjJeOoGyeuMK_E8g9kqI4ONhA6zshfgHe6bphbIXcduaf92ZX_9iqtrVK_Eewxh52e2OrSrVu2GWaP-i92ttSTuW0cHg5nxfzom1Q6Br4vgowEsYwbGUMaQzs5hiM7GXN0pUmLAr2PjXf9ANzjvr36rTFLr1v6S_72NMgXwSii-mT7WBMmesBS6koYXcBAAA), [swords 600+](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAC_3VP0YrCQAz8lzyLrK53pf6KiOS66bHQdtds1iJl_91Uj6MFzVOSmcxkJkiCkhMcJwhRfBjgCImazPjTEZTNE1f4NIHcIymKg4MNtL4T4hfgna4bxlbIbWf-5WB29d5Wta1V4h3BGvu1OxhbVap1wy7T_EHv1d6Wci7nhcPL-bKYF22DQr-B76sAI2EMw1bGkMbAbo7ByF7WLF1pwqJg71PzST8w56h_r05b7NLfLV2zjz0N8kEgupj-s30bU-Z6AKiup-93AQAA) (8 listed), [daggers 350+](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAC_3VP0QrCMAz8lzyLTKuM-SsiEtdsFLa1pqkio_9upiIbaJ6S3OUuN0IUlBThMIIP4vwAB4hUJ8ZLR5BXL1zh4wjyCKQoDhZW0LhOiN-As7quGRshu574512xqbamrEylEr8IpjD7za4wZalaN-wSTR_0Tu23OZ_yaebwdj7P5llbo1Dr-bEIcCcMflhbbFviKQQjO1lydKX5soK9i_U_dc-cgn69OG2wi59buiYXehrkj0CwIX6TmX2Rp3oCjVTgzXUBAAA).
 
 ### C. Sanctify a +4 melee amulet
@@ -80,8 +90,8 @@ That fits rounding to the nearest whole number (13% / 73% / 13%), not the "round
 
 | Craft | Build that wants it | You pay | Finished ones ask | Outcome | Sold? |
 | --- | --- | --- | --- | --- | --- |
-| **1. Attack ring + Swift Alloy**, keeping a resistance | Attack builds: dual two-hand swords 15%, bows 11%; 97% of characters wear a rare ring | 40 to 115 | 1,071, then 1,785 four times; without the resistance 357 to 714 | 67% / 33%, both pay | 6 of 20 attack-speed rings (102 to 1,428) gone in 12 h |
-| **2. Boots + Mystic Alloy** (Spirit) | Any build with Spirit skills; 83% wear rare boots, Master at Arms 95% | 40 to 120 | 714, then 1,071 to 1,785 with two resistances; 122 to 357 with one | 33% / 67%, both pay | not checked yet |
+| **1. Attack ring + Swift Alloy**, keeping a resistance | Attack builds: dual two-hand swords 15%, bows 11%; 97% of characters wear a rare ring | 40 to 115 | 1,071, then 1,785 four times; without the resistance 357 to 714 | 67% / 33%, both pay | 6 of 20 attack-speed rings (102 to 1,428) gone in 12 h; 3 of 40 in 3.5 h |
+| **2. Boots + Mystic Alloy** (Spirit) | Any build with Spirit skills; 83% wear rare boots, Master at Arms 95% | 40 to 120 | 714, then 1,071 to 1,785 with two resistances; 122 to 357 with one | 33% / 67%, both pay | slow: 3 of 40 gone in 3.5 h |
 | **3. Dagger + Perfect Essence of Battle** (+2 attack skills) | Dual daggers 9%, 99% wear a rare dagger, 41% deal physical | 245 to 400 | 510 / 694 / 714 (350+ DPS) | fixed with three junk suffixes | 11 of 20 daggers with 400+ DPS and +2 gone in 12 h |
 | 4. Dagger + Perfect Essence of Abrasion | the same | about 850 | 2,499 / 2,856 / 3,570, only 64 listed | fixed with junk suffixes | not known |
 | 5. Melee gloves + Essence of Horror | Master at Arms 23%, 96% wear rare gloves | 5,900 to 6,700 | 10,710 twice, then 13,566 and up | fixed, minus one random prefix | 2 of 20 gone in 12 h: slow |
@@ -236,8 +246,24 @@ Listings of 28 December (20 cheapest of each) looked up again after about 12 hou
 | Gloves with Horror, +2 melee, attack speed | 2 of 20 | 6,426 and 12,852 |
 
 **Listings of 29 December (20 each) after 48 minutes:** daggers with +2 at 350+ DPS 2 gone (714, 1,071), at 400+ 1 (2,856), gloves with Horror 1 (24,990), rings with a
-resistance 1 (1,785); boots with Spirit, other rings and extra physical daggers 0. The finished items of crafts A to C are remembered in Eric's Chrome
-(trade site storage, `bigCraftWatch3`: name, time and listing ids), not checked yet. Fetch the ids as `tradeGone` does and count `gone`.
+resistance 1 (1,785); boots with Spirit, other rings and extra physical daggers 0.
+
+**Crafts A to C, 29 December, 11:46 to 14:23 UTC** (20 cheapest each; 8 for swords 600+). Gone listings were searched again by item name:
+the same item with another seller at a higher price means it was really bought.
+
+| Item | Gone | Asking prices of the gone ones (chaos) | Bought for certain |
+| --- | --- | --- | --- |
+| Swords, two essences, 500+ DPS | **5 of 20** | 175 (587 DPS), 175 (513), 350 (583), 875 (558), 875 (560) | 587 DPS: 175, now asks 350; 560 DPS: 875, now asks 1,312 |
+| Swords, two essences, 600+ DPS | 0 of 8 | cheapest 717 (642 DPS) | - |
+| Daggers, two essences, 350+ DPS | 2 of 20 | 1,400 (487 DPS), 1,942 (474) | none; the 13 cheapest, 227 to 875, are nearly all still there |
+| Amulets +5 melee | **6 of 20** | 1,925 three times, 2,975, 3,500 twice | one at 1,925, now asks 6,790 |
+| Amulets +4 melee | 9 of 20 | not noted; the rest ask 210 to 280 | not searched |
+| Amulets +4 projectile | 2 of 20 | not noted | not searched |
+
+Cheapest now: swords 350 (541 and 587 DPS), 385 (538), 402 (574); daggers 227 (364 DPS); +5 amulets 1,662.
+
+**The list of this morning after 3 hours 25 minutes** (20 each): daggers with +2 at 350+ DPS 7 gone, at 400+ 9, with extra physical 2; rings with attack speed 1, with a
+resistance 2; boots with Spirit and two resistances 2, with one 1; gloves with Horror 1. Daggers with a single essence sell fastest; rings and boots are slow.
 
 ## Guides and pages used
 
