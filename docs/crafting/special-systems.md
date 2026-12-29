@@ -37,6 +37,8 @@ sources: poe2wiki.net, data/items/essences.jsonl, data/items/socketables.jsonl
 
 Omen of Sanctification + Divine Orb on a rare: explicit values are multiplied by 0.78-1.22 and the item becomes
 Sanctified, which blocks most further crafting.
+Skill levels round to the nearest whole number: +3 becomes +4 in about 13%, stays in 73%, drops to +2 in 14% (counted on 1,085 listed amulets,
+2026-12-29; poe2wiki says "rounded up", which the counts do not fit). Recipe: `big-crafts.md`, craft C.
 
 ## Corruption
 

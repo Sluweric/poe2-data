@@ -22,7 +22,7 @@ wherever they disagree. 23 uniques are still name-only. Each doc's "1.0" section
 | --- | --- | --- |
 | Crafting rules, currency, omens, methods | `docs/crafting/README.md` | `data/items/currency.jsonl`, `data/mods/`, `data/items/essences.jsonl`, `data/items/socketables.jsonl` |
 | Crafts to sell for profit, with everything already checked | `docs/crafting/profit-crafts.md` | `data/items/unique-forging.jsonl`, `data/market/` |
-| Bigger, riskier crafts for popular builds (gloves, daggers, rings), with odds and what to do on a miss | `docs/crafting/big-crafts.md` | `data/items/essences.jsonl`, `data/mods/` |
+| Bigger, riskier crafts for popular builds (two-essence swords and daggers, sanctified amulets, rings, boots, gloves), with odds and what to do on a miss | `docs/crafting/big-crafts.md` | `data/items/essences.jsonl`, `data/mods/` |
 | Find new profitable crafts (the process, about 30 minutes) | `docs/crafting/finding-crafts.md` (skill: `.claude/skills/find-crafts/SKILL.md`) | `sources/crafting/craft-scan.json`, `data/market/craft-scan.jsonl` |
 | Classes and ascendancies (incl. 1.0 Duelist, Shadow) | `docs/classes/README.md` | `data/tree/classes.json`, `data/tree/nodes.jsonl` (`ascendancy`) |
 | Passive tree | `docs/tree/README.md` | `data/tree/nodes.jsonl`, `graph.json`, `classes.json` |

@@ -1,5 +1,5 @@
 ---
-verified_patch: 1.0.1 (data 1.0.1.2.2, prices of 2026-12-29 10:15 to 11:00 UTC unless marked, 1 divine = 357 exalted, 1 chaos = 20 exalted)
+verified_patch: 1.0.1 (data 1.0.1.2.2, prices of 2026-12-29 10:15 to 11:46 UTC unless marked, 1 divine = 357 exalted, 1 chaos = 20 exalted)
 confidence: removal rules confirmed by three guides and the game text; every price is an asking price; sales of rings, daggers and gloves checked after 12 hours; nobody here has made one yet
 sources: data/items/currency.jsonl, data/items/essences.jsonl, data/keywords.jsonl, data/mods/mods.jsonl, scripts/odds.py, data/market/, poe.ninja builds, poe2db.tw alloy pages, pathofexile.com/trade2, guides listed at the end
 ---
@@ -8,7 +8,75 @@ sources: data/items/currency.jsonl, data/items/essences.jsonl, data/keywords.jso
 Each craft ends with a **guaranteed** modifier, so the only gamble is which old modifier it replaces. Prices in exalted (ex),
 instant buyout, not corrupted, cheapest listings first. Each must pass the demand rule in `finding-crafts.md`.
 
-## Shortlist
+## Bigger crafts, several steps (29 December, 11:45 UTC)
+
+Profits in chaos at asking prices: 1 divine = 17.5 chaos = 357 exalted. Nobody here has made one yet.
+
+| Craft | Cost | Result asks | Odds | Profit |
+| --- | --- | --- | --- | --- |
+| **A. Two-hand sword, two essences, 500+ DPS** | 55 to 65 | 175 (587 DPS), then 350 | fixed | about +80 to +110 |
+| **A2. The same at 600+ DPS** | 135 | 717, then 1,224 | fixed | about +350 to +550, but only one fitting base was listed |
+| **B. Dagger, two essences, 350+ DPS** | 90 | 227 (364 DPS), then 367 | fixed | about +130 |
+| **C. +4 melee amulet, sanctified to +5** | 238 a try | +5: 1,750; +4: 245; +2: 17 | 13% / 73% / 14% | about +145 on average, but most tries lose 30 |
+
+### A and B. Two essences on one weapon
+
+Wanted by dual two-hand swords (15% of characters, 93% with a rare one) and dual daggers (9%, 99% rare). The result has a crafted
+"Gain X% of Damage as Extra Physical Damage" (prefix) and a crafted +3 (sword) or +2 (dagger) to all attack skills (suffix).
+
+**The catch:** Astrid's Creativity (`RuneWarpingAdditionalCraftedMod`) is socket-bound (`data/keywords.jsonl` `SocketBound`): it never leaves the
+socket. poe2db lists it as limited to 1, so a character can use only one such weapon.
+
+**Sword, short way**
+
+1. Buy [500+ DPS with the extra physical already crafted, three suffixes, no +level](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAC_4WR3Y6DIBCF34VrY7TYuPZVNg2hMmxIFFgYVhvju-9YTVeTNssNP2fmg3OYWESJKbLLxJxH4yy7sAhtCvLWAZuzh07y58Tw7oFUaRXLmDYdQlgFo-i4DVIjqHypF1VRNideN7whxFbgIyTl8nUSNvU3CMJpsTWK3qlI4B_ZJVie0xt6S5mxXo40z_9yYtLajK8xfJ6vC2CzYB2-sgCj70xrcPXQlB911Zz-DBxlXvBzWRW8rhmxrzvceo3Y7XfLViJ8uXA_BD6A9M7mOLg4uKCW2IMMBo9VdEQ_QkGQp9i-47sQkqc8D61adnHrhe9kfA8W3wC88vGZ27ko5mX8An0mTxsnAgAA). All three suffixes must be junk; at least one must not be fractured. Attack speed counts as useful.
+2. Socket Astrid's Creativity (39 chaos). It replaces a rune. The listed DPS includes two runes (36% increased physical), so expect about 7% less:
+   541 becomes about 504. Take 540 or more.
+3. Omen of Dextral Crystallisation (6.7) active, then Perfect Essence of Battle (1.9). One junk suffix goes, +3 attack skills comes.
+
+**Long way (dagger, or a sword without the extra physical)**
+
+1. Buy a weapon with an **open prefix** and at least two junk suffixes that are not fractured: [dagger 350+](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAC_5WR0W7DIAxF_8XPUZU0rbL2V6YK0WAipASYMV2jiH8fWaopeYiq8QL4cu2DPUFgyTHAdQLn2TgLVwjYRpL3HiEVv3qWPyfg0WNWpVVQgDY9Iy2CUTnsA0blDssmbBzuSMJpgYPnUXhCbZ5icCpk80P2EeeSg8n1qpSKN0lC1Lv2Y0q3OcELzzr-D15LUjOqt2T49L1pDR_mfohL9dGcLkfYkeuyPlensm4ayGy3Fc6CKVb31bGVjJ2jcTOMb5Te2YOSXYc0D4QkGd6-yaE8qwybsUO7l90RRZ__urFq2YeXF7-i8QNa3knglQ9_ranPZZrXD9SoSBxBAgAA).
+2. Omen of Dextral Crystallisation + Perfect Essence of Abrasion (6.7 + 0.2): a junk suffix goes, extra physical fills the open prefix.
+3. Astrid's Creativity. No socket: add one with an Artificer's Orb first.
+4. Omen of Dextral Crystallisation + Perfect Essence of Battle (6.7 + 1.9): the next junk suffix goes, the levels come.
+
+Always use the omen in the last step: without it a physical prefix can be removed when a suffix is open.
+
+**Extra:** a suffix slot is open in the long way. Omen of Dextral Necromancy (4.7) + Preserved Jawbone (0.1) offers three choices: attack speed is
+among them in 17 to 20%, critical hit chance in 27 to 30% (estimate, mace weights).
+
+**If it goes wrong:** nothing useful can be removed. The risk is the price: only 30 finished swords and 30 daggers were listed.
+
+Bases seen at 11:46 UTC, DPS after Astrid in brackets:
+
+| Base | Price | Note |
+| --- | --- | --- |
+| Holy Longsword, 138% physical, 31 to 39 flat, open prefix, junk = attribute requirements, strength | 5 ex | no socket, 500 (537 with a second socket and a rune); far below the rest, may be gone |
+| Holy Longsword 541, junk = life on kill, stun, 5% attack speed | 17.5 c | short way (504) |
+| Tyrant Blade 530, junk = mana leech, mana on kill, stun | 15 c | short way (490) |
+| Balanced Longsword 647, two junk suffixes fractured, third = Buried Blade limit | 87.5 c | A2 (603) |
+| Honed Dagger 374, junk = accuracy and light, intelligence, stun | 35 c | empty socket, stays 374 |
+
+Finished: [swords 500+](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAC_3VP0YrCQAz8lzyLrLdKqb9yiMRuKgttdy-btUjZfzdVkRbOPCWZyUxmgiQoOcFxghDFhwGOkKjJjJeOoGyeuMK_E8g9kqI4ONhA6zshfgHe6bphbIXcduaf92ZX_9iqtrVK_Eewxh52e2OrSrVu2GWaP-i92ttSTuW0cHg5nxfzom1Q6Br4vgowEsYwbGUMaQzs5hiM7GXN0pUmLAr2PjXf9ANzjvr36rTFLr1v6S_72NMgXwSii-mT7WBMmesBS6koYXcBAAA), [swords 600+](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAC_3VP0YrCQAz8lzyLrK53pf6KiOS66bHQdtds1iJl_91Uj6MFzVOSmcxkJkiCkhMcJwhRfBjgCImazPjTEZTNE1f4NIHcIymKg4MNtL4T4hfgna4bxlbIbWf-5WB29d5Wta1V4h3BGvu1OxhbVap1wy7T_EHv1d6Wci7nhcPL-bKYF22DQr-B76sAI2EMw1bGkMbAbo7ByF7WLF1pwqJg71PzST8w56h_r05b7NLfLV2zjz0N8kEgupj-s30bU-Z6AKiup-93AQAA) (8 listed), [daggers 350+](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAC_3VP0QrCMAz8lzyLTKuM-SsiEtdsFLa1pqkio_9upiIbaJ6S3OUuN0IUlBThMIIP4vwAB4hUJ8ZLR5BXL1zh4wjyCKQoDhZW0LhOiN-As7quGRshu574512xqbamrEylEr8IpjD7za4wZalaN-wSTR_0Tu23OZ_yaebwdj7P5llbo1Dr-bEIcCcMflhbbFviKQQjO1lydKX5soK9i_U_dc-cgn69OG2wi59buiYXehrkj0CwIX6TmX2Rp3oCjVTgzXUBAAA).
+
+### C. Sanctify a +4 melee amulet
+
+1. Buy [+4 melee with 34% or more attack quality, not sanctified](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAC_3WP0QqDMAxF_yXPMtgQNv2VIZLVOALVljYdE-m_L50vCluf2ntyb25XiIKSIrQrOC_sZmghkkkBH5YgV1-u-L6CLJ6U4jxABSNbobABHlSmt7dsWE7F0Dfn27VuLjr4QpuoxE-s2XXOXe529i223713V4NCTxeWQzs0hmJU9YRTsiSlZMDAchxTSftnhRNH82-BCyF5oeFgHdHG7e84G-GRf_NyPuaZ9b1AAQAA): 4,284 ex and up (6,707 listed). Don't make it: 34 Reaver Catalysts at about 1% each cost 208 chaos,
+   the +3 base 24 to 40, so it costs more than the finished one.
+2. Omen of Sanctification (10) active, then a Divine Orb (17.5). Every modifier is multiplied by 0.78 to 1.22.
+3. The underlying +3 becomes 4 in about 13%, and 34% quality shows that as +5. [+5 ones](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAC_3WOwQqDQAxE_yVnEVpaWv2VIpKusQRWd9nNSkX23xv1oofeknmZySwQBSVFqBdwXtiNUEMkkwK-LUEuNq74tYDMnpTi2EEBPVuhsAPuVKavt2xYytXQVpfn41Zd9XBCm2iNH1iz7zk3uTnY99j2sB9Gg0IfF-ZTOzSGYlS1xCFZkrVkwMByPlNJ-2eFA0fz74ELIXmh7mTt0cbNm_MPjxMdZiABAAA) ask 35,700 ex and up (149 listed).
+
+The odds are measured, not only calculated: of 1,085 sanctified melee amulets with +20% maximum quality on the trade site, 144 had +5, 787 had +4 and 154 had less.
+That fits rounding to the nearest whole number (13% / 73% / 13%), not the "rounded up" on poe2wiki. Listings are not a random sample, so treat it as an estimate.
+
+- **Stays +4:** resell; sanctified ones ask 4,998. **Drops to +2:** 357, a loss of about 220 chaos.
+- **Bankroll:** a hit takes about 7 to 8 tries, so expect 400 chaos or more of losses first. A sanctified item cannot be changed any more.
+- **Buyers:** Master at Arms 23% (90% wear a rare amulet), dual swords 89% rare, dual daggers 84%. At 100 divines only a few of them can pay.
+- **Cheaper versions:** +4 spell costs 97 a try (+5 asks 507, then 875): about +15 to +60. +4 minion costs 45 to 49 a try (+5 asks 367): about +10.
+  +3 projectile costs 38 a try (+4 asks 262): about break-even.
+
+## Shortlist of single-step crafts
 
 | Craft | Build that wants it | You pay | Finished ones ask | Outcome | Sold? |
 | --- | --- | --- | --- | --- | --- |
@@ -147,6 +215,12 @@ This needs an item without a desecrated modifier. A Greater Exalted Orb instead 
 | Quiver + Essence of Hysteria | Finished ones ask 5 to 20, the essence costs 239. Mystic Alloy on quivers and Sorcery on staves: no finished ones listed with the filters used |
 | Dagger + Prismatic Alloy (ailment magnitude) | 22 listed from 7,140, too few to judge |
 | Boots with Essence of Horror | Finished ones ask 54 to 357, below the essence |
+| Omen of Putrefaction (six random modifiers, corrupted) on sword, bow, dagger, gloves or amulet | About 1 chaos a try and about the same back (simulated). It never gives lich modifiers and ignores the minimum level of Ancient bones (poe2wiki) |
+| Three Greater Forgemarks on a sword's junk suffixes | 51 chaos for +3 levels or better in 15% and attack speed in 12% |
+| Making a +4 amulet with catalysts | Melee costs about 245, sells for 210. Spell 120 against 70, minion 31 against 17 to 21. Assumes 1% quality per catalyst at item level 80 |
+| Fracturing a +3 melee amulet (Fracturing Orb 76) | Fractured ones ask 385 and up (1,627 listed), but the cheap bases have five modifiers, so only 1 in 5 hits. About break-even, also with Spirit |
+| Fractured 35% movement speed boots | Ask 5 to 20 |
+| Bow with two essences | 41 listed from 4 chaos: nobody pays for it |
 | Belts with Bloodvial of Sevira, Ruby with Potent Liquid Ferocity, Rithva rings | Vial or emotion costs more than the average result (28 December) |
 
 Sword odds use two-hand mace weights, since Craft of Exile has none for swords.
@@ -161,8 +235,9 @@ Listings of 28 December (20 cheapest of each) looked up again after about 12 hou
 | Rings with attack speed | 6 of 20 | 102, 306, 1,071 twice, 1,428 twice |
 | Gloves with Horror, +2 melee, attack speed | 2 of 20 | 6,426 and 12,852 |
 
-Boots with Spirit, rings with a resistance and daggers from today are remembered in Eric's Chrome (trade site storage, `bigCraftWatch2`:
-name, time and listing ids), not checked yet. Fetch the ids as `tradeGone` does and count `gone`.
+**Listings of 29 December (20 each) after 48 minutes:** daggers with +2 at 350+ DPS 2 gone (714, 1,071), at 400+ 1 (2,856), gloves with Horror 1 (24,990), rings with a
+resistance 1 (1,785); boots with Spirit, other rings and extra physical daggers 0. The finished items of crafts A to C are remembered in Eric's Chrome
+(trade site storage, `bigCraftWatch3`: name, time and listing ids), not checked yet. Fetch the ids as `tradeGone` does and count `gone`.
 
 ## Guides and pages used
 
@@ -171,3 +246,7 @@ name, time and listing ids), not checked yet. Fetch the ids as `tradeGone` does 
 - https://mobalytics.gg/poe-2/guides/cast-speed-blood-mage-gloves-craft (Sinistral Crystallisation removes a prefix and Horror is added)
 - https://poe2db.tw/us/Mystic_Alloy and /Swift_Alloy (what each alloy adds, prefix or suffix)
 - https://poe2crafting.com/guides/poe2-reforging-bench-forgemarks (Bloodvial pools); poe.ninja builds, level 85+, 2026-12-28
+- https://www.poe2wiki.net/wiki/Omen_of_Putrefaction, /Omen_of_Catalysing_Exaltation, /Quality, /Sanctified, /Forgemark (rules for the bigger crafts)
+- https://poe2db.tw/us/Astrids_Creativity (socket-bound, limited to 1)
+- https://conquestcapped.com/guides/path-of-exile-2/weapon-crafting/ and https://www.mmogah.com/sv/news/path-of-exile-2/poe-2-eviscerate-duelist-how-to-craft-the-best-sword (swords with Astrid's Creativity)
+- https://www.craftofexile.com/?game=poe2 (its simulator removes from the full side and follows the Crystallisation omens)
